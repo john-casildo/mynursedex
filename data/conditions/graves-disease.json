@@ -1,0 +1,483 @@
+{
+  "id": "graves-disease",
+  "category": "conditions",
+  "areas": [],
+  "es": {
+    "term": "Enfermedad de Graves (EG)",
+    "aliases": [
+      "graves",
+      "enfermedad de graves",
+      "hipertiroidismo",
+      "tiroides hiperactiva"
+    ],
+    "summary": "Enfermedad autoinmune que estimula la tiroides a producir exceso de hormonas tiroideas, provocando hipertiroidismo.",
+    "key_points": [
+      "Anticuerpos estimulantes del receptor de TSH (TRAb) aumentan T4/T3.",
+      "Presenta goiter difuso, oftalmopatía y temblor fino.",
+      "Complicaciones: fibrilación auricular, osteoporosis y crisis tiroidea.",
+      "Tratamiento: antitiroideos, betabloqueadores y yodo radiactivo."
+    ],
+    "sections": {
+      "pathophysiology": [
+        "Los anticuerpos TRAb se unen al receptor de TSH y lo activan de forma constante.",
+        "Estimulación continua aumenta la síntesis y liberación de T4 y T3.",
+        "El exceso hormonal incrementa el metabolismo basal y la sensibilidad a catecolaminas.",
+        "El crecimiento tiroideo produce un bocio difuso."
+      ],
+      "risk_factors": [
+        "Antecedentes familiares de enfermedad autoinmune.",
+        "Mujeres entre 20‑40 años.",
+        "Tabaquismo (asocia a oftalmopatía).",
+        "Estrés emocional o infecciones virales desencadenantes."
+      ],
+      "signs_symptoms": [
+        "Pérdida de peso a pesar de apetito aumentado.",
+        "Taquicardia, palpitaciones y temblor fino de manos.",
+        "Intolerancia al calor, sudoración profusa.",
+        "Oftalmopatía: exoftalmos, visión borrosa."
+      ],
+      "diagnostics": [
+        "TSH <0,4 µIU/mL (baja).",
+        "T4 libre >1,8 ng/dL y/o T3 libre >4,5 pg/mL (elevados).",
+        "Prueba de anticuerpos TRAb positiva.",
+        "Ecografía tiroidea: bocio difuso sin nódulos sospechosos."
+      ],
+      "treatment": [
+        "Antitiroideos: metimazol o propiltiouracilo.",
+        "Betabloqueadores (propranolol) para controlar taquicardia y temblor.",
+        "Yodo radiactivo (I‑131) en casos resistentes o intolerantes a fármacos.",
+        "Tiroidectomía total o subtotal cuando hay bocio compressivo."
+      ],
+      "complications": [
+        "Fibrilación auricular y insuficiencia cardíaca.",
+        "Crisis tiroidea (tormenta tiroidea).",
+        "Osteoporosis por remodelado óseo acelerado.",
+        "Oftalmopatía grave con riesgo de pérdida visual."
+      ],
+      "nursing_care": [
+        "Monitorear signos vitales cada 4 h; prestar atención a frecuencia cardíaca y temperatura.",
+        "Evaluar nivel de actividad y fatiga; registrar escalas de percepción de esfuerzo.",
+        "Controlar peso y apetito; registrar ingesta y pérdida de peso diaria.",
+        "Observar signos de oftalmopatía: edema palpebral, visión borrosa."
+      ],
+      "patient_teaching": [
+        "Explicar la importancia de tomar antitiroideos en ayunas y no interrumpir el tratamiento.",
+        "Instruir sobre signos de crisis tiroidea (palpitaciones intensas, fiebre, confusión) y cuándo buscar ayuda.",
+        "Recomendar dieta rica en calcio y vitamina D para prevenir osteoporosis.",
+        "Fomentar evitar el tabaco y reducir el consumo de cafeína."
+      ]
+    },
+    "care_plans": [
+      {
+        "diagnosis": "Intolerancia a la actividad",
+        "type": "actual",
+        "related_to": [
+          "hipertiroidismo",
+          "taquicardia",
+          "temblor fino",
+          "fatiga"
+        ],
+        "evidenced_by": [
+          "palpitaciones",
+          "fatiga al realizar actividades cotidianas",
+          "sudoración excesiva",
+          "temblor de manos"
+        ],
+        "outcomes": [
+          "Nivel de actividad: el paciente mantendrá al menos el 80 % de sus actividades diarias sin aumento de fatiga en 5 días.",
+          "Fatiga: reducirá la sensación de fatiga a ≤3/10 en escala de 0‑10 en 7 días."
+        ],
+        "interventions": [
+          {
+            "action": "Evaluar nivel de actividad y registrar escalas de fatiga antes y después de cada turno.",
+            "rationale": "Permite identificar patrones de intolerancia y medir la efectividad de las intervenciones."
+          },
+          {
+            "action": "Planificar períodos de descanso cada 30‑45 min durante actividades prolongadas.",
+            "rationale": "Reduce la demanda metabólica y previene exacerbación de síntomas."
+          },
+          {
+            "action": "Administrar betabloqueador según prescripción y monitorizar frecuencia cardíaca.",
+            "rationale": "Controla la taquicardia y disminuye la sensación de agotamiento."
+          },
+          {
+            "action": "Enseñar técnicas de relajación respiratoria y manejo del estrés.",
+            "rationale": "Disminuye la estimulación simpática que agrava la intolerancia."
+          },
+          {
+            "action": "Fomentar hidratación adecuada (≥2 L/día) y dieta balanceada.",
+            "rationale": "Mantiene el metabolismo y previene deshidratación que aumenta la fatiga."
+          }
+        ]
+      },
+      {
+        "diagnosis": "Riesgo de desequilibrio electrolítico",
+        "type": "risk",
+        "related_to": [
+          "uso de antitiroideos (metimazol, propiltiouracilo)",
+          "pérdida gastrointestinal",
+          "hipertermia por hipermetabolismo"
+        ],
+        "evidenced_by": [],
+        "outcomes": [
+          "Equilibrio electrolítico: mantener potasio sérico entre 3,5‑5,0 mEq/L durante la hospitalización.",
+          "Hidratación: registrar ingesta y salida de líquidos con balance neto ≥0 mL en 24 h."
+        ],
+        "interventions": [
+          {
+            "action": "Obtener y monitorear electrolitos séricos (K+, Na+, Ca++) cada 24 h.",
+            "rationale": "Detecta alteraciones tempranas provocadas por antitiroideos o pérdida gastrointestinal."
+          },
+          {
+            "action": "Evaluar signos de hipopotasemia (debilidad muscular, arritmias) y reportar al médico.",
+            "rationale": "Previene complicaciones cardíacas asociadas a desequilibrios."
+          },
+          {
+            "action": "Promover ingesta de alimentos ricos en potasio (plátano, papaya, papas) según tolerancia.",
+            "rationale": "Contribuye a mantener niveles séricos adecuados de potasio."
+          },
+          {
+            "action": "Administrar solución salina isotónica si hay evidencia de deshidratación o pérdida de líquidos.",
+            "rationale": "Restablece el volumen intravascular y ayuda a mantener la concentración iónica."
+          },
+          {
+            "action": "Educar al paciente sobre la importancia de reportar diarrea, vómitos o sudoración excesiva.",
+            "rationale": "Facilita la detección precoz de causas de desequilibrio electrolítico."
+          }
+        ]
+      }
+    ]
+  },
+  "en": {
+    "term": "Graves Disease (GD)",
+    "aliases": [
+      "graves",
+      "graves disease",
+      "hyperthyroidism",
+      "hyperactive thyroid"
+    ],
+    "summary": "Autoimmune disease that stimulates the thyroid to produce excess thyroid hormones, causing hyperthyroidism.",
+    "key_points": [
+      "Stimulating TSH receptor antibodies (TRAb) increase T4/T3.",
+      "Features diffuse goiter, ophthalmopathy, and fine tremor.",
+      "Complications: atrial fibrillation, osteoporosis, thyroid storm.",
+      "Treatment: antithyroid drugs, beta‑blockers, and radioactive iodine."
+    ],
+    "sections": {
+      "pathophysiology": [
+        "TRAb antibodies bind to the TSH receptor and continuously activate it.",
+        "Ongoing stimulation increases synthesis and release of T4 and T3.",
+        "Excess hormone raises basal metabolic rate and catecholamine sensitivity.",
+        "Thyroid growth produces a diffuse goiter."
+      ],
+      "risk_factors": [
+        "Family history of autoimmune disease.",
+        "Women aged 20‑40 years.",
+        "Smoking (associated with ophthalmopathy).",
+        "Emotional stress or viral infections as triggers."
+      ],
+      "signs_symptoms": [
+        "Weight loss despite increased appetite.",
+        "Tachycardia, palpitations, and fine hand tremor.",
+        "Heat intolerance, profuse sweating.",
+        "Ophthalmopathy: exophthalmos, blurred vision."
+      ],
+      "diagnostics": [
+        "TSH <0.4 µIU/mL (low).",
+        "Free T4 >1.8 ng/dL and/or free T3 >4.5 pg/mL (elevated).",
+        "Positive TRAb antibody test.",
+        "Thyroid ultrasound: diffuse goiter without suspicious nodules."
+      ],
+      "treatment": [
+        "Antithyroid drugs: methimazole or propylthiouracil.",
+        "Beta‑blockers (propranolol) to control tachycardia and tremor.",
+        "Radioactive iodine (I‑131) in cases resistant or intolerant to medication.",
+        "Total or subtotal thyroidectomy when there is compressive goiter."
+      ],
+      "complications": [
+        "Atrial fibrillation and heart failure.",
+        "Thyroid storm (thyroid crisis).",
+        "Osteoporosis from accelerated bone remodeling.",
+        "Severe ophthalmopathy with risk of vision loss."
+      ],
+      "nursing_care": [
+        "Monitor vital signs every 4 h; pay special attention to heart rate and temperature.",
+        "Assess activity level and fatigue; record perceived exertion scales.",
+        "Track weight and appetite; record daily intake and weight loss.",
+        "Observe signs of ophthalmopathy: eyelid edema, blurred vision."
+      ],
+      "patient_teaching": [
+        "Explain the importance of taking antithyroid drugs on an empty stomach and not discontinuing treatment.",
+        "Instruct on signs of thyroid storm (intense palpitations, fever, confusion) and when to seek help.",
+        "Recommend a diet rich in calcium and vitamin D to prevent osteoporosis.",
+        "Encourage avoiding tobacco and reducing caffeine intake."
+      ]
+    },
+    "care_plans": [
+      {
+        "diagnosis": "Activity intolerance",
+        "type": "actual",
+        "related_to": [
+          "hyperthyroidism",
+          "tachycardia",
+          "fine tremor",
+          "fatigue"
+        ],
+        "evidenced_by": [
+          "palpitations",
+          "fatigue during daily activities",
+          "excessive sweating",
+          "hand tremor"
+        ],
+        "outcomes": [
+          "Activity level: the patient will maintain at least 80 % of daily activities without increased fatigue in 5 days.",
+          "Fatigue: reduce fatigue sensation to ≤3/10 on a 0‑10 scale in 7 days."
+        ],
+        "interventions": [
+          {
+            "action": "Assess activity level and record fatigue scales before and after each shift.",
+            "rationale": "Allows identification of intolerance patterns and measurement of intervention effectiveness."
+          },
+          {
+            "action": "Plan rest periods every 30‑45 min during prolonged activities.",
+            "rationale": "Reduces metabolic demand and prevents symptom exacerbation."
+          },
+          {
+            "action": "Administer beta‑blocker per prescription and monitor heart rate.",
+            "rationale": "Controls tachycardia and decreases fatigue sensation."
+          },
+          {
+            "action": "Teach breathing relaxation techniques and stress management.",
+            "rationale": "Reduces sympathetic stimulation that worsens intolerance."
+          },
+          {
+            "action": "Encourage adequate hydration (≥2 L/day) and balanced diet.",
+            "rationale": "Maintains metabolism and prevents dehydration that increases fatigue."
+          }
+        ]
+      },
+      {
+        "diagnosis": "Risk for electrolyte imbalance",
+        "type": "risk",
+        "related_to": [
+          "use of antithyroid drugs (methimazole, propylthiouracil)",
+          "gastrointestinal loss",
+          "hyperthermia from hypermetabolism"
+        ],
+        "evidenced_by": [],
+        "outcomes": [
+          "Electrolyte balance: maintain serum potassium between 3.5‑5.0 mEq/L during hospitalization.",
+          "Hydration: record fluid intake and output with net balance ≥0 mL in 24 h."
+        ],
+        "interventions": [
+          {
+            "action": "Obtain and monitor serum electrolytes (K+, Na+, Ca++) every 24 h.",
+            "rationale": "Detects early changes caused by antithyroid drugs or gastrointestinal loss."
+          },
+          {
+            "action": "Assess signs of hypokalemia (muscle weakness, arrhythmias) and report to physician.",
+            "rationale": "Prevents cardiac complications associated with imbalances."
+          },
+          {
+            "action": "Promote intake of potassium‑rich foods (banana, papaya, potatoes) as tolerated.",
+            "rationale": "Helps maintain adequate serum potassium levels."
+          },
+          {
+            "action": "Administer isotonic saline if evidence of dehydration or fluid loss.",
+            "rationale": "Restores intravascular volume and helps maintain ionic concentration."
+          },
+          {
+            "action": "Educate patient on importance of reporting diarrhea, vomiting, or excessive sweating.",
+            "rationale": "Facilitates early detection of causes of electrolyte imbalance."
+          }
+        ]
+      }
+    ]
+  },
+  "related": [
+    "hyperthyroidism",
+    "thyroid-storm",
+    "osteoporosis"
+  ],
+  "sources": [
+    {
+      "name": "MedlinePlus: Hyperthyroidism",
+      "publisher": "National Library of Medicine",
+      "url": "https://medlineplus.gov/hyperthyroidism.html",
+      "lang": "en"
+    },
+    {
+      "name": "MedlinePlus en español: Enfermedad de células falciformes",
+      "publisher": "National Library of Medicine",
+      "url": "https://medlineplus.gov/spanish/sicklecelldisease.html",
+      "lang": "es"
+    },
+    {
+      "name": "Maternal-Newborn Nursing: Preconception Conditions Affecting Pregnancy",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/maternal-newborn-nursing/pages/12-1-preconception-conditions-affecting-pregnancy",
+      "lang": "en",
+      "license": {
+        "name": "CC BY-NC-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+      }
+    },
+    {
+      "name": "Medical-Surgical Nursing: Autoimmunity",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/medical-surgical-nursing/pages/29-2-autoimmunity",
+      "lang": "en",
+      "license": {
+        "name": "CC BY-NC-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+      }
+    }
+  ],
+  "ai_drafted": true,
+  "verified": false,
+  "updated": "2026-11-29",
+  "factcheck": {
+    "checked": "2026-11-29",
+    "model": "qwen/qwen3.8-27b",
+    "counts": {
+      "supported": 9,
+      "not_found": 26,
+      "contradicted": 2,
+      "total": 37
+    },
+    "claims": {
+      "summary.0": {
+        "status": "supported",
+        "quote": "Graves' disease, an autoimmune disorder in which your immune system attacks your thyroid and causes it to make too much hormone.",
+        "source": 0
+      },
+      "key_points.0": {
+        "status": "not_found"
+      },
+      "key_points.1": {
+        "status": "supported",
+        "quote": "An eye disease called Graves' ophthalmopathy.",
+        "source": 0
+      },
+      "key_points.2": {
+        "status": "not_found"
+      },
+      "key_points.3": {
+        "status": "not_found"
+      },
+      "sections.pathophysiology.0": {
+        "status": "not_found"
+      },
+      "sections.pathophysiology.1": {
+        "status": "not_found"
+      },
+      "sections.pathophysiology.2": {
+        "status": "not_found"
+      },
+      "sections.pathophysiology.3": {
+        "status": "supported",
+        "quote": "With Graves disease, autoantibodies are activated that stimulate thyroid hormone synthesis and secretion as well as thyroid growth, resulting in a goiter (Shimura & Kobayashi, 2004).",
+        "source": 3
+      },
+      "sections.risk_factors.0": {
+        "status": "supported",
+        "quote": "You are at higher risk for hyperthyroidism if you: Are a woman Are older than age 60 Have been pregnant or had a baby within the past 6 months Have had thyroid surgery or a thyroid problem, such as goiter Have a family history of thyroid disease Have pernicious anemia , in which the body cannot make enough healthy red blood cells because it does not have enough vitamin B12 Have type 1 diabetes or primary adrenal insufficiency, a hormonal disorder",
+        "source": 0
+      },
+      "sections.risk_factors.1": {
+        "status": "not_found"
+      },
+      "sections.risk_factors.2": {
+        "status": "not_found"
+      },
+      "sections.risk_factors.3": {
+        "status": "supported",
+        "quote": "Changes in mucosal immunocytes, mast cells, and microbiota are thought to be due to infections such as gastritis or to psychological stress.",
+        "source": 3
+      },
+      "sections.signs_symptoms.0": {
+        "status": "not_found"
+      },
+      "sections.signs_symptoms.1": {
+        "status": "not_found"
+      },
+      "sections.signs_symptoms.2": {
+        "status": "supported",
+        "quote": "Clinical signs and symptoms of hyperthyroidism include heat intolerance, weight loss, frequent stools, sweating, palpitations, insomnia, tachycardia, and hypertension.",
+        "source": 2
+      },
+      "sections.signs_symptoms.3": {
+        "status": "not_found"
+      },
+      "sections.diagnostics.0": {
+        "status": "contradicted",
+        "quote": "In contrast to hypothyroidism, hyperthyroidism is diagnosed when thyroxine (free T4) levels are high (> 2 ng/dL) and thyroid-stimulating hormone (TSH) levels are low (< 0.5 mIU/L)."
+      },
+      "sections.diagnostics.1": {
+        "status": "not_found"
+      },
+      "sections.diagnostics.2": {
+        "status": "not_found"
+      },
+      "sections.diagnostics.3": {
+        "status": "not_found"
+      },
+      "sections.treatment.0": {
+        "status": "supported",
+        "quote": "Certain medications used to treat hyperthyroidism, such as methimazole ( Tapazole ), have teratogenic effects; and patients should be transitioned to a safer alternative, such as propylthiouracil ( PTU ), prior to pregnancy or during the first trimester (Morales et al., 2021).",
+        "source": 2
+      },
+      "sections.treatment.1": {
+        "status": "supported",
+        "quote": "Beta blocker medicines, which can reduce symptoms such as tremors, rapid heartbeat, and nervousness.",
+        "source": 0
+      },
+      "sections.treatment.2": {
+        "status": "not_found"
+      },
+      "sections.treatment.3": {
+        "status": "not_found"
+      },
+      "sections.complications.0": {
+        "status": "not_found"
+      },
+      "sections.complications.1": {
+        "status": "not_found"
+      },
+      "sections.complications.2": {
+        "status": "not_found"
+      },
+      "sections.complications.3": {
+        "status": "supported",
+        "quote": "In rare cases, it can lead to vision loss .",
+        "source": 0
+      },
+      "sections.nursing_care.0": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.1": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.2": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.3": {
+        "status": "contradicted",
+        "quote": "It can cause double vision, light sensitivity, and eye pain.",
+        "source": 0
+      },
+      "sections.patient_teaching.0": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.1": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.2": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.3": {
+        "status": "not_found"
+      }
+    }
+  }
+}

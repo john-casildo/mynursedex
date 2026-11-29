@@ -1,0 +1,550 @@
+{
+  "id": "thyroid-storm",
+  "category": "conditions",
+  "areas": [],
+  "es": {
+    "term": "Tormenta tiroidea (TT)",
+    "aliases": [
+      "tormenta tiroidea",
+      "crisis tiroidea",
+      "hipertiroidismo agudo",
+      "tiroides",
+      "tiroides en crisis"
+    ],
+    "summary": "Estado de hiperactividad tiroidea severa que produce una crisis metabólica potencialmente mortal. Requiere intervención médica y de enfermería urgente.",
+    "key_points": [
+      "Temperatura >38 °C, taquicardia >130 lpm y alteración del estado mental son signos cardinales.",
+      "T3 y T4 muy elevadas con TSH suprimida confirman el diagnóstico.",
+      "Los desencadenantes incluyen infección, cirugía, trauma o interrupción de antitiroideos.",
+      "El tratamiento combina antitiroideos, betabloqueantes, yodo y glucocorticoides.",
+      "Complicaciones frecuentes: arritmias, insuficiencia cardíaca y shock.",
+      "Monitoreo continuo de signos vitales y electrolitos es esencial."
+    ],
+    "sections": {
+      "pathophysiology": [
+        "Exceso de hormonas tiroideas aumenta la tasa metabólica basal.",
+        "Incrementa consumo de oxígeno y producción de calor, provocando hipertermia.",
+        "Estimula el sistema simpático → taquicardia, hipertensión y arritmias.",
+        "Aumenta la sensibilidad a catecolaminas y a los receptores β‑adrenérgicos.",
+        "Desregulación del eje hipotálamo‑hipófiso‑tiroideo mantiene niveles hormonales elevados."
+      ],
+      "risk_factors": [
+        "Infección respiratoria o urinaria.",
+        "Cirugía mayor o trauma reciente.",
+        "Suspensión abrupta de antitiroideos (propiltiouracilo, metimazol).",
+        "Embarazo o parto.",
+        "Uso de yodo contrastado o amiodarona."
+      ],
+      "signs_symptoms": [
+        "Fiebre >38 °C, a menudo >40 °C.",
+        "Taquicardia >130 lpm, palpitaciones.",
+        "Nerviosismo, agitación, delirios o coma.",
+        "Sudoración profusa, temblor fino.",
+        "Náuseas, vómitos, diarrea.",
+        "Insuficiencia cardíaca congestiva."
+      ],
+      "diagnostics": [
+        "T3 y T4 libres muy elevadas; TSH <0,01 µIU/mL.",
+        "Electrolitos: hipopotasemia frecuente por vómitos y β‑bloqueadores.",
+        "ECG: taquicardia sinusal, posible fibrilación auricular.",
+        "Radiografía de tórax: descartar edema pulmonar.",
+        "Cultivos si se sospecha infección."
+      ],
+      "treatment": [
+        "Propiltiouracilo o metimazol: inhiben síntesis de hormonas tiroideas.",
+        "Propanolol (u otro β‑bloqueador): controla taquicardia y disminuye conversión de T4 a T3.",
+        "Yodo potásico (solución de Lugol) después de antitiroideos para bloquear liberación hormonal.",
+        "Hidrocortisona IV: reduce conversión periférica y trata posible insuficiencia adrenal.",
+        "Enfriamiento externo y fluidos IV para corregir hipovolemia y desequilibrios electrolíticos."
+      ],
+      "complications": [
+        "Fibrilación auricular o taquicardia ventricular.",
+        "Insuficiencia cardíaca aguda.",
+        "Shock séptico o hipovolémico.",
+        "Daño hepático y renal por hipermetabolismo.",
+        "Coma tiroideo."
+      ],
+      "nursing_care": [
+        "Monitorear signos vitales cada 15 min (temp, FC, PA, SpO₂).",
+        "Observar ritmo cardíaco continuo y reportar arritmias.",
+        "Controlar balance hídrico y registrar ingestas y excretas.",
+        "Administrar medicamentos según orden y observar efectos adversos.",
+        "Mantener ambiente fresco, usar paños fríos y ventilación adecuada.",
+        "Preparar al paciente para posible ingreso a UCI."
+      ],
+      "patient_teaching": [
+        "Explicar la importancia de no interrumpir el tratamiento antitiroideo sin indicación.",
+        "Identificar signos de alarma: fiebre alta, palpitaciones, confusión.",
+        "Instruir sobre evitar factores desencadenantes (infecciones, estrés, yodo excesivo).",
+        "Promover hidratación adecuada y dieta rica en potasio si hay hipopotasemia.",
+        "Reforzar la necesidad de acudir al servicio de urgencias ante cualquier deterioro."
+      ]
+    },
+    "care_plans": [
+      {
+        "diagnosis": "Riesgo de disminución de la perfusión tisular cardíaca",
+        "type": "risk",
+        "related_to": [
+          "taquicardia >130 lpm",
+          "hipertermia",
+          "hipermetabolismo",
+          "arritmias potenciales"
+        ],
+        "evidenced_by": [],
+        "outcomes": [
+          "Presión arterial sistólica ≥90 mmHg durante 24 h",
+          "Frecuencia cardíaca ≤120 lpm en reposo",
+          "Sin evidencia de isquemia miocárdica (troponina normal)"
+        ],
+        "interventions": [
+          {
+            "action": "Monitorear ECG y ritmo cardíaco continuamente",
+            "rationale": "Detectar arritmias tempranas y permitir intervención rápida"
+          },
+          {
+            "action": "Administrar betabloqueador según prescripción y observar respuesta hemodinámica",
+            "rationale": "Reduce la demanda de oxígeno miocárdico y controla la taquicardia"
+          },
+          {
+            "action": "Mantener hidratación con solución salina isotónica IV",
+            "rationale": "Optimiza el volumen intravascular y la perfusión coronaria"
+          },
+          {
+            "action": "Controlar temperatura corporal y aplicar medidas de enfriamiento",
+            "rationale": "Disminuye la carga metabólica y la demanda de oxígeno del corazón"
+          },
+          {
+            "action": "Evaluar dolor torácico y signos de insuficiencia cardíaca cada 2 h",
+            "rationale": "Identificar deterioro temprano de la función cardíaca"
+          }
+        ]
+      },
+      {
+        "diagnosis": "Riesgo de desequilibrio electrolítico",
+        "type": "risk",
+        "related_to": [
+          "vómitos",
+          "uso de β‑bloqueadores",
+          "administración de yodo",
+          "hipermetabolismo"
+        ],
+        "evidenced_by": [],
+        "outcomes": [
+          "Potasio sérico 3.5‑5.0 mEq/L en 48 h",
+          "Sodio sérico 135‑145 mEq/L en 48 h",
+          "Sin signos clínicos de hipopotasemia (debilidad muscular, arritmias)"
+        ],
+        "interventions": [
+          {
+            "action": "Obtener panel de electrolitos cada 6 h",
+            "rationale": "Detectar rápidamente alteraciones y guiar reposición"
+          },
+          {
+            "action": "Administrar reposición de potasio IV según orden",
+            "rationale": "Corrige hipopotasemia y previene arritmias"
+          },
+          {
+            "action": "Registrar ingesta y salida de líquidos y orina cada 4 h",
+            "rationale": "Evalúa balance hídrico y pérdida de electrolitos"
+          },
+          {
+            "action": "Educar al paciente sobre alimentos ricos en potasio (plátano, papaya, papas)",
+            "rationale": "Facilita mantenimiento de niveles adecuados de potasio"
+          },
+          {
+            "action": "Vigilar signos de sobrecarga de volumen (edema, estertores)",
+            "rationale": "Evita complicaciones por exceso de fluidos al corregir electrolitos"
+          }
+        ]
+      }
+    ]
+  },
+  "en": {
+    "term": "Thyroid storm (TS)",
+    "aliases": [
+      "thyroid storm",
+      "thyroid crisis",
+      "acute hyperthyroidism",
+      "thyroid",
+      "thyroid in crisis"
+    ],
+    "summary": "Severe hyperthyroid hyperactivity that produces a potentially fatal metabolic crisis. Requires urgent medical and nursing intervention.",
+    "key_points": [
+      "Temperature >38 °C, heart rate >130 bpm and altered mental status are cardinal signs.",
+      "Very high T3 and T4 with suppressed TSH confirm the diagnosis.",
+      "Triggers include infection, surgery, trauma or abrupt withdrawal of antithyroid drugs.",
+      "Treatment combines antithyroid drugs, beta‑blockers, iodine and glucocorticoids.",
+      "Common complications: arrhythmias, heart failure and shock.",
+      "Continuous monitoring of vital signs and electrolytes is essential."
+    ],
+    "sections": {
+      "pathophysiology": [
+        "Excess thyroid hormones increase basal metabolic rate.",
+        "Increase oxygen consumption and heat production, causing hyperthermia.",
+        "Stimulate the sympathetic system → tachycardia, hypertension and arrhythmias.",
+        "Increase sensitivity to catecholamines and β‑adrenoreceptors.",
+        "Dysregulation of the hypothalamic‑pituitary‑thyroid axis maintains elevated hormone levels."
+      ],
+      "risk_factors": [
+        "Respiratory or urinary infection.",
+        "Major surgery or recent trauma.",
+        "Abrupt cessation of antithyroid drugs (propylthiouracil, methimazole).",
+        "Pregnancy or postpartum.",
+        "Use of contrast iodine or amiodarone."
+      ],
+      "signs_symptoms": [
+        "Fever >38 °C, often >40 °C.",
+        "Tachycardia >130 bpm, palpitations.",
+        "Nervousness, agitation, delirium or coma.",
+        "Profuse sweating, fine tremor.",
+        "Nausea, vomiting, diarrhea.",
+        "Congestive heart failure."
+      ],
+      "diagnostics": [
+        "Very high free T3 and T4; TSH <0.01 µIU/mL.",
+        "Electrolytes: hypokalemia common from vomiting and beta‑blockers.",
+        "ECG: sinus tachycardia, possible atrial fibrillation.",
+        "Chest X‑ray: rule out pulmonary edema.",
+        "Cultures if infection suspected."
+      ],
+      "treatment": [
+        "Propylthiouracil or methimazole: inhibit thyroid hormone synthesis.",
+        "Propranolol (or other beta‑blocker): control tachycardia and reduce conversion of T4 to T3.",
+        "Potassium iodide (Lugol’s solution) after antithyroid drugs to block hormone release.",
+        "IV hydrocortisone: reduce peripheral conversion and treat possible adrenal insufficiency.",
+        "External cooling and IV fluids to correct hypovolemia and electrolyte imbalances."
+      ],
+      "complications": [
+        "Atrial fibrillation or ventricular tachycardia.",
+        "Acute heart failure.",
+        "Septic or hypovolemic shock.",
+        "Liver and kidney damage from hypermetabolism.",
+        "Thyroid coma."
+      ],
+      "nursing_care": [
+        "Monitor vital signs every 15 min (temperature, HR, BP, SpO₂).",
+        "Observe continuous cardiac rhythm and report arrhythmias.",
+        "Control fluid balance and record intake and output.",
+        "Administer medications as ordered and observe adverse effects.",
+        "Maintain a cool environment, use cool towels and adequate ventilation.",
+        "Prepare the patient for possible ICU admission."
+      ],
+      "patient_teaching": [
+        "Explain the importance of not interrupting antithyroid treatment without indication.",
+        "Identify warning signs: high fever, palpitations, confusion.",
+        "Instruct to avoid triggering factors (infections, stress, excess iodine).",
+        "Promote adequate hydration and a potassium‑rich diet if hypokalemia is present.",
+        "Emphasize the need to seek emergency care for any deterioration."
+      ]
+    },
+    "care_plans": [
+      {
+        "diagnosis": "Risk for decreased cardiac tissue perfusion",
+        "type": "risk",
+        "related_to": [
+          "tachycardia >130 bpm",
+          "hyperthermia",
+          "hypermetabolism",
+          "potential arrhythmias"
+        ],
+        "evidenced_by": [],
+        "outcomes": [
+          "Systolic blood pressure ≥90 mmHg for 24 h",
+          "Heart rate ≤120 bpm at rest",
+          "No evidence of myocardial ischemia (normal troponin)"
+        ],
+        "interventions": [
+          {
+            "action": "Monitor ECG and cardiac rhythm continuously",
+            "rationale": "Detect early arrhythmias and allow rapid intervention"
+          },
+          {
+            "action": "Administer beta‑blocker as prescribed and observe hemodynamic response",
+            "rationale": "Reduce myocardial oxygen demand and control tachycardia"
+          },
+          {
+            "action": "Maintain hydration with isotonic saline IV",
+            "rationale": "Optimize intravascular volume and coronary perfusion"
+          },
+          {
+            "action": "Control body temperature and apply cooling measures",
+            "rationale": "Decrease metabolic load and cardiac oxygen demand"
+          },
+          {
+            "action": "Assess chest pain and signs of heart failure every 2 h",
+            "rationale": "Identify early deterioration of cardiac function"
+          }
+        ]
+      },
+      {
+        "diagnosis": "Risk for electrolyte imbalance",
+        "type": "risk",
+        "related_to": [
+          "vomiting",
+          "use of beta‑blockers",
+          "iodine administration",
+          "hypermetabolism"
+        ],
+        "evidenced_by": [],
+        "outcomes": [
+          "Serum potassium 3.5‑5.0 mEq/L within 48 h",
+          "Serum sodium 135‑145 mEq/L within 48 h",
+          "No clinical signs of hypokalemia (muscle weakness, arrhythmias)"
+        ],
+        "interventions": [
+          {
+            "action": "Obtain electrolyte panel every 6 h",
+            "rationale": "Rapidly detect changes and guide replacement"
+          },
+          {
+            "action": "Administer IV potassium replacement as ordered",
+            "rationale": "Correct hypokalemia and prevent arrhythmias"
+          },
+          {
+            "action": "Record fluid intake and output every 4 h",
+            "rationale": "Assess fluid balance and electrolyte loss"
+          },
+          {
+            "action": "Educate patient on potassium‑rich foods (banana, papaya, potatoes)",
+            "rationale": "Facilitate maintenance of adequate potassium levels"
+          },
+          {
+            "action": "Monitor for signs of fluid overload (edema, crackles)",
+            "rationale": "Prevent complications from excess fluids during electrolyte correction"
+          }
+        ]
+      }
+    ]
+  },
+  "related": [
+    "hyperthyroidism",
+    "thyrotoxic-crisis",
+    "cardiac-arrhythmia",
+    "electrolyte-imbalance",
+    "critical-care"
+  ],
+  "sources": [
+    {
+      "name": "MedlinePlus: Thyroid Diseases",
+      "publisher": "National Library of Medicine",
+      "url": "https://medlineplus.gov/thyroiddiseases.html",
+      "lang": "en"
+    },
+    {
+      "name": "Medical-Surgical Nursing: Thyroid and Parathyroid Disorders",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/medical-surgical-nursing/pages/21-3-thyroid-and-parathyroid-disorders",
+      "lang": "en",
+      "license": {
+        "name": "CC BY-NC-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+      }
+    },
+    {
+      "name": "Pharmacology for Nurses: Thyroid and Antithyroid Drugs",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/pharmacology/pages/27-2-thyroid-and-antithyroid-drugs",
+      "lang": "en",
+      "license": {
+        "name": "CC BY-NC-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+      }
+    }
+  ],
+  "ai_drafted": true,
+  "verified": false,
+  "updated": "2026-11-29",
+  "factcheck": {
+    "checked": "2026-11-29",
+    "model": "qwen/qwen3.8-27b",
+    "counts": {
+      "supported": 16,
+      "not_found": 34,
+      "contradicted": 0,
+      "total": 50
+    },
+    "claims": {
+      "summary.0": {
+        "status": "not_found"
+      },
+      "summary.1": {
+        "status": "supported",
+        "quote": "Thyroid storm is a medical emergency and requires immediate care.",
+        "source": 1
+      },
+      "key_points.0": {
+        "status": "not_found"
+      },
+      "key_points.1": {
+        "status": "not_found"
+      },
+      "key_points.2": {
+        "status": "supported",
+        "quote": "It can be caused by sudden events such as infection, trauma, abrupt discontinuation of antithyroid medication, acute illness, stroke, or giving birth.",
+        "source": 1
+      },
+      "key_points.3": {
+        "status": "not_found"
+      },
+      "key_points.4": {
+        "status": "not_found"
+      },
+      "key_points.5": {
+        "status": "not_found"
+      },
+      "sections.pathophysiology.0": {
+        "status": "supported",
+        "quote": "The overproduction of thyroid hormones, hyperthyroidism can lead to an increased metabolic rate and its effects: weight loss, excess heat production, sweating, and an increased heart rate.",
+        "source": 1
+      },
+      "sections.pathophysiology.1": {
+        "status": "not_found"
+      },
+      "sections.pathophysiology.2": {
+        "status": "not_found"
+      },
+      "sections.pathophysiology.3": {
+        "status": "not_found"
+      },
+      "sections.pathophysiology.4": {
+        "status": "not_found"
+      },
+      "sections.risk_factors.0": {
+        "status": "not_found"
+      },
+      "sections.risk_factors.1": {
+        "status": "not_found"
+      },
+      "sections.risk_factors.2": {
+        "status": "supported",
+        "quote": "It can be caused by sudden events such as infection, trauma, abrupt discontinuation of antithyroid medication, acute illness, stroke, or giving birth.",
+        "source": 1
+      },
+      "sections.risk_factors.3": {
+        "status": "supported",
+        "quote": "It can be caused by sudden events such as infection, trauma, abrupt discontinuation of antithyroid medication, acute illness, stroke, or giving birth."
+      },
+      "sections.risk_factors.4": {
+        "status": "not_found"
+      },
+      "sections.signs_symptoms.0": {
+        "status": "not_found"
+      },
+      "sections.signs_symptoms.1": {
+        "status": "not_found"
+      },
+      "sections.signs_symptoms.2": {
+        "status": "supported",
+        "quote": "Symptoms include: confusion/delirium fever nausea/vomiting/diarrhea agitation anxiety tachycardia shakiness jaundice loss of consciousness Thyroid storm is a medical emergency and requires immediate care.",
+        "source": 1
+      },
+      "sections.signs_symptoms.3": {
+        "status": "not_found"
+      },
+      "sections.signs_symptoms.4": {
+        "status": "supported",
+        "quote": "Symptoms include: confusion/delirium fever nausea/vomiting/diarrhea agitation anxiety tachycardia shakiness jaundice loss of consciousness Thyroid storm is a medical emergency and requires immediate care.",
+        "source": 1
+      },
+      "sections.signs_symptoms.5": {
+        "status": "supported",
+        "quote": "Complications of Graves’ disease include heart arrhythmias, heart failure, miscarriage, preterm birth, preeclampsia, maternal heart failure, osteoporosis, and thyroid storm.",
+        "source": 1
+      },
+      "sections.diagnostics.0": {
+        "status": "not_found"
+      },
+      "sections.diagnostics.1": {
+        "status": "not_found"
+      },
+      "sections.diagnostics.2": {
+        "status": "not_found"
+      },
+      "sections.diagnostics.3": {
+        "status": "not_found"
+      },
+      "sections.diagnostics.4": {
+        "status": "not_found"
+      },
+      "sections.treatment.0": {
+        "status": "supported",
+        "quote": "Methimazole inhibits the synthesis of thyroid hormones and is indicated to treat hyperthyroidism.",
+        "source": 2
+      },
+      "sections.treatment.1": {
+        "status": "not_found"
+      },
+      "sections.treatment.2": {
+        "status": "not_found"
+      },
+      "sections.treatment.3": {
+        "status": "not_found"
+      },
+      "sections.treatment.4": {
+        "status": "not_found"
+      },
+      "sections.complications.0": {
+        "status": "not_found"
+      },
+      "sections.complications.1": {
+        "status": "supported",
+        "quote": "Complications of Graves’ disease include heart arrhythmias, heart failure, miscarriage, preterm birth, preeclampsia, maternal heart failure, osteoporosis, and thyroid storm.",
+        "source": 1
+      },
+      "sections.complications.2": {
+        "status": "not_found"
+      },
+      "sections.complications.3": {
+        "status": "not_found"
+      },
+      "sections.complications.4": {
+        "status": "supported",
+        "quote": "Complications include blood clots, heart failure, seizures, delirium, and coma.",
+        "source": 1
+      },
+      "sections.nursing_care.0": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.1": {
+        "status": "supported",
+        "quote": "Patients with myxedema coma also need continuous cardiac monitoring due to the risk of bradycardia.",
+        "source": 1
+      },
+      "sections.nursing_care.2": {
+        "status": "supported",
+        "quote": "Vital signs, cardiac rhythm, fluid intake and output, and daily weight are monitored for fluctuations or abnormalities.",
+        "source": 1
+      },
+      "sections.nursing_care.3": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.4": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.5": {
+        "status": "supported",
+        "quote": "thyroid storm is a medical emergency that requires ICU level of care.",
+        "source": 1
+      },
+      "sections.patient_teaching.0": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.1": {
+        "status": "supported",
+        "quote": "Monitor thyroid functioning of the client and report any abnormalities or symptoms of thyroid storm, such as tachycardia, cardiac dysrhythmias, fever, heart failure, flushed skin, confusion, behavioral changes, and hypotension, to the health care provider.",
+        "source": 2
+      },
+      "sections.patient_teaching.2": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.3": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.4": {
+        "status": "supported",
+        "quote": "Thyroid storm is a medical emergency and requires immediate care.",
+        "source": 1
+      }
+    }
+  }
+}

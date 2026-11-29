@@ -1,0 +1,524 @@
+{
+  "id": "upper-gastrointestinal-bleeding",
+  "category": "conditions",
+  "areas": [],
+  "es": {
+    "term": "Hemorragia gastrointestinal alta (HGI)",
+    "aliases": [
+      "hemorragia gastrointestinal alta",
+      "sangrado digestivo superior",
+      "ulcera sangrante",
+      "melena",
+      "hematemesis"
+    ],
+    "summary": "Pérdida de sangre proveniente del esófago, estómago o duodeno que se manifiesta como hematemesis o melena y puede comprometer la perfusión tisular.",
+    "key_points": [
+      "Pérdida aguda de sangre → hipovolemia y choque.",
+      "Hematemesis y melena son signos clásicos.",
+      "BUN/creatinina elevado sugiere sangrado gastrointestinal superior.",
+      "El manejo incluye reposición volémica, control ácido y endoscopia terapéutica.",
+      "Complicaciones: anemia, perforación, insuficiencia renal."
+    ],
+    "sections": {
+      "pathophysiology": [
+        "Lesión de mucosa gástrica o esofágica rompe vasos sanguíneos.",
+        "Ácido gástrico impide la coagulación, prolongando el sangrado.",
+        "La sangre ingerida se digiere parcialmente, produciendo melena.",
+        "Pérdida sanguínea disminuye la volemia y la perfusión tisular."
+      ],
+      "risk_factors": [
+        "Úlcera péptica activa.",
+        "Varices esofágicas por cirrosis.",
+        "Uso crónico de AINEs o corticoides.",
+        "Alcoholismo y tabaquismo.",
+        "Coagulopatías o anticoagulación."
+      ],
+      "signs_symptoms": [
+        "Hematemesis (vómito con sangre).",
+        "Melena (heces negras y alquitranadas).",
+        "Dolor epigástrico o retroesternal.",
+        "Hipotensión ortostática y taquicardia.",
+        "Palidez y sudoración."
+      ],
+      "diagnostics": [
+        "Hemograma: Hb ↓, Hct ↓.",
+        "BUN/creatinina: relación > 20 sugiere sangrado GI superior.",
+        "Coagulación: PT/aPTT prolongados si hay coagulopatía.",
+        "Endoscopia digestiva alta: localiza y trata la fuente de sangrado.",
+        "Radiografía de abdomen: descarta perforación."
+      ],
+      "treatment": [
+        "Reposición volémica con cristaloides IV.",
+        "Transfusión de concentrado de glóbulos rojos si Hb < 7 g/dL o síntomas.",
+        "Inhibidor de bomba de protones IV (omeprazol).",
+        "Octreotida IV para sangrado por varices.",
+        "Endoscopia terapéutica (coagulación, ligadura).",
+        "Mantener NPO hasta control del sangrado."
+      ],
+      "complications": [
+        "Shock hipovolémico.",
+        "Anemia severa.",
+        "Perforación gastrointestinal.",
+        "Insuficiencia renal aguda por hipoperfusión.",
+        "Aspiration de sangre."
+      ],
+      "nursing_care": [
+        "Monitorear signos vitales cada 15‑30 min; observar presión arterial y frecuencia cardíaca.",
+        "Evaluar color de mucosas, nivel de conciencia y diuresis.",
+        "Mantener acceso venoso de calibre adecuado; registrar ingesta y pérdida de sangre.",
+        "Posicionar al paciente en semi Fowler para reducir riesgo de aspiración.",
+        "Controlar laboratorios (Hb, Hct, electrolitos, BUN/creatinina) y reportar cambios.",
+        "Preparar al paciente para endoscopia: ayuno y consentimiento."
+      ],
+      "patient_teaching": [
+        "Evitar AINEs, alcohol y tabaco.",
+        "Tomar los inhibidores de bomba de protones según indicación.",
+        "Reportar cualquier vómito con sangre o heces negras inmediatamente.",
+        "Seguir dieta blanda y evitar comidas irritantes tras alta.",
+        "Acudir a controles de endoscopia y laboratorio según lo programado."
+      ]
+    },
+    "care_plans": [
+      {
+        "diagnosis": "Riesgo de déficit de volumen de líquidos",
+        "type": "risk",
+        "related_to": [
+          "hemorragia activa",
+          "pérdida sanguínea",
+          "náuseas y vómitos",
+          "restricción de ingesta oral"
+        ],
+        "evidenced_by": [],
+        "outcomes": [
+          "Volumen intravascular mantenido dentro de rango normal en 24 h",
+          "Presión arterial sistólica ≥ 100 mmHg en 12 h"
+        ],
+        "interventions": [
+          {
+            "action": "Establecer y mantener acceso venoso de calibre 18‑20 para reposición volémica.",
+            "rationale": "Facilita la administración rápida de cristaloides y sangre."
+          },
+          {
+            "action": "Administrar solución salina isotónica según orden médica y registrar balance hídrico.",
+            "rationale": "Previene la hipovolemia y mantiene perfusión tisular."
+          },
+          {
+            "action": "Monitorear signos vitales y nivel de conciencia cada 15 minutos.",
+            "rationale": "Detecta precozmente signos de shock hipovolémico."
+          },
+          {
+            "action": "Evaluar y registrar pérdida de sangre (hematemesis, melena, drenajes).",
+            "rationale": "Permite cuantificar la pérdida y ajustar la terapia de fluidos."
+          },
+          {
+            "action": "Mantener al paciente en posición semi Fowler.",
+            "rationale": "Reduce riesgo de aspiración y mejora la ventilación."
+          }
+        ]
+      },
+      {
+        "diagnosis": "Riesgo de desequilibrio electrolítico",
+        "type": "risk",
+        "related_to": [
+          "pérdida de sangre",
+          "administración de soluciones IV",
+          "uso de diuréticos",
+          "hemorragia gastrointestinal"
+        ],
+        "evidenced_by": [],
+        "outcomes": [
+          "Electrolitos séricos (Na+, K+, Cl-) dentro de rangos normales en 48 h",
+          "No se presentan arritmias relacionadas con desequilibrio iónico"
+        ],
+        "interventions": [
+          {
+            "action": "Obtener y registrar resultados de electrolitos cada 12 horas.",
+            "rationale": "Permite detectar alteraciones tempranas y ajustar terapia."
+          },
+          {
+            "action": "Administrar soluciones electrolíticas según prescripción y balance de líquidos.",
+            "rationale": "Corrige déficits y previene complicaciones cardíacas."
+          },
+          {
+            "action": "Evaluar ritmo cardíaco mediante monitor continuo.",
+            "rationale": "Identifica arritmias inducidas por hipopotasemia o hiponatremia."
+          },
+          {
+            "action": "Educar al paciente sobre la importancia de reportar calambres musculares o palpitaciones.",
+            "rationale": "Los síntomas pueden indicar alteraciones electrolíticas."
+          },
+          {
+            "action": "Revisar y ajustar la velocidad de infusión de diuréticos si están indicados.",
+            "rationale": "Evita pérdidas excesivas de potasio y sodio."
+          }
+        ]
+      }
+    ]
+  },
+  "en": {
+    "term": "Upper gastrointestinal hemorrhage (UGIH)",
+    "aliases": [
+      "upper gastrointestinal hemorrhage",
+      "upper digestive bleeding",
+      "bleeding ulcer",
+      "melena",
+      "hematemesis"
+    ],
+    "summary": "Loss of blood originating from the esophagus, stomach, or duodenum that presents as hematemesis or melena and can compromise tissue perfusion.",
+    "key_points": [
+      "Acute blood loss → hypovolemia and shock.",
+      "Hematemesis and melena are classic signs.",
+      "Elevated BUN/creatinine suggests upper GI bleeding.",
+      "Management includes volume resuscitation, acid control, and therapeutic endoscopy.",
+      "Complications: anemia, perforation, renal failure."
+    ],
+    "sections": {
+      "pathophysiology": [
+        "Damage to gastric or esophageal mucosa ruptures blood vessels.",
+        "Stomach acid prevents clotting, prolonging bleeding.",
+        "Ingested blood is partially digested, producing melena.",
+        "Blood loss decreases volemia and tissue perfusion."
+      ],
+      "risk_factors": [
+        "Active peptic ulcer.",
+        "Esophageal varices from cirrhosis.",
+        "Chronic use of NSAIDs or steroids.",
+        "Alcoholism and smoking.",
+        "Coagulopathies or anticoagulation."
+      ],
+      "signs_symptoms": [
+        "Hematemesis (vomiting blood).",
+        "Melena (black, tarry stools).",
+        "Epigastric or retrosternal pain.",
+        "Orthostatic hypotension and tachycardia.",
+        "Pallor and sweating."
+      ],
+      "diagnostics": [
+        "CBC: Hb ↓, Hct ↓.",
+        "BUN/creatinine ratio > 20 suggests upper GI bleeding.",
+        "Coagulation: PT/aPTT prolonged if coagulopathy present.",
+        "Upper endoscopy: locates and treats bleeding source.",
+        "Abdominal X‑ray: rules out perforation."
+      ],
+      "treatment": [
+        "Volume resuscitation with IV crystalloids.",
+        "Transfusion of packed red blood cells if Hb < 7 g/dL or symptomatic.",
+        "IV proton pump inhibitor (omeprazole).",
+        "IV octreotide for variceal bleeding.",
+        "Therapeutic endoscopy (coagulation, ligation).",
+        "Maintain NPO until bleeding controlled."
+      ],
+      "complications": [
+        "Hypovolemic shock.",
+        "Severe anemia.",
+        "Gastrointestinal perforation.",
+        "Acute renal failure from hypoperfusion.",
+        "Aspiration of blood."
+      ],
+      "nursing_care": [
+        "Monitor vital signs every 15‑30 min; observe blood pressure and heart rate.",
+        "Assess mucous membrane color, level of consciousness, and urine output.",
+        "Maintain appropriate caliber IV access; record intake and blood loss.",
+        "Position patient in semi‑Fowler to reduce aspiration risk.",
+        "Monitor labs (Hb, Hct, electrolytes, BUN/creatinine) and report changes.",
+        "Prepare patient for endoscopy: fasting and consent."
+      ],
+      "patient_teaching": [
+        "Avoid NSAIDs, alcohol, and tobacco.",
+        "Take proton pump inhibitors as prescribed.",
+        "Report any vomiting with blood or black stools immediately.",
+        "Follow a bland diet and avoid irritating foods after discharge.",
+        "Attend scheduled endoscopy and lab follow‑ups."
+      ]
+    },
+    "care_plans": [
+      {
+        "diagnosis": "Risk for deficient fluid volume",
+        "type": "risk",
+        "related_to": [
+          "active hemorrhage",
+          "blood loss",
+          "nausea and vomiting",
+          "restricted oral intake"
+        ],
+        "evidenced_by": [],
+        "outcomes": [
+          "Intravascular volume maintained within normal range in 24 h",
+          "Systolic blood pressure ≥ 100 mmHg in 12 h"
+        ],
+        "interventions": [
+          {
+            "action": "Establish and maintain 18‑20 gauge IV access for volume resuscitation.",
+            "rationale": "Facilitates rapid administration of crystalloids and blood."
+          },
+          {
+            "action": "Administer isotonic saline per order and record fluid balance.",
+            "rationale": "Prevents hypovolemia and maintains tissue perfusion."
+          },
+          {
+            "action": "Monitor vital signs and level of consciousness every 15 minutes.",
+            "rationale": "Detects early signs of hypovolemic shock."
+          },
+          {
+            "action": "Assess and record blood loss (hematemesis, melena, drains).",
+            "rationale": "Allows quantification of loss and adjustment of fluid therapy."
+          },
+          {
+            "action": "Maintain patient in semi‑Fowler position.",
+            "rationale": "Reduces aspiration risk and improves ventilation."
+          }
+        ]
+      },
+      {
+        "diagnosis": "Risk for electrolyte imbalance",
+        "type": "risk",
+        "related_to": [
+          "blood loss",
+          "IV fluid administration",
+          "diuretic use",
+          "gastrointestinal hemorrhage"
+        ],
+        "evidenced_by": [],
+        "outcomes": [
+          "Serum electrolytes (Na+, K+, Cl-) within normal ranges in 48 h",
+          "No arrhythmias related to ionic imbalance"
+        ],
+        "interventions": [
+          {
+            "action": "Obtain and record electrolyte results every 12 hours.",
+            "rationale": "Detects early changes and adjusts therapy."
+          },
+          {
+            "action": "Administer electrolyte solutions per prescription and fluid balance.",
+            "rationale": "Corrects deficits and prevents cardiac complications."
+          },
+          {
+            "action": "Evaluate cardiac rhythm with continuous monitoring.",
+            "rationale": "Identifies arrhythmias induced by hypokalemia or hyponatremia."
+          },
+          {
+            "action": "Educate patient on importance of reporting muscle cramps or palpitations.",
+            "rationale": "Symptoms may indicate electrolyte disturbances."
+          },
+          {
+            "action": "Review and adjust diuretic infusion rate if indicated.",
+            "rationale": "Prevents excessive loss of potassium and sodium."
+          }
+        ]
+      }
+    ]
+  },
+  "related": [
+    "peptic-ulcer-disease",
+    "esophageal-varices",
+    "gastric-ulcer",
+    "mallory-weiss-tear",
+    "nsaid-induced-gastritis"
+  ],
+  "sources": [
+    {
+      "name": "MedlinePlus: Digestive Diseases",
+      "publisher": "National Library of Medicine",
+      "url": "https://medlineplus.gov/digestivediseases.html",
+      "lang": "en"
+    },
+    {
+      "name": "Maternal-Newborn Nursing: Conditions Limited to Pregnancy",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/maternal-newborn-nursing/pages/12-2-conditions-limited-to-pregnancy",
+      "lang": "en",
+      "license": {
+        "name": "CC BY-NC-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+      }
+    },
+    {
+      "name": "Medical-Surgical Nursing: Gastrointestinal Concerns",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/medical-surgical-nursing/pages/35-5-gastrointestinal-concerns",
+      "lang": "en",
+      "license": {
+        "name": "CC BY-NC-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+      }
+    }
+  ],
+  "ai_drafted": true,
+  "verified": false,
+  "updated": "2026-11-29",
+  "factcheck": {
+    "checked": "2026-11-29",
+    "model": "qwen/qwen3.8-27b",
+    "counts": {
+      "supported": 11,
+      "not_found": 36,
+      "contradicted": 0,
+      "total": 47
+    },
+    "claims": {
+      "summary.0": {
+        "status": "not_found"
+      },
+      "key_points.0": {
+        "status": "not_found"
+      },
+      "key_points.1": {
+        "status": "supported",
+        "quote": "Common assessment findings for patients with acute GI bleeding are: abdominal pain or cramping anemia cool, clammy skin decreased LOC decreased urine output hematemesis (bloody vomitus) hypoactive bowel sounds hypotension melena (bloody stools) and/or dark tarry stools tachycardia",
+        "source": 2
+      },
+      "key_points.2": {
+        "status": "not_found"
+      },
+      "key_points.3": {
+        "status": "not_found"
+      },
+      "key_points.4": {
+        "status": "not_found"
+      },
+      "sections.pathophysiology.0": {
+        "status": "not_found"
+      },
+      "sections.pathophysiology.1": {
+        "status": "not_found"
+      },
+      "sections.pathophysiology.2": {
+        "status": "not_found"
+      },
+      "sections.pathophysiology.3": {
+        "status": "not_found"
+      },
+      "sections.risk_factors.0": {
+        "status": "supported",
+        "quote": "One of the main causes of GI bleeding is the presence of bleeding stress ulcers, usually in the stomach or intestines.",
+        "source": 2
+      },
+      "sections.risk_factors.1": {
+        "status": "supported",
+        "quote": "Another common cause of GI bleeding is related to esophageal varices : small veins that form when portal hypertension is present, often due to alcoholic cirrhosis liver disease.",
+        "source": 2
+      },
+      "sections.risk_factors.2": {
+        "status": "not_found"
+      },
+      "sections.risk_factors.3": {
+        "status": "supported",
+        "quote": "According to ACOG , risk factors associated with fetal demise include non-Hispanic Black race, advanced maternal age , multiple gestation, male sex of fetus, maternal obesity, nulliparous pregnancy, smoking and alcohol use, history of prior fetal demise, pregnancy through reproductive technology, and comorbid conditions (ACO",
+        "source": 1
+      },
+      "sections.risk_factors.4": {
+        "status": "supported",
+        "quote": "Because of the increased risk of blood clots, patients may be placed on anticoagulation therapy to reduce the risk of maternal-fetal morbidity and mortality.",
+        "source": 1
+      },
+      "sections.signs_symptoms.0": {
+        "status": "supported",
+        "quote": "Common assessment findings for patients with acute GI bleeding are: abdominal pain or cramping anemia cool, clammy skin decreased LOC decreased urine output hematemesis (bloody vomitus) hypoactive bowel sounds hypotension melena (bloody stools) and/or dark tarry stools tachycardia Medical A",
+        "source": 2
+      },
+      "sections.signs_symptoms.1": {
+        "status": "supported",
+        "quote": "Common assessment findings for patients with acute GI bleeding are: abdominal pain or cramping anemia cool, clammy skin decreased LOC decreased urine output hematemesis (bloody vomitus) hypoactive bowel sounds hypotension melena (bloody stools) and/or dark tarry stools tachycardia Medical A",
+        "source": 2
+      },
+      "sections.signs_symptoms.2": {
+        "status": "supported",
+        "quote": "Patients often experience signs and symptoms of preeclampsia, such as epigastric pain, headache, and vision changes, but the patient may not necessarily develop hypertension or proteinuria (Alese et al., 2021).",
+        "source": 1
+      },
+      "sections.signs_symptoms.3": {
+        "status": "not_found"
+      },
+      "sections.signs_symptoms.4": {
+        "status": "not_found"
+      },
+      "sections.diagnostics.0": {
+        "status": "not_found"
+      },
+      "sections.diagnostics.1": {
+        "status": "not_found"
+      },
+      "sections.diagnostics.2": {
+        "status": "not_found"
+      },
+      "sections.diagnostics.3": {
+        "status": "not_found"
+      },
+      "sections.diagnostics.4": {
+        "status": "not_found"
+      },
+      "sections.treatment.0": {
+        "status": "not_found"
+      },
+      "sections.treatment.1": {
+        "status": "not_found"
+      },
+      "sections.treatment.2": {
+        "status": "not_found"
+      },
+      "sections.treatment.3": {
+        "status": "supported",
+        "quote": "If the bleeding originates from esophageal varices, octreotide (Sandostatin) can be used to stop the bleeding.",
+        "source": 2
+      },
+      "sections.treatment.4": {
+        "status": "not_found"
+      },
+      "sections.treatment.5": {
+        "status": "supported",
+        "quote": "Thus, all medications will be administered intravenously instead of orally, and the patient will not be allowed to eat or drink until the bleeding has resolved.",
+        "source": 2
+      },
+      "sections.complications.0": {
+        "status": "not_found"
+      },
+      "sections.complications.1": {
+        "status": "not_found"
+      },
+      "sections.complications.2": {
+        "status": "not_found"
+      },
+      "sections.complications.3": {
+        "status": "not_found"
+      },
+      "sections.complications.4": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.0": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.1": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.2": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.3": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.4": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.5": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.0": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.1": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.2": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.3": {
+        "status": "supported",
+        "quote": "The nurse can educate patients to eat small frequent meals, avoid spicy foods, drink fluids, and rest.",
+        "source": 1
+      },
+      "sections.patient_teaching.4": {
+        "status": "not_found"
+      }
+    }
+  }
+}

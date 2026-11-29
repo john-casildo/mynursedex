@@ -1,0 +1,519 @@
+{
+  "id": "necrotizing-enterocolitis",
+  "category": "conditions",
+  "areas": [],
+  "es": {
+    "term": "Enterocolitis necrotizante (EN)",
+    "aliases": [
+      "enterocolitis necrotizante",
+      "necrotizante",
+      "en",
+      "necrotizing enterocolitis",
+      "enterocolitis neonatal"
+    ],
+    "summary": "Inflamación e isquemia de la mucosa intestinal que progresa a necrosis, frecuente en neonatos prematuros y de bajo peso.",
+    "key_points": [
+      "Afecta principalmente a bebés <32 semanas o <1500 g.",
+      "Pneumatosis intestinalis en radiografía es signo diagnóstico clave.",
+      "El aleitamento materno reduce significativamente el riesgo.",
+      "El manejo incluye ayuno, antibióticos de amplio espectro y soporte hemodinámico.",
+      "Complicaciones graves: perforación intestinal y shock séptico."
+    ],
+    "sections": {
+      "pathophysiology": [
+        "Prematuridad → inmadurez de la mucosa intestinal y de la motilidad.",
+        "Hipoperfusión mesentérica produce isquemia y daño de la barrera mucosa.",
+        "Sobrecrecimiento bacteriano genera gases intramurales (pneumatosis).",
+        "Inflamación y necrosis progresan a perforación y sepsis."
+      ],
+      "risk_factors": [
+        "Gestación <37 semanas, especialmente <32 semanas.",
+        "Peso al nacer <1500 g.",
+        "Alimentación con fórmula o alimentación enteral rápida.",
+        "Uso de antibióticos de amplio espectro que alteran flora intestinal.",
+        "Hipotensión y uso de vasopresores."
+      ],
+      "signs_symptoms": [
+        "Distensión abdominal y sensibilidad.",
+        "Vómitos biliosos o con sangre.",
+        "Hematoquecia o sangre en heces.",
+        "Letargo, apnea y cambios en la perfusión periférica.",
+        "Fiebre o hipotermia según la respuesta inflamatoria."
+      ],
+      "diagnostics": [
+        "Radiografía abdominal: neumatosis intestinalis y, a veces, aire libre.",
+        "Ecografía: eco‑líquidos en la pared intestinal.",
+        "Hemograma: leucocitosis o leucopenia, neutrófilos en banda.",
+        "Electrolitos: hipocalemia y acidosis metabólica.",
+        "Cultivos de sangre y orina para descartar sepsis."
+      ],
+      "treatment": [
+        "Ayuno (NPO) y descompresión gástrica con sonda nasogástrica.",
+        "Antibióticos de amplio espectro (p. ej., ampicilina + gentamicina + metronidazol).",
+        "Reposición de líquidos IV según balance hídrico y electrolitos.",
+        "Soporte nutricional parenteral total (TPN) si la enfermedad persiste >48 h.",
+        "Cirugía de resección intestinal si hay perforación o deterioro clínico."
+      ],
+      "complications": [
+        "Perforación intestinal → peritonitis.",
+        "Sepsis y shock séptico.",
+        "Estenosis o fístulas intestinales crónicas.",
+        "Disfunción hepática por nutrición parenteral prolongada.",
+        "Cicatrización y pérdida de longitud intestinal → malabsorción."
+      ],
+      "nursing_care": [
+        "Monitorear signos vitales cada hora; prestar atención a temperatura y perfusión.",
+        "Evaluar abdomen: distensión, turgencia, dolor a la palpación.",
+        "Registrar ingesta y salida de líquidos; balance hídrico estricto.",
+        "Controlar glucosa, electrolitos y gases arteriales cada 12 h.",
+        "Mantener sonda nasogástrica en posición adecuada y registrar aspirados.",
+        "Preparar al equipo para posible intervención quirúrgica."
+      ],
+      "patient_teaching": [
+        "Explicar a los padres la importancia del aleitamento materno o leche donada.",
+        "Instruir sobre signos de alarma: aumento de distensión, vómitos, sangre en heces.",
+        "Reforzar la necesidad de mantener la línea IV y los cuidados de la sonda.",
+        "Educar sobre la duración esperada del ayuno y la reintroducción gradual de alimentación.",
+        "Promover higiene de manos estricta para prevenir infecciones nosocomiales."
+      ]
+    },
+    "care_plans": [
+      {
+        "diagnosis": "Riesgo de déficit de volumen de líquidos",
+        "type": "risk",
+        "related_to": [
+          "pérdida de líquidos por vómitos",
+          "diarrea",
+          "necrosis intestinal",
+          "uso de sonda nasogástrica"
+        ],
+        "evidenced_by": [],
+        "outcomes": [
+          "Balance hídrico: mantener ingesta y salida de líquidos dentro de ±10 % del peso corporal en 48 h.",
+          "Peso: evitar pérdida de peso >10 % en 7 días."
+        ],
+        "interventions": [
+          {
+            "action": "Registrar ingesta y salida de líquidos cada hora.",
+            "rationale": "Permite detectar rápidamente desequilibrios y ajustar la terapia de fluidos."
+          },
+          {
+            "action": "Administrar solución salina isotónica IV según cálculo de reposición.",
+            "rationale": "Compensa pérdidas y mantiene perfusión tisular adecuada."
+          },
+          {
+            "action": "Monitorear signos de deshidratación: turgencia cutánea, mucosas secas y diuresis.",
+            "rationale": "Identifica temprano la necesidad de intervención adicional."
+          },
+          {
+            "action": "Evaluar y registrar peso diario del neonato.",
+            "rationale": "El peso es indicador objetivo del estado de hidratación."
+          },
+          {
+            "action": "Ajustar velocidad de la sonda nasogástrica para evitar aspiración excesiva.",
+            "rationale": "Previene pérdidas adicionales de líquidos y electrolitos."
+          }
+        ]
+      },
+      {
+        "diagnosis": "Riesgo de infección",
+        "type": "risk",
+        "related_to": [
+          "colonización bacteriana intestinal",
+          "perforación intestinal",
+          "inmadurez inmunológica",
+          "uso de dispositivos invasivos"
+        ],
+        "evidenced_by": [],
+        "outcomes": [
+          "Signos de infección: ausencia de fiebre y leucocitosis en 72 h.",
+          "Cultivos: resultados negativos en 5 días de terapia antibiótica."
+        ],
+        "interventions": [
+          {
+            "action": "Mantener técnica aséptica al manipular la sonda nasogástrica y líneas IV.",
+            "rationale": "Reduce la introducción de microorganismos patógenos."
+          },
+          {
+            "action": "Administrar antibióticos de amplio espectro según orden médica.",
+            "rationale": "Controla la flora bacteriana y previene la sepsis."
+          },
+          {
+            "action": "Realizar vigilancia de temperatura cada hora y registrar cambios.",
+            "rationale": "La fiebre o hipotermia pueden ser los primeros indicadores de infección."
+          },
+          {
+            "action": "Obtener y enviar cultivos de sangre y orina al primer signo de deterioro.",
+            "rationale": "Permite identificación del agente y ajuste del tratamiento."
+          },
+          {
+            "action": "Educar a los padres sobre la importancia del lavado de manos antes de tocar al bebé.",
+            "rationale": "Disminuye la transmisión de patógenos externos."
+          }
+        ]
+      }
+    ]
+  },
+  "en": {
+    "term": "Necrotizing enterocolitis (NEC)",
+    "aliases": [
+      "necrotizing enterocolitis"
+    ],
+    "summary": "Inflammation and ischemia of the intestinal mucosa that progresses to necrosis, common in premature and low‑birth‑weight neonates.",
+    "key_points": [
+      "Primarily affects infants <32 weeks or <1500 g.",
+      "Intestinal pneumatosis on X‑ray is a key diagnostic sign.",
+      "Breastfeeding significantly reduces risk.",
+      "Management includes fasting, broad‑spectrum antibiotics, and hemodynamic support.",
+      "Severe complications: intestinal perforation and septic shock."
+    ],
+    "sections": {
+      "pathophysiology": [
+        "Prematurity → immature intestinal mucosa and motility.",
+        "Mesenteric hypoperfusion causes ischemia and barrier damage.",
+        "Bacterial overgrowth produces intramural gas (pneumatosis).",
+        "Inflammation and necrosis progress to perforation and sepsis."
+      ],
+      "risk_factors": [
+        "Gestation <37 weeks, especially <32 weeks.",
+        "Birth weight <1500 g.",
+        "Formula feeding or rapid enteral feeding.",
+        "Use of broad‑spectrum antibiotics that alter gut flora.",
+        "Hypotension and use of vasopressors."
+      ],
+      "signs_symptoms": [
+        "Abdominal distension and tenderness.",
+        "Bilious or bloody vomiting.",
+        "Hematochesis or blood in stool.",
+        "Lethargy, apnea, and changes in peripheral perfusion.",
+        "Fever or hypothermia depending on inflammatory response."
+      ],
+      "diagnostics": [
+        "Abdominal X‑ray: intestinal pneumatosis and, sometimes, free air.",
+        "Ultrasound: hypoechoic fluid in intestinal wall.",
+        "CBC: leukocytosis or leukopenia, band neutrophils.",
+        "Electrolytes: hypokalemia and metabolic acidosis.",
+        "Blood and urine cultures to rule out sepsis."
+      ],
+      "treatment": [
+        "Fasting (NPO) and gastric decompression with nasogastric tube.",
+        "Broad‑spectrum antibiotics (e.g., ampicillin + gentamicin + metronidazole).",
+        "IV fluid replacement per fluid balance and electrolytes.",
+        "Total parenteral nutrition (TPN) if disease persists >48 h.",
+        "Surgical resection if perforation or clinical deterioration."
+      ],
+      "complications": [
+        "Intestinal perforation → peritonitis.",
+        "Sepsis and septic shock.",
+        "Chronic intestinal strictures or fistulas.",
+        "Hepatic dysfunction from prolonged parenteral nutrition.",
+        "Scar tissue and loss of intestinal length → malabsorption."
+      ],
+      "nursing_care": [
+        "Monitor vital signs hourly; focus on temperature and perfusion.",
+        "Assess abdomen: distension, turgor, pain on palpation.",
+        "Record intake and output; strict fluid balance.",
+        "Check glucose, electrolytes, and arterial gases every 12 h.",
+        "Maintain nasogastric tube in proper position and record aspirates.",
+        "Prepare team for possible surgical intervention."
+      ],
+      "patient_teaching": [
+        "Explain to parents the importance of breastfeeding or donor milk.",
+        "Instruct on warning signs: increased distension, vomiting, blood in stool.",
+        "Emphasize the need to keep IV line and tube care.",
+        "Educate on expected fasting duration and gradual reintroduction of feeds.",
+        "Promote strict hand hygiene to prevent nosocomial infections."
+      ]
+    },
+    "care_plans": [
+      {
+        "diagnosis": "Risk for deficient fluid volume",
+        "type": "risk",
+        "related_to": [
+          "fluid loss from vomiting",
+          "diarrhea",
+          "intestinal necrosis",
+          "nasogastric tube use"
+        ],
+        "evidenced_by": [],
+        "outcomes": [
+          "Fluid balance: maintain intake and output within ±10 % of body weight in 48 h.",
+          "Weight: avoid >10 % weight loss in 7 days."
+        ],
+        "interventions": [
+          {
+            "action": "Record intake and output hourly.",
+            "rationale": "Allows rapid detection of imbalances and fluid therapy adjustment."
+          },
+          {
+            "action": "Administer isotonic saline IV per replacement calculation.",
+            "rationale": "Compensates losses and maintains adequate tissue perfusion."
+          },
+          {
+            "action": "Monitor dehydration signs: skin turgor, dry mucous membranes, urine output.",
+            "rationale": "Identifies early need for additional intervention."
+          },
+          {
+            "action": "Weigh neonate daily.",
+            "rationale": "Weight is an objective indicator of hydration status."
+          },
+          {
+            "action": "Adjust nasogastric tube flow to avoid excessive aspiration.",
+            "rationale": "Prevents further fluid and electrolyte loss."
+          }
+        ]
+      },
+      {
+        "diagnosis": "Risk for infection",
+        "type": "risk",
+        "related_to": [
+          "intestinal bacterial colonization",
+          "intestinal perforation",
+          "immune immaturity",
+          "use of invasive devices"
+        ],
+        "evidenced_by": [],
+        "outcomes": [
+          "Signs of infection: absence of fever and leukocytosis within 72 h.",
+          "Cultures: negative results after 5 days of antibiotic therapy."
+        ],
+        "interventions": [
+          {
+            "action": "Maintain aseptic technique when handling nasogastric tube and IV lines.",
+            "rationale": "Reduces introduction of pathogenic microorganisms."
+          },
+          {
+            "action": "Administer broad‑spectrum antibiotics per physician order.",
+            "rationale": "Controls bacterial flora and prevents sepsis."
+          },
+          {
+            "action": "Monitor temperature hourly and record changes.",
+            "rationale": "Fever or hypothermia may be early infection indicators."
+          },
+          {
+            "action": "Obtain and send blood and urine cultures at first sign of deterioration.",
+            "rationale": "Allows identification of pathogen and treatment adjustment."
+          },
+          {
+            "action": "Educate parents on hand‑washing importance before touching the baby.",
+            "rationale": "Reduces transmission of external pathogens."
+          }
+        ]
+      }
+    ]
+  },
+  "related": [
+    "prematurity",
+    "pneumatosis-intestinalis",
+    "sepsis",
+    "intestinal-ischemia",
+    "breast-milk"
+  ],
+  "sources": [
+    {
+      "name": "MedlinePlus: Premature Babies",
+      "publisher": "National Library of Medicine",
+      "url": "https://medlineplus.gov/prematurebabies.html",
+      "lang": "en"
+    },
+    {
+      "name": "Maternal-Newborn Nursing: Preterm Newborn",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/maternal-newborn-nursing/pages/25-4-preterm-newborn",
+      "lang": "en",
+      "license": {
+        "name": "CC BY-NC-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+      }
+    },
+    {
+      "name": "Maternal-Newborn Nursing: Breasts and Breast-Feeding",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/maternal-newborn-nursing/pages/21-3-breasts-and-breast-feeding",
+      "lang": "en",
+      "license": {
+        "name": "CC BY-NC-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+      }
+    }
+  ],
+  "ai_drafted": true,
+  "verified": false,
+  "updated": "2026-11-29",
+  "factcheck": {
+    "checked": "2026-11-29",
+    "model": "qwen/qwen3.8-27b",
+    "counts": {
+      "supported": 13,
+      "not_found": 33,
+      "contradicted": 0,
+      "total": 46
+    },
+    "claims": {
+      "summary.0": {
+        "status": "supported",
+        "quote": "Necrotizing Enterocolitis Neonates are at risk for necrotizing enterocolitis (NEC) , an ischemic necrosis of the intestinal mucosa.",
+        "source": 1
+      },
+      "key_points.0": {
+        "status": "not_found"
+      },
+      "key_points.1": {
+        "status": "supported",
+        "quote": "This photo shows an abdominal film with pneumatosis intestinalis, a radiologic sign seen in patients with necrotizing enterocolitis (NEC).",
+        "source": 1
+      },
+      "key_points.2": {
+        "status": "not_found"
+      },
+      "key_points.3": {
+        "status": "not_found"
+      },
+      "key_points.4": {
+        "status": "not_found"
+      },
+      "sections.pathophysiology.0": {
+        "status": "not_found"
+      },
+      "sections.pathophysiology.1": {
+        "status": "not_found"
+      },
+      "sections.pathophysiology.2": {
+        "status": "supported",
+        "quote": "The abdominal x-ray shows the intramural air bubbles that occur in the bowel wall from gas produced by bacteria in the intestinal wall lining.",
+        "source": 1
+      },
+      "sections.pathophysiology.3": {
+        "status": "not_found"
+      },
+      "sections.risk_factors.0": {
+        "status": "not_found"
+      },
+      "sections.risk_factors.1": {
+        "status": "not_found"
+      },
+      "sections.risk_factors.2": {
+        "status": "not_found"
+      },
+      "sections.risk_factors.3": {
+        "status": "not_found"
+      },
+      "sections.risk_factors.4": {
+        "status": "not_found"
+      },
+      "sections.signs_symptoms.0": {
+        "status": "supported",
+        "quote": "The most frequent sign of NEC is an abrupt change in feeding tolerance with abdominal distention, abdominal tenderness, vomiting (particularly bilious vomiting, which is dark green), diarrhea, and rectal bleeding.",
+        "source": 1
+      },
+      "sections.signs_symptoms.1": {
+        "status": "supported",
+        "quote": "The most frequent sign of NEC is an abrupt change in feeding tolerance with abdominal distention, abdominal tenderness, vomiting (particularly bilious vomiting, which is dark green), diarrhea, and rectal bleeding.",
+        "source": 1
+      },
+      "sections.signs_symptoms.2": {
+        "status": "supported",
+        "quote": "NEC is clinically diagnosed from the symptoms presented by the infant—abdominal distention, bilious vomiting, and rectal bleeding with bloody stool—along with an x-ray of the abdomen showing pneumatosis intestinalis, intramural gas in the intestines ( Figure 25.17 ).",
+        "source": 1
+      },
+      "sections.signs_symptoms.3": {
+        "status": "supported",
+        "quote": "Symptoms that may be present are apnea, decreased muscle tone and reflexes, excessive sleep, lethargy, and a weak suck.",
+        "source": 1
+      },
+      "sections.signs_symptoms.4": {
+        "status": "supported",
+        "quote": "Neonates are more likely to have hypothermia rather than fevers, given their lack of ability to shiver.",
+        "source": 1
+      },
+      "sections.diagnostics.0": {
+        "status": "supported",
+        "quote": "This photo shows an abdominal film with pneumatosis intestinalis, a radiologic sign seen in patients with necrotizing enterocolitis (NEC).",
+        "source": 1
+      },
+      "sections.diagnostics.1": {
+        "status": "not_found"
+      },
+      "sections.diagnostics.2": {
+        "status": "not_found"
+      },
+      "sections.diagnostics.3": {
+        "status": "not_found"
+      },
+      "sections.diagnostics.4": {
+        "status": "supported",
+        "quote": "A positive culture, whether blood, urine, or cerebrospinal, pleural, peritoneal, or synovial fluid, is the gold standard for diagnosing neonatal sepsis.",
+        "source": 1
+      },
+      "sections.treatment.0": {
+        "status": "not_found"
+      },
+      "sections.treatment.1": {
+        "status": "not_found"
+      },
+      "sections.treatment.2": {
+        "status": "not_found"
+      },
+      "sections.treatment.3": {
+        "status": "not_found"
+      },
+      "sections.treatment.4": {
+        "status": "not_found"
+      },
+      "sections.complications.0": {
+        "status": "not_found"
+      },
+      "sections.complications.1": {
+        "status": "not_found"
+      },
+      "sections.complications.2": {
+        "status": "not_found"
+      },
+      "sections.complications.3": {
+        "status": "not_found"
+      },
+      "sections.complications.4": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.0": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.1": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.2": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.3": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.4": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.5": {
+        "status": "supported",
+        "quote": "If severe, surgical intervention may be required.",
+        "source": 1
+      },
+      "sections.patient_teaching.0": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.1": {
+        "status": "supported",
+        "quote": "Diagnostics NEC is clinically diagnosed from the symptoms presented by the infant—abdominal distention, bilious vomiting, and rectal bleeding with bloody stool—along with an x-ray of the abdomen showing pneumatosis intestinalis, intramural gas in the intestines ( Figure 25.17 ).",
+        "source": 1
+      },
+      "sections.patient_teaching.2": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.3": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.4": {
+        "status": "supported",
+        "quote": "General Prevention Strategies Hand hygiene.",
+        "source": 1
+      }
+    }
+  }
+}

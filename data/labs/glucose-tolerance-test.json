@@ -1,0 +1,312 @@
+{
+  "id": "glucose-tolerance-test",
+  "category": "labs",
+  "areas": [],
+  "es": {
+    "term": "Prueba de tolerancia a la glucosa (PTG)",
+    "aliases": [
+      "prueba de tolerancia a la glucosa",
+      "ogtt",
+      "prueba oral de glucosa",
+      "test de glucosa",
+      "prueba de glucosa en embarazo"
+    ],
+    "summary": "Evaluación diagnóstica que mide la respuesta glucémica después de una carga oral de glucosa, usada para detectar diabetes gestacional y otros trastornos de la glucosa.",
+    "key_points": [
+      "Se realiza con 75 g de glucosa disuelta en 250 mL de agua.",
+      "Ayuno de 8‑12 h antes de la prueba; la paciente debe estar en reposo.",
+      "Muestras de sangre a 0 min (ayuno), 1 h y 2 h después de la carga.",
+      "Criterios diagnósticos en embarazo: ayuno ≥92 mg/dL, 1 h ≥180 mg/dL, 2 h ≥153 mg/dL.",
+      "Síntomas de hipoglucemia pueden aparecer durante la prueba y requieren intervención inmediata."
+    ],
+    "sections": {
+      "normal_values": [
+        "Ayuno: <92 mg/dL",
+        "1 h: <180 mg/dL",
+        "2 h: <153 mg/dL (rango puede variar ligeramente entre laboratorios)"
+      ],
+      "high_values": [
+        "Hiperglucemia (diabetes gestacional): ayuno ≥92 mg/dL, 1 h ≥180 mg/dL, 2 h ≥153 mg/dL.",
+        "Causas: resistencia a la insulina por hormonas placentarias, factores genéticos y obesidad.",
+        "Signos: a menudo asintomática; puede presentar poliuria, polidipsia o fatiga."
+      ],
+      "low_values": [
+        "Hipoglucemia: glucosa <70 mg/dL en cualquier punto.",
+        "Causas: ayuno prolongado, exceso de insulina endógena o exógena, mala tolerancia a la carga.",
+        "Signos: sudoración, temblor, palpitaciones, confusión, posible pérdida de conciencia."
+      ],
+      "specimen": [
+        "Muestra de sangre venosa en tubo con fluoruro de sodio (para evitar glucólisis).",
+        "Ayuno de 8‑12 h; no fumar ni hacer ejercicio intenso antes de la prueba.",
+        "Recolección a los 0, 60 y 120 min después de ingerir la solución de glucosa.",
+        "Errores comunes: retraso >5 min en la toma de muestra, hemólisis, uso de tubo sin inhibidor."
+      ],
+      "nursing_care": [
+        "Verificar ayuno y explicar procedimiento antes de iniciar.",
+        "Observar signos de hipoglucemia durante y después de la prueba; administrar glucosa si <70 mg/dL.",
+        "Documentar tiempos exactos de cada extracción y resultados en mg/dL.",
+        "Informar al médico los valores fuera de rango y cualquier reacción adversa.",
+        "Educar a la paciente sobre la importancia del seguimiento y cambios en estilo de vida."
+      ]
+    },
+    "care_plans": [
+      {
+        "diagnosis": "Riesgo de nivel de glucemia inestable",
+        "type": "risk",
+        "related_to": [
+          "obesidad",
+          "historia familiar de diabetes",
+          "gestación previa con diabetes gestacional",
+          "síndrome de ovario poliquístico",
+          "edad materna >35 años"
+        ],
+        "evidenced_by": [],
+        "outcomes": [
+          "Control de glucemia: glucosa <140 mg/dL a los 2 h de la PTG en 90% de los casos.",
+          "Sin episodios de hipoglucemia durante la prueba.",
+          "Paciente demuestra comprensión de medidas preventivas para la diabetes gestacional."
+        ],
+        "interventions": [
+          {
+            "action": "Confirmar ayuno de 8‑12 h y registrar hora de última ingesta.",
+            "rationale": "El ayuno adecuado evita falsos resultados elevados o bajos."
+          },
+          {
+            "action": "Obtener muestras de sangre venosa a 0, 60 y 120 min usando tubo con fluoruro.",
+            "rationale": "El fluoruro inhibe la glucólisis y garantiza mediciones precisas."
+          },
+          {
+            "action": "Monitorear signos de hipoglucemia y proporcionar 15 g de glucosa oral si la glucosa <70 mg/dL.",
+            "rationale": "Previene complicaciones agudas y asegura la seguridad de la paciente."
+          },
+          {
+            "action": "Registrar y comunicar los resultados al médico de manera oportuna.",
+            "rationale": "Facilita la toma de decisiones clínicas y el inicio de intervenciones tempranas."
+          },
+          {
+            "action": "Educar a la paciente sobre dieta balanceada, actividad física y control de peso durante el embarazo.",
+            "rationale": "Reduce el riesgo de desarrollar diabetes gestacional y mejora el control glucémico."
+          }
+        ]
+      }
+    ]
+  },
+  "en": {
+    "term": "Glucose Tolerance Test (GTT)",
+    "aliases": [
+      "glucose tolerance test",
+      "ogtt",
+      "oral glucose tolerance test",
+      "glucose test",
+      "pregnancy glucose test"
+    ],
+    "summary": "Diagnostic assessment that measures the glucose response after an oral glucose load, used to detect gestational diabetes and other glucose disorders.",
+    "key_points": [
+      "Performed with 75 g of glucose dissolved in 250 mL of water.",
+      "8‑12 h fasting before the test; the patient should be at rest.",
+      "Blood samples at 0 min (fasting), 1 h and 2 h after the load.",
+      "Diagnostic criteria in pregnancy: fasting ≥92 mg/dL, 1 h ≥180 mg/dL, 2 h ≥153 mg/dL.",
+      "Hypoglycemia symptoms may appear during the test and require immediate intervention."
+    ],
+    "sections": {
+      "normal_values": [
+        "Fasting: <92 mg/dL",
+        "1 h: <180 mg/dL",
+        "2 h: <153 mg/dL (range may vary slightly between laboratories)"
+      ],
+      "high_values": [
+        "Hyperglycemia (gestational diabetes): fasting ≥92 mg/dL, 1 h ≥180 mg/dL, 2 h ≥153 mg/dL.",
+        "Causes: insulin resistance from placental hormones, genetic factors, and obesity.",
+        "Signs: often asymptomatic; may present with polyuria, polydipsia, or fatigue."
+      ],
+      "low_values": [
+        "Hypoglycemia: glucose <70 mg/dL at any point.",
+        "Causes: prolonged fasting, excess endogenous or exogenous insulin, poor tolerance to the load.",
+        "Signs: sweating, tremor, palpitations, confusion, possible loss of consciousness."
+      ],
+      "specimen": [
+        "Venous blood sample in a tube with sodium fluoride (to prevent glycolysis).",
+        "8‑12 h fasting; do not smoke or engage in intense exercise before the test.",
+        "Collection at 0, 60 and 120 min after ingesting the glucose solution.",
+        "Common errors: delay >5 min in sample collection, hemolysis, use of tube without inhibitor."
+      ],
+      "nursing_care": [
+        "Verify fasting status and explain the procedure before starting.",
+        "Observe for hypoglycemia signs during and after the test; administer glucose if <70 mg/dL.",
+        "Document exact times of each draw and results in mg/dL.",
+        "Notify the physician of out‑of‑range values and any adverse reactions.",
+        "Educate the patient on the importance of follow‑up and lifestyle changes."
+      ]
+    },
+    "care_plans": [
+      {
+        "diagnosis": "Risk for unstable blood glucose level",
+        "type": "risk",
+        "related_to": [
+          "obesity",
+          "family history of diabetes",
+          "previous gestational diabetes",
+          "polycystic ovary syndrome",
+          "maternal age >35 years"
+        ],
+        "evidenced_by": [],
+        "outcomes": [
+          "Glucose control: glucose <140 mg/dL at 2 h of the GTT in 90% of cases.",
+          "No hypoglycemic episodes during the test.",
+          "Patient demonstrates understanding of preventive measures for gestational diabetes."
+        ],
+        "interventions": [
+          {
+            "action": "Confirm 8‑12 h fasting and record time of last intake.",
+            "rationale": "Adequate fasting avoids false high or low results."
+          },
+          {
+            "action": "Obtain venous blood samples at 0, 60 and 120 min using a fluoride tube.",
+            "rationale": "Fluoride inhibits glycolysis and ensures accurate measurements."
+          },
+          {
+            "action": "Monitor for hypoglycemia signs and provide 15 g oral glucose if glucose <70 mg/dL.",
+            "rationale": "Prevents acute complications and ensures patient safety."
+          },
+          {
+            "action": "Record and communicate results to the physician promptly.",
+            "rationale": "Facilitates clinical decision‑making and early intervention."
+          },
+          {
+            "action": "Educate the patient on balanced diet, physical activity, and weight control during pregnancy.",
+            "rationale": "Reduces the risk of developing gestational diabetes and improves glucose control."
+          }
+        ]
+      }
+    ]
+  },
+  "related": [
+    "gestational-diabetes",
+    "hypoglycemia",
+    "insulin-resistance",
+    "oral-glucose-tolerance-test"
+  ],
+  "sources": [
+    {
+      "name": "MedlinePlus: Diabetes and Pregnancy",
+      "publisher": "National Library of Medicine",
+      "url": "https://medlineplus.gov/diabetesandpregnancy.html",
+      "lang": "en"
+    },
+    {
+      "name": "Medical-Surgical Nursing: Diabetes Mellitus",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/medical-surgical-nursing/pages/21-2-diabetes-mellitus",
+      "lang": "en",
+      "license": {
+        "name": "CC BY-NC-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+      }
+    },
+    {
+      "name": "Pharmacology for Nurses: Insulin and Non-Insulin Injectable Diabetes Drugs",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/pharmacology/pages/28-2-insulin-and-non-insulin-injectable-diabetes-drugs",
+      "lang": "en",
+      "license": {
+        "name": "CC BY-NC-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+      }
+    }
+  ],
+  "ai_drafted": true,
+  "verified": false,
+  "updated": "2026-11-29",
+  "factcheck": {
+    "checked": "2026-11-29",
+    "model": "qwen/qwen3.8-27b",
+    "counts": {
+      "supported": 4,
+      "not_found": 20,
+      "contradicted": 0,
+      "total": 24
+    },
+    "claims": {
+      "summary.0": {
+        "status": "supported",
+        "quote": "You may have the glucose challenge test, the oral glucose tolerance test (OGTT), or both.",
+        "source": 0
+      },
+      "key_points.0": {
+        "status": "not_found"
+      },
+      "key_points.1": {
+        "status": "not_found"
+      },
+      "key_points.2": {
+        "status": "not_found"
+      },
+      "key_points.3": {
+        "status": "not_found"
+      },
+      "key_points.4": {
+        "status": "not_found"
+      },
+      "sections.normal_values.0": {
+        "status": "not_found"
+      },
+      "sections.normal_values.1": {
+        "status": "not_found"
+      },
+      "sections.normal_values.2": {
+        "status": "not_found"
+      },
+      "sections.high_values.0": {
+        "status": "not_found"
+      },
+      "sections.high_values.1": {
+        "status": "supported",
+        "quote": "Researchers think gestational diabetes is caused by the hormonal changes of pregnancy, along with genetic and lifestyle factors.",
+        "source": 0
+      },
+      "sections.high_values.2": {
+        "status": "not_found"
+      },
+      "sections.low_values.0": {
+        "status": "not_found"
+      },
+      "sections.low_values.1": {
+        "status": "not_found"
+      },
+      "sections.low_values.2": {
+        "status": "supported",
+        "quote": "Typical adverse effects of all types of insulin include hypoglycemia (symptoms include shakiness, dizziness, sweating, confusion, and, in severe cases, loss of consciousness), weight gain (due to an increased glucose uptake and storage in cells), injection site reaction",
+        "source": 2
+      },
+      "sections.specimen.0": {
+        "status": "not_found"
+      },
+      "sections.specimen.1": {
+        "status": "not_found"
+      },
+      "sections.specimen.2": {
+        "status": "not_found"
+      },
+      "sections.specimen.3": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.0": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.1": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.2": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.3": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.4": {
+        "status": "supported",
+        "quote": "Lifestyle changes, robust patient education , and timely intervention are key interventions to optimize outcomes.",
+        "source": 1
+      }
+    }
+  }
+}
