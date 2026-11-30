@@ -1,0 +1,500 @@
+{
+  "id": "hiv-infection",
+  "category": "conditions",
+  "areas": [],
+  "es": {
+    "term": "Infección por VIH (VIH)",
+    "aliases": [
+      "vih",
+      "hiv",
+      "virus",
+      "infeccion",
+      "sida",
+      "inmunodeficiencia",
+      "retrovirus"
+    ],
+    "summary": "El VIH es un retrovirus que destruye linfocitos CD4+, debilitando la respuesta inmune y predisponiendo a infecciones oportunistas.",
+    "key_points": [
+      "Transmisión por fluidos corporales: sangre, semen, secreciones vaginales y leche materna.",
+      "Diagnóstico mediante prueba de anticuerpos y carga viral (copias/mL).",
+      "CD4 <200 células/mm³ indica alto riesgo de enfermedad oportunista (SIDA).",
+      "Terapia antirretroviral (TAR) es esencial para mantener la supresión viral.",
+      "Prevención primaria: uso de preservativo y profilaxis preexposición (PrEP).",
+      "Educación sobre adherencia al tratamiento reduce mortalidad."
+    ],
+    "sections": {
+      "pathophysiology": [
+        "El VIH infecta linfocitos CD4+ y macrófagos, integrándose al ADN del huésped.",
+        "La replicación viral reduce progresivamente el recuento de CD4+, comprometiendo la inmunidad.",
+        "La pérdida de CD4+ permite la proliferación de infecciones oportunistas y neoplasias.",
+        "La respuesta inflamatoria crónica produce activación inmunológica y daño tisular."
+      ],
+      "risk_factors": [
+        "Relaciones sexuales sin preservativo con pareja VIH+.",
+        "Uso de agujas compartidas para drogas intravenosas.",
+        "Transmisión de madre a hijo durante embarazo, parto o lactancia.",
+        "Presencia de otras infecciones de transmisión sexual."
+      ],
+      "signs_symptoms": [
+        "Fase aguda: fiebre, mialgias, linfadenopatía, exantema.",
+        "Fase crónica: pérdida de peso, diarrea crónica, sudoración nocturna.",
+        "Síntomas de infecciones oportunistas (candidiasis, tuberculosis, neumonía).",
+        "En SIDA: lesiones cutáneas, neuropatía, linfoma."
+      ],
+      "diagnostics": [
+        "Prueba de anticuerpos ELISA y confirmación por Western blot o PCR.",
+        "Carga viral: <50 copias/mL indica supresión; >100,000 copias/mL indica alta replicación.",
+        "Recuento de CD4+: 500‑1500 células/mm³ normal; <200 indica riesgo de SIDA.",
+        "Panel de infecciones oportunistas (TB, VPH, citomegalovirus) según estadio."
+      ],
+      "treatment": [
+        "Terapia antirretroviral (TAR) de combinación: inhibidores de la transcriptasa reversa, integrasa y proteasa.",
+        "Profilaxis contra Pneumocystis jirovecii (TMP‑SMX) cuando CD4 <200.",
+        "Vacunación contra hepatitis B, influenza y VPH según pauta nacional.",
+        "Manejo de comorbilidades: tratamiento de tuberculosis, hepatitis C y trastornos psiquiátricos."
+      ],
+      "complications": [
+        "Síndrome de inmunodeficiencia adquirida (SIDA).",
+        "Infecciones oportunistas graves (TB, criptococosis, CMV).",
+        "Neoplasias asociadas (linfoma no Hodgkin, sarcoma de Kaposi).",
+        "Enfermedad renal crónica por nefropatía asociada al VIH."
+      ],
+      "nursing_care": [
+        "Monitorear carga viral y recuento de CD4+ cada 3‑6 meses.",
+        "Evaluar signos de infección: fiebre, tos, diarrea, lesiones cutáneas.",
+        "Registrar ingesta y salida de líquidos; vigilar pérdida de peso.",
+        "Promover adherencia al TAR: recordatorios, revisión de efectos adversos.",
+        "Implementar aislamiento de contacto para infecciones oportunistas activas."
+      ],
+      "patient_teaching": [
+        "Explicar la importancia de la adherencia al TAR y consecuencias de interrupciones.",
+        "Instruir uso correcto de preservativo y PrEP para prevención secundaria.",
+        "Enseñar reconocimiento temprano de signos de infección y cuándo buscar ayuda.",
+        "Fomentar hábitos de vida saludable: nutrición balanceada, ejercicio y evitar drogas intravenosas."
+      ]
+    },
+    "care_plans": [
+      {
+        "diagnosis": "Riesgo de infección",
+        "type": "risk",
+        "related_to": [
+          "Inmunodepresión por VIH",
+          "CD4 <200 células/mm³",
+          "Uso de drogas intravenosas",
+          "Relaciones sexuales sin protección"
+        ],
+        "evidenced_by": [],
+        "outcomes": [
+          "Control de la infección: ausencia de signos de infección en 48 h",
+          "Función inmunológica: CD4 >200 células/mm³ en 6 meses"
+        ],
+        "interventions": [
+          {
+            "action": "Evaluar temperatura, frecuencia respiratoria y presencia de lesiones cutáneas cada turno",
+            "rationale": "Detectar precozmente signos de infección oportunista"
+          },
+          {
+            "action": "Reforzar la adherencia al TAR mediante recordatorios y educación sobre efectos adversos",
+            "rationale": "Mantener la supresión viral reduce el riesgo de infecciones"
+          },
+          {
+            "action": "Promover el uso de preservativo y prácticas sexuales seguras",
+            "rationale": "Previene la transmisión y reinfección con nuevos patógenos"
+          },
+          {
+            "action": "Administrar profilaxis (TMP‑SMX) según indicación médica cuando CD4 <200",
+            "rationale": "Previene Pneumocystis jirovecii, una infección frecuente en VIH avanzado"
+          },
+          {
+            "action": "Coordinar pruebas de laboratorio (carga viral, CD4) y notificar resultados al paciente",
+            "rationale": "Facilita el seguimiento del estado inmunológico y la efectividad del TAR"
+          }
+        ]
+      },
+      {
+        "diagnosis": "Riesgo de déficit de volumen de líquidos",
+        "type": "risk",
+        "related_to": [
+          "Diarrea crónica",
+          "Vómitos",
+          "Fiebre persistente",
+          "Pérdida de apetito"
+        ],
+        "evidenced_by": [],
+        "outcomes": [
+          "Balance hídrico: ingesta y salida equilibradas en 24 h",
+          "Peso corporal: estabilidad (±0.5 kg) durante 1 semana"
+        ],
+        "interventions": [
+          {
+            "action": "Registrar ingesta y salida de líquidos cada 8 h",
+            "rationale": "Detectar desequilibrio hídrico temprano"
+          },
+          {
+            "action": "Ofrecer líquidos orales isotónicos en pequeñas tomas frecuentes",
+            "rationale": "Reponer pérdidas y evitar deshidratación"
+          },
+          {
+            "action": "Monitorear signos de deshidratación: turgencia cutánea, mucosas secas, taquicardia",
+            "rationale": "Identificar rápidamente la necesidad de intervención"
+          },
+          {
+            "action": "Educar al paciente sobre la importancia de mantener hidratación adecuada y reconocer síntomas de deshidratación",
+            "rationale": "Fomenta autocuidado y prevención"
+          },
+          {
+            "action": "Colaborar con el médico para iniciar terapia intravenosa si la pérdida supera 5 % del peso corporal",
+            "rationale": "Restaurar volumen intravascular y prevenir complicaciones"
+          }
+        ]
+      }
+    ]
+  },
+  "en": {
+    "term": "HIV infection (HIV)",
+    "aliases": [
+      "hiv",
+      "virus",
+      "infection",
+      "sida",
+      "immunodeficiency",
+      "retrovirus"
+    ],
+    "summary": "HIV is a retrovirus that destroys CD4+ lymphocytes, weakening the immune response and predisposing to opportunistic infections.",
+    "key_points": [
+      "Transmission via body fluids: blood, semen, vaginal secretions, and breast milk.",
+      "Diagnosis by antibody test and viral load (copies/mL).",
+      "CD4 <200 cells/mm³ indicates high risk of opportunistic disease (AIDS).",
+      "Antiretroviral therapy (ART) is essential to maintain viral suppression.",
+      "Primary prevention: condom use and pre‑exposure prophylaxis (PrEP).",
+      "Education on treatment adherence reduces mortality."
+    ],
+    "sections": {
+      "pathophysiology": [
+        "HIV infects CD4+ lymphocytes and macrophages, integrating into host DNA.",
+        "Viral replication progressively reduces CD4+ count, compromising immunity.",
+        "Loss of CD4+ allows proliferation of opportunistic infections and neoplasms.",
+        "Chronic inflammatory response causes immune activation and tissue damage."
+      ],
+      "risk_factors": [
+        "Unprotected sex with an HIV+ partner.",
+        "Sharing needles for intravenous drug use.",
+        "Mother‑to‑child transmission during pregnancy, delivery, or breastfeeding.",
+        "Presence of other sexually transmitted infections."
+      ],
+      "signs_symptoms": [
+        "Acute phase: fever, myalgias, lymphadenopathy, rash.",
+        "Chronic phase: weight loss, chronic diarrhea, night sweats.",
+        "Symptoms of opportunistic infections (candidiasis, tuberculosis, pneumonia).",
+        "In AIDS: skin lesions, neuropathy, lymphoma."
+      ],
+      "diagnostics": [
+        "ELISA antibody test and confirmation by Western blot or PCR.",
+        "Viral load: <50 copies/mL indicates suppression; >100,000 copies/mL indicates high replication.",
+        "CD4 count: 500‑1500 cells/mm³ normal; <200 indicates AIDS risk.",
+        "Panel for opportunistic infections (TB, HPV, CMV) per stage."
+      ],
+      "treatment": [
+        "Combination antiretroviral therapy (ART): reverse transcriptase inhibitors, integrase inhibitors, and protease inhibitors.",
+        "Prophylaxis for Pneumocystis jirovecii (TMP‑SMX) when CD4 <200.",
+        "Vaccination against hepatitis B, influenza, and HPV per national schedule.",
+        "Management of comorbidities: treatment of tuberculosis, hepatitis C, and psychiatric disorders."
+      ],
+      "complications": [
+        "Acquired immunodeficiency syndrome (AIDS).",
+        "Severe opportunistic infections (TB, cryptococcosis, CMV).",
+        "Associated neoplasms (non‑Hodgkin lymphoma, Kaposi sarcoma).",
+        "Chronic kidney disease due to HIV‑associated nephropathy."
+      ],
+      "nursing_care": [
+        "Monitor viral load and CD4 count every 3‑6 months.",
+        "Assess for infection signs: fever, cough, diarrhea, skin lesions.",
+        "Record intake and output; monitor weight loss.",
+        "Promote ART adherence: reminders, review of adverse effects.",
+        "Implement contact isolation for active opportunistic infections."
+      ],
+      "patient_teaching": [
+        "Explain the importance of ART adherence and consequences of interruptions.",
+        "Teach correct condom use and PrEP for secondary prevention.",
+        "Teach early recognition of infection signs and when to seek help.",
+        "Encourage healthy lifestyle habits: balanced nutrition, exercise, and avoidance of intravenous drugs."
+      ]
+    },
+    "care_plans": [
+      {
+        "diagnosis": "Risk for infection",
+        "type": "risk",
+        "related_to": [
+          "HIV‑induced immunosuppression",
+          "CD4 <200 cells/mm³",
+          "Intravenous drug use",
+          "Unprotected sex"
+        ],
+        "evidenced_by": [],
+        "outcomes": [
+          "Infection control: absence of infection signs within 48 h",
+          "Immune function: CD4 >200 cells/mm³ in 6 months"
+        ],
+        "interventions": [
+          {
+            "action": "Assess temperature, respiratory rate, and skin lesions each shift",
+            "rationale": "Early detection of opportunistic infection signs"
+          },
+          {
+            "action": "Reinforce ART adherence with reminders and education on side effects",
+            "rationale": "Maintaining viral suppression reduces infection risk"
+          },
+          {
+            "action": "Promote condom use and safe sex practices",
+            "rationale": "Prevents transmission and reinfection with new pathogens"
+          },
+          {
+            "action": "Administer prophylaxis (TMP‑SMX) as ordered when CD4 <200",
+            "rationale": "Prevents Pneumocystis jirovecii, a common infection in advanced HIV"
+          },
+          {
+            "action": "Coordinate lab tests (viral load, CD4) and notify patient of results",
+            "rationale": "Facilitates monitoring of immune status and ART effectiveness"
+          }
+        ]
+      },
+      {
+        "diagnosis": "Risk for deficient fluid volume",
+        "type": "risk",
+        "related_to": [
+          "Chronic diarrhea",
+          "Vomiting",
+          "Persistent fever",
+          "Loss of appetite"
+        ],
+        "evidenced_by": [],
+        "outcomes": [
+          "Fluid balance: intake and output equal in 24 h",
+          "Body weight: stable (±0.5 kg) for 1 week"
+        ],
+        "interventions": [
+          {
+            "action": "Record intake and output every 8 h",
+            "rationale": "Early detection of fluid imbalance"
+          },
+          {
+            "action": "Offer oral isotonic fluids in small frequent doses",
+            "rationale": "Replace losses and prevent dehydration"
+          },
+          {
+            "action": "Monitor dehydration signs: skin turgor, dry mucous membranes, tachycardia",
+            "rationale": "Rapidly identify need for intervention"
+          },
+          {
+            "action": "Educate patient on importance of adequate hydration and recognizing dehydration symptoms",
+            "rationale": "Promotes self‑care and prevention"
+          },
+          {
+            "action": "Collaborate with physician to initiate IV therapy if loss exceeds 5% of body weight",
+            "rationale": "Restore intravascular volume and prevent complications"
+          }
+        ]
+      }
+    ]
+  },
+  "related": [
+    "aids",
+    "opportunistic-infections",
+    "antiretroviral-therapy",
+    "cd4-count",
+    "viral-load"
+  ],
+  "sources": [
+    {
+      "name": "MedlinePlus: HIV",
+      "publisher": "National Library of Medicine",
+      "url": "https://medlineplus.gov/hiv.html",
+      "lang": "en"
+    },
+    {
+      "name": "Maternal-Newborn Nursing: Sexually Transmitted Infections",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/maternal-newborn-nursing/pages/7-1-sexually-transmitted-infections",
+      "lang": "en",
+      "license": {
+        "name": "CC BY-NC-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+      }
+    },
+    {
+      "name": "Medical-Surgical Nursing: Viral and Fungal Infections",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/medical-surgical-nursing/pages/22-2-viral-and-fungal-infections",
+      "lang": "en",
+      "license": {
+        "name": "CC BY-NC-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+      }
+    }
+  ],
+  "ai_drafted": true,
+  "verified": false,
+  "updated": "2026-11-30",
+  "factcheck": {
+    "checked": "2026-11-30",
+    "model": "qwen/qwen3.8-27b",
+    "counts": {
+      "supported": 14,
+      "not_found": 25,
+      "contradicted": 1,
+      "total": 40
+    },
+    "claims": {
+      "summary.0": {
+        "status": "supported",
+        "quote": "HIV is dangerous mainly because it infects and destroys a specific type of WBC known as CD4.",
+        "source": 2
+      },
+      "key_points.0": {
+        "status": "supported",
+        "quote": "HIV is transmitted through semen, vaginal fluids, breast milk, and blood, and can be caught by having unprotected sex or sharing needles used to inject intravenous (IV) drugs; it can also be passed from an infected mother during childbirth or by breastfeeding (Justiz Vaillant, 2022).",
+        "source": 2
+      },
+      "key_points.1": {
+        "status": "not_found"
+      },
+      "key_points.2": {
+        "status": "supported",
+        "quote": "AIDS is defined as a CD4 count < 200 cells/microL or the presence of any AIDS-defining conditions, which include the following: bacterial infections, multiple or recurrent candidiasis of bronchi, trachea, or lungs candidiasis of esophagus cervical cancer, invasive coccidioidomycosis, disseminated or extrapulmonary cryptococcosis, extrapulmonary cryptosporidiosi",
+        "source": 1
+      },
+      "key_points.3": {
+        "status": "supported",
+        "quote": "Antiretroviral therapy (ART) consists of medications that suppress HIV.",
+        "source": 1
+      },
+      "key_points.4": {
+        "status": "not_found"
+      },
+      "key_points.5": {
+        "status": "not_found"
+      },
+      "sections.pathophysiology.0": {
+        "status": "not_found"
+      },
+      "sections.pathophysiology.1": {
+        "status": "not_found"
+      },
+      "sections.pathophysiology.2": {
+        "status": "not_found"
+      },
+      "sections.pathophysiology.3": {
+        "status": "not_found"
+      },
+      "sections.risk_factors.0": {
+        "status": "supported",
+        "quote": "By having unprotected vaginal or anal sex with a person who has HIV.",
+        "source": 0
+      },
+      "sections.risk_factors.1": {
+        "status": "supported",
+        "quote": "HIV is transmitted through semen, vaginal fluids, breast milk, and blood, and can be caught by having unprotected sex or sharing needles used to inject intravenous (IV) drugs; it can also be passed from an infected mother during childbirth or by breastfeeding (Justiz Vaillant, 2022).",
+        "source": 2
+      },
+      "sections.risk_factors.2": {
+        "status": "supported",
+        "quote": "From mother to baby during, childbirth, or breastfeeding.",
+        "source": 0
+      },
+      "sections.risk_factors.3": {
+        "status": "supported",
+        "quote": "Anyone can get HIV, but certain groups have a higher risk of getting it: People who have another sexually transmitted infection (STI).",
+        "source": 0
+      },
+      "sections.signs_symptoms.0": {
+        "status": "supported",
+        "quote": "The first signs of HIV infection may be flu-like symptoms: Fever Chills Rash Night sweats (heavy sweating during sleep) Muscle aches Sore throat Fatigue Swollen lymph nodes Mouth ulcers These symptoms may come and go within two to four weeks.",
+        "source": 0
+      },
+      "sections.signs_symptoms.1": {
+        "status": "supported",
+        "quote": "The symptoms of AIDS include: diarrhea fever night sweats rashes severe weight loss (typically >10% of total body weight) swollen lymph nodes In addition to these somewhat nonspecific clinical manifestations, AIDS is characterized by the development of opportunistic infections (Mayo Clinic, 2024).",
+        "source": 2
+      },
+      "sections.signs_symptoms.2": {
+        "status": "supported",
+        "quote": "Some of the common infections and cancers seen in patients with AIDS include: candidiasis (oral thrush) Kaposi’s sarcoma ( Figure 22.9 ) non-Hodgkin’s lymphoma Pneumocystis carinii pneumonia (PCP) tuberculosis varicella-zoster virus Figure 22.9 Kaposi’s sarcoma is caused by cancer cells that manifest as nonpainful, red and purple lesions on the skin and mucous membranes.",
+        "source": 2
+      },
+      "sections.signs_symptoms.3": {
+        "status": "not_found"
+      },
+      "sections.diagnostics.0": {
+        "status": "not_found"
+      },
+      "sections.diagnostics.1": {
+        "status": "not_found"
+      },
+      "sections.diagnostics.2": {
+        "status": "contradicted",
+        "quote": "A normal CD4 count is 500–1,200 cells/mm 3 , whereas in patients with HIV, it is less than 400 cells/mm 3 .",
+        "source": 2
+      },
+      "sections.diagnostics.3": {
+        "status": "not_found"
+      },
+      "sections.treatment.0": {
+        "status": "not_found"
+      },
+      "sections.treatment.1": {
+        "status": "not_found"
+      },
+      "sections.treatment.2": {
+        "status": "not_found"
+      },
+      "sections.treatment.3": {
+        "status": "not_found"
+      },
+      "sections.complications.0": {
+        "status": "supported",
+        "quote": "AIDS stands for acquired immunodeficiency syndrome.",
+        "source": 0
+      },
+      "sections.complications.1": {
+        "status": "not_found"
+      },
+      "sections.complications.2": {
+        "status": "supported",
+        "quote": "Some of the common infections and cancers seen in patients with AIDS include: candidiasis (oral thrush) Kaposi’s sarcoma ( Figure 22.9 ) non-Hodgkin’s lymphoma Pneumocystis carinii pneumonia (PCP) tuberculosis varicella-zoster virus",
+        "source": 2
+      },
+      "sections.complications.3": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.0": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.1": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.2": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.3": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.4": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.0": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.1": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.2": {
+        "status": "supported",
+        "quote": "Nurses should have a working knowledge of the signs and symptoms of HIV so cues can be recognized to aid with early diagnosis.",
+        "source": 2
+      },
+      "sections.patient_teaching.3": {
+        "status": "not_found"
+      }
+    }
+  }
+}

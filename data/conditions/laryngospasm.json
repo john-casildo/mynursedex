@@ -1,0 +1,452 @@
+{
+  "id": "laryngospasm",
+  "category": "conditions",
+  "areas": [],
+  "es": {
+    "term": "Laringoespasmo",
+    "aliases": [
+      "laringoespasmo",
+      "espasmo laríngeo",
+      "obstrucción de vía aérea",
+      "cierre de glotis",
+      "crisis respiratoria",
+      "espasmo de la laringe"
+    ],
+    "summary": "Contracción súbita e involuntaria de los músculos laríngeos que cierra la glotis, impidiendo el paso de aire.",
+    "key_points": [
+      "Es una emergencia que produce cianosis y disminución rápida de SpO2.",
+      "Frecuente en anestesia, irritación faríngea o reflujo gastroesofágico.",
+      "El manejo inmediato incluye oxígeno al 100% y maniobras para abrir la vía aérea.",
+      "Medicamentos como succinilcolina o epinefrina pueden romper el espasmo.",
+      "Complicaciones graves: hipoxemia, paro cardíaco y aspiración."
+    ],
+    "sections": {
+      "pathophysiology": [
+        "Estimulación del nervio vago o irritación de la mucosa laríngea.",
+        "Activación de los músculos aductores de la glotis (cierre completo).",
+        "Obstrucción aguda del flujo de aire durante la inspiración.",
+        "Hipoxemia desencadena respuesta de estrés y taquipnea."
+      ],
+      "risk_factors": [
+        "Intubación endotraqueal o extubación reciente.",
+        "Reflujo gastroesofágico o aspiración de contenido gástrico.",
+        "Infecciones respiratorias superiores.",
+        "Uso de anestésicos inhalatorios sin suficiente analgesia."
+      ],
+      "signs_symptoms": [
+        "Estridor agudo y sibilancia inspiratoria.",
+        "Cianosis y disminución de SpO2 (< 90%).",
+        "Taquipnea y uso de músculos accesorios.",
+        "Incapacidad para hablar o emitir sonido."
+      ],
+      "diagnostics": [
+        "Observación clínica del estridor y cianosis.",
+        "Capnografía: ausencia o disminución de EtCO2.",
+        "Oxímetro de pulso: SpO2 < 90% que no mejora con oxígeno.",
+        "Radiografía de tórax: generalmente normal, descarta otras causas."
+      ],
+      "treatment": [
+        "Administrar oxígeno al 100% por máscara facial.",
+        "Maniobra de presión positiva en la vía aérea (CPAP) o ventilación con bolsa‑mascarilla.",
+        "Inyección de succinilcolina 0.5‑1 mg/kg IV para relajar la glotis.",
+        "Nebulización de epinefrina 0.01 mg/kg (1:1000) si hay edema.",
+        "Diazepam o propofol IV para reducir la respuesta vagal."
+      ],
+      "complications": [
+        "Hipoxemia severa y daño cerebral.",
+        "Paro cardiorrespiratorio.",
+        "Aspiración de contenido gástrico o secreciones.",
+        "Edema de la laringe y daño de cuerdas vocales."
+      ],
+      "nursing_care": [
+        "Evaluar rápidamente la vía aérea y registrar frecuencia respiratoria y SpO2.",
+        "Mantener al paciente en posición semi‑sentada o decúbito supino con cabeza elevada.",
+        "Preparar equipo de reanimación: bolsa‑mascarilla, laringoscopio y succión.",
+        "Administrar oxígeno al 100% y monitorizar respuesta hemodinámica.",
+        "Documentar cambios en el patrón respiratorio y notificar al médico."
+      ],
+      "patient_teaching": [
+        "Evitar irritantes como humo, alcohol y alimentos picantes.",
+        "Seguir instrucciones postoperatorias sobre alimentación y posición.",
+        "Practicar respiración profunda y técnicas de relajación para reducir el reflejo vagal.",
+        "Informar al personal de salud cualquier episodio de estridor o dificultad para respirar."
+      ]
+    },
+    "care_plans": [
+      {
+        "diagnosis": "Patrón respiratorio ineficaz",
+        "type": "actual",
+        "related_to": [
+          "obstrucción de vía aérea",
+          "espasmo laríngeo"
+        ],
+        "evidenced_by": [
+          "estridor audible",
+          "taquipnea",
+          "cianosis",
+          "SpO2 < 90%"
+        ],
+        "outcomes": [
+          "Patrón respiratorio eficaz: SpO2 ≥ 95% en 30 minutos",
+          "Disminución de episodios de espasmo laríngeo a 0 en 24 horas"
+        ],
+        "interventions": [
+          {
+            "action": "Monitorizar frecuencia respiratoria y SpO2 cada 2 minutos",
+            "rationale": "Detectar rápidamente deterioro y guiar intervenciones."
+          },
+          {
+            "action": "Mantener vía aérea abierta con maniobras de elevación del mentón y succión",
+            "rationale": "Previene obstrucción completa y facilita la ventilación."
+          },
+          {
+            "action": "Administrar oxígeno al 100% por máscara facial",
+            "rationale": "Mejora la oxigenación mientras se resuelve el espasmo."
+          },
+          {
+            "action": "Preparar y administrar succinilcolina o epinefrina según orden médica",
+            "rationale": "Relaja los músculos laríngeos y rompe el cierre de la glotis."
+          },
+          {
+            "action": "Registrar respuesta a la terapia y notificar cambios al médico",
+            "rationale": "Permite ajuste oportuno del plan de tratamiento."
+          }
+        ]
+      },
+      {
+        "diagnosis": "Riesgo de aspiración",
+        "type": "risk",
+        "related_to": [
+          "espasmo laríngeo",
+          "reflujo gastroesofágico",
+          "pérdida del control de la vía aérea"
+        ],
+        "evidenced_by": [],
+        "outcomes": [
+          "Sin signos de aspiración: ausencia de tos, fiebre o crepitantes en 48 horas",
+          "Mantener integridad del sistema respiratorio: auscultación pulmonar clara"
+        ],
+        "interventions": [
+          {
+            "action": "Mantener al paciente en posición semi‑sentada o lateral izquierda",
+            "rationale": "Facilita el drenaje de secreciones y reduce riesgo de aspiración."
+          },
+          {
+            "action": "Evaluar presencia de contenido gástrico antes de administrar alimentos o medicación oral",
+            "rationale": "Previene ingreso de contenido al tracto respiratorio."
+          },
+          {
+            "action": "Realizar aspiración de secreciones si hay acumulación visible",
+            "rationale": "Elimina material que pueda ser aspirado."
+          },
+          {
+            "action": "Educar al paciente y familia sobre signos de aspiración y cuándo buscar ayuda",
+            "rationale": "Promueve detección temprana y prevención futura."
+          },
+          {
+            "action": "Revisar y documentar la tolerancia a la alimentación oral después del episodio",
+            "rationale": "Asegura que no haya complicaciones respiratorias posteriores."
+          }
+        ]
+      }
+    ]
+  },
+  "en": {
+    "term": "Laryngospasm",
+    "aliases": [
+      "laryngospasm",
+      "laryngeal spasm",
+      "airway obstruction",
+      "glottic closure",
+      "respiratory crisis"
+    ],
+    "summary": "Sudden, involuntary contraction of the laryngeal muscles that closes the glottis, preventing airflow.",
+    "key_points": [
+      "It is an emergency that causes cyanosis and rapid SpO2 drop.",
+      "Common in anesthesia, pharyngeal irritation, or gastroesophageal reflux.",
+      "Immediate management includes 100% oxygen and airway-opening maneuvers.",
+      "Medications such as succinylcholine or epinephrine can break the spasm.",
+      "Severe complications: hypoxemia, cardiac arrest, and aspiration."
+    ],
+    "sections": {
+      "pathophysiology": [
+        "Stimulation of the vagus nerve or laryngeal mucosa irritation.",
+        "Activation of glottic adductor muscles (complete closure).",
+        "Acute airway flow obstruction during inspiration.",
+        "Hypoxemia triggers stress response and tachypnea."
+      ],
+      "risk_factors": [
+        "Recent endotracheal intubation or extubation.",
+        "Gastroesophageal reflux or gastric content aspiration.",
+        "Upper respiratory infections.",
+        "Use of inhaled anesthetics without adequate analgesia."
+      ],
+      "signs_symptoms": [
+        "Acute stridor and inspiratory wheezing.",
+        "Cyanosis and SpO2 < 90%.",
+        "Tachypnea and accessory muscle use.",
+        "Inability to speak or make sound."
+      ],
+      "diagnostics": [
+        "Clinical observation of stridor and cyanosis.",
+        "Capnography: absent or reduced EtCO2.",
+        "Pulse oximetry: SpO2 < 90% not improved with oxygen.",
+        "Chest X‑ray: usually normal, rules out other causes."
+      ],
+      "treatment": [
+        "Administer 100% oxygen via face mask.",
+        "Positive pressure airway maneuver (CPAP) or bag‑mask ventilation.",
+        "Inject succinylcholine 0.5‑1 mg/kg IV to relax the glottis.",
+        "Nebulize epinephrine 0.01 mg/kg (1:1000) if edema present.",
+        "IV diazepam or propofol to reduce vagal response."
+      ],
+      "complications": [
+        "Severe hypoxemia and brain injury.",
+        "Cardiorespiratory arrest.",
+        "Aspiration of gastric contents or secretions.",
+        "Laryngeal edema and vocal cord damage."
+      ],
+      "nursing_care": [
+        "Rapidly assess airway and record respiratory rate and SpO2.",
+        "Position patient semi‑upright or supine with head elevated.",
+        "Prepare resuscitation equipment: bag‑mask, laryngoscope, suction.",
+        "Administer 100% oxygen and monitor hemodynamic response.",
+        "Document changes in breathing pattern and notify physician."
+      ],
+      "patient_teaching": [
+        "Avoid irritants such as smoke, alcohol, and spicy foods.",
+        "Follow postoperative instructions regarding diet and positioning.",
+        "Practice deep breathing and relaxation techniques to reduce vagal reflex.",
+        "Inform healthcare staff of any stridor or breathing difficulty episodes."
+      ]
+    },
+    "care_plans": [
+      {
+        "diagnosis": "Ineffective breathing pattern",
+        "type": "actual",
+        "related_to": [
+          "airway obstruction",
+          "laryngeal spasm"
+        ],
+        "evidenced_by": [
+          "audible stridor",
+          "tachypnea",
+          "cyanosis",
+          "SpO2 < 90%"
+        ],
+        "outcomes": [
+          "Effective breathing pattern: SpO2 ≥ 95% within 30 minutes",
+          "Zero laryngeal spasm episodes within 24 hours"
+        ],
+        "interventions": [
+          {
+            "action": "Monitor respiratory rate and SpO2 every 2 minutes",
+            "rationale": "Detect rapid deterioration and guide interventions."
+          },
+          {
+            "action": "Maintain airway open with jaw thrust and suction maneuvers",
+            "rationale": "Prevents complete obstruction and facilitates ventilation."
+          },
+          {
+            "action": "Administer 100% oxygen via face mask",
+            "rationale": "Improves oxygenation while spasm resolves."
+          },
+          {
+            "action": "Prepare and administer succinylcholine or epinephrine per physician order",
+            "rationale": "Relaxes laryngeal muscles and breaks glottic closure."
+          },
+          {
+            "action": "Record therapeutic response and notify physician of changes",
+            "rationale": "Allows timely adjustment of treatment plan."
+          }
+        ]
+      },
+      {
+        "diagnosis": "Risk for aspiration",
+        "type": "risk",
+        "related_to": [
+          "laryngeal spasm",
+          "gastroesophageal reflux",
+          "airway control loss"
+        ],
+        "evidenced_by": [],
+        "outcomes": [
+          "No aspiration signs: absence of cough, fever, or crackles within 48 hours",
+          "Maintain respiratory system integrity: clear lung auscultation"
+        ],
+        "interventions": [
+          {
+            "action": "Position patient semi‑upright or left lateral",
+            "rationale": "Facilitates secretion drainage and reduces aspiration risk."
+          },
+          {
+            "action": "Assess for gastric content before oral feeding or medication",
+            "rationale": "Prevents entry of contents into respiratory tract."
+          },
+          {
+            "action": "Perform suction of secretions if visible accumulation",
+            "rationale": "Removes material that could be aspirated."
+          },
+          {
+            "action": "Educate patient and family on aspiration signs and when to seek help",
+            "rationale": "Promotes early detection and future prevention."
+          },
+          {
+            "action": "Review and document tolerance to oral feeding after episode",
+            "rationale": "Ensures no subsequent respiratory complications."
+          }
+        ]
+      }
+    ]
+  },
+  "related": [
+    "airway-obstruction",
+    "hypoxia",
+    "bronchospasm",
+    "anaphylaxis",
+    "postoperative-complications"
+  ],
+  "sources": [
+    {
+      "name": "MedlinePlus: Voice Disorders",
+      "publisher": "National Library of Medicine",
+      "url": "https://medlineplus.gov/voicedisorders.html",
+      "lang": "en"
+    }
+  ],
+  "ai_drafted": true,
+  "verified": false,
+  "updated": "2026-11-30",
+  "factcheck": {
+    "checked": "2026-11-30",
+    "model": "qwen/qwen3.8-27b",
+    "counts": {
+      "supported": 0,
+      "not_found": 40,
+      "contradicted": 0,
+      "total": 40
+    },
+    "claims": {
+      "summary.0": {
+        "status": "not_found"
+      },
+      "key_points.0": {
+        "status": "not_found"
+      },
+      "key_points.1": {
+        "status": "not_found"
+      },
+      "key_points.2": {
+        "status": "not_found"
+      },
+      "key_points.3": {
+        "status": "not_found"
+      },
+      "key_points.4": {
+        "status": "not_found"
+      },
+      "sections.pathophysiology.0": {
+        "status": "not_found"
+      },
+      "sections.pathophysiology.1": {
+        "status": "not_found"
+      },
+      "sections.pathophysiology.2": {
+        "status": "not_found"
+      },
+      "sections.pathophysiology.3": {
+        "status": "not_found"
+      },
+      "sections.risk_factors.0": {
+        "status": "not_found"
+      },
+      "sections.risk_factors.1": {
+        "status": "not_found"
+      },
+      "sections.risk_factors.2": {
+        "status": "not_found"
+      },
+      "sections.risk_factors.3": {
+        "status": "not_found"
+      },
+      "sections.signs_symptoms.0": {
+        "status": "not_found"
+      },
+      "sections.signs_symptoms.1": {
+        "status": "not_found"
+      },
+      "sections.signs_symptoms.2": {
+        "status": "not_found"
+      },
+      "sections.signs_symptoms.3": {
+        "status": "not_found"
+      },
+      "sections.diagnostics.0": {
+        "status": "not_found"
+      },
+      "sections.diagnostics.1": {
+        "status": "not_found"
+      },
+      "sections.diagnostics.2": {
+        "status": "not_found"
+      },
+      "sections.diagnostics.3": {
+        "status": "not_found"
+      },
+      "sections.treatment.0": {
+        "status": "not_found"
+      },
+      "sections.treatment.1": {
+        "status": "not_found"
+      },
+      "sections.treatment.2": {
+        "status": "not_found"
+      },
+      "sections.treatment.3": {
+        "status": "not_found"
+      },
+      "sections.treatment.4": {
+        "status": "not_found"
+      },
+      "sections.complications.0": {
+        "status": "not_found"
+      },
+      "sections.complications.1": {
+        "status": "not_found"
+      },
+      "sections.complications.2": {
+        "status": "not_found"
+      },
+      "sections.complications.3": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.0": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.1": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.2": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.3": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.4": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.0": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.1": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.2": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.3": {
+        "status": "not_found"
+      }
+    }
+  }
+}

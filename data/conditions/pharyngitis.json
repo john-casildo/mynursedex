@@ -1,0 +1,523 @@
+{
+  "id": "pharyngitis",
+  "category": "conditions",
+  "areas": [],
+  "es": {
+    "term": "Faringitis",
+    "aliases": [
+      "faringitis",
+      "dolor de garganta",
+      "garganta",
+      "inflamación faríngea",
+      "faringe",
+      "dolor al tragar"
+    ],
+    "summary": "Inflamación aguda de la faringe, generalmente causada por virus o por estreptococo del grupo A.",
+    "key_points": [
+      "Mayormente viral; estreptococo A requiere antibiótico.",
+      "Diagnóstico diferencial con mononucleosis y alergias.",
+      "Prueba rápida de antígeno y cultivo de exudado faríngeo.",
+      "Antibiótico solo si se confirma infección bacteriana.",
+      "Complicaciones: fiebre reumática, glomerulonefritis, absceso periamigdalino."
+    ],
+    "sections": {
+      "pathophysiology": [
+        "El agente (virus o bacteria) invade el epitelio faríngeo.",
+        "Se produce replicación viral o bacteriana y liberación de toxinas.",
+        "Respuesta inflamatoria local → edema, eritema y dolor.",
+        "Liberación de mediadores (prostaglandinas) sensibiliza terminaciones nerviosas."
+      ],
+      "risk_factors": [
+        "Contacto cercano con personas infectadas.",
+        "Temporada de frío y humedad.",
+        "Tabaquismo o exposición a irritantes.",
+        "Reflujo gastroesofágico crónico.",
+        "Inmunosupresión o comorbilidades respiratorias."
+      ],
+      "signs_symptoms": [
+        "Dolor de garganta, peor al tragar.",
+        "Eritema y edema de la faringe, a veces exudado blanco.",
+        "Fiebre ≥ 38 °C, malestar general.",
+        "Linfadenopatía cervical dolorosa.",
+        "Tos seca o ronquera."
+      ],
+      "diagnostics": [
+        "Prueba rápida de antígeno para estreptococo (positiva indica necesidad de antibiótico).",
+        "Cultivo de exudado faríngeo (oro‑oro, 24‑48 h).",
+        "Hemograma: leucocitosis con neutrófilos en infección bacteriana.",
+        "Prueba de monospot si se sospecha mononucleosis.",
+        "Evaluación visual de la faringe con linterna."
+      ],
+      "treatment": [
+        "Analgesia: paracetamol o ibuprofeno según tolerancia.",
+        "Gárgaras con solución salina o antiséptica.",
+        "Antibiótico (penicilina V o amoxicilina) solo si prueba de estreptococo es positiva.",
+        "Aumento de ingesta de líquidos y alimentos blandos.",
+        "Lollipops o pastillas para aliviar el dolor."
+      ],
+      "complications": [
+        "Absceso periamigdalino (peritonsillar).",
+        "Fiebre reumática (estreptococo).",
+        "Glomerulonefritis post‑estreptocócica.",
+        "Otitis media o sinusitis secundaria.",
+        "Deshidratación por ingesta oral reducida."
+      ],
+      "nursing_care": [
+        "Evaluar dolor (escala 0‑10) y temperatura cada 4 h.",
+        "Monitorear ingesta y salida; registrar I/O.",
+        "Mantener vía aérea permeable; observar dificultad para respirar.",
+        "Administrar analgésicos y antibióticos según prescripción.",
+        "Fomentar hidratación y dieta blanda.",
+        "Observar signos de complicaciones (edema cervical, dificultad para abrir la boca)."
+      ],
+      "patient_teaching": [
+        "Beber al menos 1500 mL de líquidos al día.",
+        "Descanso vocal y evitar gritar o cantar.",
+        "Tomar analgésicos según indicación y completar el antibiótico.",
+        "Evitar irritantes: tabaco, alcohol y alimentos picantes.",
+        "Lavado frecuente de manos para prevenir contagio."
+      ]
+    },
+    "care_plans": [
+      {
+        "diagnosis": "Dolor agudo",
+        "type": "actual",
+        "related_to": [
+          "inflamación de la faringe",
+          "infección viral o bacteriana"
+        ],
+        "evidenced_by": [
+          "dolor al tragar",
+          "dolor de garganta",
+          "sensación de ardor"
+        ],
+        "outcomes": [
+          "Alivio del dolor: puntuación ≤ 3 en escala de 0‑10 en 48 h",
+          "Mantener ingesta adecuada de líquidos ≥ 1500 mL/día"
+        ],
+        "interventions": [
+          {
+            "action": "Evaluar dolor usando escala numérica cada 4 h",
+            "rationale": "Permite medir la efectividad del manejo analgésico."
+          },
+          {
+            "action": "Administrar paracetamol o ibuprofeno según prescripción",
+            "rationale": "Reduce la inflamación y el dolor."
+          },
+          {
+            "action": "Ofrecer líquidos fríos o té con miel cada 2 h",
+            "rationale": "Alivia la irritación faríngea y mejora la hidratación."
+          },
+          {
+            "action": "Enseñar al paciente a usar gárgaras de agua tibia con sal",
+            "rationale": "Disminuye edema y alivia el dolor local."
+          },
+          {
+            "action": "Registrar respuesta al tratamiento y notificar al médico si el dolor persiste > 5 en 24 h",
+            "rationale": "Detecta necesidad de ajuste terapéutico."
+          }
+        ]
+      },
+      {
+        "diagnosis": "Riesgo de déficit de volumen de líquidos",
+        "type": "risk",
+        "related_to": [
+          "dolor al tragar",
+          "fiebre",
+          "reducción de ingesta oral"
+        ],
+        "evidenced_by": [],
+        "outcomes": [
+          "Ingesta de líquidos ≥ 1500 mL/día mantenida durante 48 h",
+          "Peso corporal estable (variación ≤ 0.5 kg en 24 h)"
+        ],
+        "interventions": [
+          {
+            "action": "Monitorear ingesta y salida cada 4 h y registrar I/O",
+            "rationale": "Detecta déficit temprano."
+          },
+          {
+            "action": "Ofrecer pequeñas cantidades de líquidos frecuentemente (cada 30 min)",
+            "rationale": "Facilita la ingesta pese al dolor al tragar."
+          },
+          {
+            "action": "Evaluar mucosas y turgencia de la piel cada turno",
+            "rationale": "Indicadores clínicos de hidratación."
+          },
+          {
+            "action": "Proveer hielo picado o popsicles si la tolerancia a líquidos es baja",
+            "rationale": "Aumenta la hidratación sin irritar la faringe."
+          },
+          {
+            "action": "Educar al paciente sobre la importancia de completar la ingesta recomendada y reportar sequedad bucal",
+            "rationale": "Promueve autocuidado y prevención de deshidratación."
+          }
+        ]
+      }
+    ]
+  },
+  "en": {
+    "term": "Pharyngitis",
+    "aliases": [
+      "pharyngitis",
+      "sore throat",
+      "throat",
+      "pharyngeal inflammation",
+      "pharynx",
+      "pain when swallowing"
+    ],
+    "summary": "Acute inflammation of the pharynx, usually caused by viruses or group A streptococcus.",
+    "key_points": [
+      "Mostly viral; group A streptococcus requires antibiotics.",
+      "Differential diagnosis with mononucleosis and allergies.",
+      "Rapid antigen test and pharyngeal exudate culture.",
+      "Antibiotic only if bacterial infection is confirmed.",
+      "Complications: rheumatic fever, glomerulonephritis, peritonsillar abscess."
+    ],
+    "sections": {
+      "pathophysiology": [
+        "The agent (virus or bacteria) invades the pharyngeal epithelium.",
+        "Viral or bacterial replication and toxin release occur.",
+        "Local inflammatory response → edema, erythema, and pain.",
+        "Release of mediators (prostaglandins) sensitizes nerve endings."
+      ],
+      "risk_factors": [
+        "Close contact with infected individuals.",
+        "Cold and humid season.",
+        "Smoking or exposure to irritants.",
+        "Chronic gastroesophageal reflux.",
+        "Immunosuppression or respiratory comorbidities."
+      ],
+      "signs_symptoms": [
+        "Sore throat, worse when swallowing.",
+        "Erythema and edema of the pharynx, sometimes white exudate.",
+        "Fever ≥ 38 °C, general malaise.",
+        "Tender cervical lymphadenopathy.",
+        "Dry cough or hoarseness."
+      ],
+      "diagnostics": [
+        "Rapid antigen test for streptococcus (positive indicates need for antibiotic).",
+        "Pharyngeal exudate culture (gold‑gold, 24‑48 h).",
+        "CBC: leukocytosis with neutrophils in bacterial infection.",
+        "Monospot test if mononucleosis is suspected.",
+        "Visual examination of the pharynx with a light source."
+      ],
+      "treatment": [
+        "Analgesia: acetaminophen or ibuprofen as tolerated.",
+        "Gargles with saline or antiseptic solution.",
+        "Antibiotic (penicillin V or amoxicillin) only if streptococcus test is positive.",
+        "Increase fluid and soft food intake.",
+        "Lollipops or lozenges to relieve pain."
+      ],
+      "complications": [
+        "Peritonsillar abscess.",
+        "Rheumatic fever (streptococcus).",
+        "Post‑streptococcal glomerulonephritis.",
+        "Secondary otitis media or sinusitis.",
+        "Dehydration from reduced oral intake."
+      ],
+      "nursing_care": [
+        "Assess pain (0‑10 scale) and temperature every 4 h.",
+        "Monitor intake and output; record I/O.",
+        "Maintain airway patency; observe for breathing difficulty.",
+        "Administer analgesics and antibiotics per prescription.",
+        "Encourage hydration and soft diet.",
+        "Observe for signs of complications (cervical edema, difficulty opening mouth)."
+      ],
+      "patient_teaching": [
+        "Drink at least 1500 mL of fluids per day.",
+        "Rest voice and avoid shouting or singing.",
+        "Take analgesics as directed and complete the antibiotic course.",
+        "Avoid irritants: tobacco, alcohol, and spicy foods.",
+        "Frequent hand washing to prevent transmission."
+      ]
+    },
+    "care_plans": [
+      {
+        "diagnosis": "Acute pain",
+        "type": "actual",
+        "related_to": [
+          "pharyngeal inflammation",
+          "viral or bacterial infection"
+        ],
+        "evidenced_by": [
+          "pain when swallowing",
+          "sore throat",
+          "burning sensation"
+        ],
+        "outcomes": [
+          "Pain relief: score ≤ 3 on 0‑10 scale within 48 h",
+          "Maintain adequate fluid intake ≥ 1500 mL/day"
+        ],
+        "interventions": [
+          {
+            "action": "Assess pain using numeric scale every 4 h",
+            "rationale": "Allows measurement of analgesic effectiveness."
+          },
+          {
+            "action": "Administer acetaminophen or ibuprofen as prescribed",
+            "rationale": "Reduces inflammation and pain."
+          },
+          {
+            "action": "Offer cold liquids or honey tea every 2 h",
+            "rationale": "Alleviates pharyngeal irritation and improves hydration."
+          },
+          {
+            "action": "Teach patient to use warm saltwater gargles",
+            "rationale": "Reduces edema and relieves local pain."
+          },
+          {
+            "action": "Document treatment response and notify physician if pain persists > 5 in 24 h",
+            "rationale": "Detects need for therapeutic adjustment."
+          }
+        ]
+      },
+      {
+        "diagnosis": "Risk for deficient fluid volume",
+        "type": "risk",
+        "related_to": [
+          "pain when swallowing",
+          "fever",
+          "reduced oral intake"
+        ],
+        "evidenced_by": [],
+        "outcomes": [
+          "Fluid intake ≥ 1500 mL/day maintained for 48 h",
+          "Stable body weight (variation ≤ 0.5 kg in 24 h)"
+        ],
+        "interventions": [
+          {
+            "action": "Monitor intake and output every 4 h and record I/O",
+            "rationale": "Detects early deficit."
+          },
+          {
+            "action": "Offer small amounts of fluids frequently (every 30 min)",
+            "rationale": "Facilitates intake despite swallowing pain."
+          },
+          {
+            "action": "Assess mucous membranes and skin turgor each shift",
+            "rationale": "Clinical indicators of hydration."
+          },
+          {
+            "action": "Provide crushed ice or popsicles if fluid tolerance is low",
+            "rationale": "Increases hydration without irritating the pharynx."
+          },
+          {
+            "action": "Educate patient on importance of completing recommended intake and reporting dry mouth",
+            "rationale": "Promotes self‑care and dehydration prevention."
+          }
+        ]
+      }
+    ]
+  },
+  "related": [
+    "strep-throat",
+    "tonsillitis",
+    "viral-pharyngitis",
+    "peritonsillar-abscess",
+    "rheumatic-fever"
+  ],
+  "sources": [
+    {
+      "name": "MedlinePlus: Sore Throat",
+      "publisher": "National Library of Medicine",
+      "url": "https://medlineplus.gov/sorethroat.html",
+      "lang": "en"
+    },
+    {
+      "name": "Pharmacology for Nurses: Introduction to the Upper Respiratory System",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/pharmacology/pages/23-1-introduction-to-the-upper-respiratory-system",
+      "lang": "en",
+      "license": {
+        "name": "CC BY-NC-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+      }
+    },
+    {
+      "name": "Clinical Nursing Skills: Mouth, Throat, Nose, and Sinuses",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/clinical-nursing-skills/pages/22-4-mouth-throat-nose-and-sinuses",
+      "lang": "en",
+      "license": {
+        "name": "CC BY-NC-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+      }
+    }
+  ],
+  "ai_drafted": true,
+  "verified": false,
+  "updated": "2026-11-30",
+  "factcheck": {
+    "checked": "2026-11-30",
+    "model": "qwen/qwen3.8-27b",
+    "counts": {
+      "supported": 11,
+      "not_found": 35,
+      "contradicted": 0,
+      "total": 46
+    },
+    "claims": {
+      "summary.0": {
+        "status": "supported",
+        "quote": "Common causes of pharyngitis are the cold viruses, influenza, strep throat caused by group A streptococcus, and mononucleosis.",
+        "source": 2
+      },
+      "key_points.0": {
+        "status": "not_found"
+      },
+      "key_points.1": {
+        "status": "supported",
+        "quote": "Other causes can include: Allergies Mononucleosis Smoking Strep throat Tonsillitis Treatment depends on the cause.",
+        "source": 0
+      },
+      "key_points.2": {
+        "status": "not_found"
+      },
+      "key_points.3": {
+        "status": "not_found"
+      },
+      "key_points.4": {
+        "status": "supported",
+        "quote": "It must be treated with antibiotics to prevent potential complications in the heart and kidneys.",
+        "source": 2
+      },
+      "sections.pathophysiology.0": {
+        "status": "not_found"
+      },
+      "sections.pathophysiology.1": {
+        "status": "not_found"
+      },
+      "sections.pathophysiology.2": {
+        "status": "not_found"
+      },
+      "sections.pathophysiology.3": {
+        "status": "not_found"
+      },
+      "sections.risk_factors.0": {
+        "status": "not_found"
+      },
+      "sections.risk_factors.1": {
+        "status": "not_found"
+      },
+      "sections.risk_factors.2": {
+        "status": "supported",
+        "quote": "Nosebleeds can range from mild to more severe and can be caused by various factors, such as dry air, nasal trauma, nasal irrigation (such as allergies, sinus infections, exposure to irritants like smoke or chemicals), overuse of nasal decongestant sprays, blood-thinning medications (like aspirin , anticoagulants, and antiplatelets), nasal polyp s, hypertension, or foreign objects being inserted into the nose.",
+        "source": 2
+      },
+      "sections.risk_factors.3": {
+        "status": "supported",
+        "quote": "Gastroesophageal reflux disease (GERD): Chronic acid reflux, gastroesophageal reflux disease (GERD) can lead to irritation of the throat, causing hoarseness, cough, and throat discomfort.",
+        "source": 2
+      },
+      "sections.risk_factors.4": {
+        "status": "not_found"
+      },
+      "sections.signs_symptoms.0": {
+        "status": "supported",
+        "quote": "Symptoms of pharyngitis include: Sore, dry, or scratchy throat Pain when swallowing or speaking",
+        "source": 1
+      },
+      "sections.signs_symptoms.1": {
+        "status": "supported",
+        "quote": "Pharyngitis: Redness, swelling, and discomfort in the pharynx can be due to viral or bacterial infections.",
+        "source": 2
+      },
+      "sections.signs_symptoms.2": {
+        "status": "not_found"
+      },
+      "sections.signs_symptoms.3": {
+        "status": "not_found"
+      },
+      "sections.signs_symptoms.4": {
+        "status": "supported",
+        "quote": "Symptoms typically begin suddenly and include hoarseness, difficulty speaking, sore throat, and irritating cough (NHS Inform, 2023).",
+        "source": 1
+      },
+      "sections.diagnostics.0": {
+        "status": "not_found"
+      },
+      "sections.diagnostics.1": {
+        "status": "not_found"
+      },
+      "sections.diagnostics.2": {
+        "status": "not_found"
+      },
+      "sections.diagnostics.3": {
+        "status": "not_found"
+      },
+      "sections.diagnostics.4": {
+        "status": "supported",
+        "quote": "Examination of the throat includes using a tongue depressor and light to visualize the pharynx .",
+        "source": 2
+      },
+      "sections.treatment.0": {
+        "status": "not_found"
+      },
+      "sections.treatment.1": {
+        "status": "not_found"
+      },
+      "sections.treatment.2": {
+        "status": "not_found"
+      },
+      "sections.treatment.3": {
+        "status": "not_found"
+      },
+      "sections.treatment.4": {
+        "status": "supported",
+        "quote": "Sucking on lozenges, drinking lots of liquids, and gargling may ease the pain.",
+        "source": 0
+      },
+      "sections.complications.0": {
+        "status": "supported",
+        "quote": "Peritonsillar abscess: A peritonsillar abscess is a collection of pus behind the tonsils that can cause severe sore throat, difficulty swallowing, and voice changes.",
+        "source": 2
+      },
+      "sections.complications.1": {
+        "status": "not_found"
+      },
+      "sections.complications.2": {
+        "status": "not_found"
+      },
+      "sections.complications.3": {
+        "status": "not_found"
+      },
+      "sections.complications.4": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.0": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.1": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.2": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.3": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.4": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.5": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.0": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.1": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.2": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.3": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.4": {
+        "status": "not_found"
+      }
+    }
+  }
+}

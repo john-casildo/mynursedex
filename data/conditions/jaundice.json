@@ -1,0 +1,538 @@
+{
+  "id": "jaundice",
+  "category": "conditions",
+  "areas": [],
+  "es": {
+    "term": "Ictericia",
+    "aliases": [
+      "ictericia",
+      "ictericia neonatal",
+      "ictericia adulto",
+      "bilirrubina alta",
+      "piel amarilla",
+      "sclera amarilla",
+      "hiperbilirrubinemia"
+    ],
+    "summary": "Acumulación de bilirrubina en sangre que produce coloración amarilla de piel y escleras. Puede ser prehepática, hepática o obstructiva.",
+    "key_points": [
+      "Bilirrubina total >2 mg/dL en adultos indica ictericia clínica.",
+      "Clasificación: hemolítica (prehepática), hepatocelular (hepática) y obstructiva (posthepática).",
+      "En recién nacidos, la ictericia fisiológica desaparece en ≤2 semanas.",
+      "Kernicterus es una complicación neurológica grave por bilirrubina libre >20 mg/dL.",
+      "Fototerapia y, si es necesario, intercambio sanguíneo son tratamientos de primera línea."
+    ],
+    "sections": {
+      "pathophysiology": [
+        "Descomposición de hemoglobina produce bilirrubina no conjugada.",
+        "El hígado la conjuga; falla en la conjugación o excreción eleva niveles séricos.",
+        "Obstrucción biliar impide la eliminación de bilirrubina conjugada.",
+        "Exceso de producción (hemólisis) supera la capacidad de conjugación."
+      ],
+      "risk_factors": [
+        "Hemólisis (anemia hemolítica, malaria).",
+        "Enfermedades hepáticas (hepatitis, cirrosis).",
+        "Obstrucción de vías biliares (cálculos, tumores).",
+        "Medicamentos hepatotóxicos (acetaminofén, antibióticos).",
+        "Lactancia insuficiente en neonatos."
+      ],
+      "signs_symptoms": [
+        "Coloración amarilla de piel y escleras.",
+        "Orina oscura y heces pálidas (ictericia obstructiva).",
+        "Prurito cutáneo.",
+        "Somnolencia o irritabilidad en recién nacidos.",
+        "Ictericia que se extiende a palmas y plantas en casos graves."
+      ],
+      "diagnostics": [
+        "Bilirrubina total y fraccionada (mg/dL).",
+        "Pruebas de función hepática (AST, ALT, fosfatasa alcalina).",
+        "Hemograma completo y prueba de Coombs directa.",
+        "Ecografía abdominal para descartar obstrucción biliar.",
+        "En neonatos, nivel de bilirrubina a 24 h y curva de riesgo."
+      ],
+      "treatment": [
+        "Fototerapia con luz azul‑verde para isomerizar bilirrubina.",
+        "Intercambio sanguíneo si bilirrubina >20 mg/dL o signos neurológicos.",
+        "Hidratación oral o intravenosa para favorecer excreción.",
+        "Suspender o reemplazar fármacos que causan ictericia.",
+        "Tratar la causa subyacente (antibióticos, cirugía de obstrucción)."
+      ],
+      "complications": [
+        "Kernicterus (daño cerebral irreversible).",
+        "Coagulopatía por déficit de vitamina K.",
+        "Prurito severo y dermatitis por depósito de bilirrubina.",
+        "Insuficiencia hepática aguda."
+      ],
+      "nursing_care": [
+        "Evaluar color de piel y escleras cada 4 h; registrar cambios.",
+        "Monitorear bilirrubina total y fraccionada según orden médica.",
+        "Mantener hidratación adecuada; registrar ingesta y salida de orina.",
+        "Observar signos de neurotoxicidad: letargo, temblor, alimentación pobre.",
+        "Proteger la piel de la exposición prolongada a la luz fototerápica."
+      ],
+      "patient_teaching": [
+        "Importancia de la lactancia frecuente (8‑12 veces/día) en neonatos.",
+        "Reconocer aumento de coloración amarilla o cambios en la orina/heces.",
+        "Seguir citas de control de laboratorio para bilirrubina.",
+        "Evitar automedicarse con antiinflamatorios o antibióticos sin prescripción.",
+        "Informar al profesional cualquier signo de irritabilidad o somnolencia excesiva."
+      ]
+    },
+    "care_plans": [
+      {
+        "diagnosis": "Riesgo de perfusión tisular cerebral ineficaz",
+        "type": "risk",
+        "related_to": [
+          "niveles elevados de bilirrubina libre",
+          "hemólisis masiva",
+          "obstrucción biliar",
+          "insuficiente fototerapia"
+        ],
+        "evidenced_by": [],
+        "outcomes": [
+          "Perfusión cerebral: mantener bilirrubina total <10 mg/dL en 48 h",
+          "Estado neurológico: ausencia de signos de kernicterus al alta"
+        ],
+        "interventions": [
+          {
+            "action": "Monitorear bilirrubina total y fraccionada cada 4‑6 h",
+            "rationale": "Detectar rápidamente aumentos que puedan comprometer la barrera hematoencefálica."
+          },
+          {
+            "action": "Aplicar fototerapia según protocolo y registrar tiempo de exposición",
+            "rationale": "Reduce la concentración de bilirrubina no conjugada y previene daño cerebral."
+          },
+          {
+            "action": "Evaluar nivel de conciencia y reflejos neurológicos cada turno",
+            "rationale": "Identificar precozmente signos de neurotoxicidad."
+          },
+          {
+            "action": "Mantener hidratación oral o IV adecuada (≥1 mL/kg/h)",
+            "rationale": "Facilita la excreción de bilirrubina conjugada."
+          },
+          {
+            "action": "Educar a la familia sobre signos de empeoramiento y cuándo buscar ayuda",
+            "rationale": "Promueve la detección temprana de complicaciones fuera del hospital."
+          }
+        ]
+      },
+      {
+        "diagnosis": "Riesgo de déficit de volumen de líquidos",
+        "type": "risk",
+        "related_to": [
+          "ictericia neonatal con alimentación insuficiente",
+          "fiebre",
+          "pérdida de líquidos por vómitos o diarrea"
+        ],
+        "evidenced_by": [],
+        "outcomes": [
+          "Hidratación: mantener ingesta ≥80 mL/kg/día en neonatos",
+          "Peso: pérdida de peso <5 % del peso de nacimiento en 72 h"
+        ],
+        "interventions": [
+          {
+            "action": "Registrar ingesta y eliminación cada 2 h",
+            "rationale": "Detectar desequilibrio hídrico temprano."
+          },
+          {
+            "action": "Fomentar lactancia materna frecuente (cada 2‑3 h)",
+            "rationale": "Mejora la eliminación de bilirrubina y previene deshidratación."
+          },
+          {
+            "action": "Evaluar signos de deshidratación: fontanelas hundidas, mucosas secas, turgencia cutánea",
+            "rationale": "Identificar rápidamente déficit de volumen."
+          },
+          {
+            "action": "Administrar fluidos IV según indicación si la ingesta oral es insuficiente",
+            "rationale": "Restaurar el volumen intravascular y favorecer la excreción de bilirrubina."
+          },
+          {
+            "action": "Reforzar educación a los padres sobre técnicas de agarre y extracción eficaz del pecho",
+            "rationale": "Optimiza la alimentación y reduce el riesgo de ictericia por ingesta insuficiente."
+          }
+        ]
+      }
+    ]
+  },
+  "en": {
+    "term": "Jaundice",
+    "aliases": [
+      "ictericia",
+      "neonatal jaundice",
+      "adult jaundice",
+      "high bilirubin",
+      "yellow skin",
+      "yellow sclera",
+      "hyperbilirubinemia"
+    ],
+    "summary": "Accumulation of bilirubin in the blood that causes yellow discoloration of the skin and sclera. It can be pre‑hepatic, hepatic or obstructive.",
+    "key_points": [
+      "Total bilirubin >2 mg/dL in adults indicates clinical jaundice.",
+      "Classification: hemolytic (pre‑hepatic), hepatocellular (hepatic) and obstructive (post‑hepatic).",
+      "In newborns, physiological jaundice resolves within ≤2 weeks.",
+      "Kernicterus is a serious neurological complication from free bilirubin >20 mg/dL.",
+      "Phototherapy and, if necessary, exchange transfusion are first‑line treatments."
+    ],
+    "sections": {
+      "pathophysiology": [
+        "Hemoglobin breakdown produces unconjugated bilirubin.",
+        "The liver conjugates it; failure of conjugation or excretion raises serum levels.",
+        "Biliary obstruction prevents elimination of conjugated bilirubin.",
+        "Excess production (hemolysis) overwhelms conjugation capacity."
+      ],
+      "risk_factors": [
+        "Hemolysis (hemolytic anemia, malaria).",
+        "Liver diseases (hepatitis, cirrhosis).",
+        "Biliary tract obstruction (stones, tumors).",
+        "Hepatotoxic medications (acetaminophen, antibiotics).",
+        "Insufficient breastfeeding in neonates."
+      ],
+      "signs_symptoms": [
+        "Yellow discoloration of skin and sclera.",
+        "Dark urine and pale stools (obstructive jaundice).",
+        "Itchy skin.",
+        "Lethargy or irritability in newborns.",
+        "Jaundice spreading to palms and soles in severe cases."
+      ],
+      "diagnostics": [
+        "Total and fractionated bilirubin (mg/dL).",
+        "Liver function tests (AST, ALT, alkaline phosphatase).",
+        "Complete blood count and direct Coombs test.",
+        "Abdominal ultrasound to rule out biliary obstruction.",
+        "In neonates, bilirubin level at 24 h and risk curve."
+      ],
+      "treatment": [
+        "Phototherapy with blue‑green light to isomerize bilirubin.",
+        "Exchange transfusion if bilirubin >20 mg/dL or neurological signs.",
+        "Oral or IV hydration to promote excretion.",
+        "Discontinue or replace drugs that cause jaundice.",
+        "Treat underlying cause (antibiotics, surgical correction of obstruction)."
+      ],
+      "complications": [
+        "Kernicterus (irreversible brain damage).",
+        "Coagulopathy from vitamin K deficiency.",
+        "Severe pruritus and dermatitis from bilirubin deposition.",
+        "Acute liver failure."
+      ],
+      "nursing_care": [
+        "Assess skin and sclera color every 4 h; document changes.",
+        "Monitor total and fractionated bilirubin per physician orders.",
+        "Maintain adequate hydration; record intake and urine output.",
+        "Observe for neurotoxicity signs: lethargy, tremor, poor feeding.",
+        "Protect skin from prolonged exposure to phototherapy light."
+      ],
+      "patient_teaching": [
+        "Importance of frequent breastfeeding (8‑12 times/day) in neonates.",
+        "Recognize increased yellow discoloration or changes in urine/stool color.",
+        "Follow up lab appointments for bilirubin monitoring.",
+        "Avoid self‑medicating with NSAIDs or antibiotics without prescription.",
+        "Notify the provider of any signs of irritability or excessive sleepiness."
+      ]
+    },
+    "care_plans": [
+      {
+        "diagnosis": "Risk for ineffective cerebral tissue perfusion",
+        "type": "risk",
+        "related_to": [
+          "elevated free bilirubin levels",
+          "massive hemolysis",
+          "biliary obstruction",
+          "inadequate phototherapy"
+        ],
+        "evidenced_by": [],
+        "outcomes": [
+          "Cerebral perfusion: keep total bilirubin <10 mg/dL within 48 h",
+          "Neurological status: absence of kernicterus signs at discharge"
+        ],
+        "interventions": [
+          {
+            "action": "Monitor total and fractionated bilirubin every 4‑6 h",
+            "rationale": "Detect rapid increases that may compromise the blood‑brain barrier."
+          },
+          {
+            "action": "Apply phototherapy per protocol and record exposure time",
+            "rationale": "Reduces unconjugated bilirubin concentration and prevents brain injury."
+          },
+          {
+            "action": "Assess level of consciousness and neurological reflexes each shift",
+            "rationale": "Identify early signs of neurotoxicity."
+          },
+          {
+            "action": "Maintain adequate oral or IV hydration (≥1 mL/kg/h)",
+            "rationale": "Facilitates excretion of conjugated bilirubin."
+          },
+          {
+            "action": "Educate family on worsening signs and when to seek help",
+            "rationale": "Promotes early detection of complications outside the hospital."
+          }
+        ]
+      },
+      {
+        "diagnosis": "Risk for deficient fluid volume",
+        "type": "risk",
+        "related_to": [
+          "neonatal jaundice with inadequate feeding",
+          "fever",
+          "fluid loss from vomiting or diarrhea"
+        ],
+        "evidenced_by": [],
+        "outcomes": [
+          "Hydration: maintain intake ≥80 mL/kg/day in neonates",
+          "Weight: weight loss <5 % of birth weight within 72 h"
+        ],
+        "interventions": [
+          {
+            "action": "Record intake and output every 2 h",
+            "rationale": "Detect early fluid imbalance."
+          },
+          {
+            "action": "Encourage frequent breastfeeding (every 2‑3 h)",
+            "rationale": "Improves bilirubin elimination and prevents dehydration."
+          },
+          {
+            "action": "Assess dehydration signs: sunken fontanelles, dry mucous membranes, skin turgor",
+            "rationale": "Identify fluid deficit promptly."
+          },
+          {
+            "action": "Administer IV fluids as indicated if oral intake is insufficient",
+            "rationale": "Restore intravascular volume and promote bilirubin excretion."
+          },
+          {
+            "action": "Reinforce parental education on effective latch and breast extraction techniques",
+            "rationale": "Optimizes feeding and reduces risk of jaundice from inadequate intake."
+          }
+        ]
+      }
+    ]
+  },
+  "related": [
+    "hyperbilirubinemia",
+    "kermicterus",
+    "hepatitis",
+    "cholestasis",
+    "hemolytic-anemia"
+  ],
+  "sources": [
+    {
+      "name": "MedlinePlus: Jaundice",
+      "publisher": "National Library of Medicine",
+      "url": "https://medlineplus.gov/jaundice.html",
+      "lang": "en"
+    },
+    {
+      "name": "MedlinePlus en español: Ictericia",
+      "publisher": "National Library of Medicine",
+      "url": "https://medlineplus.gov/spanish/jaundice.html",
+      "lang": "es"
+    },
+    {
+      "name": "Maternal-Newborn Nursing: Care of Common Problems in the Newborn",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/maternal-newborn-nursing/pages/24-2-care-of-common-problems-in-the-newborn",
+      "lang": "en",
+      "license": {
+        "name": "CC BY-NC-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+      }
+    },
+    {
+      "name": "Medical-Surgical Nursing: Hepatic and Biliary Disorders",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/medical-surgical-nursing/pages/19-6-hepatic-and-biliary-disorders",
+      "lang": "en",
+      "license": {
+        "name": "CC BY-NC-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+      }
+    }
+  ],
+  "ai_drafted": true,
+  "verified": false,
+  "updated": "2026-11-30",
+  "factcheck": {
+    "checked": "2026-11-30",
+    "model": "qwen/qwen3.8-27b",
+    "counts": {
+      "supported": 20,
+      "not_found": 25,
+      "contradicted": 0,
+      "total": 45
+    },
+    "claims": {
+      "summary.0": {
+        "status": "supported",
+        "quote": "If the liver cannot properly process the old blood cells, bilirubin builds up and causes the skin and sclera to appear yellow.",
+        "source": 3
+      },
+      "summary.1": {
+        "status": "supported",
+        "quote": "Jaundice can be classified into three types: hemolytic (prehepatic), hepatocellular (hepatic), and obstructive (posthepatic).",
+        "source": 3
+      },
+      "key_points.0": {
+        "status": "not_found"
+      },
+      "key_points.1": {
+        "status": "supported",
+        "quote": "Jaundice can be classified into three types: hemolytic (prehepatic), hepatocellular (hepatic), and obstructive (posthepatic).",
+        "source": 3
+      },
+      "key_points.2": {
+        "status": "not_found"
+      },
+      "key_points.3": {
+        "status": "not_found"
+      },
+      "key_points.4": {
+        "status": "not_found"
+      },
+      "sections.pathophysiology.0": {
+        "status": "supported",
+        "quote": "The primary source of bilirubin is the breakdown of hemoglobin, leading to the formation of unconjugated bilirubin and related substances.",
+        "source": 2
+      },
+      "sections.pathophysiology.1": {
+        "status": "not_found"
+      },
+      "sections.pathophysiology.2": {
+        "status": "not_found"
+      },
+      "sections.pathophysiology.3": {
+        "status": "supported",
+        "quote": "Hemolytic occurs when there is excessive red blood cell break down that overwhelms the ability of the liver to process the breakdown.",
+        "source": 3
+      },
+      "sections.risk_factors.0": {
+        "status": "not_found"
+      },
+      "sections.risk_factors.1": {
+        "status": "supported",
+        "quote": "Liver diseases, such as hepatitis or cirrhosis",
+        "source": 0
+      },
+      "sections.risk_factors.2": {
+        "status": "supported",
+        "quote": "Obstructive jaundice is caused by an obstruction preventing biliary drainage.",
+        "source": 3
+      },
+      "sections.risk_factors.3": {
+        "status": "not_found"
+      },
+      "sections.risk_factors.4": {
+        "status": "not_found"
+      },
+      "sections.signs_symptoms.0": {
+        "status": "supported",
+        "quote": "With jaundice, the skin and sclera of the eyes of the newborn may appear noticeably yellow due to the breakdown of fetal red blood cells.",
+        "source": 2
+      },
+      "sections.signs_symptoms.1": {
+        "status": "supported",
+        "quote": "Common signs and symptoms include abdominal pain, unexplained weight loss, jaundice, itching, dark urine, light-colored stools, fatigue, or history of recurring deep vein thrombosis from hypercoagulability.",
+        "source": 3
+      },
+      "sections.signs_symptoms.2": {
+        "status": "supported",
+        "quote": "Eczema The common skin condition that causes patches of skin to become dry, itchy, and scaly is called eczema .",
+        "source": 2
+      },
+      "sections.signs_symptoms.3": {
+        "status": "supported",
+        "quote": "The problem may be infant fussiness related to feedings or lethargy and difficulty in waking to feed.",
+        "source": 2
+      },
+      "sections.signs_symptoms.4": {
+        "status": "not_found"
+      },
+      "sections.diagnostics.0": {
+        "status": "not_found"
+      },
+      "sections.diagnostics.1": {
+        "status": "supported",
+        "quote": "AST, ALT, and alkaline phosphatase levels may also be elevated, which increase the patient’s risk for bleeding.",
+        "source": 3
+      },
+      "sections.diagnostics.2": {
+        "status": "supported",
+        "quote": "Blood type and testing for Rh incompatibility (the Coombs test or direct antiglobulin test [DAT])",
+        "source": 2
+      },
+      "sections.diagnostics.3": {
+        "status": "not_found"
+      },
+      "sections.diagnostics.4": {
+        "status": "not_found"
+      },
+      "sections.treatment.0": {
+        "status": "not_found"
+      },
+      "sections.treatment.1": {
+        "status": "not_found"
+      },
+      "sections.treatment.2": {
+        "status": "not_found"
+      },
+      "sections.treatment.3": {
+        "status": "not_found"
+      },
+      "sections.treatment.4": {
+        "status": "supported",
+        "quote": "Treatment Identify and treat the underlying cause.",
+        "source": 3
+      },
+      "sections.complications.0": {
+        "status": "not_found"
+      },
+      "sections.complications.1": {
+        "status": "not_found"
+      },
+      "sections.complications.2": {
+        "status": "not_found"
+      },
+      "sections.complications.3": {
+        "status": "supported",
+        "quote": "Signs of acute liver failure may include hypotension, altered mental status, fever, jaundice, right upper quadrant pain, ascites, jaundice, or fluid overload (Shah et al., 2023).",
+        "source": 3
+      },
+      "sections.nursing_care.0": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.1": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.2": {
+        "status": "supported",
+        "quote": "On the inpatient side, the patient will be admitted to the ICU and will have vital signs recorded a minimum of every hour, as well as intake and output data.",
+        "source": 3
+      },
+      "sections.nursing_care.3": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.4": {
+        "status": "supported",
+        "quote": "The infant wears only a diaper, covering the genital area, and eye patches covering their eyes to allow maximum skin exposure to the phototherapy lights while protecting the genitals and eyes.",
+        "source": 2
+      },
+      "sections.patient_teaching.0": {
+        "status": "supported",
+        "quote": "Therefore, breast-feeding parents should nurse their newborns at least 8 to 12 times per day (or every 2 to 3 hours), which will help produce enough milk and keep bilirubin levels low.",
+        "source": 2
+      },
+      "sections.patient_teaching.1": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.2": {
+        "status": "supported",
+        "quote": "It is also very important that they keep scheduled appointments with their care provider because the infant’s blood will need to be monitored closely and frequently for bilirubin levels if it is not done by a visiting nurse.",
+        "source": 2
+      },
+      "sections.patient_teaching.3": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.4": {
+        "status": "supported",
+        "quote": "New parents should watch for: any suspicion of illness, such as crying more than usual, irritability, coughing, diarrhea, or vomiting (if vomit is green, which means bile, notify the health-care provider immediately) changes in feeding pattern s, such as having to wake the baby for feedings or if the baby no longer finishes their feedings, which could indicate illness",
+        "source": 2
+      }
+    }
+  }
+}
