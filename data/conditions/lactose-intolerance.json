@@ -1,0 +1,479 @@
+{
+  "id": "lactose-intolerance",
+  "category": "conditions",
+  "areas": [],
+  "es": {
+    "term": "Intolerancia a la lactosa",
+    "aliases": [
+      "intolerancia lactosa",
+      "intolerancia a la lactosa",
+      "malabsorción lactosa",
+      "intolerancia leche",
+      "intolerancia a la leche"
+    ],
+    "summary": "Incapaacidad de digerir la lactosa por deficiencia de lactasa, produciendo síntomas gastrointestinales tras la ingestión de productos lácteos.",
+    "key_points": [
+      "Deficiencia de lactasa en el borde en cepillo del intestino delgado.",
+      "Síntomas típicos: gases, diarrea, distensión abdominal.",
+      "Diagnóstico mediante prueba de hidrógeno en el aliento o prueba de tolerancia.",
+      "Manejo: restricción de lactosa, enzimas lactasa y suplementación de calcio.",
+      "Complicaciones: déficit de calcio y pérdida de peso si no se controla."
+    ],
+    "sections": {
+      "pathophysiology": [
+        "La lactasa descompone la lactosa en glucosa y galactosa.",
+        "Deficiencia de lactasa impide esta hidrólisis.",
+        "La lactosa no digerida pasa al colon, donde bacterias la fermentan.",
+        "La fermentación genera gases (H2, CH4) y atrae agua, provocando diarrea."
+      ],
+      "risk_factors": [
+        "Edad avanzada (reducción natural de lactasa).",
+        "Origen étnico (poblaciones asiáticas, africanas, latinoamericanas).",
+        "Enfermedades que dañan el intestino delgado (celiaquía, gastroenteritis).",
+        "Uso prolongado de antibióticos que alteran la flora intestinal."
+      ],
+      "signs_symptoms": [
+        "Distensión y dolor abdominal 30‑120 min después de ingerir lactosa.",
+        "Gases y eructos abundantes.",
+        "Diarrea acuosa o heces sueltas.",
+        "Náuseas ocasionales."
+      ],
+      "diagnostics": [
+        "Prueba de hidrógeno en el aliento: aumento >20 ppm indica malabsorción.",
+        "Prueba de tolerancia a la lactosa: aumento de glucosa <20 mg/dL después de 2 h.",
+        "Análisis de sangre para descartar anemia o deficiencia de calcio.",
+        "Prueba de heces para descartar infección."
+      ],
+      "treatment": [
+        "Restricción de alimentos con lactosa (leche, quesos blandos, helados).",
+        "Enzimas lactasa oral (tabletas o gotas) antes de consumir lactosa.",
+        "Suplementos de calcio y vitamina D si la ingesta de lácteos es limitada.",
+        "Educación dietética para identificar alimentos ocultos con lactosa."
+      ],
+      "complications": [
+        "Déficit de calcio y vitamina D → riesgo de osteopenia/osteoporosis.",
+        "Pérdida de peso y desnutrición si se evitan muchos alimentos.",
+        "Deshidratación por diarrea recurrente."
+      ],
+      "nursing_care": [
+        "Evaluar patrón de evacuación y signos de deshidratación.",
+        "Monitorear ingesta de líquidos y peso diario.",
+        "Registrar alimentos consumidos y síntomas asociados.",
+        "Administrar enzimas lactasa según indicación y observar respuesta.",
+        "Proveer suplementos de calcio si la dieta es insuficiente."
+      ],
+      "patient_teaching": [
+        "Identificar alimentos con lactosa y leer etiquetas de productos.",
+        "Uso correcto de enzimas lactasa: dosis antes de cada comida con lactosa.",
+        "Importancia de mantener calcio y vitamina D en la dieta.",
+        "Señales de deshidratación y cuándo buscar atención médica."
+      ]
+    },
+    "care_plans": [
+      {
+        "diagnosis": "Riesgo de déficit de volumen de líquidos",
+        "type": "risk",
+        "related_to": [
+          "diarrea",
+          "pérdida de líquidos por vómitos",
+          "ingesta de lactosa"
+        ],
+        "evidenced_by": [],
+        "outcomes": [
+          "Balance hídrico: mantener ingesta y salida de líquidos dentro de rangos normales en 24 h",
+          "Peso corporal: mantener peso estable (variación <0.5 kg) durante la hospitalización"
+        ],
+        "interventions": [
+          {
+            "action": "Registrar ingesta y salida de líquidos cada 4 h",
+            "rationale": "Permite detectar déficit temprano y guiar la reposición de fluidos."
+          },
+          {
+            "action": "Ofrecer agua y soluciones de rehidratación oral después de episodios de diarrea",
+            "rationale": "Reemplaza el agua y electrolitos perdidos."
+          },
+          {
+            "action": "Evaluar signos de deshidratación (turgencia cutánea, mucosas secas, taquicardia)",
+            "rationale": "Identifica la necesidad de intervención adicional."
+          },
+          {
+            "action": "Educar al paciente sobre la importancia de evitar lactosa durante episodios agudos",
+            "rationale": "Reduce la recurrencia de diarrea y pérdida de líquidos."
+          }
+        ]
+      },
+      {
+        "diagnosis": "Déficit de volumen de líquidos",
+        "type": "actual",
+        "related_to": [
+          "diarrea crónica por intolerancia a la lactosa"
+        ],
+        "evidenced_by": [
+          "diarrea",
+          "sed",
+          "peso corporal disminuido",
+          "orina oscura"
+        ],
+        "outcomes": [
+          "Hidratación: lograr hidratación adecuada (orina clara, mucosas húmedas) en 48 h",
+          "Peso: recuperar peso perdido en 5 días"
+        ],
+        "interventions": [
+          {
+            "action": "Administrar solución de rehidratación oral según prescripción",
+            "rationale": "Restituye volumen y electrolitos rápidamente."
+          },
+          {
+            "action": "Monitorear signos vitales cada 2 h (TA, FC, temperatura)",
+            "rationale": "Detecta cambios hemodinámicos por deshidratación."
+          },
+          {
+            "action": "Evaluar y registrar frecuencia y consistencia de deposiciones",
+            "rationale": "Controla la evolución de la diarrea."
+          },
+          {
+            "action": "Implementar dieta baja en lactosa y ofrecer alimentos ricos en calcio sin lactosa",
+            "rationale": "Previene pérdida adicional de líquidos y cubre requerimientos nutricionales."
+          },
+          {
+            "action": "Colaborar con nutricionista para plan de alimentación individualizado",
+            "rationale": "Asegura aporte adecuado de nutrientes y evita recaídas."
+          }
+        ]
+      }
+    ]
+  },
+  "en": {
+    "term": "Lactose intolerance",
+    "aliases": [
+      "lactose intolerance",
+      "lactose malabsorption",
+      "milk intolerance",
+      "intolerance to milk"
+    ],
+    "summary": "Inability to digest lactose due to lactase deficiency, producing gastrointestinal symptoms after ingestion of dairy products.",
+    "key_points": [
+      "Lactase deficiency in the brush border of the small intestine.",
+      "Typical symptoms: gas, diarrhea, abdominal distension.",
+      "Diagnosis via hydrogen breath test or lactose tolerance test.",
+      "Management: restriction of lactose, lactase enzymes, and calcium supplementation.",
+      "Complications: calcium deficiency and weight loss if uncontrolled."
+    ],
+    "sections": {
+      "pathophysiology": [
+        "Lactase breaks down lactose into glucose and galactose.",
+        "Lactase deficiency prevents this hydrolysis.",
+        "Undigested lactose passes to the colon, where bacteria ferment it.",
+        "Fermentation produces gases (H2, CH4) and draws water, causing diarrhea."
+      ],
+      "risk_factors": [
+        "Advanced age (natural reduction of lactase).",
+        "Ethnic origin (Asian, African, Latin American populations).",
+        "Diseases that damage the small intestine (celiac disease, gastroenteritis).",
+        "Prolonged use of antibiotics that alter intestinal flora."
+      ],
+      "signs_symptoms": [
+        "Abdominal distension and pain 30‑120 min after ingesting lactose.",
+        "Abundant gas and belching.",
+        "Watery diarrhea or loose stools.",
+        "Occasional nausea."
+      ],
+      "diagnostics": [
+        "Hydrogen breath test: increase >20 ppm indicates malabsorption.",
+        "Lactose tolerance test: glucose rise <20 mg/dL after 2 h.",
+        "Blood tests to rule out anemia or calcium deficiency.",
+        "Stool test to rule out infection."
+      ],
+      "treatment": [
+        "Restriction of lactose-containing foods (milk, soft cheeses, ice cream).",
+        "Oral lactase enzymes (tablets or drops) before consuming lactose.",
+        "Calcium and vitamin D supplements if dairy intake is limited.",
+        "Dietary education to identify hidden lactose foods."
+      ],
+      "complications": [
+        "Calcium and vitamin D deficiency → risk of osteopenia/osteoporosis.",
+        "Weight loss and malnutrition if many foods are avoided.",
+        "Dehydration from recurrent diarrhea."
+      ],
+      "nursing_care": [
+        "Assess bowel pattern and signs of dehydration.",
+        "Monitor fluid intake and daily weight.",
+        "Document foods consumed and associated symptoms.",
+        "Administer lactase enzymes as ordered and observe response.",
+        "Provide calcium supplements if diet is insufficient."
+      ],
+      "patient_teaching": [
+        "Identify lactose-containing foods and read product labels.",
+        "Proper use of lactase enzymes: dose before each lactose-containing meal.",
+        "Importance of maintaining calcium and vitamin D in the diet.",
+        "Signs of dehydration and when to seek medical care."
+      ]
+    },
+    "care_plans": [
+      {
+        "diagnosis": "Risk for deficient fluid volume",
+        "type": "risk",
+        "related_to": [
+          "diarrhea",
+          "fluid loss from vomiting",
+          "lactose ingestion"
+        ],
+        "evidenced_by": [],
+        "outcomes": [
+          "Fluid balance: maintain intake and output within normal ranges in 24 h",
+          "Body weight: maintain stable weight (variation <0.5 kg) during hospitalization"
+        ],
+        "interventions": [
+          {
+            "action": "Record fluid intake and output every 4 h",
+            "rationale": "Allows early detection of deficit and guides fluid replacement."
+          },
+          {
+            "action": "Offer water and oral rehydration solutions after diarrhea episodes",
+            "rationale": "Replaces lost water and electrolytes."
+          },
+          {
+            "action": "Assess signs of dehydration (skin turgor, dry mucous membranes, tachycardia)",
+            "rationale": "Identifies need for additional intervention."
+          },
+          {
+            "action": "Educate patient on importance of avoiding lactose during acute episodes",
+            "rationale": "Reduces recurrence of diarrhea and fluid loss."
+          }
+        ]
+      },
+      {
+        "diagnosis": "Deficient fluid volume",
+        "type": "actual",
+        "related_to": [
+          "chronic diarrhea due to lactose intolerance"
+        ],
+        "evidenced_by": [
+          "diarrhea",
+          "thirst",
+          "decreased body weight",
+          "dark urine"
+        ],
+        "outcomes": [
+          "Hydration: achieve adequate hydration (clear urine, moist mucous membranes) within 48 h",
+          "Weight: regain lost weight in 5 days"
+        ],
+        "interventions": [
+          {
+            "action": "Administer oral rehydration solution as prescribed",
+            "rationale": "Rapidly restores volume and electrolytes."
+          },
+          {
+            "action": "Monitor vital signs every 2 h (BP, HR, temperature)",
+            "rationale": "Detects hemodynamic changes from dehydration."
+          },
+          {
+            "action": "Assess and record frequency and consistency of stools",
+            "rationale": "Monitors progression of diarrhea."
+          },
+          {
+            "action": "Implement low-lactose diet and offer lactose-free calcium-rich foods",
+            "rationale": "Prevents further fluid loss and meets nutritional needs."
+          },
+          {
+            "action": "Collaborate with dietitian for individualized nutrition plan",
+            "rationale": "Ensures adequate nutrient intake and prevents relapse."
+          }
+        ]
+      }
+    ]
+  },
+  "related": [
+    "lactase-deficiency",
+    "celiac-disease",
+    "malabsorption",
+    "calcium-deficiency"
+  ],
+  "sources": [
+    {
+      "name": "MedlinePlus: Lactose Intolerance",
+      "publisher": "National Library of Medicine",
+      "url": "https://medlineplus.gov/lactoseintolerance.html",
+      "lang": "en"
+    },
+    {
+      "name": "MedlinePlus en español: Intolerancia a la lactosa",
+      "publisher": "National Library of Medicine",
+      "url": "https://medlineplus.gov/spanish/lactoseintolerance.html",
+      "lang": "es"
+    },
+    {
+      "name": "Medical-Surgical Nursing: Disorders of the Lower GI System",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/medical-surgical-nursing/pages/19-5-disorders-of-the-lower-gi-system",
+      "lang": "en",
+      "license": {
+        "name": "CC BY-NC-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+      }
+    },
+    {
+      "name": "Fundamentals of Nursing: Diagnostic Evaluation",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/fundamentals-nursing/pages/27-3-diagnostic-evaluation",
+      "lang": "en",
+      "license": {
+        "name": "CC BY-NC-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+      }
+    }
+  ],
+  "ai_drafted": true,
+  "verified": false,
+  "updated": "2026-12-02",
+  "factcheck": {
+    "checked": "2026-12-02",
+    "model": "qwen/qwen3.8-27b",
+    "counts": {
+      "supported": 12,
+      "not_found": 26,
+      "contradicted": 0,
+      "total": 38
+    },
+    "claims": {
+      "summary.0": {
+        "status": "supported",
+        "quote": "Lactose intolerance means that you cannot digest foods with lactose in them.",
+        "source": 0
+      },
+      "key_points.0": {
+        "status": "not_found"
+      },
+      "key_points.1": {
+        "status": "not_found"
+      },
+      "key_points.2": {
+        "status": "supported",
+        "quote": "The hydrogen breath test is primarily used to detect bacterial overgrowth in the small intestine and assess carbohydrate malabsorption, particularly lactose intolerance.",
+        "source": 3
+      },
+      "key_points.3": {
+        "status": "supported",
+        "quote": "Eating less food with lactose, or using pills or drops to help you digest lactose usually helps.",
+        "source": 0
+      },
+      "key_points.4": {
+        "status": "not_found"
+      },
+      "sections.pathophysiology.0": {
+        "status": "not_found"
+      },
+      "sections.pathophysiology.1": {
+        "status": "not_found"
+      },
+      "sections.pathophysiology.2": {
+        "status": "not_found"
+      },
+      "sections.pathophysiology.3": {
+        "status": "not_found"
+      },
+      "sections.risk_factors.0": {
+        "status": "not_found"
+      },
+      "sections.risk_factors.1": {
+        "status": "not_found"
+      },
+      "sections.risk_factors.2": {
+        "status": "supported",
+        "quote": "Celiac Disease An autoimmune disorder, celiac disease is triggered by gluten ingestion, which causes damage to the small intestine; gluten is a protein found in the wheat plant and other grains, such as barley and rye.",
+        "source": 2
+      },
+      "sections.risk_factors.3": {
+        "status": "not_found"
+      },
+      "sections.signs_symptoms.0": {
+        "status": "not_found"
+      },
+      "sections.signs_symptoms.1": {
+        "status": "supported",
+        "quote": "Symptoms of an intestinal obstruction or paralytic ileus include abdominal distention or a feeling of fullness abdominal pain or cramping constipation diarrhea frequent belching inability to pass gas vomiting",
+        "source": 2
+      },
+      "sections.signs_symptoms.2": {
+        "status": "supported",
+        "quote": "Pathophysiology Diarrhea is caused by increased peristalsis causing the stool to move too quickly through the large intestines for water to be effectively reabsorbed, resulting in loose, watery stools.",
+        "source": 2
+      },
+      "sections.signs_symptoms.3": {
+        "status": "supported",
+        "quote": "Appetite has decreased, and he has experienced occasional nausea.",
+        "source": 2
+      },
+      "sections.diagnostics.0": {
+        "status": "not_found"
+      },
+      "sections.diagnostics.1": {
+        "status": "not_found"
+      },
+      "sections.diagnostics.2": {
+        "status": "not_found"
+      },
+      "sections.diagnostics.3": {
+        "status": "not_found"
+      },
+      "sections.treatment.0": {
+        "status": "not_found"
+      },
+      "sections.treatment.1": {
+        "status": "supported",
+        "quote": "Eating less food with lactose, or using pills or drops to help you digest lactose usually helps.",
+        "source": 0
+      },
+      "sections.treatment.2": {
+        "status": "supported",
+        "quote": "You may need to take a calcium supplement if you don't get enough of it from your diet, since milk and foods made with milk are the most common source of calcium for most people.",
+        "source": 0
+      },
+      "sections.treatment.3": {
+        "status": "not_found"
+      },
+      "sections.complications.0": {
+        "status": "not_found"
+      },
+      "sections.complications.1": {
+        "status": "not_found"
+      },
+      "sections.complications.2": {
+        "status": "supported",
+        "quote": "Diarrhea can cause dehydration, skin breakdown, and electrolyte imbalances.",
+        "source": 2
+      },
+      "sections.nursing_care.0": {
+        "status": "supported",
+        "quote": "Nurses also assess patients’ tolerance to the bowel prep and promptly address any concerns or complications that may arise, such as dehydration or electrolyte imbalances.",
+        "source": 3
+      },
+      "sections.nursing_care.1": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.2": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.3": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.4": {
+        "status": "supported",
+        "quote": "You may need to take a calcium supplement if you don't get enough of it from your diet, since milk and foods made with milk are the most common source of calcium for most people.",
+        "source": 0
+      },
+      "sections.patient_teaching.0": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.1": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.2": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.3": {
+        "status": "not_found"
+      }
+    }
+  }
+}

@@ -1,0 +1,565 @@
+{
+  "id": "organ-failure",
+  "category": "conditions",
+  "areas": [],
+  "es": {
+    "term": "Insuficiencia cardíaca (IC)",
+    "aliases": [
+      "insuficiencia cardiaca",
+      "ic",
+      "insuficiencia",
+      "falla cardiaca",
+      "insuficiencia cardiaca congestiva"
+    ],
+    "summary": "La insuficiencia cardíaca es la incapacidad del corazón para bombear suficiente sangre para satisfacer las demandas metabólicas del cuerpo.",
+    "key_points": [
+      "Disminución del gasto cardíaco por disfunción ventricular.",
+      "Edema periférico y pulmonar son signos clásicos.",
+      "Uso frecuente de diuréticos de asa y IECA.",
+      "Control estricto de sodio y líquidos.",
+      "Complicaciones incluyen arritmias y shock cardiogénico."
+    ],
+    "sections": {
+      "pathophysiology": [
+        "La disfunción ventricular reduce la fracción de eyección.",
+        "Disminuye el gasto cardíaco (CO = HR × SV).",
+        "Se activa el sistema renina‑angiotensina‑aldosterona, aumentando la retención de agua y sodio.",
+        "El aumento de la presión de llenado produce edema pulmonar y periférico."
+      ],
+      "risk_factors": [
+        "Hipertensión arterial crónica.",
+        "Infarto agudo de miocardio previo.",
+        "Enfermedad valvular (estenosis o insuficiencia).",
+        "Cardiomiopatía dilatada o hipertrófica.",
+        "Diabetes mellitus y tabaquismo."
+      ],
+      "signs_symptoms": [
+        "Disnea de esfuerzo y ortopnea.",
+        "Edema en tobillos y sacro.",
+        "Fatiga y disminución de la tolerancia a la actividad.",
+        "Tos seca, a veces con esputo rosado.",
+        "Palpitaciones y sensación de latido irregular."
+      ],
+      "diagnostics": [
+        "Ecocardiograma: fracción de eyección < 40%.",
+        "Radiografía de tórax: cardiomegalia y congestión vascular.",
+        "BNP o NT‑proBNP elevados (≥ 100 pg/mL).",
+        "Electrocardiograma: signos de hipertrofia o arritmias.",
+        "Laboratorios: Na 135‑145 mEq/L, K 3.5‑5.0 mEq/L, creatinina según función renal."
+      ],
+      "treatment": [
+        "Diuréticos de asa (furosemida) para reducir sobrecarga de volumen.",
+        "Inhibidores de la enzima convertidora (enalapril, lisinopril).",
+        "Betabloqueadores (metoprolol, carvedilol).",
+        "Antagonistas de aldosterona (espironolactona).",
+        "Dispositivos de resincronización o desfibrilador según indicación."
+      ],
+      "complications": [
+        "Edema pulmonar agudo.",
+        "Insuficiencia renal por bajo flujo renal.",
+        "Arritmias ventriculares y fibrilación auricular.",
+        "Tromboembolismo venoso y embolia pulmonar.",
+        "Shock cardiogénico."
+      ],
+      "nursing_care": [
+        "Monitorear signos vitales cada 4 h, especialmente presión arterial y frecuencia cardíaca.",
+        "Evaluar edema, peso diario y balance hídrico.",
+        "Registrar ingesta y salida de líquidos; notificar cambios abruptos.",
+        "Mantener al paciente en posición semisentada para facilitar la respiración.",
+        "Administrar diuréticos según orden y observar respuesta clínica.",
+        "Vigilar electrolitos y función renal cada 48 h."
+      ],
+      "patient_teaching": [
+        "Limitar sodio a < 2 g/día y controlar la ingesta de líquidos según indicación.",
+        "Tomar los medicamentos exactamente como se prescriben, sin omitir dosis.",
+        "Pesarse diariamente y reportar aumento > 2 lb (≈ 0.9 kg) en 24 h.",
+        "Reconocer signos de empeoramiento: mayor disnea, aumento del edema o peso.",
+        "Evitar el consumo de alcohol y tabaco.",
+        "Programar visitas regulares al médico y pruebas de laboratorio."
+      ]
+    },
+    "care_plans": [
+      {
+        "diagnosis": "Disminución del gasto cardíaco",
+        "type": "actual",
+        "related_to": [
+          "disfunción ventricular",
+          "hipertensión crónica",
+          "infarto de miocardio previo"
+        ],
+        "evidenced_by": [
+          "fatiga",
+          "disnea de esfuerzo",
+          "edema periférico",
+          "pulso débil"
+        ],
+        "outcomes": [
+          "Gasto cardíaco mejorado: CO ≥ 4 L/min",
+          "Tolerancia a la actividad aumentada: caminar 100 m sin disnea"
+        ],
+        "interventions": [
+          {
+            "action": "Monitorear presión arterial, frecuencia cardíaca y saturación de oxígeno cada 4 h",
+            "rationale": "Detectar cambios hemodinámicos tempranos y ajustar tratamiento."
+          },
+          {
+            "action": "Evaluar edema y registrar peso diario",
+            "rationale": "Identificar retención de líquidos y efectividad de diuréticos."
+          },
+          {
+            "action": "Administrar diuréticos de asa según orden y observar respuesta urinaria",
+            "rationale": "Reducir sobrecarga de volumen y mejorar la perfusión tisular."
+          },
+          {
+            "action": "Educar al paciente sobre restricción de sodio y control de líquidos",
+            "rationale": "Disminuir la carga de volumen y prevenir recaídas."
+          },
+          {
+            "action": "Colocar al paciente en posición semisentada (30‑45°)",
+            "rationale": "Facilitar la expansión pulmonar y reducir la disnea."
+          },
+          {
+            "action": "Notificar al médico si el CO estimado o la presión arterial sistólica < 90 mmHg",
+            "rationale": "Prevenir shock cardiogénico y ajustar terapia."
+          }
+        ]
+      },
+      {
+        "diagnosis": "Riesgo de desequilibrio electrolítico",
+        "type": "risk",
+        "related_to": [
+          "uso de diuréticos de asa",
+          "insuficiencia cardíaca",
+          "insuficiencia renal"
+        ],
+        "evidenced_by": [],
+        "outcomes": [
+          "Electrolitos dentro de rango: K 3.5‑5.0 mEq/L, Na 135‑145 mEq/L",
+          "Sin signos clínicos de hiperkalemia o hipocalemia"
+        ],
+        "interventions": [
+          {
+            "action": "Obtener panel de electrolitos y creatinina cada 48 h",
+            "rationale": "Detectar alteraciones tempranas y prevenir complicaciones."
+          },
+          {
+            "action": "Observar signos de arritmia, debilidad muscular o parestesias",
+            "rationale": "Identificar manifestaciones clínicas de desequilibrio iónico."
+          },
+          {
+            "action": "Evaluar ingesta dietética de potasio y sodio",
+            "rationale": "Ajustar la dieta para mantener niveles electrolíticos adecuados."
+          },
+          {
+            "action": "Notificar al médico ante K > 5.5 mEq/L o < 3.0 mEq/L",
+            "rationale": "Permitir intervención médica o ajuste de medicación."
+          },
+          {
+            "action": "Educar al paciente sobre alimentos ricos en potasio y su moderación",
+            "rationale": "Prevenir hiperkalemia cuando se usan inhibidores de la ECA/ARA II."
+          },
+          {
+            "action": "Registrar y reportar cualquier cambio en el ritmo cardíaco detectado en monitor",
+            "rationale": "Correlacionar alteraciones electrolíticas con arritmias potenciales."
+          }
+        ]
+      }
+    ]
+  },
+  "en": {
+    "term": "Heart Failure (HF)",
+    "aliases": [
+      "heart failure",
+      "hf",
+      "heart failure congestive",
+      "heart failure chronic"
+    ],
+    "summary": "Heart failure is the inability of the heart to pump enough blood to meet the metabolic demands of the body.",
+    "key_points": [
+      "Reduced cardiac output due to ventricular dysfunction.",
+      "Peripheral and pulmonary edema are classic signs.",
+      "Loop diuretics and ACE inhibitors are commonly used.",
+      "Strict sodium and fluid control is essential.",
+      "Complications include arrhythmias and cardiogenic shock."
+    ],
+    "sections": {
+      "pathophysiology": [
+        "Ventricular dysfunction reduces ejection fraction.",
+        "Cardiac output (CO = HR × SV) decreases.",
+        "The renin‑angiotensin‑aldosterone system is activated, increasing water and sodium retention.",
+        "Elevated filling pressures cause pulmonary and peripheral edema."
+      ],
+      "risk_factors": [
+        "Chronic arterial hypertension.",
+        "Prior acute myocardial infarction.",
+        "Valvular disease (stenosis or insufficiency).",
+        "Dilated or hypertrophic cardiomyopathy.",
+        "Diabetes mellitus and smoking."
+      ],
+      "signs_symptoms": [
+        "Exertional dyspnea and orthopnea.",
+        "Edema in ankles and sacrum.",
+        "Fatigue and decreased exercise tolerance.",
+        "Dry cough, sometimes with pink sputum.",
+        "Palpitations and irregular heartbeat sensation."
+      ],
+      "diagnostics": [
+        "Echocardiogram: ejection fraction < 40%.",
+        "Chest X‑ray: cardiomegaly and vascular congestion.",
+        "BNP or NT‑proBNP elevated (≥ 100 pg/mL).",
+        "Electrocardiogram: signs of hypertrophy or arrhythmias.",
+        "Labs: Na 135‑145 mEq/L, K 3.5‑5.0 mEq/L, creatinine per renal function."
+      ],
+      "treatment": [
+        "Loop diuretics (furosemide) to reduce volume overload.",
+        "ACE inhibitors (enalapril, lisinopril).",
+        "Beta‑blockers (metoprolol, carvedilol).",
+        "Aldosterone antagonists (spironolactone).",
+        "Resynchronization devices or defibrillator as indicated."
+      ],
+      "complications": [
+        "Acute pulmonary edema.",
+        "Renal failure from low renal perfusion.",
+        "Ventricular arrhythmias and atrial fibrillation.",
+        "Venous thromboembolism and pulmonary embolism.",
+        "Cardiogenic shock."
+      ],
+      "nursing_care": [
+        "Monitor vital signs every 4 h, especially blood pressure and heart rate.",
+        "Assess edema, daily weight, and fluid balance.",
+        "Record intake and output; report abrupt changes.",
+        "Keep patient in semi‑upright position to aid breathing.",
+        "Administer diuretics as ordered and observe clinical response.",
+        "Check electrolytes and renal function every 48 h."
+      ],
+      "patient_teaching": [
+        "Limit sodium to < 2 g/day and monitor fluid intake as directed.",
+        "Take medications exactly as prescribed, do not miss doses.",
+        "Weigh daily and report weight gain > 2 lb (≈ 0.9 kg) in 24 h.",
+        "Recognize worsening signs: increased dyspnea, edema, or weight gain.",
+        "Avoid alcohol and tobacco.",
+        "Schedule regular doctor visits and lab tests."
+      ]
+    },
+    "care_plans": [
+      {
+        "diagnosis": "Decreased cardiac output",
+        "type": "actual",
+        "related_to": [
+          "ventricular dysfunction",
+          "chronic hypertension",
+          "prior myocardial infarction"
+        ],
+        "evidenced_by": [
+          "fatigue",
+          "exertional dyspnea",
+          "peripheral edema",
+          "weak pulse"
+        ],
+        "outcomes": [
+          "Improved cardiac output: CO ≥ 4 L/min",
+          "Increased activity tolerance: walk 100 m without dyspnea"
+        ],
+        "interventions": [
+          {
+            "action": "Monitor blood pressure, heart rate, and oxygen saturation every 4 h",
+            "rationale": "Detect early hemodynamic changes and adjust therapy."
+          },
+          {
+            "action": "Assess edema and record daily weight",
+            "rationale": "Identify fluid retention and diuretic effectiveness."
+          },
+          {
+            "action": "Administer loop diuretics as ordered and observe urine output",
+            "rationale": "Reduce volume overload and improve tissue perfusion."
+          },
+          {
+            "action": "Educate patient on sodium restriction and fluid control",
+            "rationale": "Decrease volume load and prevent relapses."
+          },
+          {
+            "action": "Position patient semi‑upright (30‑45°)",
+            "rationale": "Facilitate lung expansion and reduce dyspnea."
+          },
+          {
+            "action": "Notify physician if estimated CO or systolic BP < 90 mmHg",
+            "rationale": "Prevent cardiogenic shock and adjust therapy."
+          }
+        ]
+      },
+      {
+        "diagnosis": "Risk for electrolyte imbalance",
+        "type": "risk",
+        "related_to": [
+          "loop diuretic use",
+          "heart failure",
+          "renal insufficiency"
+        ],
+        "evidenced_by": [],
+        "outcomes": [
+          "Electrolytes within range: K 3.5‑5.0 mEq/L, Na 135‑145 mEq/L",
+          "No clinical signs of hyperkalemia or hypokalemia"
+        ],
+        "interventions": [
+          {
+            "action": "Obtain electrolyte panel and creatinine every 48 h",
+            "rationale": "Detect early changes and prevent complications."
+          },
+          {
+            "action": "Observe for arrhythmia, muscle weakness, or paresthesias",
+            "rationale": "Identify clinical manifestations of ionic imbalance."
+          },
+          {
+            "action": "Assess dietary potassium and sodium intake",
+            "rationale": "Adjust diet to maintain appropriate electrolyte levels."
+          },
+          {
+            "action": "Notify physician if K > 5.5 mEq/L or < 3.0 mEq/L",
+            "rationale": "Allow medical intervention or medication adjustment."
+          },
+          {
+            "action": "Educate patient on potassium‑rich foods and moderation",
+            "rationale": "Prevent hyperkalemia when using ACE inhibitors/ARBs."
+          },
+          {
+            "action": "Record and report any changes in heart rhythm detected on monitor",
+            "rationale": "Correlate electrolyte alterations with potential arrhythmias."
+          }
+        ]
+      }
+    ]
+  },
+  "related": [
+    "heart-failure",
+    "renal-failure",
+    "pulmonary-edema",
+    "cardiomyopathy",
+    "hypertension"
+  ],
+  "sources": [
+    {
+      "name": "MedlinePlus: Delirium",
+      "publisher": "National Library of Medicine",
+      "url": "https://medlineplus.gov/delirium.html",
+      "lang": "en"
+    },
+    {
+      "name": "Pharmacology for Nurses: Heart Failure",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/pharmacology/pages/19-1-heart-failure",
+      "lang": "en",
+      "license": {
+        "name": "CC BY-NC-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+      }
+    },
+    {
+      "name": "Medical-Surgical Nursing: Heart Failure",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/medical-surgical-nursing/pages/12-3-heart-failure",
+      "lang": "en",
+      "license": {
+        "name": "CC BY-NC-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+      }
+    }
+  ],
+  "ai_drafted": true,
+  "verified": false,
+  "updated": "2026-12-02",
+  "factcheck": {
+    "checked": "2026-12-02",
+    "model": "qwen/qwen3.8-27b",
+    "counts": {
+      "supported": 21,
+      "not_found": 25,
+      "contradicted": 1,
+      "total": 47
+    },
+    "claims": {
+      "summary.0": {
+        "status": "not_found"
+      },
+      "key_points.0": {
+        "status": "supported",
+        "quote": "Heart failure occurs when the heart is no longer able to generate an adequate cardiac output.",
+        "source": 1
+      },
+      "key_points.1": {
+        "status": "supported",
+        "quote": "Clinical Manifestations The classic presentation of HF includes lower extremity edema, weight gain, cough, sputum production, and alterations in hemodynamics.",
+        "source": 2
+      },
+      "key_points.2": {
+        "status": "supported",
+        "quote": "For the patient’s circulatory support, the administration of ordered beta-blocker s, angiotensin converting enzyme (ACE) inhibitors/angiotensin-receptor blockers ( ARB s), diuretics, and nitrates requires frequent hemodynamic assessment.",
+        "source": 2
+      },
+      "key_points.3": {
+        "status": "not_found"
+      },
+      "key_points.4": {
+        "status": "not_found"
+      },
+      "sections.pathophysiology.0": {
+        "status": "supported",
+        "quote": "One is caused by a reduced ejection fraction and is called heart failure with reduced ejection fraction (HFrEF) ."
+      },
+      "sections.pathophysiology.1": {
+        "status": "not_found"
+      },
+      "sections.pathophysiology.2": {
+        "status": "supported",
+        "quote": "When perfusion to the kidneys is decreased, the angiotensin I hormone converts to angiotensin II and activates renin, which stores extra fluid and reduces excretion.",
+        "source": 2
+      },
+      "sections.pathophysiology.3": {
+        "status": "not_found"
+      },
+      "sections.risk_factors.0": {
+        "status": "supported",
+        "quote": "The most common causes of HFrEF are coronary artery disease, acute myocardial infarction, and prolonged hypertension."
+      },
+      "sections.risk_factors.1": {
+        "status": "supported",
+        "quote": "There are multiple causes of HFrEF, including coronary artery disease and acute myocardial infarction (AMI).",
+        "source": 1
+      },
+      "sections.risk_factors.2": {
+        "status": "not_found"
+      },
+      "sections.risk_factors.3": {
+        "status": "not_found"
+      },
+      "sections.risk_factors.4": {
+        "status": "supported",
+        "quote": "Individuals who consume a diet high in sodium and fat, smoke, drink excessive alcohol, and are physically inactive have a propensity for heart disease.",
+        "source": 2
+      },
+      "sections.signs_symptoms.0": {
+        "status": "supported",
+        "quote": "The nurse may observe, or the patient may report, breathlessness while completing activities of daily living.",
+        "source": 2
+      },
+      "sections.signs_symptoms.1": {
+        "status": "not_found"
+      },
+      "sections.signs_symptoms.2": {
+        "status": "supported",
+        "quote": "Symptoms associated with heart failure include shortness of breath, edema, exercise intolerance, and fatigue.",
+        "source": 1
+      },
+      "sections.signs_symptoms.3": {
+        "status": "contradicted",
+        "quote": "Other assessment findings may be a frothy pink sputum or a productive wet cough.",
+        "source": 2
+      },
+      "sections.signs_symptoms.4": {
+        "status": "supported",
+        "quote": "Due to poor ventricular blood output, the patient may experience dizziness or palpitations.",
+        "source": 2
+      },
+      "sections.diagnostics.0": {
+        "status": "not_found"
+      },
+      "sections.diagnostics.1": {
+        "status": "not_found"
+      },
+      "sections.diagnostics.2": {
+        "status": "supported",
+        "quote": "Normal levels of BNP should be less than 100 pg/mL, and may increase slightly due to age, but assessing levels along with the clinical presentations assists the nurse to evaluate the patient’s response to treatment.",
+        "source": 2
+      },
+      "sections.diagnostics.3": {
+        "status": "not_found"
+      },
+      "sections.diagnostics.4": {
+        "status": "not_found"
+      },
+      "sections.treatment.0": {
+        "status": "supported",
+        "quote": "Diuretics are part of first-line treatment and are used to modify symptoms of fluid volume overload.",
+        "source": 1
+      },
+      "sections.treatment.1": {
+        "status": "supported",
+        "quote": "Class Drug Dosing ACE inhibitor Lisinopril 2.5/5/10/20/40 mg per day Benazepril 10/20/40 mg per day Enalapril 2.5/5/10/20 mg per day Captopril 6.25-12.5 mg PO every 8 hours Angiotensin-receptor blocker Losartan 25/50/100 mg per day Valsartan 40/80/160/320 mg per day Irbesartan 150/300 mg per day Olmesartan 10/20/40 mg per day Table 12.3 Common ACE",
+        "source": 2
+      },
+      "sections.treatment.2": {
+        "status": "supported",
+        "quote": "Cardio-selective beta-blockers such as metoprolol work exclusively on the beta (1) sites in the heart, whereas carvedilol, a nonselective beta-blocker, works on both beta (1) and beta (2) sites.",
+        "source": 2
+      },
+      "sections.treatment.3": {
+        "status": "not_found"
+      },
+      "sections.treatment.4": {
+        "status": "not_found"
+      },
+      "sections.complications.0": {
+        "status": "supported",
+        "quote": "If the patient is experiencing an acute exacerbation of HF, chest X-rays assist with identifying pulmonary edema or cardiomegaly , which means ventricular enlargement to accommodate excess fluid ( Figure 12.20 ).",
+        "source": 2
+      },
+      "sections.complications.1": {
+        "status": "not_found"
+      },
+      "sections.complications.2": {
+        "status": "not_found"
+      },
+      "sections.complications.3": {
+        "status": "not_found"
+      },
+      "sections.complications.4": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.0": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.1": {
+        "status": "supported",
+        "quote": "Nursing assessments include strict intake and output, serial potassium monitoring, and daily weight monitoring.",
+        "source": 2
+      },
+      "sections.nursing_care.2": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.3": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.4": {
+        "status": "supported",
+        "quote": "For the patient’s circulatory support, the administration of ordered beta-blocker s, angiotensin converting enzyme (ACE) inhibitors/angiotensin-receptor blockers ( ARB s), diuretics, and nitrates requires frequent hemodynamic assessment.",
+        "source": 2
+      },
+      "sections.nursing_care.5": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.0": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.1": {
+        "status": "supported",
+        "quote": "Take heart failure medications as prescribed by their health care provider.",
+        "source": 1
+      },
+      "sections.patient_teaching.2": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.3": {
+        "status": "supported",
+        "quote": "The classic presentation of HF includes lower extremity edema, weight gain, cough, sputum production, and alterations in hemodynamics.",
+        "source": 2
+      },
+      "sections.patient_teaching.4": {
+        "status": "supported",
+        "quote": "Avoid alcohol, caffeine, and tobacco because these may interfere with the action of cardiovascular drugs.",
+        "source": 1
+      },
+      "sections.patient_teaching.5": {
+        "status": "not_found"
+      }
+    }
+  }
+}

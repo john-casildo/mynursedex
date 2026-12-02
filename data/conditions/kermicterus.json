@@ -1,0 +1,497 @@
+{
+  "id": "kermicterus",
+  "category": "conditions",
+  "areas": [],
+  "es": {
+    "term": "Queratitis",
+    "aliases": [
+      "queratitis",
+      "inflamación corneal",
+      "ulcera corneal",
+      "dolor ocular",
+      "fotofobia",
+      "catarata",
+      "infección ocular"
+    ],
+    "summary": "Inflamación aguda de la córnea que puede producir ulceración y pérdida de visión si no se trata a tiempo.",
+    "key_points": [
+      "Es una emergencia oftálmica que requiere diagnóstico y tratamiento inmediato.",
+      "Puede ser infecciosa (bacterias, virus, hongos, protozoos) o no infecciosa (trauma, lentes de contacto, exposición UV).",
+      "Los síntomas clásicos son dolor ocular, fotofobia, visión borrosa y secreción.",
+      "El diagnóstico se confirma con examen con lámpara de hendidura y cultivo corneal cuando se sospecha infección.",
+      "El tratamiento incluye antibióticos tópicos, antifúngicos o antivirales según el agente etiológico y antiinflamatorios."
+    ],
+    "sections": {
+      "pathophysiology": [
+        "Daño epitelial o estromal de la córnea desencadena respuesta inflamatoria.",
+        "Liberación de mediadores (citosinas, prostaglandinas) aumenta permeabilidad vascular y edema.",
+        "En infecciones, la replicación microbiana agrava la necrosis tisular y forma úlceras.",
+        "Si no se controla, la cicatrización produce opacidades y pérdida de la visión."
+      ],
+      "risk_factors": [
+        "Uso prolongado de lentes de contacto, especialmente si no se desinfectan adecuadamente.",
+        "Trauma ocular, exposición a productos químicos o radiación UV.",
+        "Enfermedades sistémicas que comprometen la inmunidad (diabetes, VIH).",
+        "Uso de corticosteroides tópicos sin supervisión."
+      ],
+      "signs_symptoms": [
+        "Dolor ocular intenso que empeora con la apertura del párpado.",
+        "Fotofobia (sensibilidad a la luz).",
+        "Visión borrosa o disminuida.",
+        "Enrojecimiento conjuntival y secreción purulenta o serosa.",
+        "Sensación de cuerpo extraño y lagrimeo excesivo."
+      ],
+      "diagnostics": [
+        "Lámpara de hendidura: erosión epitelial, infiltrado estromal, úlcera corneal.",
+        "Cultivo corneal en medio de transporte si se sospecha infección bacteriana/fúngica.",
+        "Tinción con fluoresceína para delimitar la úlcera.",
+        "Pruebas de sensibilidad antibiótica cuando se aísla un patógeno."
+      ],
+      "treatment": [
+        "Antibióticos tópicos de amplio espectro (p. ej., ciprofloxacino 0.3% oftálmico).",
+        "Antifúngicos tópicos (p. ej., natamicina 5%).",
+        "Antivirales tópicos (p. ej., aciclovir 3% para queratitis herpética).",
+        "Corticosteroides tópicos solo bajo control médico para reducir inflamación.",
+        "Lubricantes oftálmicos y parche ocular para aliviar el dolor."
+      ],
+      "complications": [
+        "Úlcera corneal profunda con perforación.",
+        "Cicatrización opaca que causa astigmatismo irregular.",
+        "Pérdida irreversible de la visión.",
+        "Endoftalmitis si la infección se disemina al interior del ojo."
+      ],
+      "nursing_care": [
+        "Evaluar dolor ocular usando escala de 0-10 y registrar fotofobia.",
+        "Monitorear signos de infección: aumento de secreción, calor, edema.",
+        "Administrar colirios según prescripción, respetando tiempo de intervalo.",
+        "Mantener higiene de manos y técnica aséptica al aplicar medicamentos.",
+        "Observar respuesta al tratamiento: reducción del dolor y mejora de la visión."
+      ],
+      "patient_teaching": [
+        "Instruir al paciente sobre la correcta higiene y desinfección de lentes de contacto.",
+        "Enseñar la técnica de aplicación de colirios: no tocar el frasco, parpadear después de la dosis.",
+        "Advertir sobre la necesidad de acudir al médico si el dolor empeora o aparecen nuevas secreciones.",
+        "Recomendar evitar exposición a luz brillante y usar gafas de sol protectoras.",
+        "Explicar la importancia de completar el curso completo de antibióticos, aunque los síntomas mejoren."
+      ]
+    },
+    "care_plans": [
+      {
+        "diagnosis": "Dolor agudo",
+        "type": "actual",
+        "related_to": [],
+        "evidenced_by": [
+          "Dolor ocular intenso",
+          "Fotofobia",
+          "Lagrimeo excesivo",
+          "Sensación de cuerpo extraño"
+        ],
+        "outcomes": [
+          "Control del dolor: escala de dolor ≤ 3/10 en 48 horas",
+          "Reducción de fotofobia: paciente tolera luz ambiental sin parpadeo excesivo en 72 horas"
+        ],
+        "interventions": [
+          {
+            "action": "Evaluar dolor ocular cada 2 horas usando escala numérica.",
+            "rationale": "Permite monitorear la efectividad del tratamiento y ajustar intervenciones."
+          },
+          {
+            "action": "Administrar colirios analgésicos y antiinflamatorios según prescripción.",
+            "rationale": "Reduce la inflamación y alivia el dolor ocular."
+          },
+          {
+            "action": "Aplicar compresas frías sobre los párpados cerrados durante 5‑10 minutos.",
+            "rationale": "Disminuye la vasodilatación y alivia la sensación de ardor."
+          },
+          {
+            "action": "Educar al paciente sobre la técnica de parpadeo frecuente y reposo visual.",
+            "rationale": "Minimiza la irritación y favorece la recuperación de la superficie corneal."
+          },
+          {
+            "action": "Mantener ambiente con iluminación tenue y evitar luces fluorescentes intensas.",
+            "rationale": "Reduce la fotofobia y el estímulo doloroso."
+          }
+        ]
+      },
+      {
+        "diagnosis": "Riesgo de infección",
+        "type": "risk",
+        "related_to": [
+          "Uso prolongado de lentes de contacto",
+          "Trauma ocular",
+          "Corticosteroides tópicos",
+          "Inmunosupresión"
+        ],
+        "evidenced_by": [],
+        "outcomes": [
+          "Sin signos de infección ocular (enrojecimiento, secreción purulenta) en 7 días",
+          "Cultivo corneal negativo si se realiza durante la estancia hospitalaria"
+        ],
+        "interventions": [
+          {
+            "action": "Aplicar colirios antibióticos de amplio espectro según orden médica.",
+            "rationale": "Previene la proliferación de microorganismos en la córnea lesionada."
+          },
+          {
+            "action": "Enseñar al paciente la correcta higiene de lentes de contacto y su reemplazo regular.",
+            "rationale": "Reduce la carga microbiana y el riesgo de reinfección."
+          },
+          {
+            "action": "Mantener técnica aséptica al manipular los ojos y al aplicar medicamentos.",
+            "rationale": "Evita la introducción de patógenos externos."
+          },
+          {
+            "action": "Monitorear temperatura corporal y signos sistémicos de infección cada 4 horas.",
+            "rationale": "Detecta tempranamente una posible diseminación sistémica."
+          },
+          {
+            "action": "Registrar y reportar cualquier aumento de secreción, dolor o visión borrosa al médico.",
+            "rationale": "Facilita la intervención oportuna ante posible complicación infecciosa."
+          }
+        ]
+      }
+    ]
+  },
+  "en": {
+    "term": "Keratitis",
+    "aliases": [
+      "keratitis",
+      "corneal inflammation",
+      "corneal ulcer",
+      "eye pain",
+      "photophobia",
+      "cataract",
+      "eye infection"
+    ],
+    "summary": "Acute inflammation of the cornea that can cause ulceration and vision loss if not treated promptly.",
+    "key_points": [
+      "It is an ophthalmic emergency requiring immediate diagnosis and treatment.",
+      "It can be infectious (bacteria, viruses, fungi, protozoa) or non‑infectious (trauma, contact lenses, UV exposure).",
+      "Classic symptoms include eye pain, photophobia, blurred vision, and discharge.",
+      "Diagnosis is confirmed with slit lamp examination and corneal culture when infection is suspected.",
+      "Treatment includes topical antibiotics, antifungals or antivirals depending on the etiologic agent and anti‑inflammatories."
+    ],
+    "sections": {
+      "pathophysiology": [
+        "Epithelial or stromal damage of the cornea triggers an inflammatory response.",
+        "Release of mediators (cytokines, prostaglandins) increases vascular permeability and edema.",
+        "In infections, microbial replication worsens tissue necrosis and forms ulcers.",
+        "If uncontrolled, healing produces opacities and vision loss."
+      ],
+      "risk_factors": [
+        "Prolonged contact lens wear, especially if not properly disinfected.",
+        "Ocular trauma, exposure to chemicals or UV radiation.",
+        "Systemic diseases that compromise immunity (diabetes, HIV).",
+        "Use of topical corticosteroids without supervision."
+      ],
+      "signs_symptoms": [
+        "Severe eye pain worsened by eyelid opening.",
+        "Photophobia (light sensitivity).",
+        "Blurred or decreased vision.",
+        "Conjunctival redness and purulent or serous discharge.",
+        "Foreign body sensation and excessive tearing."
+      ],
+      "diagnostics": [
+        "Slit lamp: epithelial erosion, stromal infiltrate, corneal ulcer.",
+        "Corneal culture in transport medium if bacterial/fungal infection suspected.",
+        "Fluorescein staining to delineate the ulcer.",
+        "Antibiotic sensitivity testing when a pathogen is isolated."
+      ],
+      "treatment": [
+        "Broad‑spectrum topical antibiotics (e.g., ciprofloxacin 0.3% ophthalmic).",
+        "Topical antifungals (e.g., natamycin 5%).",
+        "Topical antivirals (e.g., acyclovir 3% for herpetic keratitis).",
+        "Topical corticosteroids only under medical supervision to reduce inflammation.",
+        "Ophthalmic lubricants and eye patch to relieve pain."
+      ],
+      "complications": [
+        "Deep corneal ulcer with perforation.",
+        "Opaque scarring causing irregular astigmatism.",
+        "Irreversible vision loss.",
+        "Endophthalmitis if infection spreads into the eye interior."
+      ],
+      "nursing_care": [
+        "Assess eye pain using a 0‑10 scale and document photophobia.",
+        "Monitor signs of infection: increased discharge, warmth, edema.",
+        "Administer eye drops per prescription, respecting interval timing.",
+        "Maintain hand hygiene and aseptic technique when applying medications.",
+        "Observe response to treatment: pain reduction and vision improvement."
+      ],
+      "patient_teaching": [
+        "Instruct the patient on proper hygiene and disinfection of contact lenses.",
+        "Teach eye drop application technique: do not touch the bottle, blink after dosing.",
+        "Warn about the need to seek medical care if pain worsens or new discharge appears.",
+        "Recommend avoiding bright light exposure and using protective sunglasses.",
+        "Explain the importance of completing the full course of antibiotics even if symptoms improve."
+      ]
+    },
+    "care_plans": [
+      {
+        "diagnosis": "Acute pain",
+        "type": "actual",
+        "related_to": [],
+        "evidenced_by": [
+          "Severe eye pain",
+          "Photophobia",
+          "Excessive tearing",
+          "Foreign body sensation"
+        ],
+        "outcomes": [
+          "Pain control: pain scale ≤ 3/10 within 48 hours",
+          "Reduced photophobia: patient tolerates ambient light without excessive blinking within 72 hours"
+        ],
+        "interventions": [
+          {
+            "action": "Assess eye pain every 2 hours using a numeric scale.",
+            "rationale": "Allows monitoring of treatment effectiveness and adjustment of interventions."
+          },
+          {
+            "action": "Administer analgesic and anti‑inflammatory eye drops as prescribed.",
+            "rationale": "Reduces inflammation and alleviates eye pain."
+          },
+          {
+            "action": "Apply cold compresses over closed eyelids for 5‑10 minutes.",
+            "rationale": "Decreases vasodilation and relieves burning sensation."
+          },
+          {
+            "action": "Educate the patient on frequent blinking and visual rest.",
+            "rationale": "Minimizes irritation and promotes corneal surface recovery."
+          },
+          {
+            "action": "Maintain a dimly lit environment and avoid intense fluorescent lights.",
+            "rationale": "Reduces photophobia and painful stimuli."
+          }
+        ]
+      },
+      {
+        "diagnosis": "Risk for infection",
+        "type": "risk",
+        "related_to": [
+          "Prolonged contact lens wear",
+          "Ocular trauma",
+          "Topical corticosteroids",
+          "Immunosuppression"
+        ],
+        "evidenced_by": [],
+        "outcomes": [
+          "No signs of ocular infection (redness, purulent discharge) within 7 days",
+          "Negative corneal culture if performed during hospitalization"
+        ],
+        "interventions": [
+          {
+            "action": "Apply broad‑spectrum antibiotic eye drops as ordered.",
+            "rationale": "Prevents proliferation of microorganisms on the damaged cornea."
+          },
+          {
+            "action": "Teach the patient proper contact lens hygiene and regular replacement.",
+            "rationale": "Reduces microbial load and reinfection risk."
+          },
+          {
+            "action": "Maintain aseptic technique when handling eyes and applying medications.",
+            "rationale": "Prevents introduction of external pathogens."
+          },
+          {
+            "action": "Monitor body temperature and systemic infection signs every 4 hours.",
+            "rationale": "Detects early systemic dissemination."
+          },
+          {
+            "action": "Document and report any increase in discharge, pain, or blurred vision to the physician.",
+            "rationale": "Facilitates timely intervention for potential infectious complications."
+          }
+        ]
+      }
+    ]
+  },
+  "related": [
+    "corneal-ulcer",
+    "contact-lens-wear",
+    "photophobia",
+    "ocular-infection",
+    "eye-trauma"
+  ],
+  "sources": [
+    {
+      "name": "MedlinePlus: Corneal Disorders",
+      "publisher": "National Library of Medicine",
+      "url": "https://medlineplus.gov/cornealdisorders.html",
+      "lang": "en"
+    },
+    {
+      "name": "Pharmacology for Nurses: Ocular Anti-inflammatories and Anti-infectives",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/pharmacology/pages/38-2-ocular-anti-inflammatories-and-anti-infectives",
+      "lang": "en",
+      "license": {
+        "name": "CC BY-NC-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+      }
+    },
+    {
+      "name": "Pharmacology for Nurses: Introduction to the Eyes",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/pharmacology/pages/38-1-introduction-to-the-eyes",
+      "lang": "en",
+      "license": {
+        "name": "CC BY-NC-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+      }
+    }
+  ],
+  "ai_drafted": true,
+  "verified": false,
+  "updated": "2026-12-02",
+  "factcheck": {
+    "checked": "2026-12-02",
+    "model": "qwen/qwen3.8-27b",
+    "counts": {
+      "supported": 8,
+      "not_found": 34,
+      "contradicted": 0,
+      "total": 42
+    },
+    "claims": {
+      "summary.0": {
+        "status": "supported",
+        "quote": "Keratitis is characterized by corneal inflammation that can cause ulceration.",
+        "source": 2
+      },
+      "key_points.0": {
+        "status": "supported",
+        "quote": "Keratitis is considered a medical emergency.",
+        "source": 2
+      },
+      "key_points.1": {
+        "status": "not_found"
+      },
+      "key_points.2": {
+        "status": "not_found"
+      },
+      "key_points.3": {
+        "status": "not_found"
+      },
+      "key_points.4": {
+        "status": "not_found"
+      },
+      "sections.pathophysiology.0": {
+        "status": "not_found"
+      },
+      "sections.pathophysiology.1": {
+        "status": "not_found"
+      },
+      "sections.pathophysiology.2": {
+        "status": "not_found"
+      },
+      "sections.pathophysiology.3": {
+        "status": "not_found"
+      },
+      "sections.risk_factors.0": {
+        "status": "not_found"
+      },
+      "sections.risk_factors.1": {
+        "status": "not_found"
+      },
+      "sections.risk_factors.2": {
+        "status": "not_found"
+      },
+      "sections.risk_factors.3": {
+        "status": "not_found"
+      },
+      "sections.signs_symptoms.0": {
+        "status": "not_found"
+      },
+      "sections.signs_symptoms.1": {
+        "status": "supported",
+        "quote": "Notify the provider of any signs or symptoms of keratitis: red eye, sensation of a foreign substance in the eye, eye pain, decreased vision, or sensitivity to light.",
+        "source": 1
+      },
+      "sections.signs_symptoms.2": {
+        "status": "supported",
+        "quote": "Adverse Effects Blurred vision Photophobia Eye dryness and/or irritation Cataract formation Glaucoma Optic nerve",
+        "source": 1
+      },
+      "sections.signs_symptoms.3": {
+        "status": "not_found"
+      },
+      "sections.signs_symptoms.4": {
+        "status": "supported",
+        "quote": "Foreign body sensation Pruritus of eyes Excessive watering of the eyes",
+        "source": 1
+      },
+      "sections.diagnostics.0": {
+        "status": "not_found"
+      },
+      "sections.diagnostics.1": {
+        "status": "not_found"
+      },
+      "sections.diagnostics.2": {
+        "status": "not_found"
+      },
+      "sections.diagnostics.3": {
+        "status": "not_found"
+      },
+      "sections.treatment.0": {
+        "status": "not_found"
+      },
+      "sections.treatment.1": {
+        "status": "not_found"
+      },
+      "sections.treatment.2": {
+        "status": "not_found"
+      },
+      "sections.treatment.3": {
+        "status": "not_found"
+      },
+      "sections.treatment.4": {
+        "status": "not_found"
+      },
+      "sections.complications.0": {
+        "status": "not_found"
+      },
+      "sections.complications.1": {
+        "status": "not_found"
+      },
+      "sections.complications.2": {
+        "status": "not_found"
+      },
+      "sections.complications.3": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.0": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.1": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.2": {
+        "status": "supported",
+        "quote": "Artificial tears may be used concurrently, allowing a 15-minute interval between administration of products.",
+        "source": 1
+      },
+      "sections.nursing_care.3": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.4": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.0": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.1": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.2": {
+        "status": "supported",
+        "quote": "If purulent discharge, inflammation, or pain becomes worse, the client should discontinue the drug and contact a health care provider.",
+        "source": 1
+      },
+      "sections.patient_teaching.3": {
+        "status": "supported",
+        "quote": "Wear sunglasses when outside to reduce the sensitivity to light.",
+        "source": 1
+      },
+      "sections.patient_teaching.4": {
+        "status": "not_found"
+      }
+    }
+  }
+}

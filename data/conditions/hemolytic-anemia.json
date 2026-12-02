@@ -1,0 +1,482 @@
+{
+  "id": "hemolytic-anemia",
+  "category": "conditions",
+  "areas": [],
+  "es": {
+    "term": "Anemia hemolítica",
+    "aliases": [
+      "anemia",
+      "hemolítica",
+      "hemolisis",
+      "destruccion eritrocitos",
+      "hemolisis eritrocitaria"
+    ],
+    "summary": "Destrucción prematura de glóbulos rojos que supera la capacidad de la médula para producirlos, provocando anemia y aumento de bilirrubina.",
+    "key_points": [
+      "Hb < 13 g/dL en hombres y <12 g/dL en mujeres indica anemia",
+      "Elevados reticulocitos y LDH, bilirrubina indirecta y potasio",
+      "Causas: inmunológicas, hereditarias (G6PD, esferocitosis) y mecánicas",
+      "Complicaciones: crisis hemolítica, insuficiencia renal aguda, ictericia"
+    ],
+    "sections": {
+      "pathophysiology": [
+        "Anticuerpos o defectos estructurales marcan eritrocitos para destrucción",
+        "Fagocitosis en bazo y hígado aumenta consumo de RBC",
+        "Liberación de hemoglobina, potasio y bilirrubina al plasma",
+        "Reticulocitos aumentan como respuesta compensatoria"
+      ],
+      "risk_factors": [
+        "Enfermedades autoinmunes (LUP, AIHA)",
+        "Defectos hereditarios (G6PD, esferocitosis)",
+        "Exposición a fármacos oxidantes (primaquina, dapsona)",
+        "Infecciones bacterianas o virales"
+      ],
+      "signs_symptoms": [
+        "Fatiga, disnea de esfuerzo, palidez",
+        "Ictericia escleral, orina oscura",
+        "Esplenomegalia, dolor abdominal",
+        "Taquicardia, hipotensión en crisis"
+      ],
+      "diagnostics": [
+        "Hb < 12 g/dL, Hct bajo",
+        "Reticulocitos > 2 %",
+        "Bilirrubina indirecta > 1.2 mg/dL",
+        "LDH ↑, haptoglobina ↓",
+        "Coombs directo positivo en AIHA"
+      ],
+      "treatment": [
+        "Corticosteroides (prednisona) como primera línea",
+        "Inmunoglobulina IV para crisis severas",
+        "Transfusión de concentrado eritrocitario si Hb < 7 g/dL",
+        "Folic acid 1 mg/día para soporte eritropoyético",
+        "Esplenectomía en casos refractarios",
+        "Evitar fármacos desencadenantes"
+      ],
+      "complications": [
+        "Crisis hemolítica aguda con shock",
+        "Insuficiencia renal aguda por hemoglobinuria",
+        "Ictericia severa y cálculos biliares pigmentarios",
+        "Trombosis venosa por aumento de factor de coagulación"
+      ],
+      "nursing_care": [
+        "Monitorear Hb, Hct y signos vitales cada 4‑6 h",
+        "Controlar ingesta y salida de orina; observar color de orina",
+        "Vigilar signos de hiperkalemia (palpitaciones, debilidad)",
+        "Preparar y verificar transfusión según protocolo",
+        "Posicionar al paciente en decúbito supino con elevación de piernas si hay hipotensión"
+      ],
+      "patient_teaching": [
+        "Informar sobre evitar medicamentos oxidantes y alimentos ricos en fava (para G6PD)",
+        "Reconocer signos de crisis (dolor abdominal, orina oscura, mareos) y buscar atención inmediata",
+        "Tomar ácido fólico diariamente y cumplir con citas de laboratorio",
+        "Mantener hidratación adecuada (≥2 L/día) y dieta balanceada"
+      ]
+    },
+    "care_plans": [
+      {
+        "diagnosis": "Fatiga",
+        "type": "actual",
+        "related_to": [
+          "anemia hemolítica"
+        ],
+        "evidenced_by": [
+          "cansancio constante",
+          "disminución de la energía al realizar actividades cotidianas",
+          "dificultad para concentrarse"
+        ],
+        "outcomes": [
+          "Nivel de energía: paciente reporta aumento a 7/10 en 48 h",
+          "Actividad tolerada: paciente completa actividades de vida diaria sin agotamiento"
+        ],
+        "interventions": [
+          {
+            "action": "Evaluar nivel de energía usando escala de 0‑10 cada turno",
+            "rationale": "Permite medir progreso y ajustar cuidados"
+          },
+          {
+            "action": "Planificar períodos de descanso cada 2 h y actividades graduales",
+            "rationale": "Previene sobrecarga y favorece recuperación"
+          },
+          {
+            "action": "Administrar suplementos de ácido fólico según prescripción",
+            "rationale": "Apoya la eritropoyesis y reduce fatiga"
+          },
+          {
+            "action": "Monitorear Hb y reticulocitos cada 24 h",
+            "rationale": "Detecta mejoría hematológica que correlaciona con energía"
+          },
+          {
+            "action": "Educar al paciente sobre técnicas de conservación de energía (sentarse al vestirse)",
+            "rationale": "Facilita la realización de ADL sin agotamiento"
+          }
+        ]
+      },
+      {
+        "diagnosis": "Riesgo de desequilibrio electrolítico",
+        "type": "risk",
+        "related_to": [
+          "hemólisis",
+          "liberación de potasio",
+          "uso de diuréticos"
+        ],
+        "evidenced_by": [],
+        "outcomes": [
+          "Equilibrio electrolítico: K⁺ dentro de rango 3.5‑5.0 mEq/L en 72 h",
+          "Estado de hidratación: paciente mantiene ingesta ≥2 L/día"
+        ],
+        "interventions": [
+          {
+            "action": "Obtener niveles de potasio, sodio y cloro cada 12 h",
+            "rationale": "Detecta alteraciones tempranas por hemólisis"
+          },
+          {
+            "action": "Evaluar signos de hiperkalemia (palpitaciones, debilidad muscular) cada turno",
+            "rationale": "Previene arritmias potencialmente mortales"
+          },
+          {
+            "action": "Administrar fluidos intravenosos según orden para mantener diuresis ≥30 mL/h",
+            "rationale": "Facilita eliminación de potasio libre"
+          },
+          {
+            "action": "Enseñar dieta baja en potasio (evitar plátanos, naranjas) si K⁺ elevado",
+            "rationale": "Reduce carga de potasio exógeno"
+          },
+          {
+            "action": "Revisar medicamentos que puedan aumentar K⁺ y notificar al médico",
+            "rationale": "Evita interacciones que agraven el desequilibrio"
+          }
+        ]
+      }
+    ]
+  },
+  "en": {
+    "term": "Hemolytic anemia",
+    "aliases": [
+      "anemia",
+      "hemolytic",
+      "hemolysis",
+      "red cell destruction",
+      "erythrocyte hemolysis"
+    ],
+    "summary": "Premature destruction of red blood cells that exceeds the bone marrow's ability to produce them, causing anemia and increased bilirubin.",
+    "key_points": [
+      "Hb < 13 g/dL in men and <12 g/dL in women indicates anemia",
+      "Elevated reticulocytes and LDH, indirect bilirubin and potassium",
+      "Causes: immune, hereditary (G6PD, spherocytosis) and mechanical",
+      "Complications: hemolytic crisis, acute renal failure, jaundice"
+    ],
+    "sections": {
+      "pathophysiology": [
+        "Antibodies or structural defects mark erythrocytes for destruction",
+        "Phagocytosis in spleen and liver increases RBC consumption",
+        "Release of hemoglobin, potassium and bilirubin into plasma",
+        "Reticulocytes increase as a compensatory response"
+      ],
+      "risk_factors": [
+        "Autoimmune diseases (SLE, AIHA)",
+        "Hereditary defects (G6PD, spherocytosis)",
+        "Exposure to oxidative drugs (primaquine, dapsone)",
+        "Bacterial or viral infections"
+      ],
+      "signs_symptoms": [
+        "Fatigue, exertional dyspnea, pallor",
+        "Scleral icterus, dark urine",
+        "Splenomegaly, abdominal pain",
+        "Tachycardia, hypotension during crisis"
+      ],
+      "diagnostics": [
+        "Hb < 12 g/dL, low hematocrit",
+        "Reticulocytes > 2 %",
+        "Indirect bilirubin > 1.2 mg/dL",
+        "LDH ↑, haptoglobin ↓",
+        "Direct Coombs positive in AIHA"
+      ],
+      "treatment": [
+        "Corticosteroids (prednisone) as first line",
+        "IV immunoglobulin for severe crises",
+        "Packed RBC transfusion if Hb < 7 g/dL",
+        "Folic acid 1 mg/day for erythropoietic support",
+        "Splenectomy in refractory cases",
+        "Avoid trigger drugs"
+      ],
+      "complications": [
+        "Acute hemolytic crisis with shock",
+        "Acute renal failure from hemoglobinuria",
+        "Severe jaundice and pigment gallstones",
+        "Venous thrombosis from increased coagulation factors"
+      ],
+      "nursing_care": [
+        "Monitor Hb, hematocrit and vital signs every 4‑6 h",
+        "Track urine intake and output; observe color",
+        "Watch for hyperkalemia signs (palpitations, weakness)",
+        "Prepare and verify transfusion per protocol",
+        "Position patient supine with legs elevated if hypotension"
+      ],
+      "patient_teaching": [
+        "Inform about avoiding oxidative drugs and fava bean–rich foods (for G6PD)",
+        "Recognize crisis signs (abdominal pain, dark urine, dizziness) and seek immediate care",
+        "Take folic acid daily and attend lab appointments",
+        "Maintain adequate hydration (≥2 L/day) and balanced diet"
+      ]
+    },
+    "care_plans": [
+      {
+        "diagnosis": "Fatigue",
+        "type": "actual",
+        "related_to": [
+          "Hemolytic anemia"
+        ],
+        "evidenced_by": [
+          "constant tiredness",
+          "decreased energy during daily activities",
+          "difficulty concentrating"
+        ],
+        "outcomes": [
+          "Energy level: patient reports increase to 7/10 in 48 h",
+          "Activity tolerance: patient completes ADLs without exhaustion"
+        ],
+        "interventions": [
+          {
+            "action": "Assess energy level using 0‑10 scale each shift",
+            "rationale": "Allows measurement of progress and care adjustment"
+          },
+          {
+            "action": "Plan rest periods every 2 h and gradual activities",
+            "rationale": "Prevents overload and promotes recovery"
+          },
+          {
+            "action": "Administer folic acid supplements per prescription",
+            "rationale": "Supports erythropoiesis and reduces fatigue"
+          },
+          {
+            "action": "Monitor Hb and reticulocytes every 24 h",
+            "rationale": "Detects hematologic improvement correlated with energy"
+          },
+          {
+            "action": "Educate patient on energy conservation techniques (sit while dressing)",
+            "rationale": "Facilitates ADLs without exhaustion"
+          }
+        ]
+      },
+      {
+        "diagnosis": "Risk for electrolyte imbalance",
+        "type": "risk",
+        "related_to": [
+          "hemolysis",
+          "potassium release",
+          "diuretic use"
+        ],
+        "evidenced_by": [],
+        "outcomes": [
+          "Electrolyte balance: K⁺ within 3.5‑5.0 mEq/L in 72 h",
+          "Hydration status: patient maintains intake ≥2 L/day"
+        ],
+        "interventions": [
+          {
+            "action": "Obtain potassium, sodium and chloride levels every 12 h",
+            "rationale": "Detects early changes from hemolysis"
+          },
+          {
+            "action": "Assess hyperkalemia signs (palpitations, muscle weakness) each shift",
+            "rationale": "Prevents potentially fatal arrhythmias"
+          },
+          {
+            "action": "Administer IV fluids per order to maintain urine output ≥30 mL/h",
+            "rationale": "Facilitates free potassium elimination"
+          },
+          {
+            "action": "Teach low‑potassium diet (avoid bananas, oranges) if K⁺ elevated",
+            "rationale": "Reduces exogenous potassium load"
+          },
+          {
+            "action": "Review medications that may raise K⁺ and notify physician",
+            "rationale": "Avoids interactions that worsen imbalance"
+          }
+        ]
+      }
+    ]
+  },
+  "related": [
+    "hemolysis",
+    "hyperbilirubinemia",
+    "splenectomy"
+  ],
+  "sources": [
+    {
+      "name": "MedlinePlus: Anemia",
+      "publisher": "National Library of Medicine",
+      "url": "https://medlineplus.gov/anemia.html",
+      "lang": "en"
+    },
+    {
+      "name": "Medical-Surgical Nursing: Anemias",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/medical-surgical-nursing/pages/16-1-anemias",
+      "lang": "en",
+      "license": {
+        "name": "CC BY-NC-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+      }
+    },
+    {
+      "name": "Maternal-Newborn Nursing: Preconception Conditions Affecting Pregnancy",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/maternal-newborn-nursing/pages/12-1-preconception-conditions-affecting-pregnancy",
+      "lang": "en",
+      "license": {
+        "name": "CC BY-NC-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+      }
+    }
+  ],
+  "ai_drafted": true,
+  "verified": false,
+  "updated": "2026-12-02",
+  "factcheck": {
+    "checked": "2026-12-02",
+    "model": "qwen/qwen3.8-27b",
+    "counts": {
+      "supported": 5,
+      "not_found": 35,
+      "contradicted": 1,
+      "total": 41
+    },
+    "claims": {
+      "summary.0": {
+        "status": "not_found"
+      },
+      "key_points.0": {
+        "status": "not_found"
+      },
+      "key_points.1": {
+        "status": "not_found"
+      },
+      "key_points.2": {
+        "status": "not_found"
+      },
+      "key_points.3": {
+        "status": "not_found"
+      },
+      "sections.pathophysiology.0": {
+        "status": "not_found"
+      },
+      "sections.pathophysiology.1": {
+        "status": "not_found"
+      },
+      "sections.pathophysiology.2": {
+        "status": "not_found"
+      },
+      "sections.pathophysiology.3": {
+        "status": "not_found"
+      },
+      "sections.risk_factors.0": {
+        "status": "supported",
+        "quote": "In the autoimmune disease systemic lupus erythematosus (SLE) , the body’s immune system attacks healthy tissues in multiple organ systems.",
+        "source": 2
+      },
+      "sections.risk_factors.1": {
+        "status": "not_found"
+      },
+      "sections.risk_factors.2": {
+        "status": "not_found"
+      },
+      "sections.risk_factors.3": {
+        "status": "not_found"
+      },
+      "sections.signs_symptoms.0": {
+        "status": "supported",
+        "quote": "Regardless of the etiology or cause, symptoms of anemia include fatigue, weakness, pallor, and shortness of breath.",
+        "source": 1
+      },
+      "sections.signs_symptoms.1": {
+        "status": "not_found"
+      },
+      "sections.signs_symptoms.2": {
+        "status": "not_found"
+      },
+      "sections.signs_symptoms.3": {
+        "status": "supported",
+        "quote": "Nurses should look for signs of decreased perfusion in vital sign deviations, including hypotension, tachycardia, and a low pulse oximetry.",
+        "source": 1
+      },
+      "sections.diagnostics.0": {
+        "status": "not_found"
+      },
+      "sections.diagnostics.1": {
+        "status": "not_found"
+      },
+      "sections.diagnostics.2": {
+        "status": "not_found"
+      },
+      "sections.diagnostics.3": {
+        "status": "not_found"
+      },
+      "sections.diagnostics.4": {
+        "status": "not_found"
+      },
+      "sections.treatment.0": {
+        "status": "supported",
+        "quote": "First-line medications for treatment include corticosteroids and intravenous immunoglobulin (IVIG).",
+        "source": 2
+      },
+      "sections.treatment.1": {
+        "status": "not_found"
+      },
+      "sections.treatment.2": {
+        "status": "not_found"
+      },
+      "sections.treatment.3": {
+        "status": "contradicted",
+        "quote": "Pregnant patients should take 400 mcg of folic acid per day starting at conception to decrease the risk of neural tube defects, prematurity, and low birth weight (U.S. Department of Agriculture [USDA], 2020).",
+        "source": 2
+      },
+      "sections.treatment.4": {
+        "status": "not_found"
+      },
+      "sections.treatment.5": {
+        "status": "not_found"
+      },
+      "sections.complications.0": {
+        "status": "not_found"
+      },
+      "sections.complications.1": {
+        "status": "not_found"
+      },
+      "sections.complications.2": {
+        "status": "not_found"
+      },
+      "sections.complications.3": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.0": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.1": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.2": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.3": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.4": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.0": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.1": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.2": {
+        "status": "supported",
+        "quote": "Pregnant patients should take 400 mcg of folic acid per day starting at conception to decrease the risk of neural tube defects, prematurity, and low birth weight (U.S. Department of Agriculture [USDA], 2020).",
+        "source": 2
+      },
+      "sections.patient_teaching.3": {
+        "status": "not_found"
+      }
+    }
+  }
+}

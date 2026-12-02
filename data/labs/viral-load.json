@@ -1,0 +1,211 @@
+{
+  "id": "viral-load",
+  "category": "labs",
+  "areas": [],
+  "es": {
+    "term": "Carga viral (HIV)",
+    "aliases": [
+      "carga viral",
+      "viral load",
+      "carga de vih",
+      "viral load hiv",
+      "carga viral hiv"
+    ],
+    "summary": "Medida cuantitativa de copias de ARN del VIH en plasma; se expresa en copias/mL.",
+    "key_points": [
+      "Se reporta en copias/mL; <50 copias/mL se considera indetectable en la mayoría de los laboratorios costarricenses.",
+      "Una carga viral alta (>10 000 copias/mL) indica replicación activa y mayor riesgo de transmisión.",
+      "El objetivo del tratamiento antirretroviral es lograr carga viral indetectable para preservar la salud y prevenir la transmisión materno‑infantil.",
+      "En embarazadas, la carga viral se controla cada 1‑2 meses para decidir el momento del parto y la necesidad de profilaxis neonatal."
+    ],
+    "sections": {
+      "normal_values": [
+        "Indetectable: <50 copias/mL (varía según la técnica del laboratorio)."
+      ],
+      "high_values": [
+        "Carga viral alta (>10 000 copias/mL): replicación activa, riesgo de transmisión sexual y perinatal.",
+        "Causas: falta de adherencia al ART, resistencia viral, infección aguda reciente.",
+        "Signos: disminución de CD4, aparición de infecciones oportunistas, síntomas gripales."
+      ],
+      "low_values": [
+        "Indetectable (<50 copias/mL): control efectivo del VIH, riesgo de transmisión muy bajo (U=U).",
+        "Causas: terapia antirretroviral adecuada, alta adherencia, inicio temprano del tratamiento.",
+        "Signos: estabilidad clínica, aumento de CD4, ausencia de síntomas."
+      ],
+      "specimen": [
+        "Muestra: plasma obtenido de sangre venosa en tubo con EDTA.",
+        "Ayuno: no necesario.",
+        "Momento: cada 3‑6 meses en pacientes estables; cada 1‑2 meses en embarazo o cambio de terapia.",
+        "Errores comunes: hemólisis, retraso en centrifugado, uso de tubo inadecuado."
+      ],
+      "nursing_care": [
+        "Registrar y comunicar resultados al médico inmediatamente si la carga es alta.",
+        "Evaluar adherencia al ART y registrar barreras (efectos adversos, olvidos).",
+        "Educar sobre el concepto U=U (indetectable = no transmisible) y su importancia en el embarazo.",
+        "Coordinar pruebas de carga viral con visitas prenatales y plan de parto.",
+        "Monitorear efectos secundarios de los antirretrovirales y reportar reacciones."
+      ]
+    },
+    "care_plans": [
+      {
+        "diagnosis": "Riesgo de infección",
+        "type": "risk",
+        "related_to": [
+          "carga viral alta",
+          "adherencia insuficiente al ART",
+          "embarazo",
+          "exposición sexual sin protección"
+        ],
+        "evidenced_by": [],
+        "outcomes": [
+          "Control de carga viral: viral load <50 copias/mL en 3 meses.",
+          "Adherencia al tratamiento: >95% de dosis tomadas durante 1 mes.",
+          "Conocimiento del paciente: explica U=U y medidas de prevención en 2 sesiones educativas."
+        ],
+        "interventions": [
+          {
+            "action": "Revisar historial de medicación y registrar adherencia diaria.",
+            "rationale": "Identificar omisiones permite intervenir antes de que la carga viral aumente."
+          },
+          {
+            "action": "Educar al paciente sobre la importancia de la terapia continua y los efectos de la interrupción.",
+            "rationale": "La educación mejora la adherencia y reduce la carga viral."
+          },
+          {
+            "action": "Programar y recordar citas para pruebas de carga viral cada 1‑2 meses durante el embarazo.",
+            "rationale": "Monitoreo frecuente permite ajustes tempranos del ART."
+          },
+          {
+            "action": "Proveer material escrito y recursos de apoyo (líneas telefónicas, grupos de apoyo).",
+            "rationale": "Apoyo social refuerza la continuidad del tratamiento."
+          },
+          {
+            "action": "Evaluar y documentar efectos adversos de los antirretrovirales.",
+            "rationale": "Detectar reacciones permite modificar la terapia y mantener la adherencia."
+          }
+        ]
+      }
+    ]
+  },
+  "en": {
+    "term": "Viral load (HIV)",
+    "aliases": [
+      "viral load",
+      "hiv viral load",
+      "viral load hiv"
+    ],
+    "summary": "Quantitative measurement of HIV RNA copies in plasma; expressed in copies/mL.",
+    "key_points": [
+      "Reported in copies/mL; <50 copies/mL is considered undetectable in most Costa Rican laboratories.",
+      "A high viral load (>10,000 copies/mL) indicates active replication and increased transmission risk.",
+      "The goal of antiretroviral therapy is to achieve an undetectable viral load to preserve health and prevent mother‑to‑child transmission.",
+      "In pregnant patients, viral load is monitored every 1–2 months to determine timing of delivery and need for neonatal prophylaxis."
+    ],
+    "sections": {
+      "normal_values": [
+        "Undetectable: <50 copies/mL (varies by laboratory technique)."
+      ],
+      "high_values": [
+        "High viral load (>10,000 copies/mL): active replication, risk of sexual and perinatal transmission.",
+        "Causes: poor ART adherence, viral resistance, recent acute infection.",
+        "Signs: CD4 decline, opportunistic infections, flu‑like symptoms."
+      ],
+      "low_values": [
+        "Undetectable (<50 copies/mL): effective HIV control, very low transmission risk (U=U).",
+        "Causes: appropriate antiretroviral therapy, high adherence, early treatment initiation.",
+        "Signs: clinical stability, CD4 increase, no symptoms."
+      ],
+      "specimen": [
+        "Sample: plasma obtained from venous blood in EDTA tube.",
+        "Fasting: not required.",
+        "Timing: every 3–6 months in stable patients; every 1–2 months in pregnancy or therapy change.",
+        "Common errors: hemolysis, delayed centrifugation, use of inappropriate tube."
+      ],
+      "nursing_care": [
+        "Document and communicate results to the physician immediately if viral load is high.",
+        "Assess ART adherence and record barriers (adverse effects, missed doses).",
+        "Educate about U=U (undetectable = untransmittable) and its importance in pregnancy.",
+        "Coordinate viral load testing with prenatal visits and birth plan.",
+        "Monitor antiretroviral side effects and report reactions."
+      ]
+    },
+    "care_plans": [
+      {
+        "diagnosis": "Risk for infection",
+        "type": "risk",
+        "related_to": [
+          "high viral load",
+          "insufficient ART adherence",
+          "pregnancy",
+          "unprotected sexual exposure"
+        ],
+        "evidenced_by": [],
+        "outcomes": [
+          "Viral load control: viral load <50 copies/mL within 3 months.",
+          "Treatment adherence: >95% of doses taken during 1 month.",
+          "Patient knowledge: explains U=U and prevention measures in 2 educational sessions."
+        ],
+        "interventions": [
+          {
+            "action": "Review medication history and record daily adherence.",
+            "rationale": "Identifying omissions allows intervention before viral load rises."
+          },
+          {
+            "action": "Educate the patient on the importance of continuous therapy and the effects of interruption.",
+            "rationale": "Education improves adherence and reduces viral load."
+          },
+          {
+            "action": "Schedule and remind appointments for viral load testing every 1–2 months during pregnancy.",
+            "rationale": "Frequent monitoring allows early ART adjustments."
+          },
+          {
+            "action": "Provide written materials and support resources (hotlines, support groups).",
+            "rationale": "Social support reinforces treatment continuity."
+          },
+          {
+            "action": "Assess and document antiretroviral adverse effects.",
+            "rationale": "Detecting reactions allows therapy modification and maintains adherence."
+          }
+        ]
+      }
+    ]
+  },
+  "related": [
+    "hiv",
+    "antiretroviral-therapy",
+    "u-u",
+    "maternal-fetal-transmission",
+    "cd4-count"
+  ],
+  "sources": [
+    {
+      "name": "MedlinePlus: HIV and Pregnancy",
+      "publisher": "National Library of Medicine",
+      "url": "https://medlineplus.gov/hivandpregnancy.html",
+      "lang": "en"
+    },
+    {
+      "name": "Medical-Surgical Nursing: Viral and Fungal Infections",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/medical-surgical-nursing/pages/22-2-viral-and-fungal-infections",
+      "lang": "en",
+      "license": {
+        "name": "CC BY-NC-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+      }
+    },
+    {
+      "name": "Pharmacology for Nurses: Introduction to HIV, AIDS, and Antiretrovirals",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/pharmacology/pages/7-3-introduction-to-hiv-aids-and-antiretrovirals",
+      "lang": "en",
+      "license": {
+        "name": "CC BY-NC-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+      }
+    }
+  ],
+  "ai_drafted": true,
+  "verified": false,
+  "updated": "2026-12-02"
+}
