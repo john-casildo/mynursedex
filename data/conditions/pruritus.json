@@ -1,0 +1,501 @@
+{
+  "id": "pruritus",
+  "category": "conditions",
+  "areas": [],
+  "es": {
+    "term": "Prurito",
+    "aliases": [
+      "picor",
+      "comezón",
+      "prurito",
+      "picazón",
+      "itching"
+    ],
+    "summary": "Sensación irritante que induce al rascado, puede ser localizada o generalizada y asociarse a dermatológicas o sistémicas.",
+    "key_points": [
+      "El prurito puede ser síntoma de enfermedades cutáneas o sistémicas (renal, hepática, tiroidea).",
+      "El rascado prolongado produce lesiones excoriadas y riesgo de infección.",
+      "El tratamiento incluye medidas tópicas, antihistamínicos y control de la causa subyacente.",
+      "Evaluar intensidad del prurito y estado de la piel es esencial para el plan de cuidados."
+    ],
+    "sections": {
+      "pathophysiology": [
+        "Estimulación de fibras C y Aδ en la piel por mediadores como histamina, serotonina o prurito‑inductores sistémicos.",
+        "Activación de receptores pruriceptores en la epidermis y transmisión al centro del prurito en la médula espinal.",
+        "En enfermedades sistémicas, la acumulación de toxinas (p. ej., uremia) sensibiliza los nervios cutáneos."
+      ],
+      "risk_factors": [
+        "Dermatitis atópica, psoriasis, xerosis cutánea.",
+        "Enfermedades renales crónicas, insuficiencia hepática, hipertiroidismo o hipotiroidismo.",
+        "Reacciones alérgicas a alimentos, medicamentos o picaduras de insectos.",
+        "Uso prolongado de corticoides tópicos que adelgazan la piel."
+      ],
+      "signs_symptoms": [
+        "Sensación de picor que puede describirse como ardor o quemazón.",
+        "Eritema, piel seca o escamosa, a veces urticaria.",
+        "Lesiones excoriadas por rascado, posible edema local.",
+        "Alteración del sueño y malestar psicológico."
+      ],
+      "diagnostics": [
+        "Historia clínica enfocada en inicio, distribución y factores desencadenantes.",
+        "Examen físico completo de la piel, buscando lesiones excoriadas o infecciones secundarias.",
+        "Laboratorio: panel hepático, función renal (creatinina, BUN), TSH, hemograma completo para descartar anemia o infección.",
+        "Pruebas específicas según sospecha (p. ej., biopsia cutánea si se desconoce la causa)."
+      ],
+      "treatment": [
+        "Emolientes y humectantes (cremas con urea o glicerina) para restaurar la barrera cutánea.",
+        "Cremas de hidrocortisona 1% o clobetasol según gravedad y prescripción.",
+        "Antihistamínicos de primera generación (difenhidramina) o segunda generación (cetirizina) para prurito alérgico.",
+        "Compresas frías o baños de avena para aliviar la sensación.",
+        "Tratar la enfermedad subyacente (dialisis, terapia tiroidea, manejo de dermatitis)."
+      ],
+      "complications": [
+        "Lesiones excoriadas que pueden infectarse (impétigo, celulitis).",
+        "Hipertrofia de la piel por rascado crónico (lichenificación).",
+        "Alteración del sueño y disminución de la calidad de vida.",
+        "Posible desarrollo de cicatrices o hiperpigmentación postinflamatoria."
+      ],
+      "nursing_care": [
+        "Evaluar intensidad del prurito usando escala de 0‑10 y registrar ubicación y duración.",
+        "Inspeccionar piel cada 4‑6 h en áreas de mayor rascado; documentar lesiones.",
+        "Mantener la piel hidratada con emolientes después del baño.",
+        "Aplicar compresas frías según indicación y observar respuesta.",
+        "Vigilar signos de infección: aumento de calor, dolor, exudado, fiebre."
+      ],
+      "patient_teaching": [
+        "Evitar rascarse; usar uñas cortas y guantes de algodón si es necesario.",
+        "Aplicar humectantes al menos 2 veces al día, especialmente después del baño.",
+        "Tomar antihistamínicos según prescripción y evitar alcohol que aumenta somnolencia.",
+        "Usar ropa de algodón, evitar telas ásperas y detergentes perfumados.",
+        "Buscar atención médica si aparecen enrojecimiento creciente, supuración o fiebre."
+      ]
+    },
+    "care_plans": [
+      {
+        "diagnosis": "Deterioro de la integridad cutánea",
+        "type": "actual",
+        "related_to": [
+          "Rasgado por rascado",
+          "Sequedad cutánea",
+          "Reacción alérgica",
+          "Enfermedad sistémica (ej. insuficiencia renal)"
+        ],
+        "evidenced_by": [
+          "Picor intenso",
+          "Eritema",
+          "Lesiones excoriadas",
+          "Piel seca"
+        ],
+        "outcomes": [
+          "Integridad cutánea: la piel permanece intacta sin nuevas lesiones en 48 h.",
+          "Control del prurito: nivel de picor ≤ 3/10 en escala de 0‑10."
+        ],
+        "interventions": [
+          {
+            "action": "Evaluar y registrar la intensidad del prurito cada 4 h.",
+            "rationale": "Permite monitorear la respuesta al tratamiento y detectar empeoramiento."
+          },
+          {
+            "action": "Aplicar emoliente sin perfume después del baño.",
+            "rationale": "Restablece la barrera cutánea y reduce la sequedad que desencadena el picor."
+          },
+          {
+            "action": "Colocar compresas frías en áreas afectadas durante 10 min.",
+            "rationale": "Alivia la sensación de picor mediante vasoconstricción y efecto analgésico."
+          },
+          {
+            "action": "Educar al paciente sobre evitar rascarse y usar guantes de algodón.",
+            "rationale": "Previene lesiones excoriadas y disminuye el riesgo de infección."
+          },
+          {
+            "action": "Administrar antihistamínico según orden médica y observar efectos adversos.",
+            "rationale": "Bloquea la histamina, principal mediador del prurito alérgico."
+          }
+        ]
+      },
+      {
+        "diagnosis": "Riesgo de lesión",
+        "type": "risk",
+        "related_to": [
+          "Rasgado por rascado",
+          "Piel seca",
+          "Uso de corticoides tópicos",
+          "Alteraciones neurológicas que disminuyen la percepción del dolor"
+        ],
+        "evidenced_by": [],
+        "outcomes": [
+          "No se presentan lesiones cutáneas nuevas en 72 h.",
+          "Paciente mantiene la piel libre de excoriaciones durante la hospitalización."
+        ],
+        "interventions": [
+          {
+            "action": "Inspeccionar la piel al menos cada 4 h, enfocándose en áreas de rascado.",
+            "rationale": "Detecta lesiones tempranas y permite intervención oportuna."
+          },
+          {
+            "action": "Mantener uñas del paciente cortas y lisas.",
+            "rationale": "Reduce el daño mecánico al rascarse."
+          },
+          {
+            "action": "Aplicar humectante hidratante después de cada baño.",
+            "rationale": "Previene sequedad que favorece el rascado."
+          },
+          {
+            "action": "Proveer distracciones (actividades, música) para disminuir el impulso de rascar.",
+            "rationale": "Reduce la conducta de rascado mediante enfoque alternativo."
+          },
+          {
+            "action": "Enseñar al paciente técnicas de alivio sin rascar, como presionar suavemente la zona.",
+            "rationale": "Ofrece una estrategia segura para controlar el picor."
+          }
+        ]
+      }
+    ]
+  },
+  "en": {
+    "term": "Pruritus",
+    "aliases": [
+      "itch",
+      "itching",
+      "pruritus",
+      "prurigo",
+      "itchy"
+    ],
+    "summary": "An irritating sensation that induces scratching, which can be localized or generalized and may be associated with dermatologic or systemic conditions.",
+    "key_points": [
+      "Pruritus can be a symptom of skin or systemic diseases (renal, hepatic, thyroid).",
+      "Prolonged scratching produces excoriated lesions and infection risk.",
+      "Treatment includes topical measures, antihistamines, and control of the underlying cause.",
+      "Assessing pruritus intensity and skin status is essential for the care plan."
+    ],
+    "sections": {
+      "pathophysiology": [
+        "Stimulation of C and Aδ fibers in the skin by mediators such as histamine, serotonin, or systemic pruritogens.",
+        "Activation of pruriceptor receptors in the epidermis and transmission to the pruritus center in the spinal cord.",
+        "In systemic diseases, toxin accumulation (e.g., uremia) sensitizes cutaneous nerves."
+      ],
+      "risk_factors": [
+        "Atopic dermatitis, psoriasis, xerosis.",
+        "Chronic kidney disease, liver failure, hyperthyroidism or hypothyroidism.",
+        "Allergic reactions to foods, medications, or insect bites.",
+        "Prolonged use of topical corticosteroids that thin the skin."
+      ],
+      "signs_symptoms": [
+        "Itching sensation described as burning or stinging.",
+        "Erythema, dry or scaly skin, sometimes urticaria.",
+        "Excoriated lesions from scratching, possible local edema.",
+        "Sleep disturbance and psychological discomfort."
+      ],
+      "diagnostics": [
+        "Focused history on onset, distribution, and triggers.",
+        "Full skin exam looking for excoriations or secondary infections.",
+        "Laboratory: liver panel, renal function (creatinine, BUN), TSH, CBC to rule out anemia or infection.",
+        "Specific tests as indicated (e.g., skin biopsy if cause unknown)."
+      ],
+      "treatment": [
+        "Emollients and moisturizers (urea or glycerin creams) to restore the skin barrier.",
+        "1% hydrocortisone or clobetasol creams depending on severity and prescription.",
+        "First‑generation antihistamines (diphenhydramine) or second‑generation (cetirizine) for allergic pruritus.",
+        "Cold compresses or oatmeal baths to relieve sensation.",
+        "Treat underlying disease (dialysis, thyroid therapy, dermatitis management)."
+      ],
+      "complications": [
+        "Excoriated lesions that may become infected (impetigo, cellulitis).",
+        "Skin hypertrophy from chronic scratching (lichenification).",
+        "Sleep disturbance and reduced quality of life.",
+        "Possible scarring or post‑inflammatory hyperpigmentation."
+      ],
+      "nursing_care": [
+        "Assess pruritus intensity using a 0‑10 scale and record location and duration.",
+        "Inspect skin every 4‑6 h in high‑scratching areas; document lesions.",
+        "Keep skin hydrated with emollients after bathing.",
+        "Apply cold compresses as ordered and observe response.",
+        "Monitor for infection signs: increased warmth, pain, drainage, fever."
+      ],
+      "patient_teaching": [
+        "Avoid scratching; keep nails short and use cotton gloves if needed.",
+        "Apply moisturizers at least twice daily, especially after bathing.",
+        "Take antihistamines as prescribed and avoid alcohol that increases drowsiness.",
+        "Wear cotton clothing, avoid rough fabrics and scented detergents.",
+        "Seek medical attention if redness increases, drainage or fever develops."
+      ]
+    },
+    "care_plans": [
+      {
+        "diagnosis": "Impaired skin integrity",
+        "type": "actual",
+        "related_to": [
+          "Excoriation from scratching",
+          "Dry skin",
+          "Allergic reaction",
+          "Systemic disease (e.g., renal failure)"
+        ],
+        "evidenced_by": [
+          "Intense itching",
+          "Erythema",
+          "Excoriated lesions",
+          "Dry skin"
+        ],
+        "outcomes": [
+          "Skin integrity: skin remains intact with no new lesions within 48 h.",
+          "Pruritus control: itch level ≤ 3/10 on a 0‑10 scale."
+        ],
+        "interventions": [
+          {
+            "action": "Assess and record pruritus intensity every 4 h.",
+            "rationale": "Allows monitoring of treatment response and detection of worsening."
+          },
+          {
+            "action": "Apply fragrance‑free emollient after bathing.",
+            "rationale": "Restores skin barrier and reduces dryness that triggers itching."
+          },
+          {
+            "action": "Place cold compresses on affected areas for 10 min.",
+            "rationale": "Relieves itching via vasoconstriction and analgesic effect."
+          },
+          {
+            "action": "Educate patient on avoiding scratching and using cotton gloves.",
+            "rationale": "Prevents excoriations and reduces infection risk."
+          },
+          {
+            "action": "Administer antihistamine per order and monitor for adverse effects.",
+            "rationale": "Blocks histamine, the main mediator of allergic itching."
+          }
+        ]
+      },
+      {
+        "diagnosis": "Risk for injury",
+        "type": "risk",
+        "related_to": [
+          "Excoriation from scratching",
+          "Dry skin",
+          "Use of topical corticosteroids",
+          "Neurologic changes that reduce pain perception"
+        ],
+        "evidenced_by": [],
+        "outcomes": [
+          "No new skin lesions within 72 h.",
+          "Patient maintains skin free of excoriations during hospitalization."
+        ],
+        "interventions": [
+          {
+            "action": "Inspect skin at least every 4 h, focusing on scratching areas.",
+            "rationale": "Detects early lesions and allows timely intervention."
+          },
+          {
+            "action": "Keep patient’s nails short and smooth.",
+            "rationale": "Reduces mechanical damage from scratching."
+          },
+          {
+            "action": "Apply moisturizing emollient after each bath.",
+            "rationale": "Prevents dryness that promotes scratching."
+          },
+          {
+            "action": "Provide distractions (activities, music) to reduce scratching urge.",
+            "rationale": "Decreases scratching behavior through alternative focus."
+          },
+          {
+            "action": "Teach patient non‑scratching relief techniques, such as gentle pressure on the area.",
+            "rationale": "Provides a safe strategy to control itch."
+          }
+        ]
+      }
+    ]
+  },
+  "related": [
+    "dry-skin",
+    "allergic-reaction",
+    "renal-failure",
+    "liver-disease",
+    "dermatitis"
+  ],
+  "sources": [
+    {
+      "name": "MedlinePlus: Itching",
+      "publisher": "National Library of Medicine",
+      "url": "https://medlineplus.gov/itching.html",
+      "lang": "en"
+    },
+    {
+      "name": "Medical-Surgical Nursing: Dermatologic Conditions",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/medical-surgical-nursing/pages/14-3-dermatologic-conditions",
+      "lang": "en",
+      "license": {
+        "name": "CC BY-NC-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+      }
+    },
+    {
+      "name": "Clinical Nursing Skills: Factors Affecting Skin Integrity",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/clinical-nursing-skills/pages/21-2-factors-affecting-skin-integrity",
+      "lang": "en",
+      "license": {
+        "name": "CC BY-NC-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+      }
+    }
+  ],
+  "ai_drafted": true,
+  "verified": false,
+  "updated": "2026-12-03",
+  "factcheck": {
+    "checked": "2026-12-03",
+    "model": "qwen/qwen3.8-27b",
+    "counts": {
+      "supported": 15,
+      "not_found": 24,
+      "contradicted": 0,
+      "total": 39
+    },
+    "claims": {
+      "summary.0": {
+        "status": "supported",
+        "quote": "Itching is an irritating sensation that makes you want to scratch your skin.",
+        "source": 0
+      },
+      "key_points.0": {
+        "status": "supported",
+        "quote": "Liver , kidney , or thyroid diseases",
+        "source": 0
+      },
+      "key_points.1": {
+        "status": "supported",
+        "quote": "Patients with jaundice are at risk of lesions and infections from scratching because of dry, itchy skin.",
+        "source": 2
+      },
+      "key_points.2": {
+        "status": "not_found"
+      },
+      "key_points.3": {
+        "status": "not_found"
+      },
+      "sections.pathophysiology.0": {
+        "status": "not_found"
+      },
+      "sections.pathophysiology.1": {
+        "status": "not_found"
+      },
+      "sections.pathophysiology.2": {
+        "status": "not_found"
+      },
+      "sections.risk_factors.0": {
+        "status": "supported",
+        "quote": "Many skin disorders, like atopic dermatitis and psoriasis, present with symptoms of itching.",
+        "source": 1
+      },
+      "sections.risk_factors.1": {
+        "status": "not_found"
+      },
+      "sections.risk_factors.2": {
+        "status": "supported",
+        "quote": "Some common causes are: Allergic reactions to food , insect bites , pollen , and medicines",
+        "source": 0
+      },
+      "sections.risk_factors.3": {
+        "status": "not_found"
+      },
+      "sections.signs_symptoms.0": {
+        "status": "supported",
+        "quote": "Patients will complain of itching and a burning sensation, and pain is often moderate to severe.",
+        "source": 1
+      },
+      "sections.signs_symptoms.1": {
+        "status": "not_found"
+      },
+      "sections.signs_symptoms.2": {
+        "status": "not_found"
+      },
+      "sections.signs_symptoms.3": {
+        "status": "not_found"
+      },
+      "sections.diagnostics.0": {
+        "status": "not_found"
+      },
+      "sections.diagnostics.1": {
+        "status": "supported",
+        "quote": "When evaluating the outcome for skin integrity, the nurse would expect the patient’s skin to be moist and intact without areas of excoriation, lesions, or signs of infection.",
+        "source": 1
+      },
+      "sections.diagnostics.2": {
+        "status": "supported",
+        "quote": "After initial assessment of the skin, the health-care provider will initially order CBC, CMP, ESR, CRP, liver, and thyroid function tests to help determine an underlying cause.",
+        "source": 1
+      },
+      "sections.diagnostics.3": {
+        "status": "supported",
+        "quote": "The provider may order a skin biopsy , histology, blood cultures, CBC, CMP, and imaging to help identify the underlying cause.",
+        "source": 1
+      },
+      "sections.treatment.0": {
+        "status": "supported",
+        "quote": "When generating solutions and taking action, the nurse would promote the use of emollients and moisturizers to help relieve dry skin.",
+        "source": 1
+      },
+      "sections.treatment.1": {
+        "status": "not_found"
+      },
+      "sections.treatment.2": {
+        "status": "supported",
+        "quote": "The nurse will provide oral antihistamines (e.g., diphenhydramine) and topical corticosteroids for any itching."
+      },
+      "sections.treatment.3": {
+        "status": "supported",
+        "quote": "The nurse may provide an oatmeal bath and wound care, as needed.",
+        "source": 1
+      },
+      "sections.treatment.4": {
+        "status": "supported",
+        "quote": "If you have an underlying disease that is causing the itching, treating that disease may help.",
+        "source": 0
+      },
+      "sections.complications.0": {
+        "status": "not_found"
+      },
+      "sections.complications.1": {
+        "status": "supported",
+        "quote": "During the chronic phase, lichenification (thick and leathery appearance of the skin) occurs (Litchman et al., 2023).",
+        "source": 1
+      },
+      "sections.complications.2": {
+        "status": "not_found"
+      },
+      "sections.complications.3": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.0": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.1": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.2": {
+        "status": "supported",
+        "quote": "The nurse’s goal or expected outcome would be to help keep the patient’s skin intact.",
+        "source": 1
+      },
+      "sections.nursing_care.3": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.4": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.0": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.1": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.2": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.3": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.4": {
+        "status": "not_found"
+      }
+    }
+  }
+}

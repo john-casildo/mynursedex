@@ -1,0 +1,456 @@
+{
+  "id": "familial-hypercholesterolemia",
+  "category": "conditions",
+  "areas": [],
+  "es": {
+    "term": "Hipercolesterolemia familiar (HF)",
+    "aliases": [
+      "hipercolesterolemia",
+      "familiar",
+      "hf",
+      "colesterol alto",
+      "genética"
+    ],
+    "summary": "Trastorno genético autosómico dominante que produce niveles muy altos de LDL‑c, predisponiendo a enfermedad cardiovascular prematura.",
+    "key_points": [
+      "LDL‑c >190 mg/dL en heterocigotos y >300 mg/dL en homocigotos.",
+      "Diagnóstico mediante panel lipídico y antecedentes familiares de enfermedad coronaria temprana.",
+      "Tratamiento de primera línea: estatinas; segunda línea: inhibidores de PCSK9 y ezetimiba.",
+      "Complicaciones: aterosclerosis precoz, infarto de miocardio, accidente cerebrovascular y xantomas.",
+      "Monitoreo de enzimas hepáticas y síntomas de miopatía es esencial."
+    ],
+    "sections": {
+      "pathophysiology": [
+        "Mutación en el gen LDLR, APOB o PCSK9 reduce la captación de LDL por el hígado.",
+        "Acumulación de LDL‑c en sangre forma placas ateroscleróticas.",
+        "La placa progresa sin síntomas hasta que compromete el flujo coronario."
+      ],
+      "risk_factors": [
+        "Historia familiar de colesterol >300 mg/dL o enfermedad coronaria antes de los 55 años (hombres) / 65 años (mujeres).",
+        "Heterocigosis (una copia del gen) o homocigosis (dos copias).",
+        "Dieta rica en grasas saturadas y colesterol."
+      ],
+      "signs_symptoms": [
+        "Generalmente asintomática hasta enfermedad cardiovascular.",
+        "Xantomas tendinosos o eruptivos en tendones y piel.",
+        "Fatiga o disnea al ejercicio por isquemia coronaria."
+      ],
+      "diagnostics": [
+        "Panel lipídico: LDL‑c >190 mg/dL (heterocigoto) o >300 mg/dL (homocigoto).",
+        "Perfil familiar y pruebas genéticas cuando se sospecha.",
+        "ECG y pruebas de esfuerzo si hay sospecha de enfermedad coronaria."
+      ],
+      "treatment": [
+        "Modificación de estilo de vida: dieta baja en grasas saturadas y colesterol, ejercicio ≥150 min/semana.",
+        "Estatinas (atorvastatina, rosuvastatina).",
+        "Ezetimiba como adyuvante.",
+        "Inhibidores de PCSK9 (alirocumab, evolocumab) o inclisiran en casos refractarios."
+      ],
+      "complications": [
+        "Enfermedad arterial coronaria precoz.",
+        "Infarto agudo de miocardio y accidente cerebrovascular.",
+        "Xantomas tendinosos y eruptivos.",
+        "Insuficiencia cardíaca por enfermedad coronaria."
+      ],
+      "nursing_care": [
+        "Obtener y registrar panel lipídico y valores de LDL‑c.",
+        "Monitorear enzimas hepáticas (ALT, AST) y CK si hay dolor muscular.",
+        "Evaluar signos de isquemia: dolor torácico, disnea, fatiga al esfuerzo.",
+        "Fomentar adherencia a medicación y cambios dietéticos."
+      ],
+      "patient_teaching": [
+        "Explicar la importancia de una dieta baja en grasas saturadas y colesterol.",
+        "Instruir sobre la toma correcta de estatinas y posibles efectos adversos (mialgia, elevación hepática).",
+        "Promover actividad física regular y control de peso.",
+        "Enseñar a reconocer signos de complicaciones cardiovasculares y cuándo buscar ayuda."
+      ]
+    },
+    "care_plans": [
+      {
+        "diagnosis": "Riesgo de disminución de la perfusión tisular cardíaca",
+        "type": "risk",
+        "related_to": [
+          "LDL‑c elevado",
+          "presencia de placa aterosclerótica",
+          "hipercolesterolemia familiar"
+        ],
+        "evidenced_by": [],
+        "outcomes": [
+          "Perfusión tisular cardíaca mantenida: sin dolor torácico ni cambios en ECG.",
+          "LDL‑c <100 mg/dL en 3 meses.",
+          "Adherencia al tratamiento >90%."
+        ],
+        "interventions": [
+          {
+            "action": "Obtener panel lipídico y registrar valores de LDL‑c cada 6‑8 semanas.",
+            "rationale": "Permite evaluar la efectividad del tratamiento y ajustar la terapia."
+          },
+          {
+            "action": "Monitorear enzimas hepáticas y CK antes y durante el uso de estatinas.",
+            "rationale": "Detecta toxicidad hepática o miopatía temprana."
+          },
+          {
+            "action": "Educar al paciente sobre la importancia de la adherencia a estatinas y PCSK9‑inhibidores.",
+            "rationale": "Mejora el control del LDL y reduce el riesgo de isquemia."
+          },
+          {
+            "action": "Fomentar una dieta baja en grasas saturadas y colesterol, con registro de alimentos.",
+            "rationale": "Disminuye la carga lipídica y complementa la farmacoterapia."
+          },
+          {
+            "action": "Promover actividad física moderada (30 min, 5 días/semana).",
+            "rationale": "Ayuda a mejorar el perfil lipídico y la perfusión coronaria."
+          }
+        ]
+      },
+      {
+        "diagnosis": "Intolerancia a la actividad",
+        "type": "actual",
+        "related_to": [
+          "estenosis coronaria",
+          "fatiga por isquemia"
+        ],
+        "evidenced_by": [
+          "cansancio al caminar 100 m",
+          "disnea al subir escaleras",
+          "dolor torácico leve al esfuerzo"
+        ],
+        "outcomes": [
+          "Capacidad para caminar 500 m sin fatiga en 4 semanas.",
+          "Nivel de energía percibido ≥4/5 en escala de Likert."
+        ],
+        "interventions": [
+          {
+            "action": "Evaluar nivel de actividad y registrar distancia recorrida y síntomas.",
+            "rationale": "Provee línea base para medir mejoría."
+          },
+          {
+            "action": "Planificar actividades graduales de bajo impacto, incrementando 10 % semanalmente.",
+            "rationale": "Mejora la tolerancia sin sobrecargar el corazón."
+          },
+          {
+            "action": "Enseñar técnicas de pacing y descanso programado durante actividades.",
+            "rationale": "Reduce la fatiga y previene episodios de isquemia."
+          },
+          {
+            "action": "Reforzar educación sobre medicación y control lipídico para disminuir progresión aterosclerótica.",
+            "rationale": "Controlar la causa subyacente mejora la capacidad funcional."
+          },
+          {
+            "action": "Coordinar con fisioterapia para programa de rehabilitación cardiovascular.",
+            "rationale": "Optimiza la recuperación y la resistencia física."
+          }
+        ]
+      }
+    ]
+  },
+  "en": {
+    "term": "Familial hypercholesterolemia (FH)",
+    "aliases": [
+      "familial hypercholesterolemia",
+      "fh",
+      "high cholesterol",
+      "genetic"
+    ],
+    "summary": "Autosomal dominant genetic disorder that produces very high LDL‑c levels, predisposing to premature cardiovascular disease.",
+    "key_points": [
+      "LDL‑c >190 mg/dL in heterozygotes and >300 mg/dL in homozygotes.",
+      "Diagnosis via lipid panel and family history of early coronary disease.",
+      "First‑line treatment: statins; second line: PCSK9 inhibitors and ezetimibe.",
+      "Complications: early atherosclerosis, myocardial infarction, stroke, and xanthomas.",
+      "Monitoring of liver enzymes and myopathy symptoms is essential."
+    ],
+    "sections": {
+      "pathophysiology": [
+        "Mutation in the LDLR, APOB, or PCSK9 gene reduces hepatic LDL uptake.",
+        "Accumulation of LDL‑c in blood forms atherosclerotic plaques.",
+        "The plaque progresses asymptomatically until it compromises coronary flow."
+      ],
+      "risk_factors": [
+        "Family history of cholesterol >300 mg/dL or coronary disease before age 55 (men) / 65 (women).",
+        "Heterozygosity (one gene copy) or homozygosity (two copies).",
+        "Diet high in saturated fats and cholesterol."
+      ],
+      "signs_symptoms": [
+        "Generally asymptomatic until cardiovascular disease.",
+        "Tendon or eruptive xanthomas on tendons and skin.",
+        "Fatigue or dyspnea with exertion due to coronary ischemia."
+      ],
+      "diagnostics": [
+        "Lipid panel: LDL‑c >190 mg/dL (heterozygote) or >300 mg/dL (homozygote).",
+        "Family profile and genetic testing when suspected.",
+        "ECG and stress testing if coronary disease is suspected."
+      ],
+      "treatment": [
+        "Lifestyle modification: low‑saturated‑fat and low‑cholesterol diet, exercise ≥150 min/week.",
+        "Statins (atorvastatin, rosuvastatin).",
+        "Ezetimibe as adjunct.",
+        "PCSK9 inhibitors (alirocumab, evolocumab) or inclisiran in refractory cases."
+      ],
+      "complications": [
+        "Early coronary artery disease.",
+        "Acute myocardial infarction and stroke.",
+        "Tendon and eruptive xanthomas.",
+        "Heart failure from coronary disease."
+      ],
+      "nursing_care": [
+        "Obtain and record lipid panel and LDL‑c values.",
+        "Monitor liver enzymes (ALT, AST) and CK if muscle pain.",
+        "Assess signs of ischemia: chest pain, dyspnea, fatigue with exertion.",
+        "Encourage medication adherence and dietary changes."
+      ],
+      "patient_teaching": [
+        "Explain the importance of a low‑saturated‑fat and low‑cholesterol diet.",
+        "Instruct on proper statin use and possible adverse effects (myalgia, hepatic elevation).",
+        "Promote regular physical activity and weight control.",
+        "Teach recognition of cardiovascular complication signs and when to seek help."
+      ]
+    },
+    "care_plans": [
+      {
+        "diagnosis": "Risk for decreased cardiac tissue perfusion",
+        "type": "risk",
+        "related_to": [
+          "elevated LDL‑c",
+          "presence of atherosclerotic plaque",
+          "familial hypercholesterolemia"
+        ],
+        "evidenced_by": [],
+        "outcomes": [
+          "Maintained cardiac tissue perfusion: no chest pain or ECG changes.",
+          "LDL‑c <100 mg/dL in 3 months.",
+          "Treatment adherence >90%."
+        ],
+        "interventions": [
+          {
+            "action": "Obtain lipid panel and record LDL‑c values every 6‑8 weeks.",
+            "rationale": "Allows assessment of treatment effectiveness and therapy adjustment."
+          },
+          {
+            "action": "Monitor liver enzymes and CK before and during statin use.",
+            "rationale": "Detects early hepatic toxicity or myopathy."
+          },
+          {
+            "action": "Educate the patient on the importance of statin and PCSK9 inhibitor adherence.",
+            "rationale": "Improves LDL control and reduces ischemia risk."
+          },
+          {
+            "action": "Encourage a low‑saturated‑fat and low‑cholesterol diet with food logging.",
+            "rationale": "Reduces lipid burden and complements pharmacotherapy."
+          },
+          {
+            "action": "Promote moderate physical activity (30 min, 5 days/week).",
+            "rationale": "Improves lipid profile and coronary perfusion."
+          }
+        ]
+      },
+      {
+        "diagnosis": "Activity intolerance",
+        "type": "actual",
+        "related_to": [
+          "coronary stenosis",
+          "fatigue from ischemia"
+        ],
+        "evidenced_by": [
+          "fatigue walking 100 m",
+          "dyspnea climbing stairs",
+          "mild exertional chest pain"
+        ],
+        "outcomes": [
+          "Ability to walk 500 m without fatigue in 4 weeks.",
+          "Perceived energy level ≥4/5 on Likert scale."
+        ],
+        "interventions": [
+          {
+            "action": "Assess activity level and record distance and symptoms.",
+            "rationale": "Provides baseline for measuring improvement."
+          },
+          {
+            "action": "Plan gradual low‑impact activities, increasing 10% weekly.",
+            "rationale": "Improves tolerance without overloading the heart."
+          },
+          {
+            "action": "Teach pacing techniques and scheduled rest during activities.",
+            "rationale": "Reduces fatigue and prevents ischemic episodes."
+          },
+          {
+            "action": "Reinforce medication and lipid control education to slow atherosclerosis.",
+            "rationale": "Controlling the underlying cause improves functional capacity."
+          },
+          {
+            "action": "Coordinate with physiotherapy for cardiovascular rehabilitation program.",
+            "rationale": "Optimizes recovery and physical endurance."
+          }
+        ]
+      }
+    ]
+  },
+  "related": [
+    "atherosclerosis",
+    "ldl-cholesterol",
+    "statins",
+    "pcsk9-inhibitors",
+    "xanthomas"
+  ],
+  "sources": [
+    {
+      "name": "MedlinePlus: Cholesterol",
+      "publisher": "National Library of Medicine",
+      "url": "https://medlineplus.gov/cholesterol.html",
+      "lang": "en"
+    },
+    {
+      "name": "Pharmacology for Nurses: Introduction to Lipoprotein and Apolipoproteins",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/pharmacology/pages/21-1-introduction-to-lipoprotein-and-apolipoproteins",
+      "lang": "en",
+      "license": {
+        "name": "CC BY-NC-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+      }
+    },
+    {
+      "name": "Pharmacology for Nurses: Statins (HMG-CoA Reductase Inhibitors) and PCSK9 Inhibitors",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/pharmacology/pages/21-2-statins-hmg-coa-reductase-inhibitors-and-pcsk9-inhibitors",
+      "lang": "en",
+      "license": {
+        "name": "CC BY-NC-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+      }
+    }
+  ],
+  "ai_drafted": true,
+  "verified": false,
+  "updated": "2026-12-03",
+  "factcheck": {
+    "checked": "2026-12-03",
+    "model": "qwen/qwen3.8-27b",
+    "counts": {
+      "supported": 8,
+      "not_found": 26,
+      "contradicted": 0,
+      "total": 34
+    },
+    "claims": {
+      "summary.0": {
+        "status": "not_found"
+      },
+      "key_points.0": {
+        "status": "not_found"
+      },
+      "key_points.1": {
+        "status": "not_found"
+      },
+      "key_points.2": {
+        "status": "not_found"
+      },
+      "key_points.3": {
+        "status": "not_found"
+      },
+      "key_points.4": {
+        "status": "not_found"
+      },
+      "sections.pathophysiology.0": {
+        "status": "not_found"
+      },
+      "sections.pathophysiology.1": {
+        "status": "not_found"
+      },
+      "sections.pathophysiology.2": {
+        "status": "not_found"
+      },
+      "sections.risk_factors.0": {
+        "status": "not_found"
+      },
+      "sections.risk_factors.1": {
+        "status": "supported",
+        "quote": "Clients with one copy of the gene have heterozygous familial hypercholesterolemia, which is a mild form of the disease.",
+        "source": 1
+      },
+      "sections.risk_factors.2": {
+        "status": "supported",
+        "quote": "The most common cause of high cholesterol is an unhealthy lifestyle. This can include: Unhealthy eating habits, such as eating lots of saturated fats .",
+        "source": 0
+      },
+      "sections.signs_symptoms.0": {
+        "status": "not_found"
+      },
+      "sections.signs_symptoms.1": {
+        "status": "not_found"
+      },
+      "sections.signs_symptoms.2": {
+        "status": "not_found"
+      },
+      "sections.diagnostics.0": {
+        "status": "not_found"
+      },
+      "sections.diagnostics.1": {
+        "status": "not_found"
+      },
+      "sections.diagnostics.2": {
+        "status": "not_found"
+      },
+      "sections.treatment.0": {
+        "status": "not_found"
+      },
+      "sections.treatment.1": {
+        "status": "supported",
+        "quote": "Based on their high potency, atorvastatin and rosuvastatin are some of the most frequently prescribed statin medications.",
+        "source": 2
+      },
+      "sections.treatment.2": {
+        "status": "not_found"
+      },
+      "sections.treatment.3": {
+        "status": "not_found"
+      },
+      "sections.complications.0": {
+        "status": "not_found"
+      },
+      "sections.complications.1": {
+        "status": "supported",
+        "quote": "Atherosclerosis refers to the formation of fatty material, called plaques, on inner arterial walls. It can lead to coronary artery disease, myocardial infarction, ischemic stroke, and peripheral artery disease.",
+        "source": 1
+      },
+      "sections.complications.2": {
+        "status": "supported",
+        "quote": "Some of the signs and symptoms of familial hypercholesterolemia are bumps or lumps around the knees, knuckles, or elbows; swollen or painful Achilles tendon; yellowish areas around the eyes; and a whitish-gray color in the shape of a half-moon on the outer edge of the cornea, which are lipid deposits called arcus senilis (Centers for Disease Control and Prevention, 2020).",
+        "source": 1
+      },
+      "sections.complications.3": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.0": {
+        "status": "supported",
+        "quote": "Lipid levels in the blood are monitored using a blood test called a lipid panel.",
+        "source": 1
+      },
+      "sections.nursing_care.1": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.2": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.3": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.0": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.1": {
+        "status": "supported",
+        "quote": "Myalgia, or muscle pain, is common and occurred in 5%–10% of clients taking statin therapy in observational studies (Grundy et al., 2019).",
+        "source": 2
+      },
+      "sections.patient_teaching.2": {
+        "status": "supported",
+        "quote": "They include a heart-healthy eating plan , weight management , and regular physical activity .",
+        "source": 0
+      },
+      "sections.patient_teaching.3": {
+        "status": "not_found"
+      }
+    }
+  }
+}

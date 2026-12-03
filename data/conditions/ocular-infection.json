@@ -1,0 +1,444 @@
+{
+  "id": "ocular-infection",
+  "category": "conditions",
+  "areas": [],
+  "es": {
+    "term": "Conjuntivitis (ojo rojo)",
+    "aliases": [
+      "conjuntivitis",
+      "ojo rojo",
+      "inflamación ocular",
+      "infección ocular",
+      "conjunctivitis",
+      "pink eye"
+    ],
+    "summary": "Inflamación aguda de la conjuntiva causada por bacterias, virus o alérgenos, caracterizada por enrojecimiento y secreción.",
+    "key_points": [
+      "Puede ser bacteriana, viral o alérgica; la transmisión es principalmente por contacto directo.",
+      "El diagnóstico se basa en la clínica; cultivo solo si se sospecha bacterias resistentes.",
+      "El tratamiento incluye antibióticos tópicos para formas bacterianas y lubricantes para alérgicas.",
+      "Complicaciones graves incluyen queratitis y pérdida de visión si no se trata."
+    ],
+    "sections": {
+      "pathophysiology": [
+        "Patógeno invade la conjuntiva y provoca respuesta inflamatoria local.",
+        "Liberación de mediadores (histamina, prostaglandinas) genera vasodilatación y edema.",
+        "Se produce aumento de secreción mucosa y purulenta."
+      ],
+      "risk_factors": [
+        "Contacto cercano con personas infectadas (niños en guarderías).",
+        "Higiene ocular deficiente (uso compartido de toallas o maquillaje).",
+        "Uso prolongado de lentes de contacto sucios.",
+        "Alergias estacionales o exposición a irritantes."
+      ],
+      "signs_symptoms": [
+        "Enrojecimiento difuso de la esclera y la conjuntiva.",
+        "Secreción mucosa o purulenta que puede formar costras.",
+        "Prurito, sensación de cuerpo extraño y lagrimeo.",
+        "Fotofobia leve y posible edema de los párpados."
+      ],
+      "diagnostics": [
+        "Examen visual con lámpara de hendidura para observar la membrana conjuntival.",
+        "Cultivo de secreción solo si se sospecha infección bacteriana resistente.",
+        "Prueba de fluoresceína para descartar erosiones corneales."
+      ],
+      "treatment": [
+        "Antibióticos tópicos (p. ej., ciprofloxacino, tobramicina) para conjuntivitis bacteriana.",
+        "Gotas antihistamínicas o estabilizadoras de mastocitos para forma alérgica.",
+        "Compresas tibias para aliviar edema y promover drenaje.",
+        "Lubricantes o lágrimas artificiales para irritación y sequedad."
+      ],
+      "complications": [
+        "Queratitis secundaria por rascado o infección prolongada.",
+        "Uveítis si la inflamación se extiende a estructuras internas.",
+        "Cicatrización corneal que puede afectar la visión."
+      ],
+      "nursing_care": [
+        "Evaluar frecuencia, tipo de secreción y grado de enrojecimiento cada 4‑6 h.",
+        "Aplicar compresas tibias 10‑15 min, 3‑4 veces al día.",
+        "Administrar gotas oftálmicas según prescripción, asegurando técnica aséptica.",
+        "Promover higiene de manos y evitar compartir objetos personales."
+      ],
+      "patient_teaching": [
+        "Lavarse las manos antes y después de tocar los ojos.",
+        "No usar maquillaje ni lentes de contacto hasta que la infección se haya resuelto.",
+        "Aplicar la medicación ocular según indicaciones, sin tocar el frasco.",
+        "Buscar atención si el dolor aumenta, visión borrosa o secreción persiste >7 días."
+      ]
+    },
+    "care_plans": [
+      {
+        "diagnosis": "Riesgo de infección",
+        "type": "risk",
+        "related_to": [
+          "contacto con secreciones infectadas",
+          "higiene ocular deficiente",
+          "uso compartido de lentes de contacto"
+        ],
+        "evidenced_by": [],
+        "outcomes": [
+          "NOC: Prevención de infección: ausencia de signos de infección ocular en 48 h",
+          "NOC: Conocimiento de medidas de higiene: 100 % del paciente demuestra técnica correcta de lavado de manos"
+        ],
+        "interventions": [
+          {
+            "action": "Enseñar técnica de lavado de manos antes y después de tocar los ojos.",
+            "rationale": "Reduce la transmisión de microorganismos a la conjuntiva."
+          },
+          {
+            "action": "Instruir al paciente a no compartir toallas, maquillaje o lentes de contacto.",
+            "rationale": "Evita la exposición a agentes patógenos contaminados."
+          },
+          {
+            "action": "Revisar diariamente la integridad de la piel periorbitaria y la presencia de secreción.",
+            "rationale": "Detecta precozmente signos de infección secundaria."
+          },
+          {
+            "action": "Aplicar compresas tibias según indicación para favorecer drenaje y reducir colonización bacteriana.",
+            "rationale": "Mejora la circulación local y disminuye la carga microbiana."
+          }
+        ]
+      },
+      {
+        "diagnosis": "Dolor agudo",
+        "type": "actual",
+        "related_to": [],
+        "evidenced_by": [
+          "enrojecimiento ocular",
+          "secreción purulenta",
+          "sensación de ardor o picor"
+        ],
+        "outcomes": [
+          "NOC: Control del dolor: dolor ocular ≤ 3 en escala de 0‑10 en 24 h",
+          "NOC: Confort ocular: paciente reporta disminución del prurito y fotofobia"
+        ],
+        "interventions": [
+          {
+            "action": "Administrar gotas oftálmicas analgésicas o antiinflamatorias según prescripción.",
+            "rationale": "Alivian la irritación y reducen la inflamación local."
+          },
+          {
+            "action": "Aplicar compresas tibias sobre los párpados durante 10 min, 3‑4 veces al día.",
+            "rationale": "Disminuye el edema y el dolor mediante efecto calmante."
+          },
+          {
+            "action": "Evaluar nivel de dolor usando escala numérica cada 4 h.",
+            "rationale": "Permite ajustar intervenciones y asegurar control adecuado."
+          },
+          {
+            "action": "Educar al paciente sobre evitar frotar los ojos.",
+            "rationale": "Previene irritación adicional y posible daño corneal."
+          },
+          {
+            "action": "Mantener ambiente con iluminación suave y evitar luz brillante directa.",
+            "rationale": "Reduce la fotofobia y el malestar ocular."
+          }
+        ]
+      }
+    ]
+  },
+  "en": {
+    "term": "Conjunctivitis (red eye)",
+    "aliases": [
+      "conjunctivitis",
+      "red eye",
+      "ocular inflammation",
+      "eye infection",
+      "pink eye"
+    ],
+    "summary": "Acute inflammation of the conjunctiva caused by bacteria, viruses, or allergens, characterized by redness and discharge.",
+    "key_points": [
+      "Can be bacterial, viral, or allergic; transmission is mainly by direct contact.",
+      "Diagnosis is clinical; culture only if resistant bacteria are suspected.",
+      "Treatment includes topical antibiotics for bacterial forms and lubricants for allergic forms.",
+      "Severe complications include keratitis and vision loss if untreated."
+    ],
+    "sections": {
+      "pathophysiology": [
+        "Pathogen invades the conjunctiva and triggers a local inflammatory response.",
+        "Release of mediators (histamine, prostaglandins) causes vasodilation and edema.",
+        "Increased mucous and purulent secretion occurs."
+      ],
+      "risk_factors": [
+        "Close contact with infected individuals (children in daycare).",
+        "Poor eye hygiene (sharing towels or makeup).",
+        "Prolonged use of dirty contact lenses.",
+        "Seasonal allergies or exposure to irritants."
+      ],
+      "signs_symptoms": [
+        "Diffuse redness of the sclera and conjunctiva.",
+        "Mucous or purulent discharge that may crust.",
+        "Itching, foreign body sensation, and tearing.",
+        "Mild photophobia and possible eyelid edema."
+      ],
+      "diagnostics": [
+        "Visual exam with slit lamp to observe conjunctival membrane.",
+        "Secretion culture only if resistant bacterial infection is suspected.",
+        "Fluorescein test to rule out corneal erosions."
+      ],
+      "treatment": [
+        "Topical antibiotics (e.g., ciprofloxacin, tobramycin) for bacterial conjunctivitis.",
+        "Antihistamine or mast cell stabilizer drops for allergic form.",
+        "Warm compresses to relieve edema and promote drainage.",
+        "Lubricants or artificial tears for irritation and dryness."
+      ],
+      "complications": [
+        "Secondary keratitis from scratching or prolonged infection.",
+        "Uveitis if inflammation extends to internal structures.",
+        "Corneal scarring that may affect vision."
+      ],
+      "nursing_care": [
+        "Assess frequency, type of discharge, and degree of redness every 4‑6 h.",
+        "Apply warm compresses 10‑15 min, 3‑4 times daily.",
+        "Administer ophthalmic drops per prescription, ensuring aseptic technique.",
+        "Promote hand hygiene and avoid sharing personal items."
+      ],
+      "patient_teaching": [
+        "Wash hands before and after touching eyes.",
+        "Do not use makeup or contact lenses until infection resolves.",
+        "Apply eye medication as directed, without touching the bottle.",
+        "Seek care if pain increases, vision blurs, or discharge persists >7 days."
+      ]
+    },
+    "care_plans": [
+      {
+        "diagnosis": "Risk for infection",
+        "type": "risk",
+        "related_to": [
+          "contact with infected secretions",
+          "poor eye hygiene",
+          "sharing contact lenses"
+        ],
+        "evidenced_by": [],
+        "outcomes": [
+          "NOC: Infection Prevention: absence of ocular infection signs within 48 h",
+          "NOC: Knowledge of hygiene measures: 100 % of patient demonstrates correct hand‑washing technique"
+        ],
+        "interventions": [
+          {
+            "action": "Teach hand‑washing technique before and after touching eyes.",
+            "rationale": "Reduces transmission of microorganisms to the conjunctiva."
+          },
+          {
+            "action": "Instruct patient not to share towels, makeup, or contact lenses.",
+            "rationale": "Prevents exposure to contaminated pathogens."
+          },
+          {
+            "action": "Daily inspect periorbital skin integrity and presence of discharge.",
+            "rationale": "Early detection of secondary infection signs."
+          },
+          {
+            "action": "Apply warm compresses as indicated to promote drainage and reduce bacterial colonization.",
+            "rationale": "Improves local circulation and decreases microbial load."
+          }
+        ]
+      },
+      {
+        "diagnosis": "Acute pain",
+        "type": "actual",
+        "related_to": [],
+        "evidenced_by": [
+          "ocular redness",
+          "purulent discharge",
+          "burning or itching sensation"
+        ],
+        "outcomes": [
+          "NOC: Pain Control: ocular pain ≤ 3 on 0‑10 scale within 24 h",
+          "NOC: Ocular Comfort: patient reports decreased itching and photophobia"
+        ],
+        "interventions": [
+          {
+            "action": "Administer analgesic or anti‑inflammatory ophthalmic drops per prescription.",
+            "rationale": "Alleviate irritation and reduce local inflammation."
+          },
+          {
+            "action": "Apply warm compresses to eyelids for 10 min, 3‑4 times daily.",
+            "rationale": "Reduces edema and pain through a calming effect."
+          },
+          {
+            "action": "Assess pain level using numeric scale every 4 h.",
+            "rationale": "Allows adjustment of interventions and ensures adequate control."
+          },
+          {
+            "action": "Educate patient to avoid rubbing eyes.",
+            "rationale": "Prevents additional irritation and potential corneal damage."
+          },
+          {
+            "action": "Maintain a softly lit environment and avoid direct bright light.",
+            "rationale": "Reduces photophobia and ocular discomfort."
+          }
+        ]
+      }
+    ]
+  },
+  "related": [
+    "bacterial-conjunctivitis",
+    "viral-conjunctivitis",
+    "stye",
+    "keratitis",
+    "ocular-allergy"
+  ],
+  "sources": [
+    {
+      "name": "MedlinePlus: Eye Infections",
+      "publisher": "National Library of Medicine",
+      "url": "https://medlineplus.gov/eyeinfections.html",
+      "lang": "en"
+    },
+    {
+      "name": "MedlinePlus en español: Infecciones de los ojos",
+      "publisher": "National Library of Medicine",
+      "url": "https://medlineplus.gov/spanish/eyeinfections.html",
+      "lang": "es"
+    },
+    {
+      "name": "Pharmacology for Nurses: Ocular Anti-inflammatories and Anti-infectives",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/pharmacology/pages/38-2-ocular-anti-inflammatories-and-anti-infectives",
+      "lang": "en",
+      "license": {
+        "name": "CC BY-NC-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+      }
+    },
+    {
+      "name": "Clinical Nursing Skills: Infection Cycle",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/clinical-nursing-skills/pages/6-1-infection-cycle",
+      "lang": "en",
+      "license": {
+        "name": "CC BY-NC-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+      }
+    }
+  ],
+  "ai_drafted": true,
+  "verified": false,
+  "updated": "2026-12-03",
+  "factcheck": {
+    "checked": "2026-12-03",
+    "model": "qwen/qwen3.8-27b",
+    "counts": {
+      "supported": 6,
+      "not_found": 28,
+      "contradicted": 0,
+      "total": 34
+    },
+    "claims": {
+      "summary.0": {
+        "status": "not_found"
+      },
+      "key_points.0": {
+        "status": "not_found"
+      },
+      "key_points.1": {
+        "status": "not_found"
+      },
+      "key_points.2": {
+        "status": "not_found"
+      },
+      "key_points.3": {
+        "status": "not_found"
+      },
+      "sections.pathophysiology.0": {
+        "status": "not_found"
+      },
+      "sections.pathophysiology.1": {
+        "status": "not_found"
+      },
+      "sections.pathophysiology.2": {
+        "status": "not_found"
+      },
+      "sections.risk_factors.0": {
+        "status": "not_found"
+      },
+      "sections.risk_factors.1": {
+        "status": "not_found"
+      },
+      "sections.risk_factors.2": {
+        "status": "not_found"
+      },
+      "sections.risk_factors.3": {
+        "status": "not_found"
+      },
+      "sections.signs_symptoms.0": {
+        "status": "not_found"
+      },
+      "sections.signs_symptoms.1": {
+        "status": "not_found"
+      },
+      "sections.signs_symptoms.2": {
+        "status": "supported",
+        "quote": "Foreign body sensation Pruritus of eyes Excessive watering of the eyes",
+        "source": 2
+      },
+      "sections.signs_symptoms.3": {
+        "status": "not_found"
+      },
+      "sections.diagnostics.0": {
+        "status": "not_found"
+      },
+      "sections.diagnostics.1": {
+        "status": "not_found"
+      },
+      "sections.diagnostics.2": {
+        "status": "not_found"
+      },
+      "sections.treatment.0": {
+        "status": "supported",
+        "quote": "Ciprofloxacin hydrochloride 0.3% ( Ciloxan ) For bacterial conjunctivitis: Ophthalmic dosage (ointment): ½-inch strip of ointment in the affected eye(s) 3 times a day for the first 2 days, then a ½-inch strip in the affected eye(s) 2 times a day for the next 5 days.",
+        "source": 2
+      },
+      "sections.treatment.1": {
+        "status": "not_found"
+      },
+      "sections.treatment.2": {
+        "status": "supported",
+        "quote": "Apply warm, wet compresses over affected eye(s) to help reduce inflammation and/or discomfort.",
+        "source": 2
+      },
+      "sections.treatment.3": {
+        "status": "not_found"
+      },
+      "sections.complications.0": {
+        "status": "not_found"
+      },
+      "sections.complications.1": {
+        "status": "not_found"
+      },
+      "sections.complications.2": {
+        "status": "supported",
+        "quote": "If left untreated, these infections can cause serious eye problems, including corneal scarring, ocular perforation, and blindness as early as 24 hours after birth.",
+        "source": 2
+      },
+      "sections.nursing_care.0": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.1": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.2": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.3": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.0": {
+        "status": "supported",
+        "quote": "Wash off any eye makeup and wash hands thoroughly prior to medication administration.",
+        "source": 2
+      },
+      "sections.patient_teaching.1": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.2": {
+        "status": "supported",
+        "quote": "Be careful not to touch the tip of the vial to their eye or other surface to avoid the potential for eye injury or contamination.",
+        "source": 2
+      },
+      "sections.patient_teaching.3": {
+        "status": "not_found"
+      }
+    }
+  }
+}

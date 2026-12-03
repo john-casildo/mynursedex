@@ -1,0 +1,458 @@
+{
+  "id": "lactase-deficiency",
+  "category": "conditions",
+  "areas": [],
+  "es": {
+    "term": "Intolerancia a la lactosa",
+    "aliases": [
+      "intolerancia lactosa",
+      "intolerancia a la lactosa",
+      "deficiencia lactasa",
+      "malabsorción lactosa",
+      "síntomas lactosa",
+      "prueba aliento lactosa"
+    ],
+    "summary": "Incapacidad para digerir la lactosa por deficiencia de lactasa, produciendo síntomas gastrointestinales tras la ingesta de productos lácteos.",
+    "key_points": [
+      "La intolerancia se confirma con prueba de hidrógeno en el aliento >20 ppm.",
+      "Los síntomas principales son diarrea, gases y distensión abdominal.",
+      "El manejo incluye dieta libre de lactosa y suplementos de lactasa.",
+      "Puede provocar déficit de volumen y desequilibrio electrolítico por diarrea.",
+      "Se recomienda suplementación de calcio para evitar deficiencia ósea."
+    ],
+    "sections": {
+      "pathophysiology": [
+        "La lactasa, producida en el borde en cepillo del intestino delgado, hidroliza la lactosa en glucosa y galactosa.",
+        "Deficiencia de lactasa impide esta hidrólisis, dejando lactosa sin digerir en el lumen.",
+        "La lactosa no absorbida es fermentada por bacterias, generando gases y atrayendo agua al intestino."
+      ],
+      "risk_factors": [
+        "Edad avanzada (disminución natural de lactasa).",
+        "Origen étnico (poblaciones asiáticas, africanas, latinoamericanas).",
+        "Enfermedades que dañan el intestino delgado (celiaquía, gastroenteritis).",
+        "Uso prolongado de antibióticos que alteran la flora intestinal."
+      ],
+      "signs_symptoms": [
+        "Distensión abdominal y sensación de plenitud.",
+        "Flatulencia y eructos frecuentes.",
+        "Diarrea acuosa 1‑3 h después de ingerir lactosa.",
+        "Náuseas o cólicos abdominales."
+      ],
+      "diagnostics": [
+        "Prueba de hidrógeno en el aliento: aumento >20 ppm indica malabsorción.",
+        "Prueba de tolerancia a la lactosa: glucosa sérica <20 mg/dL después de 2 h.",
+        "Análisis de heces: pH bajo y presencia de grasa si hay malabsorción severa."
+      ],
+      "treatment": [
+        "Dieta libre de lactosa o reducción de alimentos que la contengan.",
+        "Suplementos de lactasa (p.ej., lactasa oral) antes de comidas con lactosa.",
+        "Calcio y vitamina D suplementados si la ingesta de lácteos es limitada.",
+        "Educación para leer etiquetas de alimentos y reconocer azúcares ocultos."
+      ],
+      "complications": [
+        "Déficit de volumen de líquidos por diarrea persistente.",
+        "Desequilibrio electrolítico (pérdida de Na+, K+).",
+        "Deficiencia de calcio y riesgo de osteopenia/osteoporosis.",
+        "Impacto en la calidad de vida y adherencia dietética."
+      ],
+      "nursing_care": [
+        "Evaluar frecuencia, consistencia y volumen de deposiciones.",
+        "Monitorear ingesta y salida de líquidos; registrar peso diario.",
+        "Observar signos de deshidratación: mucosas secas, turgencia cutánea.",
+        "Revisar resultados de pruebas de hidrógeno y glucosa.",
+        "Colaborar con nutricionista para plan de alimentos sin lactosa."
+      ],
+      "patient_teaching": [
+        "Identificar alimentos ricos en lactosa y alternativas sin lactosa.",
+        "Instruir uso de enzima lactasa 15‑30 min antes de consumir lactosa.",
+        "Enseñar a leer etiquetas: buscar \"lactosa\", \"suero de leche\", \"caseína\".",
+        "Recomendar fuentes de calcio no lácteas: vegetales de hoja verde, tofu, almendras.",
+        "Explicar la importancia de mantener hidratación adecuada."
+      ]
+    },
+    "care_plans": [
+      {
+        "diagnosis": "Déficit de volumen de líquidos",
+        "type": "actual",
+        "related_to": [
+          "diarrea",
+          "pérdida de líquidos",
+          "gases abdominales"
+        ],
+        "evidenced_by": [
+          "Diarrea > 3 L/día",
+          "Peso corporal ↓",
+          "Mucosas secas"
+        ],
+        "outcomes": [
+          "Balance hídrico: mantener ingesta ≥1500 mL/día",
+          "Peso corporal: mantener peso estable (±0,5 kg en 48 h)",
+          "Hidratación: mucosas húmedas y turgencia cutánea normal"
+        ],
+        "interventions": [
+          {
+            "action": "Registrar ingesta y salida de líquidos cada 4 h.",
+            "rationale": "Permite detectar déficit temprano y guiar reposición."
+          },
+          {
+            "action": "Ofrecer soluciones de rehidratación oral con 20‑30 mEq/L de Na+ y 100 mEq/L de glucosa.",
+            "rationale": "Facilita absorción de agua y electrolitos en el intestino."
+          },
+          {
+            "action": "Monitorear peso diario y comparar con peso basal.",
+            "rationale": "Cambio de peso refleja pérdida o ganancia de volumen."
+          },
+          {
+            "action": "Evaluar signos de deshidratación cada turno.",
+            "rationale": "Detecta complicaciones y permite intervención oportuna."
+          },
+          {
+            "action": "Colaborar con nutricionista para plan de alimentos bajos en lactosa y ricos en líquidos.",
+            "rationale": "Asegura aporte hídrico y nutricional adecuado."
+          }
+        ]
+      },
+      {
+        "diagnosis": "Riesgo de desequilibrio electrolítico",
+        "type": "risk",
+        "related_to": [
+          "diarrea",
+          "pérdida de Na+",
+          "pérdida de K+"
+        ],
+        "evidenced_by": [],
+        "outcomes": [
+          "Equilibrio electrolítico: Na+ 135‑145 mEq/L, K+ 3,5‑5,0 mEq/L",
+          "Estado nutricional: mantener calcio sérico >9 mg/dL"
+        ],
+        "interventions": [
+          {
+            "action": "Obtener electrolitos séricos (Na+, K+, Cl-) al ingreso y cada 24 h.",
+            "rationale": "Detecta alteraciones tempranas y guía reposición."
+          },
+          {
+            "action": "Administrar solución de rehidratación con contenido adecuado de Na+ y K+ según orden médica.",
+            "rationale": "Corrige déficit y previene complicaciones cardíacas y neuromusculares."
+          },
+          {
+            "action": "Educar al paciente sobre alimentos ricos en potasio (plátano, papaya) y bajo en sodio.",
+            "rationale": "Promueve autocuidado y equilibrio electrolítico."
+          },
+          {
+            "action": "Registrar signos de hipocalemia: debilidad muscular, arritmias.",
+            "rationale": "Permite intervención rápida ante desequilibrio."
+          },
+          {
+            "action": "Revisar y ajustar suplementos de calcio y vitamina D según laboratorio.",
+            "rationale": "Previene déficit óseo asociado a la restricción de lácteos."
+          }
+        ]
+      }
+    ]
+  },
+  "en": {
+    "term": "Lactose intolerance",
+    "aliases": [
+      "lactose intolerance",
+      "lactase deficiency",
+      "lactose malabsorption",
+      "lactose symptoms",
+      "lactose breath test"
+    ],
+    "summary": "Inability to digest lactose due to lactase deficiency, producing gastrointestinal symptoms after consuming dairy products.",
+    "key_points": [
+      "Intolerance is confirmed with a hydrogen breath test >20 ppm.",
+      "Main symptoms are diarrhea, gas, and abdominal distension.",
+      "Management includes a lactose‑free diet and lactase supplements.",
+      "It can cause volume depletion and electrolyte imbalance from diarrhea.",
+      "Calcium supplementation is recommended to prevent bone deficiency."
+    ],
+    "sections": {
+      "pathophysiology": [
+        "Lactase, produced on the brush border of the small intestine, hydrolyzes lactose into glucose and galactose.",
+        "Lactase deficiency prevents this hydrolysis, leaving lactose undigested in the lumen.",
+        "Undigested lactose is fermented by bacteria, producing gas and drawing water into the intestine."
+      ],
+      "risk_factors": [
+        "Advanced age (natural decline in lactase).",
+        "Ethnic origin (Asian, African, Latino populations).",
+        "Diseases that damage the small intestine (celiac disease, gastroenteritis).",
+        "Prolonged antibiotic use that alters gut flora."
+      ],
+      "signs_symptoms": [
+        "Abdominal distension and fullness sensation.",
+        "Frequent flatulence and belching.",
+        "Watery diarrhea 1‑3 h after ingesting lactose.",
+        "Nausea or abdominal cramps."
+      ],
+      "diagnostics": [
+        "Hydrogen breath test: increase >20 ppm indicates malabsorption.",
+        "Lactose tolerance test: serum glucose <20 mg/dL after 2 h.",
+        "Stool analysis: low pH and presence of fat if severe malabsorption."
+      ],
+      "treatment": [
+        "Lactose‑free diet or reduction of foods containing lactose.",
+        "Lactase supplements (e.g., oral lactase) before meals with lactose.",
+        "Calcium and vitamin D supplementation if dairy intake is limited.",
+        "Education to read food labels and recognize hidden sugars."
+      ],
+      "complications": [
+        "Volume depletion from persistent diarrhea.",
+        "Electrolyte imbalance (loss of Na⁺, K⁺).",
+        "Calcium deficiency and risk of osteopenia/osteoporosis.",
+        "Impact on quality of life and dietary adherence."
+      ],
+      "nursing_care": [
+        "Assess frequency, consistency, and volume of stools.",
+        "Monitor fluid intake and output; record daily weight.",
+        "Observe signs of dehydration: dry mucous membranes, skin turgor.",
+        "Review hydrogen and glucose test results.",
+        "Collaborate with a dietitian for a lactose‑free meal plan."
+      ],
+      "patient_teaching": [
+        "Identify foods high in lactose and lactose‑free alternatives.",
+        "Instruct use of lactase enzyme 15‑30 min before consuming lactose.",
+        "Teach label reading: look for \"lactose\", \"milk whey\", \"casein\".",
+        "Recommend non‑dairy calcium sources: leafy greens, tofu, almonds.",
+        "Explain the importance of adequate hydration."
+      ]
+    },
+    "care_plans": [
+      {
+        "diagnosis": "Deficient fluid volume",
+        "type": "actual",
+        "related_to": [
+          "diarrhea",
+          "fluid loss",
+          "abdominal gas"
+        ],
+        "evidenced_by": [
+          "Diarrhea >3 L/day",
+          "Weight loss",
+          "Dry mucous membranes"
+        ],
+        "outcomes": [
+          "Fluid balance: maintain intake ≥1500 mL/day",
+          "Weight: maintain stable weight (±0.5 kg in 48 h)",
+          "Hydration: moist mucous membranes and normal skin turgor"
+        ],
+        "interventions": [
+          {
+            "action": "Record fluid intake and output every 4 h.",
+            "rationale": "Allows early detection of deficit and guides replacement."
+          },
+          {
+            "action": "Offer oral rehydration solutions with 20‑30 mEq/L Na⁺ and 100 mEq/L glucose.",
+            "rationale": "Facilitates absorption of water and electrolytes in the intestine."
+          },
+          {
+            "action": "Monitor daily weight and compare with baseline weight.",
+            "rationale": "Weight change reflects loss or gain of volume."
+          },
+          {
+            "action": "Assess dehydration signs each shift.",
+            "rationale": "Detects complications and allows timely intervention."
+          },
+          {
+            "action": "Collaborate with a dietitian for a low‑lactose, liquid‑rich meal plan.",
+            "rationale": "Ensures adequate fluid and nutritional intake."
+          }
+        ]
+      },
+      {
+        "diagnosis": "Risk for electrolyte imbalance",
+        "type": "risk",
+        "related_to": [
+          "diarrhea",
+          "Na⁺ loss",
+          "K⁺ loss"
+        ],
+        "evidenced_by": [],
+        "outcomes": [
+          "Electrolyte balance: Na⁺ 135‑145 mEq/L, K⁺ 3.5‑5.0 mEq/L",
+          "Nutritional status: maintain serum calcium >9 mg/dL"
+        ],
+        "interventions": [
+          {
+            "action": "Obtain serum electrolytes (Na⁺, K⁺, Cl⁻) at admission and every 24 h.",
+            "rationale": "Detects early changes and guides replacement."
+          },
+          {
+            "action": "Administer rehydration solution with appropriate Na⁺ and K⁺ per physician order.",
+            "rationale": "Corrects deficits and prevents cardiac and neuromuscular complications."
+          },
+          {
+            "action": "Educate patient on potassium‑rich foods (banana, papaya) and low‑sodium foods.",
+            "rationale": "Promotes self‑care and electrolyte balance."
+          },
+          {
+            "action": "Document signs of hypokalemia: muscle weakness, arrhythmias.",
+            "rationale": "Allows rapid intervention for imbalance."
+          },
+          {
+            "action": "Review and adjust calcium and vitamin D supplements per labs.",
+            "rationale": "Prevents bone deficiency associated with dairy restriction."
+          }
+        ]
+      }
+    ]
+  },
+  "related": [
+    "lactose-intolerance",
+    "malabsorption",
+    "dehydration",
+    "electrolyte-imbalance",
+    "calcium-deficiency"
+  ],
+  "sources": [
+    {
+      "name": "MedlinePlus: Lactose Intolerance",
+      "publisher": "National Library of Medicine",
+      "url": "https://medlineplus.gov/lactoseintolerance.html",
+      "lang": "en"
+    },
+    {
+      "name": "Medical-Surgical Nursing: Anemias",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/medical-surgical-nursing/pages/16-1-anemias",
+      "lang": "en",
+      "license": {
+        "name": "CC BY-NC-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+      }
+    }
+  ],
+  "ai_drafted": true,
+  "verified": false,
+  "updated": "2026-12-03",
+  "factcheck": {
+    "checked": "2026-12-03",
+    "model": "qwen/qwen3.8-27b",
+    "counts": {
+      "supported": 2,
+      "not_found": 36,
+      "contradicted": 0,
+      "total": 38
+    },
+    "claims": {
+      "summary.0": {
+        "status": "supported",
+        "quote": "Lactose intolerance means that you cannot digest foods with lactose in them.",
+        "source": 0
+      },
+      "key_points.0": {
+        "status": "not_found"
+      },
+      "key_points.1": {
+        "status": "supported",
+        "quote": "You may also have: Gas Diarrhea Swelling in your stomach",
+        "source": 0
+      },
+      "key_points.2": {
+        "status": "not_found"
+      },
+      "key_points.3": {
+        "status": "not_found"
+      },
+      "key_points.4": {
+        "status": "not_found"
+      },
+      "sections.pathophysiology.0": {
+        "status": "not_found"
+      },
+      "sections.pathophysiology.1": {
+        "status": "not_found"
+      },
+      "sections.pathophysiology.2": {
+        "status": "not_found"
+      },
+      "sections.risk_factors.0": {
+        "status": "not_found"
+      },
+      "sections.risk_factors.1": {
+        "status": "not_found"
+      },
+      "sections.risk_factors.2": {
+        "status": "not_found"
+      },
+      "sections.risk_factors.3": {
+        "status": "not_found"
+      },
+      "sections.signs_symptoms.0": {
+        "status": "not_found"
+      },
+      "sections.signs_symptoms.1": {
+        "status": "not_found"
+      },
+      "sections.signs_symptoms.2": {
+        "status": "not_found"
+      },
+      "sections.signs_symptoms.3": {
+        "status": "not_found"
+      },
+      "sections.diagnostics.0": {
+        "status": "not_found"
+      },
+      "sections.diagnostics.1": {
+        "status": "not_found"
+      },
+      "sections.diagnostics.2": {
+        "status": "not_found"
+      },
+      "sections.treatment.0": {
+        "status": "not_found"
+      },
+      "sections.treatment.1": {
+        "status": "not_found"
+      },
+      "sections.treatment.2": {
+        "status": "not_found"
+      },
+      "sections.treatment.3": {
+        "status": "not_found"
+      },
+      "sections.complications.0": {
+        "status": "not_found"
+      },
+      "sections.complications.1": {
+        "status": "not_found"
+      },
+      "sections.complications.2": {
+        "status": "not_found"
+      },
+      "sections.complications.3": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.0": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.1": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.2": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.3": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.4": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.0": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.1": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.2": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.3": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.4": {
+        "status": "not_found"
+      }
+    }
+  }
+}
