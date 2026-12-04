@@ -1,0 +1,471 @@
+{
+  "id": "fetal-distress",
+  "category": "conditions",
+  "areas": [
+    "obstetrics"
+  ],
+  "es": {
+    "term": "Sufrimiento fetal (distress fetal)",
+    "aliases": [
+      "distress fetal",
+      "sufrimiento fetal",
+      "hipoxia fetal",
+      "estrés fetal",
+      "fetal distress",
+      "sufrimiento del feto"
+    ],
+    "summary": "Alteración de la oxigenación y perfusión del feto que se manifiesta durante el trabajo de parto.",
+    "key_points": [
+      "Se detecta principalmente por patrones anormales de la frecuencia cardíaca fetal (FCF).",
+      "Causas comunes: insuficiencia placentaria, hipoxia materna, infección, meconio en líquido amniótico.",
+      "El manejo incluye reposición de oxígeno materno, hidratación y, si es necesario, cesárea de urgencia.",
+      "Complicaciones pueden incluir asfixia neonatal, encefalopatía hipóxica‑isquémica y muerte intrauterina."
+    ],
+    "sections": {
+      "pathophysiology": [
+        "Hipoperfusión placentaria reduce el suministro de O₂ al feto.",
+        "Disminución de la saturación fetal genera acidosis metabólica.",
+        "El estrés fetal activa la respuesta simpática, alterando la FCF.",
+        "Si persiste, se produce daño neuronal irreversible."
+      ],
+      "risk_factors": [
+        "Hipertensión materna y preeclampsia.",
+        "Diabetes gestacional mal controlada.",
+        "Embarazo posttérmino o placenta previa.",
+        "Infección intraamniótica (chorioamnionitis)."
+      ],
+      "signs_symptoms": [
+        "Patrón de FCF <110 o >160 latidos/minuto.",
+        "Desaceleraciones variables o tardías prolongadas.",
+        "Reducción de la variabilidad de la FCF.",
+        "Presencia de meconio en líquido amniótico."
+      ],
+      "diagnostics": [
+        "Monitorización electrónica de la FCF (CTG).",
+        "Arteria umbilical: pH <7.20 indica acidosis fetal.",
+        "Ecografía Doppler para flujo placentario.",
+        "Lactato fetal >4 mmol/L sugiere hipoxia."
+      ],
+      "treatment": [
+        "Oxígeno suplementario a la madre (10 L/min vía máscara).",
+        "Reposición de volumen intravenoso (solución salina al 0.9%).",
+        "Cambiar posición materna a decúbito lateral izquierdo.",
+        "Administrar tocolíticos si hay hipertonía uterina.",
+        "Cesárea de urgencia si no mejora la FCF."
+      ],
+      "complications": [
+        "Asfixia neonatal y necesidad de reanimación.",
+        "Encefalopatía hipóxica‑isquémica.",
+        "Neumonía por aspiración de meconio.",
+        "Muerte fetal intrauterina."
+      ],
+      "nursing_care": [
+        "Monitorizar continuamente la FCF y registrar patrones.",
+        "Evaluar signos de hipoxia materna (saturación <94%).",
+        "Mantener vía aérea materna libre y administrar oxígeno.",
+        "Preparar equipo de reanimación neonatal.",
+        "Comunicar cambios al equipo obstétrico de forma oportuna."
+      ],
+      "patient_teaching": [
+        "Explicar la importancia del monitoreo fetal y los signos de alarma.",
+        "Instruir sobre respiración profunda y relajación para mejorar oxigenación.",
+        "Informar sobre la posible necesidad de cesárea de urgencia.",
+        "Reforzar la adherencia a controles prenatales y control de la glucosa."
+      ]
+    },
+    "care_plans": [
+      {
+        "diagnosis": "Riesgo de perfusión tisular cerebral ineficaz",
+        "type": "risk",
+        "related_to": [
+          "hipoxia fetal",
+          "acidosis fetal",
+          "hipertensión materna",
+          "placenta insuficiente"
+        ],
+        "evidenced_by": [],
+        "outcomes": [
+          "NOC: Perfusión tisular cerebral – Mantener pH arterial fetal ≥7.20",
+          "NOC: Estado neurológico neonatal – Ausencia de signos de depresión neurológica al 24 h"
+        ],
+        "interventions": [
+          {
+            "action": "Colocar a la madre en decúbito lateral izquierdo y administrar oxígeno al 100 % mediante máscara facial.",
+            "rationale": "Mejora el flujo sanguíneo uteroplacentario y aumenta la oxigenación fetal."
+          },
+          {
+            "action": "Iniciar hidratación intravenosa con solución salina al 0.9% para optimizar el volumen circulatorio.",
+            "rationale": "Aumenta el gasto cardíaco materno y la perfusión placentaria."
+          },
+          {
+            "action": "Notificar inmediatamente al obstetra cualquier desaceleración tardía o pérdida de variabilidad en la FCF.",
+            "rationale": "Permite intervención temprana para prevenir daño cerebral fetal."
+          },
+          {
+            "action": "Preparar y revisar el equipo de reanimación neonatal antes del parto.",
+            "rationale": "Facilita una respuesta rápida si ocurre asfixia al nacer."
+          }
+        ]
+      },
+      {
+        "diagnosis": "Riesgo de desequilibrio de volumen de líquidos",
+        "type": "risk",
+        "related_to": [
+          "hipertensión materna",
+          "diabetes gestacional",
+          "hemorragia posparto",
+          "uso de tocolíticos"
+        ],
+        "evidenced_by": [],
+        "outcomes": [
+          "NOC: Balance hídrico – Mantener presión arterial materna dentro de 110‑130/70‑85 mmHg",
+          "NOC: Estado de hidratación – Peso materno estable sin ganancia >1 kg en 24 h"
+        ],
+        "interventions": [
+          {
+            "action": "Evaluar signos de hipovolemia (taquicardia, hipotensión, mucosas secas) cada hora.",
+            "rationale": "Detecta rápidamente alteraciones del volumen intravascular."
+          },
+          {
+            "action": "Administrar fluidos intravenosos según orden médica y monitorizar ingesta y salida de líquidos.",
+            "rationale": "Mantiene el equilibrio hídrico y la perfusión placentaria."
+          },
+          {
+            "action": "Registrar peso materno y diuresis cada 4 h.",
+            "rationale": "Proporciona datos objetivos del estado de volumen."
+          },
+          {
+            "action": "Educar a la madre sobre la importancia de la ingesta adecuada de líquidos durante el trabajo de parto.",
+            "rationale": "Previene la deshidratación y favorece la perfusión fetal."
+          }
+        ]
+      }
+    ]
+  },
+  "en": {
+    "term": "Fetal distress (fetal distress)",
+    "aliases": [
+      "fetal distress"
+    ],
+    "summary": "Alteration of fetal oxygenation and perfusion that manifests during labor.",
+    "key_points": [
+      "Detected primarily by abnormal fetal heart rate (FHR) patterns.",
+      "Common causes: placental insufficiency, maternal hypoxia, infection, meconium in amniotic fluid.",
+      "Management includes maternal oxygen supplementation, hydration, and, if necessary, emergency cesarean.",
+      "Complications may include neonatal asphyxia, hypoxic‑ischemic encephalopathy, and intrauterine death."
+    ],
+    "sections": {
+      "pathophysiology": [
+        "Placental hypoperfusion reduces O₂ supply to the fetus.",
+        "Reduced fetal saturation causes metabolic acidosis.",
+        "Fetal stress activates the sympathetic response, altering the FHR.",
+        "If persistent, irreversible neuronal damage occurs."
+      ],
+      "risk_factors": [
+        "Maternal hypertension and preeclampsia.",
+        "Poorly controlled gestational diabetes.",
+        "Post‑term pregnancy or placenta previa.",
+        "Intraamniotic infection (chorioamnionitis)."
+      ],
+      "signs_symptoms": [
+        "FHR pattern <110 or >160 beats/min.",
+        "Variable or prolonged late decelerations.",
+        "Reduced FHR variability.",
+        "Presence of meconium in amniotic fluid."
+      ],
+      "diagnostics": [
+        "Electronic fetal monitoring (CTG).",
+        "Umbilical artery pH <7.20 indicates fetal acidosis.",
+        "Doppler ultrasound for placental flow.",
+        "Fetal lactate >4 mmol/L suggests hypoxia."
+      ],
+      "treatment": [
+        "Supplemental maternal oxygen (10 L/min via mask).",
+        "Intravenous volume replacement (0.9% saline).",
+        "Change maternal position to left lateral decubitus.",
+        "Administer tocolytics if uterine hypertonicity present.",
+        "Emergency cesarean if FHR does not improve."
+      ],
+      "complications": [
+        "Neonatal asphyxia and need for resuscitation.",
+        "Hypoxic‑ischemic encephalopathy.",
+        "Meconium aspiration pneumonia.",
+        "Intrauterine fetal death."
+      ],
+      "nursing_care": [
+        "Continuously monitor and record FHR patterns.",
+        "Assess maternal hypoxia signs (saturation <94%).",
+        "Maintain clear maternal airway and administer oxygen.",
+        "Prepare neonatal resuscitation equipment.",
+        "Communicate changes promptly to the obstetric team."
+      ],
+      "patient_teaching": [
+        "Explain the importance of fetal monitoring and warning signs.",
+        "Instruct on deep breathing and relaxation to improve oxygenation.",
+        "Inform about possible need for emergency cesarean.",
+        "Reinforce adherence to prenatal visits and glucose control."
+      ]
+    },
+    "care_plans": [
+      {
+        "diagnosis": "Risk for ineffective cerebral tissue perfusion",
+        "type": "risk",
+        "related_to": [
+          "fetal distress",
+          "fetal acidosis",
+          "maternal hypertension",
+          "placental insufficiency"
+        ],
+        "evidenced_by": [],
+        "outcomes": [
+          "NOC: Cerebral tissue perfusion – Maintain fetal arterial pH ≥7.20",
+          "NOC: Neonatal neurological status – Absence of signs of neurological depression at 24 h"
+        ],
+        "interventions": [
+          {
+            "action": "Place the mother in left lateral decubitus and administer 100 % oxygen via facial mask.",
+            "rationale": "Improves uteroplacental blood flow and increases fetal oxygenation."
+          },
+          {
+            "action": "Initiate intravenous hydration with 0.9% saline to optimize circulating volume.",
+            "rationale": "Increases maternal cardiac output and placental perfusion."
+          },
+          {
+            "action": "Immediately notify the obstetrician of any late deceleration or loss of variability in the FHR.",
+            "rationale": "Allows early intervention to prevent fetal brain injury."
+          },
+          {
+            "action": "Prepare and review neonatal resuscitation equipment before delivery.",
+            "rationale": "Facilitates rapid response if neonatal asphyxia occurs."
+          }
+        ]
+      },
+      {
+        "diagnosis": "Risk for imbalanced fluid volume",
+        "type": "risk",
+        "related_to": [
+          "maternal hypertension",
+          "gestational diabetes",
+          "postpartum hemorrhage",
+          "use of tocolytics"
+        ],
+        "evidenced_by": [],
+        "outcomes": [
+          "NOC: Fluid balance – Maintain maternal blood pressure within 110‑130/70‑85 mmHg",
+          "NOC: Hydration status – Maternal weight stable without gain >1 kg in 24 h"
+        ],
+        "interventions": [
+          {
+            "action": "Assess signs of hypovolemia (tachycardia, hypotension, dry mucous membranes) hourly.",
+            "rationale": "Rapidly detects intravascular volume changes."
+          },
+          {
+            "action": "Administer intravenous fluids per medical order and monitor intake and output.",
+            "rationale": "Maintains fluid balance and placental perfusion."
+          },
+          {
+            "action": "Record maternal weight and diuresis every 4 h.",
+            "rationale": "Provides objective data on volume status."
+          },
+          {
+            "action": "Educate the mother on the importance of adequate fluid intake during labor.",
+            "rationale": "Prevents dehydration and supports fetal perfusion."
+          }
+        ]
+      }
+    ]
+  },
+  "related": [
+    "meconium-aspiration",
+    "uteroplacental-insufficiency",
+    "fetal-hypoxia",
+    "cesarean-delivery",
+    "intrauterine-growth-restriction"
+  ],
+  "sources": [
+    {
+      "name": "MedlinePlus: Uncommon Infant and Newborn Problems",
+      "publisher": "National Library of Medicine",
+      "url": "https://medlineplus.gov/uncommoninfantandnewbornproblems.html",
+      "lang": "en"
+    },
+    {
+      "name": "Maternal-Newborn Nursing: Cesarean Section",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/maternal-newborn-nursing/pages/19-6-cesarean-section",
+      "lang": "en",
+      "license": {
+        "name": "CC BY-NC-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+      }
+    },
+    {
+      "name": "Maternal-Newborn Nursing: Obstetrical Conditions Affecting Labor and Birth",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/maternal-newborn-nursing/pages/19-3-obstetrical-conditions-affecting-labor-and-birth",
+      "lang": "en",
+      "license": {
+        "name": "CC BY-NC-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+      }
+    }
+  ],
+  "ai_drafted": true,
+  "verified": false,
+  "updated": "2026-12-04",
+  "factcheck": {
+    "checked": "2026-12-04",
+    "model": "qwen/qwen3.8-27b",
+    "counts": {
+      "supported": 12,
+      "not_found": 26,
+      "contradicted": 1,
+      "total": 39
+    },
+    "claims": {
+      "summary.0": {
+        "status": "supported",
+        "quote": "The placenta is affected by hypertension, and perfusion of oxygen and nutrients is decreased to the fetus, which can cause fetal distress prior to or during labor.",
+        "source": 1
+      },
+      "key_points.0": {
+        "status": "supported",
+        "quote": "Abnormal fetal heart rate suggesting fetal distress can be a cause for cesarean birth.",
+        "source": 1
+      },
+      "key_points.1": {
+        "status": "not_found"
+      },
+      "key_points.2": {
+        "status": "not_found"
+      },
+      "key_points.3": {
+        "status": "supported",
+        "quote": "Fetus/child Stillbirth Postmaturity syndrome NICU admission Meconium aspiration syndrome Neonatal convulsions Hypoxic-ischemic encephalopathy Brain injuries Infection Childhood obesity",
+        "source": 2
+      },
+      "sections.pathophysiology.0": {
+        "status": "supported",
+        "quote": "Uteroplacental insufficiency is the malfunction of the uterine vessels to supply enough oxygen and nutrients to the placenta and consequently to the fetus.",
+        "source": 1
+      },
+      "sections.pathophysiology.1": {
+        "status": "not_found"
+      },
+      "sections.pathophysiology.2": {
+        "status": "not_found"
+      },
+      "sections.pathophysiology.3": {
+        "status": "not_found"
+      },
+      "sections.risk_factors.0": {
+        "status": "not_found"
+      },
+      "sections.risk_factors.1": {
+        "status": "not_found"
+      },
+      "sections.risk_factors.2": {
+        "status": "not_found"
+      },
+      "sections.risk_factors.3": {
+        "status": "supported",
+        "quote": "Chorioamnionitis, also known as intraamniotic infection and inflammation, is the infection and inflammation of the amniotic fluid, placenta, fetus, fetal membranes, or decidua (ACOG, 2017b).",
+        "source": 2
+      },
+      "sections.signs_symptoms.0": {
+        "status": "not_found"
+      },
+      "sections.signs_symptoms.1": {
+        "status": "supported",
+        "quote": "Complications during labor consist of nonreassuring FHR tracings, such as variable and prolonged decelerations due to cord compression during uterine activity.",
+        "source": 2
+      },
+      "sections.signs_symptoms.2": {
+        "status": "not_found"
+      },
+      "sections.signs_symptoms.3": {
+        "status": "supported",
+        "quote": "Complications surrounding the amniotic fluid consist of meconium-stained fluid , oligohydramnios, polyhydramnios, and chorioamnionitis.",
+        "source": 2
+      },
+      "sections.diagnostics.0": {
+        "status": "supported",
+        "quote": "Refer to Chapter 16 Electronic Fetal and Uterine Contraction Monitoring for fetal monitor tracing s associated with fetal distress.",
+        "source": 2
+      },
+      "sections.diagnostics.1": {
+        "status": "not_found"
+      },
+      "sections.diagnostics.2": {
+        "status": "not_found"
+      },
+      "sections.diagnostics.3": {
+        "status": "not_found"
+      },
+      "sections.treatment.0": {
+        "status": "contradicted",
+        "quote": "Oxygen at 6 L/min via face mask",
+        "source": 2
+      },
+      "sections.treatment.1": {
+        "status": "not_found"
+      },
+      "sections.treatment.2": {
+        "status": "not_found"
+      },
+      "sections.treatment.3": {
+        "status": "not_found"
+      },
+      "sections.treatment.4": {
+        "status": "not_found"
+      },
+      "sections.complications.0": {
+        "status": "not_found"
+      },
+      "sections.complications.1": {
+        "status": "supported",
+        "quote": "Fetus/child Stillbirth Postmaturity syndrome NICU admission Meconium aspiration syndrome Neonatal convulsions Hypoxic-ischemic encephalopathy Brain injuries Infection Childhood obesity Table 19.9 Adverse Outcomes of Postterm Birth",
+        "source": 2
+      },
+      "sections.complications.2": {
+        "status": "supported",
+        "quote": "Meconium aspiration is the most common complication related to MSF and can lead to neonatal pneumonia.",
+        "source": 2
+      },
+      "sections.complications.3": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.0": {
+        "status": "supported",
+        "quote": "The nurse maintains continuous fetal monitoring for both FHR s, ensures blood is readily available, and has a sonography machine in the room to evaluate the presentation of the fetuses during labor.",
+        "source": 2
+      },
+      "sections.nursing_care.1": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.2": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.3": {
+        "status": "supported",
+        "quote": "The neonatal team is prepared for resuscitation if needed.",
+        "source": 2
+      },
+      "sections.nursing_care.4": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.0": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.1": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.2": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.3": {
+        "status": "not_found"
+      }
+    }
+  }
+}
