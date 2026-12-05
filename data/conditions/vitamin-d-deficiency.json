@@ -1,0 +1,516 @@
+{
+  "id": "vitamin-d-deficiency",
+  "category": "conditions",
+  "areas": [],
+  "es": {
+    "term": "Deficiencia de vitamina D",
+    "aliases": [
+      "deficiencia vitamina d",
+      "vitamina d baja",
+      "hipovitaminosis d",
+      "deficiencia d",
+      "baja vitamina d"
+    ],
+    "summary": "Estado en el que el organismo no posee suficiente vitamina D para mantener la absorción adecuada de calcio y la salud ósea.",
+    "key_points": [
+      "La vitamina D es esencial para la absorción intestinal de calcio y fósforo",
+      "La deficiencia puede producir osteomalacia en adultos y raquitismo en niños",
+      "Factores de riesgo incluyen poca exposición solar, piel oscura y edad avanzada",
+      "Los niveles séricos de 25‑hidroxivitamina D <20 ng/mL indican deficiencia",
+      "El tratamiento combina suplementos de vitamina D, calcio y exposición solar segura"
+    ],
+    "sections": {
+      "pathophysiology": [
+        "La piel sintetiza vitamina D3 tras exposición a radiación UVB",
+        "La vitamina D se hidroxila en hígado y riñón para formar 25‑OH‑D y 1,25‑OH‑D",
+        "1,25‑OH‑D aumenta la absorción intestinal de Ca²⁺ y fósforo",
+        "Sin suficiente vitamina D, el Ca²⁺ sérico disminuye y se activa la PTH"
+      ],
+      "risk_factors": [
+        "Exposición solar insuficiente (interiores, latitudes altas)",
+        "Piel oscura o uso frecuente de bloqueador solar",
+        "Edad >65 años, disminución de la capacidad cutánea",
+        "Obesidad, que atrapa vitamina D en tejido adiposo",
+        "Enfermedades malabsortivas (celiaquía, enfermedad inflamatoria intestinal)"
+      ],
+      "signs_symptoms": [
+        "Dolor óseo y muscular difuso",
+        "Debilidad y fatiga al realizar actividades cotidianas",
+        "Fracturas por fragilidad ósea",
+        "En niños: raquitismo con deformidades esqueléticas",
+        "En adultos: osteomalacia con pseudofracturas"
+      ],
+      "diagnostics": [
+        "25‑OH‑vitamina D <20 ng/mL (50 nmol/L) confirma deficiencia",
+        "Calcio sérico bajo o límite inferior normal",
+        "Fosfato sérico bajo o normal",
+        "PTH elevada indica hiperparatiroidismo secundario"
+      ],
+      "treatment": [
+        "Suplementación oral con colecalciferol (vitamina D3) o ergocalciferol (vitamina D2)",
+        "Aporte de calcio dietético o suplementos (500‑1000 mg/día)",
+        "Exposición solar segura 10‑15 min/día, cara y brazos sin bloqueador",
+        "Dieta rica en alimentos fortificados y pescados grasos",
+        "Reevaluar niveles de 25‑OH‑D a los 3‑6 meses"
+      ],
+      "complications": [
+        "Osteomalacia y fracturas en adultos",
+        "Raquitismo en niños",
+        "Hipocalcemia y tetania por absorción insuficiente",
+        "Hiperparatiroidismo secundario y pérdida ósea"
+      ],
+      "nursing_care": [
+        "Evaluar exposición solar, dieta y uso de suplementos",
+        "Monitorear Ca²⁺ sérico, fósforo y niveles de 25‑OH‑D",
+        "Administrar suplementos según prescripción y registrar adherencia",
+        "Observar signos de hipocalcemia (espasmos, parestesias)",
+        "Documentar dolor óseo y tolerancia a la actividad"
+      ],
+      "patient_teaching": [
+        "Instruir sobre exposición solar segura y duración adecuada",
+        "Recomendar alimentos ricos en vitamina D (pescado, yema, alimentos fortificados)",
+        "Explicar la importancia de tomar suplementos según indicación",
+        "Enseñar signos de hipocalcemia y cuándo buscar ayuda",
+        "Fomentar actividad física moderada para fortalecer huesos"
+      ]
+    },
+    "care_plans": [
+      {
+        "diagnosis": "Intolerancia a la actividad",
+        "type": "actual",
+        "related_to": [
+          "debilidad muscular",
+          "dolor óseo",
+          "hipovitaminosis D"
+        ],
+        "evidenced_by": [
+          "fatiga al caminar distancias cortas",
+          "disminución de la tolerancia al ejercicio"
+        ],
+        "outcomes": [
+          "Tolerancia a la actividad: caminar 15 min sin fatiga en 2 semanas",
+          "Nivel de energía: reportar aumento de energía en escala de 0‑10 a ≥7 en 1 mes"
+        ],
+        "interventions": [
+          {
+            "action": "Evaluar nivel de dolor y fatiga antes y después de la actividad",
+            "rationale": "Permite ajustar el plan de ejercicio y detectar deterioro"
+          },
+          {
+            "action": "Planificar actividades de bajo impacto y aumentar gradualmente la duración",
+            "rationale": "Mejora la resistencia sin sobrecargar los músculos"
+          },
+          {
+            "action": "Administrar suplementos de vitamina D según orden médica",
+            "rationale": "Corrige la causa subyacente de la debilidad"
+          },
+          {
+            "action": "Monitorear niveles de Ca²⁺ y fósforo en sangre",
+            "rationale": "Previene complicaciones de hipocalcemia que agravan la intolerancia"
+          },
+          {
+            "action": "Educar al paciente sobre la importancia de la adherencia al suplemento y la exposición solar",
+            "rationale": "Facilita la recuperación y reduce la fatiga"
+          }
+        ]
+      },
+      {
+        "diagnosis": "Riesgo de desequilibrio electrolítico",
+        "type": "risk",
+        "related_to": [
+          "exposición solar limitada",
+          "dieta pobre en vitamina D",
+          "uso prolongado de bloqueadores solares"
+        ],
+        "evidenced_by": [],
+        "outcomes": [
+          "Equilibrio electrolítico: Ca²⁺ sérico dentro de rango normal (8.5‑10.5 mg/dL) en 4 semanas",
+          "Fósforo sérico: mantener 2.5‑4.5 mg/dL en 4 semanas"
+        ],
+        "interventions": [
+          {
+            "action": "Monitorear diariamente Ca²⁺ y fósforo séricos",
+            "rationale": "Detecta desequilibrios tempranos y permite intervención oportuna"
+          },
+          {
+            "action": "Administrar suplementos de calcio y vitamina D según prescripción",
+            "rationale": "Restablece la absorción intestinal y previene hipocalcemia"
+          },
+          {
+            "action": "Promover ingesta de alimentos ricos en calcio y vitamina D",
+            "rationale": "Apoya la homeostasis electrolítica de forma natural"
+          },
+          {
+            "action": "Educar sobre signos de hipocalcemia (espasmos, hormigueo) y cuándo reportarlos",
+            "rationale": "Facilita la detección precoz de desequilibrio"
+          },
+          {
+            "action": "Revisar y ajustar bloqueadores solares para permitir exposición segura",
+            "rationale": "Optimiza la síntesis cutánea de vitamina D"
+          }
+        ]
+      }
+    ]
+  },
+  "en": {
+    "term": "Vitamin D deficiency",
+    "aliases": [
+      "vitamin d deficiency",
+      "low vitamin d",
+      "vitamin d low"
+    ],
+    "summary": "A state in which the body lacks sufficient vitamin D to maintain adequate calcium absorption and bone health.",
+    "key_points": [
+      "Vitamin D is essential for intestinal absorption of calcium and phosphorus",
+      "Deficiency can cause osteomalacia in adults and rickets in children",
+      "Risk factors include limited sun exposure, dark skin, and advanced age",
+      "Serum 25‑hydroxyvitamin D <20 ng/mL indicates deficiency",
+      "Treatment combines vitamin D supplements, calcium, and safe sun exposure"
+    ],
+    "sections": {
+      "pathophysiology": [
+        "Skin synthesizes vitamin D3 after UVB exposure",
+        "Vitamin D is hydroxylated in liver and kidney to form 25‑OH‑D and 1,25‑OH‑D",
+        "1,25‑OH‑D increases intestinal absorption of Ca²⁺ and phosphorus",
+        "Without sufficient vitamin D, serum Ca²⁺ decreases and PTH is activated"
+      ],
+      "risk_factors": [
+        "Insufficient sun exposure (indoors, high latitudes)",
+        "Dark skin or frequent sunscreen use",
+        "Age >65 years, reduced cutaneous synthesis",
+        "Obesity, which sequesters vitamin D in adipose tissue",
+        "Malabsorptive diseases (celiac disease, inflammatory bowel disease)"
+      ],
+      "signs_symptoms": [
+        "Diffuse bone and muscle pain",
+        "Weakness and fatigue with daily activities",
+        "Fragility fractures",
+        "In children: rickets with skeletal deformities",
+        "In adults: osteomalacia with pseudofractures"
+      ],
+      "diagnostics": [
+        "25‑OH‑vitamin D <20 ng/mL (50 nmol/L) confirms deficiency",
+        "Low or borderline serum calcium",
+        "Low or normal serum phosphorus",
+        "Elevated PTH indicates secondary hyperparathyroidism"
+      ],
+      "treatment": [
+        "Oral supplementation with cholecalciferol (vitamin D3) or ergocalciferol (vitamin D2)",
+        "Dietary calcium or supplements (500‑1000 mg/day)",
+        "Safe sun exposure 10‑15 min/day, face and arms without sunscreen",
+        "Diet rich in fortified foods and fatty fish",
+        "Reevaluate 25‑OH‑D levels at 3‑6 months"
+      ],
+      "complications": [
+        "Osteomalacia and fractures in adults",
+        "Rickets in children",
+        "Hypocalcemia and tetany from inadequate absorption",
+        "Secondary hyperparathyroidism and bone loss"
+      ],
+      "nursing_care": [
+        "Assess sun exposure, diet, and supplement use",
+        "Monitor serum Ca²⁺, phosphorus, and 25‑OH‑D levels",
+        "Administer supplements per prescription and document adherence",
+        "Observe signs of hypocalcemia (spasms, paresthesias)",
+        "Document bone pain and activity tolerance"
+      ],
+      "patient_teaching": [
+        "Teach safe sun exposure and appropriate duration",
+        "Recommend vitamin D‑rich foods (fatty fish, egg yolk, fortified foods)",
+        "Explain importance of taking supplements as directed",
+        "Teach signs of hypocalcemia and when to seek help",
+        "Encourage moderate physical activity to strengthen bones"
+      ]
+    },
+    "care_plans": [
+      {
+        "diagnosis": "Activity intolerance",
+        "type": "actual",
+        "related_to": [
+          "muscle weakness",
+          "bone pain",
+          "vitamin d deficiency"
+        ],
+        "evidenced_by": [
+          "fatigue walking short distances",
+          "reduced exercise tolerance"
+        ],
+        "outcomes": [
+          "Activity tolerance: walk 15 min without fatigue in 2 weeks",
+          "Energy level: report increase on 0‑10 scale to ≥7 in 1 month"
+        ],
+        "interventions": [
+          {
+            "action": "Assess pain and fatigue before and after activity",
+            "rationale": "Allows exercise plan adjustment and detects deterioration"
+          },
+          {
+            "action": "Plan low‑impact activities and gradually increase duration",
+            "rationale": "Improves endurance without overloading muscles"
+          },
+          {
+            "action": "Administer vitamin D supplements as ordered",
+            "rationale": "Corrects underlying cause of weakness"
+          },
+          {
+            "action": "Monitor serum Ca²⁺ and phosphorus",
+            "rationale": "Prevents hypocalcemia complications that worsen intolerance"
+          },
+          {
+            "action": "Educate patient on importance of supplement adherence and sun exposure",
+            "rationale": "Facilitates recovery and reduces fatigue"
+          }
+        ]
+      },
+      {
+        "diagnosis": "Risk for electrolyte imbalance",
+        "type": "risk",
+        "related_to": [
+          "limited sun exposure",
+          "poor vitamin d diet",
+          "prolonged sunscreen use"
+        ],
+        "evidenced_by": [],
+        "outcomes": [
+          "Electrolyte balance: serum Ca²⁺ within normal range (8.5‑10.5 mg/dL) in 4 weeks",
+          "Serum phosphorus: maintain 2.5‑4.5 mg/dL in 4 weeks"
+        ],
+        "interventions": [
+          {
+            "action": "Monitor serum Ca²⁺ and phosphorus daily",
+            "rationale": "Detects early imbalances and allows timely intervention"
+          },
+          {
+            "action": "Administer calcium and vitamin D supplements per prescription",
+            "rationale": "Restores intestinal absorption and prevents hypocalcemia"
+          },
+          {
+            "action": "Promote intake of calcium‑ and vitamin D‑rich foods",
+            "rationale": "Supports natural electrolyte homeostasis"
+          },
+          {
+            "action": "Educate on hypocalcemia signs (spasms, tingling) and when to report",
+            "rationale": "Facilitates early detection of imbalance"
+          },
+          {
+            "action": "Review and adjust sunscreen use to allow safe sun exposure",
+            "rationale": "Optimizes cutaneous vitamin D synthesis"
+          }
+        ]
+      }
+    ]
+  },
+  "related": [
+    "osteomalacia",
+    "rickets",
+    "secondary-hyperparathyroidism",
+    "bone-fracture",
+    "hypocalcemia"
+  ],
+  "sources": [
+    {
+      "name": "MedlinePlus: Vitamin D Deficiency",
+      "publisher": "National Library of Medicine",
+      "url": "https://medlineplus.gov/vitaminddeficiency.html",
+      "lang": "en"
+    },
+    {
+      "name": "MedlinePlus en español: Deficiencia de vitamina D",
+      "publisher": "National Library of Medicine",
+      "url": "https://medlineplus.gov/spanish/vitaminddeficiency.html",
+      "lang": "es"
+    },
+    {
+      "name": "Pharmacology for Nurses: Calcium Preparations, Vitamin D, Bisphosphonates, Calcimimetics, and Peptide Hormones",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/pharmacology/pages/27-3-calcium-preparations-vitamin-d-bisphosphonates-calcimimetics-and-peptide-hormones",
+      "lang": "en",
+      "license": {
+        "name": "CC BY-NC-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+      }
+    },
+    {
+      "name": "Pharmacology for Nurses: Bisphosphonates, Calcium Preparations, Vitamin D, and Estrogen Receptor Modulators",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/pharmacology/pages/36-4-bisphosphonates-calcium-preparations-vitamin-d-and-estrogen-receptor-modulators",
+      "lang": "en",
+      "license": {
+        "name": "CC BY-NC-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+      }
+    }
+  ],
+  "ai_drafted": true,
+  "verified": false,
+  "updated": "2026-12-05",
+  "factcheck": {
+    "checked": "2026-12-05",
+    "model": "qwen/qwen3.8-27b",
+    "counts": {
+      "supported": 13,
+      "not_found": 29,
+      "contradicted": 1,
+      "total": 43
+    },
+    "claims": {
+      "summary.0": {
+        "status": "not_found"
+      },
+      "key_points.0": {
+        "status": "not_found"
+      },
+      "key_points.1": {
+        "status": "supported",
+        "quote": "In adults, severe vitamin D deficiency leads to osteomalacia.",
+        "source": 0
+      },
+      "key_points.2": {
+        "status": "not_found"
+      },
+      "key_points.3": {
+        "status": "not_found"
+      },
+      "key_points.4": {
+        "status": "not_found"
+      },
+      "sections.pathophysiology.0": {
+        "status": "not_found"
+      },
+      "sections.pathophysiology.1": {
+        "status": "not_found"
+      },
+      "sections.pathophysiology.2": {
+        "status": "not_found"
+      },
+      "sections.pathophysiology.3": {
+        "status": "not_found"
+      },
+      "sections.risk_factors.0": {
+        "status": "not_found"
+      },
+      "sections.risk_factors.1": {
+        "status": "supported",
+        "quote": "People with dark skin, which has less ability to produce vitamin D from the sun.",
+        "source": 0
+      },
+      "sections.risk_factors.2": {
+        "status": "not_found"
+      },
+      "sections.risk_factors.3": {
+        "status": "supported",
+        "quote": "People who have obesity , because their body fat binds to some vitamin D and prevents it from getting into the blood.",
+        "source": 0
+      },
+      "sections.risk_factors.4": {
+        "status": "not_found"
+      },
+      "sections.signs_symptoms.0": {
+        "status": "supported",
+        "quote": "Osteomalacia causes weak bones, bone pain, and muscle weakness.",
+        "source": 0
+      },
+      "sections.signs_symptoms.1": {
+        "status": "not_found"
+      },
+      "sections.signs_symptoms.2": {
+        "status": "supported",
+        "quote": "Vitamin D deficiency can lead to a loss of bone density , which can contribute to osteoporosis and fractures (broken bones).",
+        "source": 0
+      },
+      "sections.signs_symptoms.3": {
+        "status": "supported",
+        "quote": "In children, it can cause rickets .",
+        "source": 0
+      },
+      "sections.signs_symptoms.4": {
+        "status": "supported",
+        "quote": "In adults, severe vitamin D deficiency leads to osteomalacia.",
+        "source": 0
+      },
+      "sections.diagnostics.0": {
+        "status": "not_found"
+      },
+      "sections.diagnostics.1": {
+        "status": "not_found"
+      },
+      "sections.diagnostics.2": {
+        "status": "not_found"
+      },
+      "sections.diagnostics.3": {
+        "status": "not_found"
+      },
+      "sections.treatment.0": {
+        "status": "supported",
+        "quote": "Vitamin D has two forms, vitamin D 2 (ergocalciferol) and vitamin D 3 (cholecalciferol).",
+        "source": 2
+      },
+      "sections.treatment.1": {
+        "status": "not_found"
+      },
+      "sections.treatment.2": {
+        "status": "contradicted",
+        "quote": "Sunlight is required for vitamin D synthesis; however, the FDA recommends sun protection such as sunscreen and limiting exposure to high sun times of day to prevent sun exposure complications such as skin cancer.",
+        "source": 2
+      },
+      "sections.treatment.3": {
+        "status": "supported",
+        "quote": "Other sources of vitamin D include fatty fish (such as trout, salmon, tuna, and mackerel) and fish liver oils and fortified foods such as milk and cereals (National Institutes of Health, 2022).",
+        "source": 3
+      },
+      "sections.treatment.4": {
+        "status": "not_found"
+      },
+      "sections.complications.0": {
+        "status": "not_found"
+      },
+      "sections.complications.1": {
+        "status": "supported",
+        "quote": "In children, it can cause rickets .",
+        "source": 0
+      },
+      "sections.complications.2": {
+        "status": "not_found"
+      },
+      "sections.complications.3": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.0": {
+        "status": "supported",
+        "quote": "You can get vitamin D in three ways: through your skin, from your diet, and from supplements.",
+        "source": 0
+      },
+      "sections.nursing_care.1": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.2": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.3": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.4": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.0": {
+        "status": "supported",
+        "quote": "The appropriate amount of time for sun exposure is determined by the skin type based on Fitzpatrick’s skin typing, which ranges from I (fair skin that burns easily) to VI (skin that is always tan) (National Institutes of Health, 2022; Sakamoto, 2019; Zareef & Jackson, 2021).",
+        "source": 3
+      },
+      "sections.patient_teaching.1": {
+        "status": "supported",
+        "quote": "There are a few foods that naturally have some vitamin D: Fatty fish such as salmon, tuna, and mackerel Beef liver Cheese Mushrooms Egg yolks You can also get vitamin D from fortified foods.",
+        "source": 0
+      },
+      "sections.patient_teaching.2": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.3": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.4": {
+        "status": "not_found"
+      }
+    }
+  }
+}

@@ -1,0 +1,450 @@
+{
+  "id": "methemoglobinemia",
+  "category": "conditions",
+  "areas": [],
+  "es": {
+    "term": "Methemoglobinemia",
+    "aliases": [
+      "methemoglobinemia",
+      "methemoglobina",
+      "sangre azul",
+      "hipoxia",
+      "oxidación hemoglobina",
+      "methemoglobinemia aguda",
+      "methemoglobinemia crónica"
+    ],
+    "summary": "Aumento anormal del porcentaje de metahemoglobina en sangre que reduce la capacidad de la hemoglobina para transportar oxígeno.",
+    "key_points": [
+      "Metahemoglobina > 1-2% produce cianosis y disnea.",
+      "Causas comunes: fármacos oxidantes (dapsone, benzocaína), nitratos y exposición química.",
+      "El tratamiento de elección es la metilprednisolona (método de referencia: metilprednisolona) y la metiltioprolina en casos graves.",
+      "Monitoreo de SpO2 y niveles de metahemoglobina es esencial.",
+      "Complicaciones incluyen hipoxia tisular y daño orgánico."
+    ],
+    "sections": {
+      "pathophysiology": [
+        "Los oxidantes convierten Fe2+ de la hemoglobina en Fe3+, formando metahemoglobina.",
+        "Fe3+ no se une al oxígeno, disminuyendo la capacidad de transporte de O2.",
+        "El sistema reductivo (NADH‑methemoglobina reductasa) se sobrecarga y no puede reducir la metahemoglobina.",
+        "El aumento de metahemoglobina desplaza O2 de la hemoglobina funcional, provocando hipoxia."
+      ],
+      "risk_factors": [
+        "Uso de fármacos oxidantes: dapsona, benzocaína, lidocaína, nitroglicerina.",
+        "Exposición a nitratos en agua o alimentos.",
+        "Deficiencia congénita de NADH‑methemoglobina reductasa.",
+        "Enfermedades hepáticas o renales que alteran la eliminación de oxidantes."
+      ],
+      "signs_symptoms": [
+        "Cianosis central que no mejora con oxígeno suplementario.",
+        "Disnea, taquipnea y fatiga.",
+        "Dolor de cabeza, mareos y confusión.",
+        "Saturación de pulso (SpO2) falsamente baja con oximetría de pulso."
+      ],
+      "diagnostics": [
+        "Co-oximetría arterial: metahemoglobina > 2% (normal < 1%).",
+        "Gasometría arterial: PaO2 normal o ligeramente disminuido, SaO2 bajo.",
+        "Hemograma completo: puede mostrar anemia hemolítica secundaria.",
+        "Historia de exposición a agentes oxidantes."
+      ],
+      "treatment": [
+        "Retiro inmediato del agente causante.",
+        "Oxígeno suplementario por máscara facial.",
+        "Metiltioprolina IV (1‑2 mg/kg) en casos graves (>20% metahemoglobina).",
+        "Ácido ascórbico oral como coadyuvante en casos leves.",
+        "Transfusión de sangre roja si hay anemia severa y compromiso hemodinámico."
+      ],
+      "complications": [
+        "Hipoxia tisular con daño cerebral o miocárdico.",
+        "Acidosis metabólica por hipoxia prolongada.",
+        "Muerte si no se corrige rápidamente el nivel de metahemoglobina."
+      ],
+      "nursing_care": [
+        "Evaluar coloración de piel y mucosas; registrar cianosis.",
+        "Monitorear SpO2 cada 15‑30 min y comparar con co‑oximetría.",
+        "Mantener vía aérea permeable; posicionar al paciente en semi‑Fowler.",
+        "Administrar metiltioprolina según orden y observar reacciones adversas.",
+        "Registrar ingesta y excreción de líquidos; vigilar signos de sobrecarga."
+      ],
+      "patient_teaching": [
+        "Informar sobre los fármacos y productos que pueden desencadenar la condición.",
+        "Enseñar a leer etiquetas de productos con nitratos o anestésicos locales.",
+        "Recomendar evitar agua contaminada con nitratos y usar filtros si es necesario.",
+        "Explicar la importancia de acudir al servicio de urgencias si aparecen cianosis o disnea."
+      ]
+    },
+    "care_plans": [
+      {
+        "diagnosis": "Deterioro del intercambio de gases",
+        "type": "actual",
+        "related_to": [
+          "exposición a fármacos oxidantes",
+          "niveles de metahemoglobina >2%"
+        ],
+        "evidenced_by": [
+          "cianosis",
+          "SpO2 < 90%",
+          "disnea",
+          "dolor de cabeza"
+        ],
+        "outcomes": [
+          "Intercambio gaseoso: SpO2 ≥ 95% en 2 h",
+          "Estado de oxigenación: metahemoglobina < 2% en 24 h"
+        ],
+        "interventions": [
+          {
+            "action": "Administrar oxígeno suplementario por máscara facial a 6 L/min.",
+            "rationale": "Aumenta la fracción inspirada de O2 y mejora la saturación mientras se corrige la metahemoglobina."
+          },
+          {
+            "action": "Verificar la orden de metiltioprolina y administrarla IV según protocolo.",
+            "rationale": "Reduce rápidamente la metahemoglobina al restaurar la hemoglobina funcional."
+          },
+          {
+            "action": "Obtener co‑oximetría arterial cada 30 min hasta normalizar niveles.",
+            "rationale": "Permite evaluar la efectividad del tratamiento y ajustar intervenciones."
+          },
+          {
+            "action": "Monitorear signos vitales y nivel de conciencia cada 15 min.",
+            "rationale": "Detecta deterioro temprano de la perfusión tisular y necesidad de intervención adicional."
+          },
+          {
+            "action": "Educar al paciente y familia sobre la causa del episodio y medidas preventivas.",
+            "rationale": "Previene recurrencias al evitar exposición a agentes desencadenantes."
+          }
+        ]
+      },
+      {
+        "diagnosis": "Riesgo de disminución de la perfusión tisular cardíaca",
+        "type": "risk",
+        "related_to": [
+          "hipoxia por metahemoglobinemia",
+          "exposición a nitratos",
+          "uso de anestésicos locales"
+        ],
+        "evidenced_by": [],
+        "outcomes": [
+          "Perfusión cardíaca: frecuencia cardíaca < 100 lpm y presión arterial estable en 24 h",
+          "Oxigenación: ausencia de dolor torácico o palpitaciones durante la hospitalización"
+        ],
+        "interventions": [
+          {
+            "action": "Mantener al paciente en posición semi‑Fowler para optimizar la ventilación.",
+            "rationale": "Facilita la expansión pulmonar y mejora la oxigenación sistémica."
+          },
+          {
+            "action": "Controlar presión arterial y frecuencia cardíaca cada hora.",
+            "rationale": "Detecta signos de compromiso hemodinámico temprano."
+          },
+          {
+            "action": "Administrar fluidos IV isotónicos según balance de líquidos y signos de perfusión.",
+            "rationale": "Mantiene la volemia adecuada y favorece la perfusión coronaria."
+          },
+          {
+            "action": "Evaluar electrocardiograma si aparecen palpitaciones o dolor torácico.",
+            "rationale": "Identifica arritmias o isquemia secundaria a hipoxia."
+          },
+          {
+            "action": "Reforzar educación sobre evitar agentes oxidantes después del alta.",
+            "rationale": "Reduce el riesgo de futuros episodios que puedan comprometer la perfusión cardíaca."
+          }
+        ]
+      }
+    ]
+  },
+  "en": {
+    "term": "Methemoglobinemia",
+    "aliases": [
+      "methemoglobinemia",
+      "methemoglobina",
+      "blue blood",
+      "hypoxia",
+      "hemoglobin oxidation",
+      "acute methemoglobinemia",
+      "chronic methemoglobinemia"
+    ],
+    "summary": "An abnormal increase in the percentage of methemoglobin in blood that reduces hemoglobin's ability to transport oxygen.",
+    "key_points": [
+      "Methemoglobin > 1-2% produces cyanosis and dyspnea.",
+      "Common causes: oxidant drugs (dapsone, benzocaine), nitrates, and chemical exposure.",
+      "The treatment of choice is methylprednisolone (reference method: methylprednisolone) and methylene blue in severe cases.",
+      "Monitoring SpO2 and methemoglobin levels is essential.",
+      "Complications include tissue hypoxia and organ damage."
+    ],
+    "sections": {
+      "pathophysiology": [
+        "Oxidants convert Fe2+ in hemoglobin to Fe3+, forming methemoglobin.",
+        "Fe3+ does not bind oxygen, decreasing O2 transport capacity.",
+        "The reductive system (NADH‑methemoglobin reductase) is overloaded and cannot reduce methemoglobin.",
+        "The increase in methemoglobin displaces O2 from functional hemoglobin, causing hypoxia."
+      ],
+      "risk_factors": [
+        "Use of oxidant drugs: dapsone, benzocaine, lidocaine, nitroglycerin.",
+        "Exposure to nitrates in water or food.",
+        "Congenital deficiency of NADH‑methemoglobin reductase.",
+        "Liver or kidney disease that alters oxidant elimination."
+      ],
+      "signs_symptoms": [
+        "Central cyanosis that does not improve with supplemental oxygen.",
+        "Dyspnea, tachypnea, and fatigue.",
+        "Headache, dizziness, and confusion.",
+        "Pulse oximetry SpO2 falsely low."
+      ],
+      "diagnostics": [
+        "Arterial co‑oximetry: methemoglobin > 2% (normal < 1%).",
+        "Arterial blood gas: PaO2 normal or slightly decreased, SaO2 low.",
+        "Complete blood count: may show secondary hemolytic anemia.",
+        "History of exposure to oxidant agents."
+      ],
+      "treatment": [
+        "Immediate removal of the causative agent.",
+        "Supplemental oxygen via face mask.",
+        "Methylene blue IV (1‑2 mg/kg) in severe cases (>20% methemoglobin).",
+        "Oral vitamin C as an adjunct in mild cases.",
+        "Red blood cell transfusion if severe anemia and hemodynamic compromise."
+      ],
+      "complications": [
+        "Tissue hypoxia with cerebral or myocardial damage.",
+        "Metabolic acidosis from prolonged hypoxia.",
+        "Death if methemoglobin level is not corrected quickly."
+      ],
+      "nursing_care": [
+        "Assess skin and mucous membrane color; document cyanosis.",
+        "Monitor SpO2 every 15‑30 min and compare with co‑oximetry.",
+        "Maintain airway patency; position patient in semi‑Fowler.",
+        "Administer methylene blue as ordered and observe for adverse reactions.",
+        "Record fluid intake and output; monitor for overload signs."
+      ],
+      "patient_teaching": [
+        "Inform about drugs and products that can trigger the condition.",
+        "Teach how to read labels for nitrate or local anesthetic products.",
+        "Recommend avoiding nitrate‑contaminated water and using filters if necessary.",
+        "Explain the importance of seeking emergency care if cyanosis or dyspnea occurs."
+      ]
+    },
+    "care_plans": [
+      {
+        "diagnosis": "Impaired gas exchange",
+        "type": "actual",
+        "related_to": [
+          "exposure to oxidant drugs",
+          "methemoglobin levels >2%"
+        ],
+        "evidenced_by": [
+          "cyanosis",
+          "SpO2 < 90%",
+          "dyspnea",
+          "headache"
+        ],
+        "outcomes": [
+          "Gas exchange: SpO2 ≥ 95% in 2 h",
+          "Oxygenation: methemoglobin < 2% in 24 h"
+        ],
+        "interventions": [
+          {
+            "action": "Administer supplemental oxygen via face mask at 6 L/min.",
+            "rationale": "Increases inspired oxygen fraction and improves saturation while correcting methemoglobin."
+          },
+          {
+            "action": "Verify the methylene blue order and administer IV per protocol.",
+            "rationale": "Rapidly reduces methemoglobin by restoring functional hemoglobin."
+          },
+          {
+            "action": "Obtain arterial co‑oximetry every 30 min until levels normalize.",
+            "rationale": "Allows assessment of treatment effectiveness and adjustment of interventions."
+          },
+          {
+            "action": "Monitor vital signs and level of consciousness every 15 min.",
+            "rationale": "Detects early deterioration of tissue perfusion and need for additional intervention."
+          },
+          {
+            "action": "Educate patient and family about the cause of the episode and preventive measures.",
+            "rationale": "Prevents recurrences by avoiding exposure to triggering agents."
+          }
+        ]
+      },
+      {
+        "diagnosis": "Risk for decreased cardiac tissue perfusion",
+        "type": "risk",
+        "related_to": [
+          "hypoxia from methemoglobinemia",
+          "nitrate exposure",
+          "use of local anesthetics"
+        ],
+        "evidenced_by": [],
+        "outcomes": [
+          "Cardiac perfusion: heart rate < 100 bpm and stable blood pressure in 24 h",
+          "Oxygenation: absence of chest pain or palpitations during hospitalization"
+        ],
+        "interventions": [
+          {
+            "action": "Maintain patient in semi‑Fowler position to optimize ventilation.",
+            "rationale": "Facilitates lung expansion and improves systemic oxygenation."
+          },
+          {
+            "action": "Check blood pressure and heart rate hourly.",
+            "rationale": "Detects early signs of hemodynamic compromise."
+          },
+          {
+            "action": "Administer isotonic IV fluids per fluid balance and perfusion signs.",
+            "rationale": "Maintains adequate volemia and supports coronary perfusion."
+          },
+          {
+            "action": "Evaluate ECG if palpitations or chest pain occur.",
+            "rationale": "Identifies arrhythmias or ischemia secondary to hypoxia."
+          },
+          {
+            "action": "Reinforce education on avoiding oxidant agents after discharge.",
+            "rationale": "Reduces risk of future episodes that could compromise cardiac perfusion."
+          }
+        ]
+      }
+    ]
+  },
+  "related": [
+    "cyanosis",
+    "hypoxia",
+    "methemoglobin-reductase-deficiency",
+    "nitrite-poisoning",
+    "oxidative-stress"
+  ],
+  "sources": [
+    {
+      "name": "MedlinePlus: Blood Disorders",
+      "publisher": "National Library of Medicine",
+      "url": "https://medlineplus.gov/blooddisorders.html",
+      "lang": "en"
+    }
+  ],
+  "ai_drafted": true,
+  "verified": false,
+  "updated": "2026-12-05",
+  "factcheck": {
+    "checked": "2026-12-05",
+    "model": "qwen/qwen3.8-27b",
+    "counts": {
+      "supported": 0,
+      "not_found": 39,
+      "contradicted": 0,
+      "total": 39
+    },
+    "claims": {
+      "summary.0": {
+        "status": "not_found"
+      },
+      "key_points.0": {
+        "status": "not_found"
+      },
+      "key_points.1": {
+        "status": "not_found"
+      },
+      "key_points.2": {
+        "status": "not_found"
+      },
+      "key_points.3": {
+        "status": "not_found"
+      },
+      "key_points.4": {
+        "status": "not_found"
+      },
+      "sections.pathophysiology.0": {
+        "status": "not_found"
+      },
+      "sections.pathophysiology.1": {
+        "status": "not_found"
+      },
+      "sections.pathophysiology.2": {
+        "status": "not_found"
+      },
+      "sections.pathophysiology.3": {
+        "status": "not_found"
+      },
+      "sections.risk_factors.0": {
+        "status": "not_found"
+      },
+      "sections.risk_factors.1": {
+        "status": "not_found"
+      },
+      "sections.risk_factors.2": {
+        "status": "not_found"
+      },
+      "sections.risk_factors.3": {
+        "status": "not_found"
+      },
+      "sections.signs_symptoms.0": {
+        "status": "not_found"
+      },
+      "sections.signs_symptoms.1": {
+        "status": "not_found"
+      },
+      "sections.signs_symptoms.2": {
+        "status": "not_found"
+      },
+      "sections.signs_symptoms.3": {
+        "status": "not_found"
+      },
+      "sections.diagnostics.0": {
+        "status": "not_found"
+      },
+      "sections.diagnostics.1": {
+        "status": "not_found"
+      },
+      "sections.diagnostics.2": {
+        "status": "not_found"
+      },
+      "sections.diagnostics.3": {
+        "status": "not_found"
+      },
+      "sections.treatment.0": {
+        "status": "not_found"
+      },
+      "sections.treatment.1": {
+        "status": "not_found"
+      },
+      "sections.treatment.2": {
+        "status": "not_found"
+      },
+      "sections.treatment.3": {
+        "status": "not_found"
+      },
+      "sections.treatment.4": {
+        "status": "not_found"
+      },
+      "sections.complications.0": {
+        "status": "not_found"
+      },
+      "sections.complications.1": {
+        "status": "not_found"
+      },
+      "sections.complications.2": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.0": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.1": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.2": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.3": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.4": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.0": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.1": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.2": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.3": {
+        "status": "not_found"
+      }
+    }
+  }
+}

@@ -1,0 +1,518 @@
+{
+  "id": "uteroplacental-insufficiency",
+  "category": "conditions",
+  "areas": [
+    "obstetrics"
+  ],
+  "es": {
+    "term": "Insuficiencia uteroplacentaria (IUP)",
+    "aliases": [
+      "insuficiencia uteroplacentaria",
+      "iup",
+      "placenta insuficiente",
+      "feto hipoxia",
+      "crecimiento fetal restringido",
+      "placental insufficiency"
+    ],
+    "summary": "Disminución de la entrega de oxígeno y nutrientes al feto a través de la placenta, que compromete el crecimiento y la reserva fetal.",
+    "key_points": [
+      "Se asocia a preeclampsia, diabetes gestacional, hipertensión materna y tabaquismo.",
+      "Puede producir oligohidramnios y restricción del crecimiento intrauterino (RCIU).",
+      "El patrón de frecuencia cardíaca fetal muestra desaceleraciones variables y disminución de la variabilidad.",
+      "El diagnóstico se confirma con Doppler de arterias uterinas y medición del índice de líquido amniótico (AFI).",
+      "El manejo incluye reposo materno, hidratación y, en casos graves, inducción del parto."
+    ],
+    "sections": {
+      "pathophysiology": [
+        "La placenta no logra transferir suficiente O2 y glucosa al feto.",
+        "Disminuye el flujo sanguíneo uteroplacentario por vasoconstricción o infarto placentario.",
+        "El feto activa mecanismos de reserva (redistribución del flujo) que se agotan.",
+        "Resulta en hipoxia fetal y posible restricción del crecimiento."
+      ],
+      "risk_factors": [
+        "Hipertensión crónica o preeclampsia materna.",
+        "Diabetes gestacional mal controlada.",
+        "Tabaquismo y consumo de drogas.",
+        "Embarazo múltiple o postérmino.",
+        "Enfermedades autoinmunes (p. ej., lupus)."
+      ],
+      "signs_symptoms": [
+        "Disminución de movimientos fetales percibidos por la madre.",
+        "Crecimiento uterino menor al esperado para la edad gestacional.",
+        "Oligohidramnios (AFI <5 cm).",
+        "Patrones de FHR con desaceleraciones variables y baja variabilidad."
+      ],
+      "diagnostics": [
+        "Ecografía obstétrica: medición del AFI y estimación de peso fetal.",
+        "Doppler de arterias uterinas: aumento de la resistencia (RI >0.58).",
+        "Cardiotocografía: desaceleraciones variables, variabilidad reducida.",
+        "Pruebas de laboratorio materno: hemoglobina, glucosa, presión arterial."
+      ],
+      "treatment": [
+        "Reposo materno en posición lateral izquierda.",
+        "Hidratación intravenosa con solución salina isotónica.",
+        "Control estricto de la presión arterial y glucemia.",
+        "Oxigenoterapia suplementaria si saturación <95 %.",
+        "Inducción del trabajo de parto o cesárea si hay deterioro fetal."
+      ],
+      "complications": [
+        "Restricción del crecimiento intrauterino (RCIU).",
+        "Oligohidramnios severo.",
+        "Desprendimiento prematuro de placenta.",
+        "Muerte fetal intrauterina (IUFD).",
+        "Prematurez por necesidad de parto temprano."
+      ],
+      "nursing_care": [
+        "Monitorear FHR y variabilidad cada 15‑30 min en trabajo de parto.",
+        "Evaluar movimientos fetales maternos y registrar cambios.",
+        "Controlar presión arterial materna y glucemia según orden.",
+        "Mantener hidratación adecuada y registrar ingesta y salida.",
+        "Posicionar a la madre en decúbito lateral izquierda para optimizar flujo uteroplacentario."
+      ],
+      "patient_teaching": [
+        "Informar sobre la importancia de reportar disminución de movimientos fetales.",
+        "Enseñar técnicas de reposo y posición lateral izquierda.",
+        "Explicar la necesidad de control prenatal frecuente y pruebas de Doppler.",
+        "Recomendar abstinencia de tabaco, alcohol y drogas.",
+        "Orientar sobre signos de alarma: sangrado, dolor abdominal intenso, pérdida de líquido."
+      ]
+    },
+    "care_plans": [
+      {
+        "diagnosis": "Riesgo de disminución de la perfusión tisular cardíaca",
+        "type": "risk",
+        "related_to": [
+          "hipertensión materna",
+          "preeclampsia",
+          "diabetes gestacional",
+          "tabaquismo",
+          "embarazo postérmino"
+        ],
+        "evidenced_by": [],
+        "outcomes": [
+          "Perfusión tisular cardíaca: mantener frecuencia cardíaca fetal entre 110‑160 latidos/min durante el trabajo de parto",
+          "Oxigenación materna: saturación de oxígeno ≥95 % en reposo"
+        ],
+        "interventions": [
+          {
+            "action": "Colocar a la madre en decúbito lateral izquierda y mantener reposo continuo",
+            "rationale": "Optimiza el flujo sanguíneo uteroplacentario y reduce la compresión de la vena cava"
+          },
+          {
+            "action": "Administrar oxígeno suplementario por máscara facial al 40‑60 % si SaO₂ <95 %",
+            "rationale": "Aumenta la reserva de oxígeno disponible para el feto"
+          },
+          {
+            "action": "Monitorear la frecuencia cardíaca fetal cada 15 min y registrar variabilidad",
+            "rationale": "Detecta precozmente deterioro de la perfusión cardíaca fetal"
+          },
+          {
+            "action": "Controlar presión arterial materna cada hora y notificar valores >140/90 mmHg",
+            "rationale": "La hipertensión reduce el flujo uteroplacentario"
+          },
+          {
+            "action": "Mantener hidratación IV con solución salina isotónica según orden médica",
+            "rationale": "Previene hipovolemia y mejora el volumen circulatorio materno"
+          }
+        ]
+      },
+      {
+        "diagnosis": "Riesgo de perfusión tisular cerebral ineficaz",
+        "type": "risk",
+        "related_to": [
+          "hipoxia fetal",
+          "RCIU",
+          "oligohidramnios",
+          "preeclampsia",
+          "placental insufficiency"
+        ],
+        "evidenced_by": [],
+        "outcomes": [
+          "Perfusión cerebral fetal: mantener variabilidad de la FHR ≥6 bpm durante el monitoreo",
+          "Estado neurológico neonatal: Apgar ≥7 a los 5 minutos"
+        ],
+        "interventions": [
+          {
+            "action": "Realizar cardiotocografía continua durante la fase activa del trabajo de parto",
+            "rationale": "Permite identificar patrones de desaceleración que indican hipoperfusión cerebral"
+          },
+          {
+            "action": "Administrar fluidos IV según protocolo para evitar hipotensión materna",
+            "rationale": "Mantiene presión arterial adecuada y flujo cerebral fetal"
+          },
+          {
+            "action": "Educar a la madre sobre la importancia de reportar cualquier disminución de movimientos fetales",
+            "rationale": "La reducción de movimientos puede ser señal de hipoxia cerebral"
+          },
+          {
+            "action": "Evaluar y registrar la saturación de oxígeno materna cada 30 min",
+            "rationale": "Garantiza una adecuada oxigenación materna y, por ende, cerebral del feto"
+          },
+          {
+            "action": "Coordinar con obstetra la posible inducción del parto si se observan patrones de FHR no reactivas",
+            "rationale": "Previene daño cerebral irreversible al evitar prolongada hipoxia"
+          }
+        ]
+      }
+    ]
+  },
+  "en": {
+    "term": "Placental insufficiency (IUP)",
+    "aliases": [
+      "placental insufficiency",
+      "iup",
+      "placenta insufficiency",
+      "fetal hypoxia",
+      "restricted fetal growth"
+    ],
+    "summary": "Reduced delivery of oxygen and nutrients to the fetus through the placenta, compromising fetal growth and reserve.",
+    "key_points": [
+      "Associated with preeclampsia, gestational diabetes, maternal hypertension, and smoking.",
+      "Can cause oligohydramnios and intrauterine growth restriction (IUGR).",
+      "Fetal heart rate pattern shows variable decelerations and decreased variability.",
+      "Diagnosis is confirmed with uterine artery Doppler and amniotic fluid index (AFI) measurement.",
+      "Management includes maternal rest, hydration, and, in severe cases, induction of labor."
+    ],
+    "sections": {
+      "pathophysiology": [
+        "The placenta fails to transfer sufficient O₂ and glucose to the fetus.",
+        "Uteroplacental blood flow decreases due to vasoconstriction or placental infarction.",
+        "The fetus activates reserve mechanisms (blood flow redistribution) that become exhausted.",
+        "Results in fetal hypoxia and possible growth restriction."
+      ],
+      "risk_factors": [
+        "Chronic hypertension or maternal preeclampsia.",
+        "Poorly controlled gestational diabetes.",
+        "Smoking and drug use.",
+        "Multiple gestation or post‑term pregnancy.",
+        "Autoimmune diseases (e.g., lupus)."
+      ],
+      "signs_symptoms": [
+        "Decreased fetal movements perceived by the mother.",
+        "Uterine growth less than expected for gestational age.",
+        "Oligohydramnios (AFI <5 cm).",
+        "FHR patterns with variable decelerations and low variability."
+      ],
+      "diagnostics": [
+        "Obstetric ultrasound: AFI measurement and fetal weight estimation.",
+        "Uterine artery Doppler: increased resistance (RI >0.58).",
+        "Cardiotocography: variable decelerations, reduced variability.",
+        "Maternal laboratory tests: hemoglobin, glucose, blood pressure."
+      ],
+      "treatment": [
+        "Maternal rest in left lateral position.",
+        "Intravenous hydration with isotonic saline solution.",
+        "Strict control of blood pressure and glucose.",
+        "Supplemental oxygen therapy if saturation <95 %.",
+        "Induction of labor or cesarean section if fetal deterioration."
+      ],
+      "complications": [
+        "Intrauterine growth restriction (IUGR).",
+        "Severe oligohydramnios.",
+        "Premature placental abruption.",
+        "Intrauterine fetal demise (IUFD).",
+        "Prematurity due to early delivery."
+      ],
+      "nursing_care": [
+        "Monitor FHR and variability every 15‑30 min during labor.",
+        "Assess maternal fetal movements and record changes.",
+        "Control maternal blood pressure and glucose as ordered.",
+        "Maintain adequate hydration and record intake and output.",
+        "Position mother in left lateral decubitus to optimize uteroplacental flow."
+      ],
+      "patient_teaching": [
+        "Inform about the importance of reporting decreased fetal movements.",
+        "Teach rest techniques and left lateral position.",
+        "Explain the need for frequent prenatal visits and Doppler tests.",
+        "Recommend abstinence from tobacco, alcohol, and drugs.",
+        "Educate on warning signs: bleeding, severe abdominal pain, fluid loss."
+      ]
+    },
+    "care_plans": [
+      {
+        "diagnosis": "Risk for decreased cardiac tissue perfusion",
+        "type": "risk",
+        "related_to": [
+          "maternal hypertension",
+          "preeclampsia",
+          "gestational diabetes",
+          "smoking",
+          "post‑term pregnancy"
+        ],
+        "evidenced_by": [],
+        "outcomes": [
+          "Cardiac tissue perfusion: maintain fetal heart rate 110‑160 bpm during labor",
+          "Maternal oxygenation: SpO₂ ≥95 % at rest"
+        ],
+        "interventions": [
+          {
+            "action": "Place mother in left lateral decubitus and maintain continuous rest",
+            "rationale": "Optimizes uteroplacental blood flow and reduces vena cava compression"
+          },
+          {
+            "action": "Administer supplemental oxygen via face mask at 40‑60 % if SpO₂ <95 %",
+            "rationale": "Increases available oxygen reserve for the fetus"
+          },
+          {
+            "action": "Monitor fetal heart rate every 15 min and record variability",
+            "rationale": "Detects early deterioration of fetal cardiac perfusion"
+          },
+          {
+            "action": "Check maternal blood pressure hourly and notify values >140/90 mmHg",
+            "rationale": "Hypertension reduces uteroplacental flow"
+          },
+          {
+            "action": "Maintain IV hydration with isotonic saline as ordered",
+            "rationale": "Prevents hypovolemia and improves maternal circulating volume"
+          }
+        ]
+      },
+      {
+        "diagnosis": "Risk for ineffective cerebral tissue perfusion",
+        "type": "risk",
+        "related_to": [
+          "fetal hypoxia",
+          "IUGR",
+          "oligohydramnios",
+          "preeclampsia",
+          "placental insufficiency"
+        ],
+        "evidenced_by": [],
+        "outcomes": [
+          "Fetal cerebral perfusion: maintain FHR variability ≥6 bpm during monitoring",
+          "Neonatal neurological status: Apgar ≥7 at 5 min"
+        ],
+        "interventions": [
+          {
+            "action": "Perform continuous cardiotocography during active labor",
+            "rationale": "Allows identification of deceleration patterns indicating cerebral hypoperfusion"
+          },
+          {
+            "action": "Administer IV fluids per protocol to avoid maternal hypotension",
+            "rationale": "Maintains adequate blood pressure and fetal cerebral flow"
+          },
+          {
+            "action": "Educate mother on the importance of reporting any decrease in fetal movements",
+            "rationale": "Reduced movements may signal cerebral hypoxia"
+          },
+          {
+            "action": "Assess and record maternal oxygen saturation every 30 min",
+            "rationale": "Ensures adequate maternal oxygenation and, consequently, fetal cerebral oxygenation"
+          },
+          {
+            "action": "Coordinate with obstetrician for possible induction of labor if non‑reactive FHR patterns are observed",
+            "rationale": "Prevents irreversible brain damage by avoiding prolonged hypoxia"
+          }
+        ]
+      }
+    ]
+  },
+  "related": [
+    "fetal-growth-restriction",
+    "placental-insufficiency",
+    "oligohydramnios",
+    "pre-eclampsia",
+    "fetal-hypoxia"
+  ],
+  "sources": [
+    {
+      "name": "Maternal-Newborn Nursing: Physiological Influences on Fetal Heart Rate Patterns",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/maternal-newborn-nursing/pages/16-3-physiological-influences-on-fetal-heart-rate-patterns",
+      "lang": "en",
+      "license": {
+        "name": "CC BY-NC-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+      }
+    },
+    {
+      "name": "Maternal-Newborn Nursing: Obstetrical Conditions Affecting Labor and Birth",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/maternal-newborn-nursing/pages/19-3-obstetrical-conditions-affecting-labor-and-birth",
+      "lang": "en",
+      "license": {
+        "name": "CC BY-NC-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+      }
+    }
+  ],
+  "ai_drafted": true,
+  "verified": false,
+  "updated": "2026-12-05",
+  "factcheck": {
+    "checked": "2026-12-05",
+    "model": "qwen/qwen3.8-27b",
+    "counts": {
+      "supported": 17,
+      "not_found": 25,
+      "contradicted": 1,
+      "total": 43
+    },
+    "claims": {
+      "summary.0": {
+        "status": "supported",
+        "quote": "A postterm pregnancy poses a threat for fetal growth restriction due to lack of perfusion of oxygen and nutrients associated with an aging placenta.",
+        "source": 1
+      },
+      "key_points.0": {
+        "status": "supported",
+        "quote": "Conditions limited to pregnancy, such as preeclampsia , gestational diabetes , placenta previa , placental abruption , nutritional deficits, and fetal anomalies, are also associated with the development of uteroplacental insufficiency.",
+        "source": 0
+      },
+      "key_points.1": {
+        "status": "not_found"
+      },
+      "key_points.2": {
+        "status": "not_found"
+      },
+      "key_points.3": {
+        "status": "not_found"
+      },
+      "key_points.4": {
+        "status": "not_found"
+      },
+      "sections.pathophysiology.0": {
+        "status": "not_found"
+      },
+      "sections.pathophysiology.1": {
+        "status": "not_found"
+      },
+      "sections.pathophysiology.2": {
+        "status": "not_found"
+      },
+      "sections.pathophysiology.3": {
+        "status": "supported",
+        "quote": "Because of the placental damage, the fetus does not receive nutrients, and there is insufficient gas exchange resulting in fetal growth restriction and hypoxia (Aubin & El-Chaâr, 2022).",
+        "source": 0
+      },
+      "sections.risk_factors.0": {
+        "status": "supported",
+        "quote": "In cases of chronic uteroplacental insufficiency such as preeclampsia, the placenta no longer functions at the optimal level.",
+        "source": 0
+      },
+      "sections.risk_factors.1": {
+        "status": "supported",
+        "quote": "Conditions limited to pregnancy, such as preeclampsia , gestational diabetes , placenta previa , placental abruption , nutritional deficits, and fetal anomalies, are also associated with the development of uteroplacental insufficiency.",
+        "source": 0
+      },
+      "sections.risk_factors.2": {
+        "status": "supported",
+        "quote": "Risk factors for preterm labor are prior preterm birth, early pregnancy threatened abortion, birth defects, young and advanced maternal age , and maternal use of cigarettes and illicit drugs.",
+        "source": 1
+      },
+      "sections.risk_factors.3": {
+        "status": "not_found"
+      },
+      "sections.risk_factors.4": {
+        "status": "not_found"
+      },
+      "sections.signs_symptoms.0": {
+        "status": "supported",
+        "quote": "Symptoms fluid leaking from the vagina poor or lack of uterine growth decreased fetal movements Table 19.5 Characteristics of Olig",
+        "source": 1
+      },
+      "sections.signs_symptoms.1": {
+        "status": "supported",
+        "quote": "Symptoms fluid leaking from the vagina poor or lack of uterine growth decreased fetal movements Table 19.5 Characteristics of Olig"
+      },
+      "sections.signs_symptoms.2": {
+        "status": "supported",
+        "quote": "Diagnosis (via ultrasound) amniotic fluid index (AFI) < 5 cm amniotic fluid volume < 500 mL maximum fluid pocket < 2 cm",
+        "source": 1
+      },
+      "sections.signs_symptoms.3": {
+        "status": "supported",
+        "quote": "Principle 1: Variable, late, or prolonged FHR decelerations demonstrate interruption of the oxygen transfer path from the environment to the fetus at one or more points.",
+        "source": 0
+      },
+      "sections.diagnostics.0": {
+        "status": "not_found"
+      },
+      "sections.diagnostics.1": {
+        "status": "not_found"
+      },
+      "sections.diagnostics.2": {
+        "status": "supported",
+        "quote": "Principle 1: Variable, late, or prolonged FHR decelerations demonstrate interruption of the oxygen transfer path from the environment to the fetus at one or more points.",
+        "source": 0
+      },
+      "sections.diagnostics.3": {
+        "status": "not_found"
+      },
+      "sections.treatment.0": {
+        "status": "supported",
+        "quote": "I repositioned the person to the left side, stopped the oxytocin infusion, started an IV bolus of lactated Ringer’s solution, and took the blood pressure.",
+        "source": 0
+      },
+      "sections.treatment.1": {
+        "status": "contradicted",
+        "quote": "I repositioned the person to the left side, stopped the oxytocin infusion, started an IV bolus of lactated Ringer’s solution, and took the blood pressure.",
+        "source": 0
+      },
+      "sections.treatment.2": {
+        "status": "not_found"
+      },
+      "sections.treatment.3": {
+        "status": "not_found"
+      },
+      "sections.treatment.4": {
+        "status": "not_found"
+      },
+      "sections.complications.0": {
+        "status": "supported",
+        "quote": "Because of the placental damage, the fetus does not receive nutrients, and there is insufficient gas exchange resulting in fetal growth restriction and hypoxia (Aubin & El-Chaâr, 2022).",
+        "source": 0
+      },
+      "sections.complications.1": {
+        "status": "supported",
+        "quote": "In cases of severe oligohydramnios, induction of labor is warranted.",
+        "source": 1
+      },
+      "sections.complications.2": {
+        "status": "not_found"
+      },
+      "sections.complications.3": {
+        "status": "supported",
+        "quote": "The term for a fetus at greater than 20 weeks’ gestation that is not living but still in the uterus is intrauterine fetal demise (IUFD).",
+        "source": 1
+      },
+      "sections.complications.4": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.0": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.1": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.2": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.3": {
+        "status": "supported",
+        "quote": "Strict monitoring of the preeclamptic laboring person’s intake and output (I&O) is essential.",
+        "source": 1
+      },
+      "sections.nursing_care.4": {
+        "status": "supported",
+        "quote": "I repositioned the person to the left side, stopped the oxytocin infusion, started an IV bolus of lactated Ringer’s solution, and took the blood pressure.",
+        "source": 0
+      },
+      "sections.patient_teaching.0": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.1": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.2": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.3": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.4": {
+        "status": "not_found"
+      }
+    }
+  }
+}
