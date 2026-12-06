@@ -1,0 +1,456 @@
+{
+  "id": "osteomalacia",
+  "category": "conditions",
+  "areas": [],
+  "es": {
+    "term": "Osteomalacia",
+    "aliases": [
+      "osteomalacia",
+      "deficiencia de vitamina d",
+      "huesos blandos",
+      "raquitismo adulto",
+      "dolor óseo"
+    ],
+    "summary": "Enfermedad ósea caracterizada por mineralización insuficiente del tejido óseo adulto, generalmente por deficiencia de vitamina D.",
+    "key_points": [
+      "Deficiencia de vitamina D reduce absorción intestinal de calcio y fosfato.",
+      "Resultado: hueso blando, dolor óseo y debilidad muscular.",
+      "Laboratorio típico: 25‑(OH)D <20 ng/mL, Ca sérico bajo o normal, fosfatasa alcalina ↑.",
+      "Tratamiento: suplementación de vitamina D y calcio, exposición solar segura."
+    ],
+    "sections": {
+      "pathophysiology": [
+        "Baja exposición solar o ingesta insuficiente → ↓ síntesis de vitamina D.",
+        "Vitamina D ↓ → ↓ absorción intestinal de Ca²⁺ y PO₄³⁻.",
+        "Hipocalcemia crónica estimula PTH → resorción ósea, pero sin mineralización adecuada.",
+        "Resultado: matriz ósea no mineralizada → osteomalacia."
+      ],
+      "risk_factors": [
+        "Piel oscura, uso de ropa que cubre gran parte del cuerpo.",
+        "Vivienda en latitudes altas o poca exposición solar.",
+        "Dieta pobre en calcio y vitamina D; lactancia prolongada sin suplementos.",
+        "Enfermedades que malabsorben grasas (celiaquía, enfermedad inflamatoria intestinal)."
+      ],
+      "signs_symptoms": [
+        "Dolor óseo difuso, empeora con la noche o la actividad.",
+        "Debilidad muscular proximal, dificultad para levantarse.",
+        "Marcha inestable, caídas frecuentes.",
+        "Fracturas por estrés o deformidades óseas."
+      ],
+      "diagnostics": [
+        "25‑(OH)D <20 ng/mL (o <50 nmol/L).",
+        "Calcio sérico bajo o límite inferior normal; fosfato bajo.",
+        "Fosfatasa alcalina ↑ (doble del límite superior).",
+        "Radiografía: aumento de la zona radiolúcida alrededor de los huesos (signo de Looser)."
+      ],
+      "treatment": [
+        "Suplementación oral de colecalciferol (vitamina D₃) o ergocalciferol (vitamina D₂).",
+        "Calcio elemental 500‑1000 mg/día según tolerancia.",
+        "Exposición solar segura 10‑15 min/día, cara y brazos sin protector.",
+        "Dieta rica en lácteos, pescados grasos, huevos y alimentos fortificados."
+      ],
+      "complications": [
+        "Fracturas de cadera, costillas o vértebras.",
+        "Deformidades óseas (cifosis, piernas en X).",
+        "Hipocalcemia aguda con tetania o arritmias.",
+        "Reducción de la calidad de vida por dolor crónico."
+      ],
+      "nursing_care": [
+        "Evaluar dolor (escala 0‑10), localización y factores desencadenantes.",
+        "Monitorear Ca²⁺ sérico, fosfato y fosfatasa alcalina cada 4‑6 semanas.",
+        "Fomentar posición cómoda, uso de almohadas para aliviar presión ósea.",
+        "Administrar suplementos según orden, observar signos de hipercalcemia.",
+        "Promover actividad física leve (caminar, estiramientos) para evitar desuso."
+      ],
+      "patient_teaching": [
+        "Importancia de la exposición solar diaria y protección adecuada.",
+        "Incluir alimentos ricos en calcio y vitamina D en cada comida.",
+        "Tomar suplementos con alimentos para mejorar absorción y reducir irritación gástrica.",
+        "Reportar síntomas de hipercalcemia: náuseas, poliuria, confusión.",
+        "Mantener citas de control de laboratorio para ajustar terapia."
+      ]
+    },
+    "care_plans": [
+      {
+        "diagnosis": "Intolerancia a la actividad",
+        "type": "actual",
+        "related_to": [
+          "dolor óseo",
+          "debilidad muscular",
+          "fracturas previas"
+        ],
+        "evidenced_by": [
+          "dolor al caminar",
+          "fatiga al subir escaleras",
+          "limitación de movimiento"
+        ],
+        "outcomes": [
+          "Nivel de actividad: el paciente realizará actividades de la vida diaria con <3/10 de dolor en 2 semanas.",
+          "Resistencia física: aumentará la distancia de caminata en 50 m sin aumento de fatiga en 4 semanas."
+        ],
+        "interventions": [
+          {
+            "action": "Evaluar dolor antes y después de la actividad usando escala numérica.",
+            "rationale": "Permite medir la efectividad de intervenciones y ajustar el plan de ejercicio."
+          },
+          {
+            "action": "Planificar actividades graduales, iniciando con ejercicios de bajo impacto 5‑10 min, 2‑3 veces/día.",
+            "rationale": "Previene la descondición y mejora la tolerancia sin sobrecargar los huesos."
+          },
+          {
+            "action": "Enseñar técnicas de conservación de energía (sentarse para dividir tareas).",
+            "rationale": "Reduce la fatiga y permite mayor participación en ADL."
+          },
+          {
+            "action": "Monitorear signos de hipocalcemia (tetania, parestesias) durante la terapia.",
+            "rationale": "La suplementación de vitamina D puede alterar niveles de calcio rápidamente."
+          }
+        ]
+      },
+      {
+        "diagnosis": "Riesgo de desequilibrio electrolítico",
+        "type": "risk",
+        "related_to": [
+          "deficiencia de vitamina D",
+          "hipocalcemia",
+          "suplementación de calcio"
+        ],
+        "evidenced_by": [],
+        "outcomes": [
+          "Equilibrio electrolítico: Ca²⁺ sérico se mantendrá dentro de 8.5‑10.5 mg/dL en 4 semanas.",
+          "Fosfato sérico: permanecerá dentro de 2.5‑4.5 mg/dL en 4 semanas."
+        ],
+        "interventions": [
+          {
+            "action": "Obtener y registrar resultados de Ca²⁺, fosfato y PTH cada 2‑3 semanas.",
+            "rationale": "Detecta alteraciones tempranas y permite ajustes de suplementación."
+          },
+          {
+            "action": "Administrar suplementos de calcio y vitamina D según prescripción, con alimentos.",
+            "rationale": "Facilita la absorción y minimiza fluctuaciones bruscas de electrolitos."
+          },
+          {
+            "action": "Evaluar signos de hipercalcemia (náuseas, polidipsia, arritmias).",
+            "rationale": "Previene complicaciones graves asociadas a exceso de calcio."
+          },
+          {
+            "action": "Educar al paciente sobre la importancia de no exceder la dosis recomendada de suplementos.",
+            "rationale": "Evita toxicidad y desequilibrios electrolíticos."
+          },
+          {
+            "action": "Fomentar ingesta adecuada de líquidos (≥1.5 L/día) salvo contraindicación.",
+            "rationale": "Ayuda a mantener la concentración plasmática de electrolitos estable."
+          }
+        ]
+      }
+    ]
+  },
+  "en": {
+    "term": "Osteomalacia",
+    "aliases": [
+      "osteomalacia",
+      "vitamin d deficiency",
+      "soft bones",
+      "adult rickets",
+      "bone pain"
+    ],
+    "summary": "Bone disease characterized by insufficient mineralization of adult bone tissue, usually due to vitamin D deficiency.",
+    "key_points": [
+      "Vitamin D deficiency reduces intestinal absorption of calcium and phosphate.",
+      "Result: soft bone, bone pain, and muscle weakness.",
+      "Typical labs: 25‑(OH)D <20 ng/mL, serum calcium low or normal, alkaline phosphatase ↑.",
+      "Treatment: vitamin D and calcium supplementation, safe sun exposure."
+    ],
+    "sections": {
+      "pathophysiology": [
+        "Low sun exposure or inadequate intake → ↓ vitamin D synthesis.",
+        "Vitamin D ↓ → ↓ intestinal absorption of Ca²⁺ and PO₄³⁻.",
+        "Chronic hypocalcemia stimulates PTH → bone resorption, but without adequate mineralization.",
+        "Result: unmineralized bone matrix → osteomalacia."
+      ],
+      "risk_factors": [
+        "Dark skin, clothing that covers most of the body.",
+        "Living at high latitudes or limited sun exposure.",
+        "Poor diet in calcium and vitamin D; prolonged breastfeeding without supplements.",
+        "Fat malabsorption disorders (celiac disease, inflammatory bowel disease)."
+      ],
+      "signs_symptoms": [
+        "Diffuse bone pain, worse at night or with activity.",
+        "Proximal muscle weakness, difficulty rising.",
+        "Unsteady gait, frequent falls.",
+        "Stress fractures or bone deformities."
+      ],
+      "diagnostics": [
+        "25‑(OH)D <20 ng/mL (or <50 nmol/L).",
+        "Serum calcium low or at lower limit of normal; phosphate low.",
+        "Alkaline phosphatase ↑ (double the upper limit).",
+        "X‑ray: increased radiolucent zone around bones (Looser's sign)."
+      ],
+      "treatment": [
+        "Oral supplementation of cholecalciferol (vitamin D₃) or ergocalciferol (vitamin D₂).",
+        "Elemental calcium 500‑1000 mg/day as tolerated.",
+        "Safe sun exposure 10‑15 min/day, face and arms without sunscreen.",
+        "Diet rich in dairy, fatty fish, eggs, and fortified foods."
+      ],
+      "complications": [
+        "Hip, rib, or vertebral fractures.",
+        "Bone deformities (kyphosis, X‑shaped legs).",
+        "Acute hypocalcemia with tetany or arrhythmias.",
+        "Reduced quality of life from chronic pain."
+      ],
+      "nursing_care": [
+        "Assess pain (0‑10 scale), location, and triggers.",
+        "Monitor serum Ca²⁺, phosphate, and alkaline phosphatase every 4‑6 weeks.",
+        "Encourage comfortable positioning, use pillows to relieve bone pressure.",
+        "Administer supplements as ordered, watch for signs of hypercalcemia.",
+        "Promote light physical activity (walking, stretching) to prevent disuse."
+      ],
+      "patient_teaching": [
+        "Importance of daily sun exposure and proper protection.",
+        "Include calcium and vitamin D‑rich foods in every meal.",
+        "Take supplements with food to improve absorption and reduce gastric irritation.",
+        "Report hypercalcemia symptoms: nausea, polyuria, confusion.",
+        "Maintain lab follow‑up appointments to adjust therapy."
+      ]
+    },
+    "care_plans": [
+      {
+        "diagnosis": "Activity intolerance",
+        "type": "actual",
+        "related_to": [
+          "bone pain",
+          "muscle weakness",
+          "previous fractures"
+        ],
+        "evidenced_by": [
+          "pain when walking",
+          "fatigue climbing stairs",
+          "movement limitation"
+        ],
+        "outcomes": [
+          "Activity level: the patient will perform ADLs with <3/10 pain in 2 weeks.",
+          "Physical endurance: walking distance will increase by 50 m without increased fatigue in 4 weeks."
+        ],
+        "interventions": [
+          {
+            "action": "Assess pain before and after activity using a numeric scale.",
+            "rationale": "Allows measurement of intervention effectiveness and exercise plan adjustment."
+          },
+          {
+            "action": "Plan gradual activities, starting with low‑impact exercises 5‑10 min, 2‑3 times/day.",
+            "rationale": "Prevents deconditioning and improves tolerance without overloading bones."
+          },
+          {
+            "action": "Teach energy conservation techniques (sitting to break tasks).",
+            "rationale": "Reduces fatigue and allows greater participation in ADLs."
+          },
+          {
+            "action": "Monitor signs of hypocalcemia (tetany, paresthesias) during therapy.",
+            "rationale": "Vitamin D supplementation can rapidly alter calcium levels."
+          }
+        ]
+      },
+      {
+        "diagnosis": "Risk for electrolyte imbalance",
+        "type": "risk",
+        "related_to": [
+          "vitamin d deficiency",
+          "hypocalcemia",
+          "calcium supplementation"
+        ],
+        "evidenced_by": [],
+        "outcomes": [
+          "Electrolyte balance: serum Ca²⁺ will remain within 8.5‑10.5 mg/dL in 4 weeks.",
+          "Serum phosphate: remain within 2.5‑4.5 mg/dL in 4 weeks."
+        ],
+        "interventions": [
+          {
+            "action": "Obtain and record Ca²⁺, phosphate, and PTH results every 2‑3 weeks.",
+            "rationale": "Detect early changes and allow supplementation adjustments."
+          },
+          {
+            "action": "Administer calcium and vitamin D supplements as prescribed, with food.",
+            "rationale": "Facilitates absorption and minimizes abrupt electrolyte fluctuations."
+          },
+          {
+            "action": "Assess signs of hypercalcemia (nausea, polydipsia, arrhythmias).",
+            "rationale": "Prevents serious complications associated with excess calcium."
+          },
+          {
+            "action": "Educate the patient on the importance of not exceeding the recommended supplement dose.",
+            "rationale": "Avoids toxicity and electrolyte imbalances."
+          },
+          {
+            "action": "Encourage adequate fluid intake (≥1.5 L/day) unless contraindicated.",
+            "rationale": "Helps maintain stable plasma electrolyte concentrations."
+          }
+        ]
+      }
+    ]
+  },
+  "related": [
+    "vitamin-d-deficiency",
+    "hypocalcemia",
+    "bone-pain"
+  ],
+  "sources": [
+    {
+      "name": "MedlinePlus: Vitamin D Deficiency",
+      "publisher": "National Library of Medicine",
+      "url": "https://medlineplus.gov/vitaminddeficiency.html",
+      "lang": "en"
+    },
+    {
+      "name": "MedlinePlus en español: Deficiencia de vitamina D",
+      "publisher": "National Library of Medicine",
+      "url": "https://medlineplus.gov/spanish/vitaminddeficiency.html",
+      "lang": "es"
+    }
+  ],
+  "ai_drafted": true,
+  "verified": false,
+  "updated": "2026-12-06",
+  "factcheck": {
+    "checked": "2026-12-06",
+    "model": "qwen/qwen3.8-27b",
+    "counts": {
+      "supported": 7,
+      "not_found": 32,
+      "contradicted": 0,
+      "total": 39
+    },
+    "claims": {
+      "summary.0": {
+        "status": "not_found"
+      },
+      "key_points.0": {
+        "status": "not_found"
+      },
+      "key_points.1": {
+        "status": "supported",
+        "quote": "Osteomalacia causes weak bones, bone pain, and muscle weakness.",
+        "source": 0
+      },
+      "key_points.2": {
+        "status": "not_found"
+      },
+      "key_points.3": {
+        "status": "not_found"
+      },
+      "sections.pathophysiology.0": {
+        "status": "supported",
+        "quote": "Your body forms vitamin D naturally after exposure to sunlight.",
+        "source": 0
+      },
+      "sections.pathophysiology.1": {
+        "status": "not_found"
+      },
+      "sections.pathophysiology.2": {
+        "status": "not_found"
+      },
+      "sections.pathophysiology.3": {
+        "status": "supported",
+        "quote": "In adults, severe vitamin D deficiency leads to osteomalacia.",
+        "source": 0
+      },
+      "sections.risk_factors.0": {
+        "status": "not_found"
+      },
+      "sections.risk_factors.1": {
+        "status": "not_found"
+      },
+      "sections.risk_factors.2": {
+        "status": "not_found"
+      },
+      "sections.risk_factors.3": {
+        "status": "supported",
+        "quote": "People with conditions that make it difficult to absorb nutrients from food, such as Crohn's disease , ulcerative colitis , and celiac disease .",
+        "source": 0
+      },
+      "sections.signs_symptoms.0": {
+        "status": "not_found"
+      },
+      "sections.signs_symptoms.1": {
+        "status": "not_found"
+      },
+      "sections.signs_symptoms.2": {
+        "status": "not_found"
+      },
+      "sections.signs_symptoms.3": {
+        "status": "not_found"
+      },
+      "sections.diagnostics.0": {
+        "status": "not_found"
+      },
+      "sections.diagnostics.1": {
+        "status": "not_found"
+      },
+      "sections.diagnostics.2": {
+        "status": "not_found"
+      },
+      "sections.diagnostics.3": {
+        "status": "not_found"
+      },
+      "sections.treatment.0": {
+        "status": "not_found"
+      },
+      "sections.treatment.1": {
+        "status": "not_found"
+      },
+      "sections.treatment.2": {
+        "status": "not_found"
+      },
+      "sections.treatment.3": {
+        "status": "supported",
+        "quote": "Foods that often have added vitamin D include: Milk Breakfast cereals Orange juice Other dairy products, such as yogurt Soy drinks Vitamin D is in many multivitamins.",
+        "source": 0
+      },
+      "sections.complications.0": {
+        "status": "not_found"
+      },
+      "sections.complications.1": {
+        "status": "not_found"
+      },
+      "sections.complications.2": {
+        "status": "not_found"
+      },
+      "sections.complications.3": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.0": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.1": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.2": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.3": {
+        "status": "supported",
+        "quote": "High levels of blood calcium (hypercalcemia) can cause confusion, kidney failure , and irregular heartbeat (arrhythmia).",
+        "source": 0
+      },
+      "sections.nursing_care.4": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.0": {
+        "status": "supported",
+        "quote": "But too much sun exposure can lead to skin aging and skin cancer, so many people try to get their vitamin D from other sources.",
+        "source": 0
+      },
+      "sections.patient_teaching.1": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.2": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.3": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.4": {
+        "status": "not_found"
+      }
+    }
+  }
+}
