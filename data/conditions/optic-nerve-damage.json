@@ -1,0 +1,488 @@
+{
+  "id": "optic-nerve-damage",
+  "category": "conditions",
+  "areas": [],
+  "es": {
+    "term": "Neuropatía óptica",
+    "aliases": [
+      "neuropatía óptica",
+      "neuropatía ocular",
+      "daño nervio óptico",
+      "pérdida visual",
+      "optico",
+      "neuropatía optica"
+    ],
+    "summary": "Daño del nervio óptico que produce pérdida visual parcial o total, pudiendo ser unilateral o bilateral según la causa.",
+    "key_points": [
+      "Puede ser inflamatoria (neuritis), isquémica, tóxica o asociada a glaucoma.",
+      "La pérdida visual depende del nivel y extensión del daño.",
+      "El examen incluye agudeza visual, campo visual y pruebas de imagen.",
+      "El tratamiento se dirige a la causa subyacente y a proteger la visión restante."
+    ],
+    "sections": {
+      "pathophysiology": [
+        "Inflamación o compresión del nervio reduce la conducción de impulsos visuales.",
+        "Isquemia disminuye el suministro de oxígeno y nutrientes al nervio.",
+        "Toxinas o trauma provocan degeneración axonal y pérdida de mielina.",
+        "La lesión prolongada lleva a atrofia del nervio y ceguera irreversible."
+      ],
+      "risk_factors": [
+        "Glaucoma con presión intraocular elevada.",
+        "Enfermedades autoinmunes (esclerosis múltiple).",
+        "Diabetes mellitus y hipertensión que comprometen la perfusión ocular.",
+        "Exposición a toxinas (metales pesados, fármacos como etambutol).",
+        "Trauma ocular o cirugía ocular complicada."
+      ],
+      "signs_symptoms": [
+        "Disminución súbita o progresiva de la agudeza visual.",
+        "Pérdida del campo visual (ceguera parcial o total).",
+        "Dolor ocular al mover el ojo (en neuritis).",
+        "Alteración de la visión de colores y disminución de la visión nocturna."
+      ],
+      "diagnostics": [
+        "Agudeza visual (Snellen) – valores < 20/40 indican compromiso.",
+        "Campimetría – defectos escotómicos o pérdida del campo.",
+        "Oftalmoscopia – disco óptico pálido o edema.",
+        "Tomografía de coherencia óptica (OCT) – adelgazamiento de la capa de fibras nerviosas.",
+        "Resonancia magnética cerebral – descarta lesiones desmielinizantes."
+      ],
+      "treatment": [
+        "Corticosteroides intravenosos o orales para neuritis óptica.",
+        "Control de la presión intraocular con timolol, latanoprost o brimonidina.",
+        "Manejo de la diabetes e hipertensión para prevenir isquemia.",
+        "Retiro de agentes tóxicos y sustitución de fármacos nefro‑tóxicos.",
+        "Rehabilitación visual y uso de dispositivos de ayuda (lupas, lectores de pantalla)."
+      ],
+      "complications": [
+        "Ceguera permanente.",
+        "Pérdida de la percepción de profundidad y aumento del riesgo de caídas.",
+        "Depresión y aislamiento social por limitación visual.",
+        "Desarrollo de ambliopía en pacientes jóvenes."
+      ],
+      "nursing_care": [
+        "Evaluar agudeza visual, pupilas y campo visual en cada turno.",
+        "Monitorear presión intraocular si está indicada la terapia antiglaucomatosa.",
+        "Implementar medidas de seguridad: iluminación adecuada, eliminar obstáculos, usar barandillas.",
+        "Registrar respuesta a corticosteroides y efectos adversos (hiperglucemia, infección).",
+        "Coordinar con oftalmología para pruebas de imagen y seguimiento."
+      ],
+      "patient_teaching": [
+        "Tomar los medicamentos exactamente como lo indica el médico.",
+        "Informar cualquier empeoramiento visual o dolor ocular inmediato.",
+        "Asistir a controles oftalmológicos periódicos y pruebas de presión intraocular.",
+        "Usar protección ocular (gafas de sol) para evitar exposición a luz intensa.",
+        "Adaptar el hogar con buena iluminación y objetos de alto contraste."
+      ]
+    },
+    "care_plans": [
+      {
+        "diagnosis": "Riesgo de caídas",
+        "type": "risk",
+        "related_to": [
+          "pérdida de visión",
+          "alteración del campo visual",
+          "disminución de la percepción de profundidad"
+        ],
+        "evidenced_by": [],
+        "outcomes": [
+          "Seguridad del paciente: no se presentarán caídas durante la hospitalización.",
+          "Movilidad: el paciente mantendrá la capacidad de desplazarse con ayuda sin incidentes."
+        ],
+        "interventions": [
+          {
+            "action": "Evaluar el nivel de visión y el campo visual al ingreso y cada 12 h.",
+            "rationale": "Identificar cambios que aumenten el riesgo de tropiezos."
+          },
+          {
+            "action": "Asegurar iluminación adecuada y eliminar obstáculos del camino.",
+            "rationale": "Reduce la probabilidad de tropiezos en áreas de baja visibilidad."
+          },
+          {
+            "action": "Proveer dispositivos de asistencia (bastón, barandilla) según necesidad.",
+            "rationale": "Facilita la movilidad segura y compensa la pérdida visual."
+          },
+          {
+            "action": "Educar al paciente y familia sobre la importancia de pedir ayuda al levantarse.",
+            "rationale": "Previene movimientos bruscos que puedan provocar caídas."
+          },
+          {
+            "action": "Registrar cualquier episodio de inestabilidad o caída y notificar al médico.",
+            "rationale": "Permite intervención temprana y ajuste del plan de cuidados."
+          }
+        ]
+      },
+      {
+        "diagnosis": "Riesgo de lesión",
+        "type": "risk",
+        "related_to": [
+          "pérdida de visión",
+          "dolor ocular",
+          "uso de medicamentos que pueden causar visión borrosa"
+        ],
+        "evidenced_by": [],
+        "outcomes": [
+          "Integridad ocular: el paciente mantendrá la integridad de los ojos sin abrasiones ni infecciones.",
+          "Seguridad: no se presentarán lesiones relacionadas con la visión reducida."
+        ],
+        "interventions": [
+          {
+            "action": "Inspeccionar los ojos y párpados cada turno para detectar irritación o trauma.",
+            "rationale": "Detectar precozmente lesiones que requieran intervención."
+          },
+          {
+            "action": "Aplicar lubricantes oculares según prescripción para prevenir sequedad.",
+            "rationale": "Mantener la superficie ocular protegida y reducir riesgo de abrasiones."
+          },
+          {
+            "action": "Enseñar al paciente a evitar frotarse los ojos y a usar gafas de protección.",
+            "rationale": "Previene traumatismos mecánicos y exposición a agentes irritantes."
+          },
+          {
+            "action": "Monitorear efectos adversos de corticosteroides (p. ej., aumento de presión intraocular).",
+            "rationale": "Identificar complicaciones que puedan dañar la visión."
+          },
+          {
+            "action": "Coordinar con fisioterapia para entrenamiento de movilidad segura con visión limitada.",
+            "rationale": "Mejora la confianza del paciente y reduce riesgos de lesión."
+          }
+        ]
+      }
+    ]
+  },
+  "en": {
+    "term": "Optic neuropathy",
+    "aliases": [
+      "optic neuropathy",
+      "optic nerve damage",
+      "visual loss",
+      "optic",
+      "optic nerve injury"
+    ],
+    "summary": "Damage to the optic nerve that produces partial or total visual loss, which may be unilateral or bilateral depending on the cause.",
+    "key_points": [
+      "It can be inflammatory (optic neuritis), ischemic, toxic or associated with glaucoma.",
+      "Visual loss depends on the level and extent of damage.",
+      "The exam includes visual acuity, visual field and imaging tests.",
+      "Treatment targets the underlying cause and protects remaining vision."
+    ],
+    "sections": {
+      "pathophysiology": [
+        "Inflammation or compression of the nerve reduces conduction of visual impulses.",
+        "Ischemia decreases oxygen and nutrient supply to the nerve.",
+        "Toxins or trauma cause axonal degeneration and loss of myelin.",
+        "Prolonged injury leads to nerve atrophy and irreversible blindness."
+      ],
+      "risk_factors": [
+        "Glaucoma with elevated intraocular pressure.",
+        "Autoimmune diseases (multiple sclerosis).",
+        "Diabetes mellitus and hypertension that compromise ocular perfusion.",
+        "Exposure to toxins (heavy metals, drugs such as ethambutol).",
+        "Ocular trauma or complicated eye surgery."
+      ],
+      "signs_symptoms": [
+        "Sudden or progressive decrease in visual acuity.",
+        "Loss of visual field (partial or total blindness).",
+        "Eye pain when moving the eye (in neuritis).",
+        "Color vision changes and reduced night vision."
+      ],
+      "diagnostics": [
+        "Visual acuity (Snellen) – values < 20/40 indicate impairment.",
+        "Perimetry – scotoma defects or field loss.",
+        "Fundoscopy – pale optic disc or edema.",
+        "Optical coherence tomography (OCT) – thinning of the nerve fiber layer.",
+        "Brain MRI – rules out demyelinating lesions."
+      ],
+      "treatment": [
+        "Intravenous or oral corticosteroids for optic neuritis.",
+        "Control intraocular pressure with timolol, latanoprost or brimonidine.",
+        "Manage diabetes and hypertension to prevent ischemia.",
+        "Remove toxic agents and replace nephro‑toxic drugs.",
+        "Visual rehabilitation and use of assistive devices (magnifiers, screen readers)."
+      ],
+      "complications": [
+        "Permanent blindness.",
+        "Loss of depth perception and increased fall risk.",
+        "Depression and social isolation due to visual limitation.",
+        "Development of amblyopia in young patients."
+      ],
+      "nursing_care": [
+        "Assess visual acuity, pupils and visual field each shift.",
+        "Monitor intraocular pressure if anti‑glaucoma therapy is indicated.",
+        "Implement safety measures: adequate lighting, remove obstacles, use handrails.",
+        "Document response to corticosteroids and adverse effects (hyperglycemia, infection).",
+        "Coordinate with ophthalmology for imaging and follow‑up."
+      ],
+      "patient_teaching": [
+        "Take medications exactly as prescribed by the physician.",
+        "Report any worsening vision or immediate eye pain promptly.",
+        "Attend regular ophthalmology appointments and intraocular pressure tests.",
+        "Use eye protection (sunglasses) to avoid exposure to intense light.",
+        "Adapt the home with good lighting and high‑contrast objects."
+      ]
+    },
+    "care_plans": [
+      {
+        "diagnosis": "Risk for falls",
+        "type": "risk",
+        "related_to": [
+          "visual loss",
+          "visual field alteration",
+          "decreased depth perception"
+        ],
+        "evidenced_by": [],
+        "outcomes": [
+          "Patient safety: no falls will occur during hospitalization.",
+          "Mobility: the patient will maintain the ability to move with assistance without incidents."
+        ],
+        "interventions": [
+          {
+            "action": "Assess vision level and visual field at admission and every 12 h.",
+            "rationale": "Identify changes that increase the risk of tripping."
+          },
+          {
+            "action": "Ensure adequate lighting and remove obstacles from the path.",
+            "rationale": "Reduces the likelihood of tripping in low‑visibility areas."
+          },
+          {
+            "action": "Provide assistive devices (cane, handrail) as needed.",
+            "rationale": "Facilitates safe mobility and compensates for visual loss."
+          },
+          {
+            "action": "Educate the patient and family on the importance of asking for help when getting up.",
+            "rationale": "Prevents abrupt movements that could cause falls."
+          },
+          {
+            "action": "Document any instability or fall episode and notify the physician.",
+            "rationale": "Allows early intervention and adjustment of the care plan."
+          }
+        ]
+      },
+      {
+        "diagnosis": "Risk for injury",
+        "type": "risk",
+        "related_to": [
+          "visual loss",
+          "eye pain",
+          "use of medications that can cause blurred vision"
+        ],
+        "evidenced_by": [],
+        "outcomes": [
+          "Ocular integrity: the patient will maintain eye integrity without abrasions or infections.",
+          "Safety: no injuries related to reduced vision will occur."
+        ],
+        "interventions": [
+          {
+            "action": "Inspect eyes and eyelids each shift to detect irritation or trauma.",
+            "rationale": "Early detection of injuries requiring intervention."
+          },
+          {
+            "action": "Apply ocular lubricants as prescribed to prevent dryness.",
+            "rationale": "Keeps the ocular surface protected and reduces abrasion risk."
+          },
+          {
+            "action": "Teach the patient to avoid rubbing eyes and to use protective eyewear.",
+            "rationale": "Prevents mechanical trauma and exposure to irritants."
+          },
+          {
+            "action": "Monitor adverse effects of corticosteroids (e.g., increased intraocular pressure).",
+            "rationale": "Identify complications that could damage vision."
+          },
+          {
+            "action": "Coordinate with physiotherapy for training safe mobility with limited vision.",
+            "rationale": "Improves patient confidence and reduces injury risk."
+          }
+        ]
+      }
+    ]
+  },
+  "related": [
+    "glaucoma",
+    "optic-neuritis",
+    "ischemic-optic-neuropathy"
+  ],
+  "sources": [
+    {
+      "name": "MedlinePlus: Optic Nerve Disorders",
+      "publisher": "National Library of Medicine",
+      "url": "https://medlineplus.gov/opticnervedisorders.html",
+      "lang": "en"
+    },
+    {
+      "name": "Medical-Surgical Nursing: Polyneuropathy",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/medical-surgical-nursing/pages/17-6-polyneuropathy",
+      "lang": "en",
+      "license": {
+        "name": "CC BY-NC-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+      }
+    },
+    {
+      "name": "Clinical Nursing Skills: Eyes",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/clinical-nursing-skills/pages/22-2-eyes",
+      "lang": "en",
+      "license": {
+        "name": "CC BY-NC-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+      }
+    }
+  ],
+  "ai_drafted": true,
+  "verified": false,
+  "updated": "2026-12-07",
+  "factcheck": {
+    "checked": "2026-12-07",
+    "model": "qwen/qwen3.8-27b",
+    "counts": {
+      "supported": 8,
+      "not_found": 34,
+      "contradicted": 0,
+      "total": 42
+    },
+    "claims": {
+      "summary.0": {
+        "status": "supported",
+        "quote": "Damage to an optic nerve can cause vision loss . The type of vision loss and how severe it is depends on where the damage occurs.",
+        "source": 0
+      },
+      "key_points.0": {
+        "status": "not_found"
+      },
+      "key_points.1": {
+        "status": "supported",
+        "quote": "The type of vision loss and how severe it is depends on where the damage occurs.",
+        "source": 0
+      },
+      "key_points.2": {
+        "status": "not_found"
+      },
+      "key_points.3": {
+        "status": "not_found"
+      },
+      "sections.pathophysiology.0": {
+        "status": "not_found"
+      },
+      "sections.pathophysiology.1": {
+        "status": "not_found"
+      },
+      "sections.pathophysiology.2": {
+        "status": "not_found"
+      },
+      "sections.pathophysiology.3": {
+        "status": "not_found"
+      },
+      "sections.risk_factors.0": {
+        "status": "supported",
+        "quote": "Glaucoma: The term glaucoma is used for a group of eye disorders characterized by increased intraocular pressure that damages the optic nerve, causing gradual peripheral vision loss and potential blindness ( Figure 22.22 ).",
+        "source": 2
+      },
+      "sections.risk_factors.1": {
+        "status": "supported",
+        "quote": "Causes include infections and immune-related illnesses such as multiple sclerosis .",
+        "source": 0
+      },
+      "sections.risk_factors.2": {
+        "status": "not_found"
+      },
+      "sections.risk_factors.3": {
+        "status": "supported",
+        "quote": "Other causes include alcoholism, vitamin deficiencies, exposure to toxins, and injuries that damage the peripheral nerves.",
+        "source": 1
+      },
+      "sections.risk_factors.4": {
+        "status": "not_found"
+      },
+      "sections.signs_symptoms.0": {
+        "status": "not_found"
+      },
+      "sections.signs_symptoms.1": {
+        "status": "supported",
+        "quote": "Glaucoma: The term glaucoma is used for a group of eye disorders characterized by increased intraocular pressure that damages the optic nerve, causing gradual peripheral vision loss and potential blindness ( Figure 22.22 ).",
+        "source": 2
+      },
+      "sections.signs_symptoms.2": {
+        "status": "not_found"
+      },
+      "sections.signs_symptoms.3": {
+        "status": "not_found"
+      },
+      "sections.diagnostics.0": {
+        "status": "not_found"
+      },
+      "sections.diagnostics.1": {
+        "status": "not_found"
+      },
+      "sections.diagnostics.2": {
+        "status": "not_found"
+      },
+      "sections.diagnostics.3": {
+        "status": "not_found"
+      },
+      "sections.diagnostics.4": {
+        "status": "not_found"
+      },
+      "sections.treatment.0": {
+        "status": "not_found"
+      },
+      "sections.treatment.1": {
+        "status": "not_found"
+      },
+      "sections.treatment.2": {
+        "status": "not_found"
+      },
+      "sections.treatment.3": {
+        "status": "not_found"
+      },
+      "sections.treatment.4": {
+        "status": "not_found"
+      },
+      "sections.complications.0": {
+        "status": "supported",
+        "quote": "Glaucoma is a group of diseases that are the leading cause of blindness in the United States.",
+        "source": 0
+      },
+      "sections.complications.1": {
+        "status": "not_found"
+      },
+      "sections.complications.2": {
+        "status": "not_found"
+      },
+      "sections.complications.3": {
+        "status": "supported",
+        "quote": "In amblyopia (also, lazy eye) , there is reduced vision in one eye due to improper development during childhood, often caused by unequal refractive errors or strabismus (misaligned eyes).",
+        "source": 2
+      },
+      "sections.nursing_care.0": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.1": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.2": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.3": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.4": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.0": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.1": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.2": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.3": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.4": {
+        "status": "not_found"
+      }
+    }
+  }
+}

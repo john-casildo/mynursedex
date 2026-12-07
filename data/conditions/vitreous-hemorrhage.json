@@ -1,0 +1,441 @@
+{
+  "id": "vitreous-hemorrhage",
+  "category": "conditions",
+  "areas": [],
+  "es": {
+    "term": "Hemorragia vítrea (HV)",
+    "aliases": [
+      "hemorragia vítrea",
+      "hemorragia ocular",
+      "sangrado vítreo",
+      "hemorragia del humor vítreo",
+      "hv"
+    ],
+    "summary": "Acumulación de sangre en el humor vítreo del ojo, generalmente por ruptura de vasos retinianos. Puede causar visión borrosa y, si no se trata, pérdida permanente de la visión.",
+    "key_points": [
+      "Causas frecuentes: trauma ocular, retinopatía diabética proliferativa, desprendimiento de retina, maniobras de Valsalva.",
+      "Diagnóstico: examen de fondo de ojo con lámpara de hendidura y oftalmoscopia indirecta.",
+      "Manejo inicial: reposo ocular, posición supina y control del factor causal.",
+      "Intervenciones oftálmicas: vitrectomía, fotocoagulación láser o anti‑VEGF según gravedad.",
+      "Complicaciones: desprendimiento de retina, glaucoma neovascular y pérdida irreversible de la visión."
+    ],
+    "sections": {
+      "pathophysiology": [
+        "Ruptura de vasos retinianos o del cuerpo ciliar libera sangre al humor vítreo.",
+        "La sangre se dispersa, bloqueando la transmisión de luz y alterando la visión.",
+        "La inflamación secundaria puede provocar neovascularización y aumento de la presión intraocular."
+      ],
+      "risk_factors": [
+        "Trauma ocular directo o indirecto.",
+        "Retinopatía diabética proliferativa.",
+        "Desprendimiento de retina o ruptura de mácula.",
+        "Válvulas de Valsalva intensas (tos, esfuerzo)."
+      ],
+      "signs_symptoms": [
+        "Visión borrosa o manchas flotantes oscuras.",
+        "Pérdida súbita de visión parcial o total.",
+        "Dolor ocular leve a moderado.",
+        "Fotofobia y sensación de presión ocular."
+      ],
+      "diagnostics": [
+        "Oftalmoscopia directa/indirecta: sangre en el vítreo.",
+        "Ecografía ocular B‑scan: confirma hemorragia cuando el fondo no es visible.",
+        "Agudeza visual: disminución según extensión del sangrado."
+      ],
+      "treatment": [
+        "Reposo ocular y posición supina para limitar la dispersión de sangre.",
+        "Vitrectomía pars plana para evacuación de sangre densa.",
+        "Terapia anti‑VEGF (bevacizumab, ranibizumab) en casos de neovascularización.",
+        "Fotocoagulación láser para sellar vasos neovasculares."
+      ],
+      "complications": [
+        "Desprendimiento de retina secundario al tirón vitreorretiniano.",
+        "Glaucoma neovascular por aumento de presión intraocular.",
+        "Cicatrización vítrea que causa visión permanente borrosa."
+      ],
+      "nursing_care": [
+        "Evaluar agudeza visual y cambios en la percepción de manchas o sombras.",
+        "Monitorear presión intraocular si está indicada la intervención quirúrgica.",
+        "Mantener al paciente en posición supina durante las primeras 24‑48 h.",
+        "Controlar signos de infección ocular: enrojecimiento, secreción, fiebre.",
+        "Administrar analgésicos según prescripción y observar respuesta."
+      ],
+      "patient_teaching": [
+        "Evitar esfuerzos Valsalva (toser, levantar objetos pesados) durante 2 semanas.",
+        "Usar gafas de sol para reducir fotofobia y proteger el ojo.",
+        "Acudir a controles oftalmológicos según indicación, sin retrasos.",
+        "Reportar visión nueva borrosa, dolor intenso o secreción inmediatamente."
+      ]
+    },
+    "care_plans": [
+      {
+        "diagnosis": "Riesgo de lesión",
+        "type": "risk",
+        "related_to": [
+          "trauma ocular",
+          "retinopatía diabética",
+          "desprendimiento de retina",
+          "esfuerzo Valsalva"
+        ],
+        "evidenced_by": [],
+        "outcomes": [
+          "NOC: Seguridad ocular: el paciente mantendrá visión estable sin empeoramiento durante la hospitalización.",
+          "NOC: Integridad ocular: no presentará signos de daño adicional al humor vítreo."
+        ],
+        "interventions": [
+          {
+            "action": "Colocar al paciente en posición supina y evitar cambios bruscos de posición.",
+            "rationale": "Reduce la gravedad de la sangre y previene mayor ruptura de vasos."
+          },
+          {
+            "action": "Enseñar al paciente técnicas de respiración para evitar tos y Valsalva.",
+            "rationale": "Disminuye la presión intraocular y el riesgo de nueva hemorragia."
+          },
+          {
+            "action": "Monitorear agudeza visual cada 4 h y registrar cambios.",
+            "rationale": "Detecta deterioro temprano que requiera intervención."
+          },
+          {
+            "action": "Aplicar compresas frías en párpados si hay edema.",
+            "rationale": "Alivia dolor y disminuye inflamación local."
+          },
+          {
+            "action": "Mantener el entorno libre de objetos que puedan causar traumatismo ocular.",
+            "rationale": "Previene lesiones accidentales adicionales."
+          }
+        ]
+      },
+      {
+        "diagnosis": "Riesgo de infección",
+        "type": "risk",
+        "related_to": [
+          "procedimientos invasivos (vitrectomía)",
+          "uso de colirios postoperatorios",
+          "hemorragia intraocular"
+        ],
+        "evidenced_by": [],
+        "outcomes": [
+          "NOC: Integridad ocular: el paciente permanecerá sin signos de infección ocular durante el periodo de recuperación.",
+          "NOC: Conocimiento del paciente: describirá medidas de higiene ocular y cuándo buscar ayuda."
+        ],
+        "interventions": [
+          {
+            "action": "Enseñar técnica adecuada de lavado de manos antes de tocar el ojo.",
+            "rationale": "Reduce la transmisión de microorganismos."
+          },
+          {
+            "action": "Administrar colirios antibióticos según prescripción y registrar cumplimiento.",
+            "rationale": "Previene colonización bacteriana del humor vítreo."
+          },
+          {
+            "action": "Evaluar enrojecimiento, secreción y temperatura ocular cada 8 h.",
+            "rationale": "Identifica signos tempranos de infección."
+          },
+          {
+            "action": "Mantener vendaje ocular estéril si está indicado.",
+            "rationale": "Protege la zona quirúrgica de contaminantes externos."
+          },
+          {
+            "action": "Informar al paciente sobre la importancia de no frotar el ojo.",
+            "rationale": "Evita introducción de bacterias y daño mecánico."
+          }
+        ]
+      }
+    ]
+  },
+  "en": {
+    "term": "Vitreous hemorrhage (VH)",
+    "aliases": [
+      "vitreous hemorrhage",
+      "eye hemorrhage",
+      "vitreous bleeding",
+      "vitreous humor hemorrhage",
+      "vh"
+    ],
+    "summary": "Accumulation of blood in the vitreous humor of the eye, usually due to rupture of retinal vessels. It can cause blurred vision and, if untreated, permanent vision loss.",
+    "key_points": [
+      "Common causes: ocular trauma, proliferative diabetic retinopathy, retinal detachment, Valsalva maneuvers.",
+      "Diagnosis: dilated fundus exam with slit lamp and indirect ophthalmoscopy.",
+      "Initial management: ocular rest, supine positioning, and control of the underlying factor.",
+      "Ophthalmic interventions: vitrectomy, laser photocoagulation, or anti‑VEGF depending on severity.",
+      "Complications: retinal detachment, neovascular glaucoma, and irreversible vision loss."
+    ],
+    "sections": {
+      "pathophysiology": [
+        "Rupture of retinal or ciliary body vessels releases blood into the vitreous humor.",
+        "The blood disperses, blocking light transmission and altering vision.",
+        "Secondary inflammation can cause neovascularization and increased intraocular pressure."
+      ],
+      "risk_factors": [
+        "Direct or indirect ocular trauma.",
+        "Proliferative diabetic retinopathy.",
+        "Retinal detachment or macular tear.",
+        "Intense Valsalva maneuvers (coughing, straining)."
+      ],
+      "signs_symptoms": [
+        "Blurred vision or dark floaters.",
+        "Sudden partial or total vision loss.",
+        "Mild to moderate eye pain.",
+        "Photophobia and a feeling of eye pressure."
+      ],
+      "diagnostics": [
+        "Direct/indirect ophthalmoscopy: blood in the vitreous.",
+        "B‑scan ocular ultrasound: confirms hemorrhage when the fundus is not visible.",
+        "Visual acuity: decreased according to extent of bleeding."
+      ],
+      "treatment": [
+        "Ocular rest and supine positioning to limit blood dispersion.",
+        "Pars plana vitrectomy to evacuate dense blood.",
+        "Anti‑VEGF therapy (bevacizumab, ranibizumab) in cases of neovascularization.",
+        "Laser photocoagulation to seal neovascular vessels."
+      ],
+      "complications": [
+        "Secondary retinal detachment from vitreoretinal traction.",
+        "Neovascular glaucoma from increased intraocular pressure.",
+        "Vitreous scarring causing permanent blurred vision."
+      ],
+      "nursing_care": [
+        "Assess visual acuity and changes in perception of spots or shadows.",
+        "Monitor intraocular pressure if surgical intervention is indicated.",
+        "Keep the patient supine for the first 24‑48 h.",
+        "Check for signs of ocular infection: redness, discharge, fever.",
+        "Administer analgesics as prescribed and monitor response."
+      ],
+      "patient_teaching": [
+        "Avoid Valsalva maneuvers (coughing, lifting heavy objects) for 2 weeks.",
+        "Wear sunglasses to reduce photophobia and protect the eye.",
+        "Attend ophthalmology follow‑ups as directed, without delay.",
+        "Report new blurred vision, severe pain, or discharge immediately."
+      ]
+    },
+    "care_plans": [
+      {
+        "diagnosis": "Risk for injury",
+        "type": "risk",
+        "related_to": [
+          "ocular trauma",
+          "diabetic retinopathy",
+          "retinal detachment",
+          "Valsalva strain"
+        ],
+        "evidenced_by": [],
+        "outcomes": [
+          "NOC: Ocular safety: the patient will maintain stable vision without worsening during hospitalization.",
+          "NOC: Ocular integrity: no signs of additional damage to the vitreous humor."
+        ],
+        "interventions": [
+          {
+            "action": "Place the patient in a supine position and avoid sudden position changes.",
+            "rationale": "Reduces the gravity of blood and prevents further vessel rupture."
+          },
+          {
+            "action": "Teach the patient breathing techniques to avoid coughing and Valsalva.",
+            "rationale": "Decreases intraocular pressure and the risk of new hemorrhage."
+          },
+          {
+            "action": "Monitor visual acuity every 4 h and record changes.",
+            "rationale": "Detects early deterioration that may require intervention."
+          },
+          {
+            "action": "Apply cold compresses to the eyelids if edema is present.",
+            "rationale": "Relieves pain and reduces local inflammation."
+          },
+          {
+            "action": "Keep the environment free of objects that could cause ocular trauma.",
+            "rationale": "Prevents additional accidental injuries."
+          }
+        ]
+      },
+      {
+        "diagnosis": "Risk for infection",
+        "type": "risk",
+        "related_to": [
+          "invasive procedures (vitrectomy)",
+          "use of postoperative eye drops",
+          "intraocular hemorrhage"
+        ],
+        "evidenced_by": [],
+        "outcomes": [
+          "NOC: Ocular integrity: the patient will remain free of ocular infection signs during recovery.",
+          "NOC: Patient knowledge: will describe eye hygiene measures and when to seek help."
+        ],
+        "interventions": [
+          {
+            "action": "Teach proper hand‑washing technique before touching the eye.",
+            "rationale": "Reduces transmission of microorganisms."
+          },
+          {
+            "action": "Administer antibiotic eye drops as prescribed and record compliance.",
+            "rationale": "Prevents bacterial colonization of the vitreous humor."
+          },
+          {
+            "action": "Assess redness, discharge, and ocular temperature every 8 h.",
+            "rationale": "Identifies early signs of infection."
+          },
+          {
+            "action": "Maintain a sterile eye dressing if indicated.",
+            "rationale": "Protects the surgical area from external contaminants."
+          },
+          {
+            "action": "Inform the patient about the importance of not rubbing the eye.",
+            "rationale": "Prevents introduction of bacteria and mechanical damage."
+          }
+        ]
+      }
+    ]
+  },
+  "related": [
+    "vitreous-detachment",
+    "retinal-detachment",
+    "diabetic-retinopathy",
+    "ocular-hypertension"
+  ],
+  "sources": [
+    {
+      "name": "Maternal-Newborn Nursing: Postpartum Hemorrhage",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/maternal-newborn-nursing/pages/21-2-postpartum-hemorrhage",
+      "lang": "en",
+      "license": {
+        "name": "CC BY-NC-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+      }
+    },
+    {
+      "name": "Maternal-Newborn Nursing: Nursing Care During the Third Stage of Labor",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/maternal-newborn-nursing/pages/18-3-nursing-care-during-the-third-stage-of-labor",
+      "lang": "en",
+      "license": {
+        "name": "CC BY-NC-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+      }
+    }
+  ],
+  "ai_drafted": true,
+  "verified": false,
+  "updated": "2026-12-07",
+  "factcheck": {
+    "checked": "2026-12-07",
+    "model": "qwen/qwen3.8-27b",
+    "counts": {
+      "supported": 0,
+      "not_found": 37,
+      "contradicted": 0,
+      "total": 37
+    },
+    "claims": {
+      "summary.0": {
+        "status": "not_found"
+      },
+      "summary.1": {
+        "status": "not_found"
+      },
+      "key_points.0": {
+        "status": "not_found"
+      },
+      "key_points.1": {
+        "status": "not_found"
+      },
+      "key_points.2": {
+        "status": "not_found"
+      },
+      "key_points.3": {
+        "status": "not_found"
+      },
+      "key_points.4": {
+        "status": "not_found"
+      },
+      "sections.pathophysiology.0": {
+        "status": "not_found"
+      },
+      "sections.pathophysiology.1": {
+        "status": "not_found"
+      },
+      "sections.pathophysiology.2": {
+        "status": "not_found"
+      },
+      "sections.risk_factors.0": {
+        "status": "not_found"
+      },
+      "sections.risk_factors.1": {
+        "status": "not_found"
+      },
+      "sections.risk_factors.2": {
+        "status": "not_found"
+      },
+      "sections.risk_factors.3": {
+        "status": "not_found"
+      },
+      "sections.signs_symptoms.0": {
+        "status": "not_found"
+      },
+      "sections.signs_symptoms.1": {
+        "status": "not_found"
+      },
+      "sections.signs_symptoms.2": {
+        "status": "not_found"
+      },
+      "sections.signs_symptoms.3": {
+        "status": "not_found"
+      },
+      "sections.diagnostics.0": {
+        "status": "not_found"
+      },
+      "sections.diagnostics.1": {
+        "status": "not_found"
+      },
+      "sections.diagnostics.2": {
+        "status": "not_found"
+      },
+      "sections.treatment.0": {
+        "status": "not_found"
+      },
+      "sections.treatment.1": {
+        "status": "not_found"
+      },
+      "sections.treatment.2": {
+        "status": "not_found"
+      },
+      "sections.treatment.3": {
+        "status": "not_found"
+      },
+      "sections.complications.0": {
+        "status": "not_found"
+      },
+      "sections.complications.1": {
+        "status": "not_found"
+      },
+      "sections.complications.2": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.0": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.1": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.2": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.3": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.4": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.0": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.1": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.2": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.3": {
+        "status": "not_found"
+      }
+    }
+  }
+}

@@ -1,0 +1,530 @@
+{
+  "id": "meconium-aspiration",
+  "category": "conditions",
+  "areas": [
+    "obstetrics"
+  ],
+  "es": {
+    "term": "Aspiración de meconio (AM)",
+    "aliases": [
+      "aspiración meconio",
+      "meconio",
+      "aspiración neonatal",
+      "meconio aspiración",
+      "am"
+    ],
+    "summary": "Entrada de meconio en las vías respiratorias del recién nacido que produce obstrucción y neumonitis química, generando insuficiencia respiratoria aguda.",
+    "key_points": [
+      "Ocurre frecuentemente en partos postérmino o con sufrimiento fetal.",
+      "Obstruye bronquios y produce inflamación pulmonar.",
+      "Se manifiesta con taquipnea, cianosis y ruidos respiratorios anormales.",
+      "El manejo incluye succión, oxígeno y soporte ventilatorio.",
+      "Complicaciones graves: hipertensión pulmonar persistente y neumotórax."
+    ],
+    "sections": {
+      "pathophysiology": [
+        "Meconio pasa al líquido amniótico y es inhalado durante la inspiración fetal.",
+        "Obstruye bronquios grandes y pequeñas vías aéreas.",
+        "El meconio irrita el epitelio pulmonar provocando inflamación y edema.",
+        "Se produce V/Q desajustado y hipoxemia.",
+        "Puede desencadenar hipertensión pulmonar persistente."
+      ],
+      "risk_factors": [
+        "Gestación > 42 semanas (postérmino).",
+        "Sufrimiento fetal (variabilidad de frecuencia cardíaca, desaceleraciones).",
+        "Meconio espeso y teñido en el líquido amniótico.",
+        "Hipertensión materna o diabetes gestacional.",
+        "Parto prolongado o manejo obstétrico inadecuado."
+      ],
+      "signs_symptoms": [
+        "Taquipnea > 60 rpm en los primeros minutos de vida.",
+        "Cianosis central o periférica.",
+        "Gruñidos, sibilancias o ausencia de ruidos respiratorios.",
+        "Retracciones intercostales y aleteo nasal.",
+        "Hipoxemia (SpO2 < 92%)."
+      ],
+      "diagnostics": [
+        "Radiografía de tórax: hiperinsuflación, infiltrados parcheados, broncogramas de aire.",
+        "Gasometría arterial: PaO2 ↓, PaCO2 ↑, acidosis respiratoria.",
+        "Oxímetro de pulso: SpO2 < 92% en reposo.",
+        "Líquido amniótico teñido de meconio observado al nacer."
+      ],
+      "treatment": [
+        "Succión inmediata de vías aéreas superiores y endotraqueal.",
+        "Oxígeno suplementario vía máscara o cánula nasal.",
+        "Ventilación con CPAP o ventilación mecánica según gravedad.",
+        "Administración de surfactante en casos de insuficiencia respiratoria grave.",
+        "Antibióticos profilácticos si se sospecha infección secundaria."
+      ],
+      "complications": [
+        "Hipertensión pulmonar persistente del recién nacido.",
+        "Neumotórax o enfisema pulmonar.",
+        "Broncodisplasia pulmonar crónica.",
+        "Sepsis secundaria a aspiración bacteriana."
+      ],
+      "nursing_care": [
+        "Evaluar frecuencia respiratoria, patrón y uso de músculos accesorios cada 15 min.",
+        "Monitorear SpO2 y mantener > 92% con oxígeno titulado.",
+        "Mantener posición semisentado o decúbito lateral para facilitar drenaje.",
+        "Realizar aspiración de secreciones según necesidad, usando técnica estéril.",
+        "Registrar gases arteriales y ajustar soporte ventilatorio.",
+        "Apoyar a la familia, explicar procedimientos y pronóstico."
+      ],
+      "patient_teaching": [
+        "Señalar signos de dificultad respiratoria que requieren atención inmediata.",
+        "Instruir sobre la importancia de acudir a controles neonatales y vacunación.",
+        "Explicar el uso correcto del oxímetro domiciliario si se prescribe.",
+        "Fomentar lactancia materna para mejorar la inmunidad y recuperación pulmonar."
+      ]
+    },
+    "care_plans": [
+      {
+        "diagnosis": "Patrón respiratorio ineficaz",
+        "type": "actual",
+        "related_to": [
+          "Obstrucción de vías aéreas por meconio",
+          "Inflamación pulmonar",
+          "Hipoxia"
+        ],
+        "evidenced_by": [
+          "Taquipnea > 60 rpm",
+          "Uso de músculos accesorios",
+          "Cianosis",
+          "Ruidos respiratorios anormales"
+        ],
+        "outcomes": [
+          "Frecuencia respiratoria entre 30-40 rpm en 24 h",
+          "SpO2 ≥ 92% en reposo en 48 h",
+          "Ausencia de uso de músculos accesorios en 72 h"
+        ],
+        "interventions": [
+          {
+            "action": "Evaluar y registrar frecuencia respiratoria y patrón cada 15 min",
+            "rationale": "Detectar rápidamente deterioro y guiar intervenciones tempranas"
+          },
+          {
+            "action": "Administrar oxígeno suplementario y ajustar flujo para mantener SpO2 ≥ 92%",
+            "rationale": "Mejorar la oxigenación tisular y prevenir hipoxia"
+          },
+          {
+            "action": "Realizar aspiración de secreciones con técnica estéril cuando sea necesario",
+            "rationale": "Mantener vías aéreas permeables y reducir obstrucción"
+          },
+          {
+            "action": "Posicionar al recién nacido en semisentado o decúbito lateral",
+            "rationale": "Facilita la expansión pulmonar y el drenaje de secreciones"
+          },
+          {
+            "action": "Colaborar con el equipo para iniciar ventilación mecánica o CPAP según indicación",
+            "rationale": "Proveer soporte ventilatorio adecuado cuando la respiración espontánea es insuficiente"
+          },
+          {
+            "action": "Educar a los padres sobre signos de deterioro respiratorio y cuándo llamar al servicio de urgencias",
+            "rationale": "Promueve la detección precoz y la intervención oportuna en el hogar"
+          }
+        ]
+      },
+      {
+        "diagnosis": "Riesgo de aspiración",
+        "type": "risk",
+        "related_to": [
+          "Meconio en líquido amniótico",
+          "Sufrimiento fetal",
+          "Parto prolongado"
+        ],
+        "evidenced_by": [],
+        "outcomes": [
+          "No se presentarán eventos de aspiración adicionales durante la hospitalización",
+          "Vía aérea permanece permeable y libre de secreciones"
+        ],
+        "interventions": [
+          {
+            "action": "Mantener al recién nacido en posición semisentada o lateral después del nacimiento",
+            "rationale": "Reduce la probabilidad de re-aspiración de secreciones"
+          },
+          {
+            "action": "Realizar succión de vías aéreas superiores antes de la primera respiración espontánea",
+            "rationale": "Previene la entrada de meconio residual en los pulmones"
+          },
+          {
+            "action": "Monitorear signos de aspiración (cianosis, ruidos respiratorios) cada hora durante las primeras 24 h",
+            "rationale": "Detección temprana permite intervención rápida"
+          },
+          {
+            "action": "Mantener hidratación adecuada y evaluar necesidad de alimentación enteral lenta",
+            "rationale": "Evita sobrecarga gástrica que favorezca el reflujo y aspiración"
+          },
+          {
+            "action": "Educar a la familia sobre técnicas de alimentación segura y posición adecuada durante la lactancia",
+            "rationale": "Disminuye el riesgo de aspiración post‑hospitalaria"
+          },
+          {
+            "action": "Coordinar con fisioterapia respiratoria para ejercicios de expansión pulmonar",
+            "rationale": "Mejora la capacidad de eliminación de secreciones y reduce riesgo de aspiración"
+          }
+        ]
+      }
+    ]
+  },
+  "en": {
+    "term": "Meconium aspiration (MA)",
+    "aliases": [
+      "meconium aspiration",
+      "meconium",
+      "neonatal aspiration",
+      "ma"
+    ],
+    "summary": "Entry of meconium into the newborn's airways causing obstruction and chemical pneumonitis, leading to acute respiratory failure.",
+    "key_points": [
+      "Occurs frequently in postterm deliveries or with fetal distress.",
+      "Obstructs bronchi and causes pulmonary inflammation.",
+      "Manifests with tachypnea, cyanosis, and abnormal breath sounds.",
+      "Management includes suction, oxygen, and ventilatory support.",
+      "Severe complications: persistent pulmonary hypertension and pneumothorax."
+    ],
+    "sections": {
+      "pathophysiology": [
+        "Meconium enters amniotic fluid and is inhaled during fetal inspiration.",
+        "Obstructs large bronchi and small airways.",
+        "Meconium irritates the pulmonary epithelium, causing inflammation and edema.",
+        "Results in V/Q mismatch and hypoxemia.",
+        "May trigger persistent pulmonary hypertension."
+      ],
+      "risk_factors": [
+        "Gestation > 42 weeks (postterm).",
+        "Fetal distress (heart rate variability, decelerations).",
+        "Thick, stained meconium in amniotic fluid.",
+        "Maternal hypertension or gestational diabetes.",
+        "Prolonged labor or inadequate obstetric management."
+      ],
+      "signs_symptoms": [
+        "Tachypnea > 60 breaths/min in the first minutes of life.",
+        "Central or peripheral cyanosis.",
+        "Grunting, wheezing, or absent breath sounds.",
+        "Intercostal retractions and nasal flaring.",
+        "Hypoxemia (SpO2 < 92%)."
+      ],
+      "diagnostics": [
+        "Chest X‑ray: hyperinflation, patchy infiltrates, air bronchograms.",
+        "Arterial blood gas: ↓PaO2, ↑PaCO2, respiratory acidosis.",
+        "Pulse oximetry: SpO2 < 92% at rest.",
+        "Stained amniotic fluid observed at birth."
+      ],
+      "treatment": [
+        "Immediate suction of upper airway and endotracheal tube.",
+        "Supplemental oxygen via mask or nasal cannula.",
+        "Ventilation with CPAP or mechanical ventilation as needed.",
+        "Surfactant administration in severe respiratory failure cases.",
+        "Prophylactic antibiotics if secondary infection suspected."
+      ],
+      "complications": [
+        "Persistent pulmonary hypertension of the newborn.",
+        "Pneumothorax or pulmonary emphysema.",
+        "Chronic bronchopulmonary dysplasia.",
+        "Sepsis secondary to bacterial aspiration."
+      ],
+      "nursing_care": [
+        "Assess respiratory rate, pattern, and accessory muscle use every 15 min.",
+        "Monitor SpO2 and maintain > 92% with titrated oxygen.",
+        "Keep the infant in a semi‑upright or lateral position to aid drainage.",
+        "Perform suction of secretions as needed using sterile technique.",
+        "Record arterial blood gases and adjust ventilatory support.",
+        "Support the family, explain procedures and prognosis."
+      ],
+      "patient_teaching": [
+        "Point out signs of respiratory distress that require immediate attention.",
+        "Teach the importance of attending neonatal check‑ups and vaccinations.",
+        "Explain proper use of a home pulse oximeter if prescribed.",
+        "Encourage breastfeeding to improve immunity and pulmonary recovery."
+      ]
+    },
+    "care_plans": [
+      {
+        "diagnosis": "Ineffective breathing pattern",
+        "type": "actual",
+        "related_to": [
+          "Airway obstruction by meconium",
+          "Pulmonary inflammation",
+          "Hypoxia"
+        ],
+        "evidenced_by": [
+          "Tachypnea > 60 breaths/min",
+          "Use of accessory muscles",
+          "Cyanosis",
+          "Abnormal breath sounds"
+        ],
+        "outcomes": [
+          "Respiratory rate 30‑40 breaths/min within 24 h",
+          "SpO2 ≥ 92% at rest within 48 h",
+          "No use of accessory muscles within 72 h"
+        ],
+        "interventions": [
+          {
+            "action": "Assess and record respiratory rate and pattern every 15 min",
+            "rationale": "Detect rapid deterioration and guide early interventions"
+          },
+          {
+            "action": "Administer supplemental oxygen and titrate flow to maintain SpO2 ≥ 92%",
+            "rationale": "Improve tissue oxygenation and prevent hypoxia"
+          },
+          {
+            "action": "Perform suction of secretions with sterile technique when necessary",
+            "rationale": "Maintain airway patency and reduce obstruction"
+          },
+          {
+            "action": "Position the newborn in a semi‑upright or lateral position",
+            "rationale": "Facilitates lung expansion and secretion drainage"
+          },
+          {
+            "action": "Collaborate with the team to initiate mechanical ventilation or CPAP as indicated",
+            "rationale": "Provide adequate ventilatory support when spontaneous breathing is insufficient"
+          },
+          {
+            "action": "Educate parents on signs of respiratory deterioration and when to call emergency services",
+            "rationale": "Promotes early detection and timely intervention at home"
+          }
+        ]
+      },
+      {
+        "diagnosis": "Risk for aspiration",
+        "type": "risk",
+        "related_to": [
+          "Meconium in amniotic fluid",
+          "Fetal distress",
+          "Prolonged labor"
+        ],
+        "evidenced_by": [],
+        "outcomes": [
+          "No additional aspiration events during hospitalization",
+          "Airway remains patent and free of secretions"
+        ],
+        "interventions": [
+          {
+            "action": "Keep the newborn in a semi‑upright or lateral position after birth",
+            "rationale": "Reduce the likelihood of re‑aspiration of secretions"
+          },
+          {
+            "action": "Suction upper airway before the first spontaneous breath",
+            "rationale": "Prevent entry of residual meconium into the lungs"
+          },
+          {
+            "action": "Monitor aspiration signs (cyanosis, breath sounds) hourly for the first 24 h",
+            "rationale": "Early detection allows prompt intervention"
+          },
+          {
+            "action": "Maintain adequate hydration and assess need for slow enteral feeding",
+            "rationale": "Avoid gastric overload that promotes reflux and aspiration"
+          },
+          {
+            "action": "Educate the family on safe feeding techniques and proper positioning during breastfeeding",
+            "rationale": "Reduce risk of post‑hospital aspiration"
+          },
+          {
+            "action": "Coordinate with respiratory physiotherapy for lung expansion exercises",
+            "rationale": "Improve secretion clearance and reduce aspiration risk"
+          }
+        ]
+      }
+    ]
+  },
+  "related": [
+    "pulmonary-hypertension",
+    "respiratory-distress-syndrome",
+    "neonatal-sepsis"
+  ],
+  "sources": [
+    {
+      "name": "MedlinePlus: Childbirth Problems",
+      "publisher": "National Library of Medicine",
+      "url": "https://medlineplus.gov/childbirthproblems.html",
+      "lang": "en"
+    },
+    {
+      "name": "Medical-Surgical Nursing: Disorders of the Lower Respiratory System: Pneumonia and Aspiration",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/medical-surgical-nursing/pages/11-7-disorders-of-the-lower-respiratory-system-pneumonia-and-aspiration",
+      "lang": "en",
+      "license": {
+        "name": "CC BY-NC-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+      }
+    },
+    {
+      "name": "Maternal-Newborn Nursing: Obstetrical Conditions Affecting Labor and Birth",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/maternal-newborn-nursing/pages/19-3-obstetrical-conditions-affecting-labor-and-birth",
+      "lang": "en",
+      "license": {
+        "name": "CC BY-NC-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+      }
+    }
+  ],
+  "ai_drafted": true,
+  "verified": false,
+  "updated": "2026-12-07",
+  "factcheck": {
+    "checked": "2026-12-07",
+    "model": "qwen/qwen3.8-27b",
+    "counts": {
+      "supported": 10,
+      "not_found": 34,
+      "contradicted": 0,
+      "total": 44
+    },
+    "claims": {
+      "summary.0": {
+        "status": "not_found"
+      },
+      "key_points.0": {
+        "status": "supported",
+        "quote": "Two risk factors for MSF are postterm pregnancy and fetal distress (Mitchell & Chandraharan, 2018).",
+        "source": 2
+      },
+      "key_points.1": {
+        "status": "not_found"
+      },
+      "key_points.2": {
+        "status": "not_found"
+      },
+      "key_points.3": {
+        "status": "not_found"
+      },
+      "key_points.4": {
+        "status": "not_found"
+      },
+      "sections.pathophysiology.0": {
+        "status": "not_found"
+      },
+      "sections.pathophysiology.1": {
+        "status": "not_found"
+      },
+      "sections.pathophysiology.2": {
+        "status": "not_found"
+      },
+      "sections.pathophysiology.3": {
+        "status": "not_found"
+      },
+      "sections.pathophysiology.4": {
+        "status": "not_found"
+      },
+      "sections.risk_factors.0": {
+        "status": "supported",
+        "quote": "A pregnancy extending past 42 weeks and 0 days is considered postterm (ACOG, 2014).",
+        "source": 2
+      },
+      "sections.risk_factors.1": {
+        "status": "not_found"
+      },
+      "sections.risk_factors.2": {
+        "status": "supported",
+        "quote": "The brown or green staining of amniotic fluid due to the fetal passage of meconium is called meconium-stained amniotic fluid (MSF) .",
+        "source": 2
+      },
+      "sections.risk_factors.3": {
+        "status": "supported",
+        "quote": "The most common causes of PPROM are low socioeconomic status, smoking, multiple gestations, polyhydramnios , gestational hypertension, and diabetes (Danei et al., 2022).",
+        "source": 2
+      },
+      "sections.risk_factors.4": {
+        "status": "not_found"
+      },
+      "sections.signs_symptoms.0": {
+        "status": "not_found"
+      },
+      "sections.signs_symptoms.1": {
+        "status": "not_found"
+      },
+      "sections.signs_symptoms.2": {
+        "status": "not_found"
+      },
+      "sections.signs_symptoms.3": {
+        "status": "supported",
+        "quote": "In severe cases, patients will demonstrate signs of respiratory distress , such as accessory muscle usage, nasal flaring, and difficulty speaking (Jain et al., 2022).",
+        "source": 1
+      },
+      "sections.signs_symptoms.4": {
+        "status": "not_found"
+      },
+      "sections.diagnostics.0": {
+        "status": "not_found"
+      },
+      "sections.diagnostics.1": {
+        "status": "not_found"
+      },
+      "sections.diagnostics.2": {
+        "status": "not_found"
+      },
+      "sections.diagnostics.3": {
+        "status": "supported",
+        "quote": "Complications surrounding the amniotic fluid consist of meconium-stained fluid , oligohydramnios, polyhydramnios, and chorioamnionitis.",
+        "source": 2
+      },
+      "sections.treatment.0": {
+        "status": "not_found"
+      },
+      "sections.treatment.1": {
+        "status": "supported",
+        "quote": "Oxygen at 6 L/min via face mask",
+        "source": 2
+      },
+      "sections.treatment.2": {
+        "status": "supported",
+        "quote": "Additionally, it can provide pressure to maintain open airways.",
+        "source": 1
+      },
+      "sections.treatment.3": {
+        "status": "not_found"
+      },
+      "sections.treatment.4": {
+        "status": "not_found"
+      },
+      "sections.complications.0": {
+        "status": "not_found"
+      },
+      "sections.complications.1": {
+        "status": "not_found"
+      },
+      "sections.complications.2": {
+        "status": "not_found"
+      },
+      "sections.complications.3": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.0": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.1": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.2": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.3": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.4": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.5": {
+        "status": "supported",
+        "quote": "The nurse plays a large role in emotionally supporting the person and family.",
+        "source": 2
+      },
+      "sections.patient_teaching.0": {
+        "status": "supported",
+        "quote": "In severe cases, patients will demonstrate signs of respiratory distress , such as accessory muscle usage, nasal flaring, and difficulty speaking (Jain et al., 2022).",
+        "source": 1
+      },
+      "sections.patient_teaching.1": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.2": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.3": {
+        "status": "not_found"
+      }
+    }
+  }
+}

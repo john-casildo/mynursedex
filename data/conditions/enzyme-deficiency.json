@@ -1,0 +1,463 @@
+{
+  "id": "enzyme-deficiency",
+  "category": "conditions",
+  "areas": [],
+  "es": {
+    "term": "Deficiencia enzimática (muscular)",
+    "aliases": [
+      "deficiencia enzimática",
+      "deficiencia muscular",
+      "enfermedad muscular",
+      "debilidad muscular",
+      "deficiencia enzima"
+    ],
+    "summary": "Trastorno genético o adquirido que reduce la actividad de enzimas necesarias para el metabolismo muscular, produciendo debilidad, dolor y, en casos graves, parálisis.",
+    "key_points": [
+      "Causa debilidad muscular progresiva.",
+      "Puede ser hereditaria (ej. deficiencia de glucógeno) o adquirida.",
+      "Elevación de CK y enzimas musculares en laboratorio.",
+      "El tratamiento incluye terapia de reemplazo enzimático y fisioterapia.",
+      "Complicaciones: contracturas, insuficiencia respiratoria."
+    ],
+    "sections": {
+      "pathophysiology": [
+        "Mutación o daño reduce la actividad de una enzima clave del metabolismo muscular.",
+        "Acumulación de sustratos no metabolizados y déficit de productos energéticos.",
+        "Daño de fibras musculares por falta de ATP y aumento de estrés oxidativo.",
+        "Degeneración progresiva de fibras conduce a debilidad y atrofia."
+      ],
+      "risk_factors": [
+        "Historia familiar de trastornos genéticos musculares.",
+        "Exposición a fármacos que inhiben enzimas (ej. estatinas).",
+        "Deficiencias nutricionales de cofactores (vitamina B6, cobre).",
+        "Enfermedades metabólicas subyacentes (diabetes)."
+      ],
+      "signs_symptoms": [
+        "Debilidad muscular proximal progresiva.",
+        "Mialgia y calambres al ejercicio.",
+        "Fatiga crónica y disminución de la tolerancia a la actividad.",
+        "En casos graves, paresia o parálisis y dificultad respiratoria."
+      ],
+      "diagnostics": [
+        "CK sérico > 5‑10 veces el límite superior normal (≈ 200‑400 U/L).",
+        "Ensayo de actividad enzimática en biopsia muscular.",
+        "Estudios genéticos para mutaciones específicas.",
+        "Electromiografía (EMG) con patrones de miopatía."
+      ],
+      "treatment": [
+        "Terapia de reemplazo enzimático (p. ej., alglucosidasa alfa para enfermedad de Pompe).",
+        "Fisioterapia y ejercicios de bajo impacto para mantener fuerza.",
+        "Suplementación de cofactores vitamínicos cuando corresponde.",
+        "Control de dolor con analgésicos no opioides.",
+        "Monitoreo de electrolitos y función renal."
+      ],
+      "complications": [
+        "Contracturas y deformidades articulares.",
+        "Insuficiencia respiratoria por debilidad del diafragma.",
+        "Hiperkalemia por lisis muscular.",
+        "Cardiomiopatía en algunas miopatías metabólicas."
+      ],
+      "nursing_care": [
+        "Evaluar fuerza muscular (escala de Oxford) y tolerancia al ejercicio.",
+        "Monitorizar signos vitales, especialmente frecuencia respiratoria y saturación O₂.",
+        "Controlar CK y electrolitos (K⁺, Na⁺) cada 1‑2 semanas al iniciar terapia.",
+        "Posicionar al paciente en decúbito semi‑ Fowler para facilitar la respiración.",
+        "Promover actividades de ADL con descansos programados."
+      ],
+      "patient_teaching": [
+        "Explicar la importancia de la terapia de reemplazo y la adherencia al esquema.",
+        "Enseñar técnicas de ahorro de energía y planificación de actividades.",
+        "Instruir sobre signos de alarma: dificultad respiratoria, debilidad súbita, dolor muscular intenso.",
+        "Recomendar una dieta equilibrada con suficiente proteína y cofactores vitamínicos.",
+        "Fomentar la participación en programas de fisioterapia y ejercicios supervisados."
+      ]
+    },
+    "care_plans": [
+      {
+        "diagnosis": "Intolerancia a la actividad",
+        "type": "actual",
+        "related_to": [
+          "debilidad muscular",
+          "dolor muscular",
+          "fatiga"
+        ],
+        "evidenced_by": [
+          "disminución de la fuerza en extremidades",
+          "cansancio al realizar ADL",
+          "quejas de dolor al caminar"
+        ],
+        "outcomes": [
+          "Nivel de actividad: tolerancia al ejercicio aumentada a 30 minutos de caminata ligera sin fatiga excesiva en 2 semanas",
+          "Movilidad: fuerza muscular mejorada a 4/5 en escala de Oxford en 4 semanas"
+        ],
+        "interventions": [
+          {
+            "action": "Evaluar fuerza muscular y registrar escala de Oxford cada 48 h",
+            "rationale": "Permite detectar cambios y ajustar el plan de cuidados"
+          },
+          {
+            "action": "Planificar actividades en intervalos de 5‑10 min con descansos de 2‑3 min",
+            "rationale": "Facilita el ahorro de energía y previene la fatiga"
+          },
+          {
+            "action": "Enseñar técnicas de respiración diafragmática durante el ejercicio",
+            "rationale": "Mejora oxigenación y reduce la disnea"
+          },
+          {
+            "action": "Coordinar con fisioterapia para programa de fortalecimiento progresivo",
+            "rationale": "Incrementa la resistencia muscular de forma segura"
+          },
+          {
+            "action": "Monitorear signos vitales y saturación O₂ antes y después de la actividad",
+            "rationale": "Detecta intolerancia temprana y evita complicaciones respiratorias"
+          }
+        ]
+      },
+      {
+        "diagnosis": "Riesgo de desequilibrio electrolítico",
+        "type": "risk",
+        "related_to": [
+          "lisis muscular",
+          "hiperkalemia por liberación de K⁺",
+          "uso de suplementos de potasio"
+        ],
+        "evidenced_by": [],
+        "outcomes": [
+          "Electrolitos séricos dentro de rangos normales (K⁺ 3.5‑5.0 mEq/L) durante la hospitalización",
+          "No se presentan arritmias relacionadas con desequilibrio iónico en 48 h"
+        ],
+        "interventions": [
+          {
+            "action": "Obtener panel de electrolitos y CK al iniciar terapia y cada 48 h",
+            "rationale": "Detecta alteraciones tempranas y guía intervenciones"
+          },
+          {
+            "action": "Administrar fluidos intravenosos isotónicos según prescripción para prevenir deshidratación",
+            "rationale": "Mantiene volumen intravascular y ayuda a eliminar K⁺ excedente"
+          },
+          {
+            "action": "Evaluar ritmo cardíaco mediante monitor continuo cuando K⁺ >5.0 mEq/L",
+            "rationale": "Previene arritmias potencialmente mortales"
+          },
+          {
+            "action": "Educar al paciente sobre evitar alimentos ricos en potasio si se evidencia hiperkalemia",
+            "rationale": "Reduce ingesta exógena de K⁺"
+          },
+          {
+            "action": "Registrar ingesta y salida de líquidos cada turno",
+            "rationale": "Facilita balance hídrico y detección de retención"
+          }
+        ]
+      }
+    ]
+  },
+  "en": {
+    "term": "Muscular enzyme deficiency",
+    "aliases": [
+      "enzyme deficiency",
+      "muscular deficiency",
+      "muscular disease",
+      "muscle weakness"
+    ],
+    "summary": "Genetic or acquired disorder that reduces the activity of enzymes necessary for muscle metabolism, producing weakness, pain, and in severe cases paralysis.",
+    "key_points": [
+      "Causes progressive muscle weakness.",
+      "Can be hereditary (e.g., glycogen storage disease) or acquired.",
+      "Elevated CK and muscle enzymes in laboratory.",
+      "Treatment includes enzyme replacement therapy and physical therapy.",
+      "Complications: contractures, respiratory failure."
+    ],
+    "sections": {
+      "pathophysiology": [
+        "Mutation or damage reduces the activity of a key enzyme in muscle metabolism.",
+        "Accumulation of unmetabolized substrates and deficit of energy products.",
+        "Muscle fiber damage due to lack of ATP and increased oxidative stress.",
+        "Progressive degeneration of fibers leads to weakness and atrophy."
+      ],
+      "risk_factors": [
+        "Family history of genetic muscular disorders.",
+        "Exposure to drugs that inhibit enzymes (e.g., statins).",
+        "Nutritional deficiencies of cofactors (vitamin B6, copper).",
+        "Underlying metabolic diseases (diabetes)."
+      ],
+      "signs_symptoms": [
+        "Progressive proximal muscle weakness.",
+        "Myalgia and cramps with exercise.",
+        "Chronic fatigue and decreased tolerance to activity.",
+        "In severe cases, paresis or paralysis and respiratory difficulty."
+      ],
+      "diagnostics": [
+        "Serum CK > 5‑10 times the upper limit of normal (≈ 200‑400 U/L).",
+        "Enzyme activity assay in muscle biopsy.",
+        "Genetic studies for specific mutations.",
+        "Electromyography (EMG) with myopathy patterns."
+      ],
+      "treatment": [
+        "Enzyme replacement therapy (e.g., alglucosidase alfa for Pompe disease).",
+        "Physical therapy and low‑impact exercises to maintain strength.",
+        "Supplementation of vitamin cofactors when appropriate.",
+        "Pain control with non‑opioid analgesics.",
+        "Monitoring of electrolytes and renal function."
+      ],
+      "complications": [
+        "Contractures and joint deformities.",
+        "Respiratory failure due to diaphragm weakness.",
+        "Hyperkalemia from muscle lysis.",
+        "Cardiomyopathy in some metabolic myopathies."
+      ],
+      "nursing_care": [
+        "Assess muscle strength (Oxford scale) and exercise tolerance.",
+        "Monitor vital signs, especially respiratory rate and O₂ saturation.",
+        "Check CK and electrolytes (K⁺, Na⁺) every 1‑2 weeks when starting therapy.",
+        "Position patient in semi‑Fowler’s to facilitate breathing.",
+        "Encourage ADL activities with scheduled rest periods."
+      ],
+      "patient_teaching": [
+        "Explain the importance of enzyme replacement therapy and adherence to the regimen.",
+        "Teach energy‑saving techniques and activity planning.",
+        "Instruct on warning signs: respiratory difficulty, sudden weakness, intense muscle pain.",
+        "Recommend a balanced diet with adequate protein and vitamin cofactors.",
+        "Encourage participation in supervised physical therapy and exercise programs."
+      ]
+    },
+    "care_plans": [
+      {
+        "diagnosis": "Activity intolerance",
+        "type": "actual",
+        "related_to": [
+          "muscle weakness",
+          "muscle pain",
+          "fatigue"
+        ],
+        "evidenced_by": [
+          "decreased strength in extremities",
+          "fatigue during ADL",
+          "complaints of pain when walking"
+        ],
+        "outcomes": [
+          "Activity level: exercise tolerance increased to 30 minutes of light walking without excessive fatigue in 2 weeks",
+          "Mobility: muscle strength improved to 4/5 on Oxford scale in 4 weeks"
+        ],
+        "interventions": [
+          {
+            "action": "Assess muscle strength and record Oxford scale every 48 h",
+            "rationale": "Allows detection of changes and adjustment of care plan"
+          },
+          {
+            "action": "Plan activities in 5‑10 min intervals with 2‑3 min rest",
+            "rationale": "Facilitates energy conservation and prevents fatigue"
+          },
+          {
+            "action": "Teach diaphragmatic breathing techniques during exercise",
+            "rationale": "Improves oxygenation and reduces dyspnea"
+          },
+          {
+            "action": "Coordinate with physical therapy for progressive strengthening program",
+            "rationale": "Increases muscle endurance safely"
+          },
+          {
+            "action": "Monitor vital signs and O₂ saturation before and after activity",
+            "rationale": "Detects early intolerance and prevents respiratory complications"
+          }
+        ]
+      },
+      {
+        "diagnosis": "Risk for electrolyte imbalance",
+        "type": "risk",
+        "related_to": [
+          "muscle lysis",
+          "hyperkalemia from K⁺ release",
+          "use of potassium supplements"
+        ],
+        "evidenced_by": [],
+        "outcomes": [
+          "Serum electrolytes within normal ranges (K⁺ 3.5‑5.0 mEq/L) during hospitalization",
+          "No arrhythmias related to ionic imbalance within 48 h"
+        ],
+        "interventions": [
+          {
+            "action": "Obtain electrolyte panel and CK at therapy initiation and every 48 h",
+            "rationale": "Detects early changes and guides interventions"
+          },
+          {
+            "action": "Administer isotonic IV fluids per prescription to prevent dehydration",
+            "rationale": "Maintains intravascular volume and helps eliminate excess K⁺"
+          },
+          {
+            "action": "Assess cardiac rhythm with continuous monitoring when K⁺ >5.0 mEq/L",
+            "rationale": "Prevents potentially fatal arrhythmias"
+          },
+          {
+            "action": "Educate patient to avoid potassium‑rich foods if hyperkalemia is evident",
+            "rationale": "Reduces exogenous K⁺ intake"
+          },
+          {
+            "action": "Record fluid intake and output each shift",
+            "rationale": "Facilitates fluid balance and detection of retention"
+          }
+        ]
+      }
+    ]
+  },
+  "related": [
+    "muscular-dystrophy",
+    "myositis",
+    "enzyme-replacement-therapy"
+  ],
+  "sources": [
+    {
+      "name": "MedlinePlus: Muscle Disorders",
+      "publisher": "National Library of Medicine",
+      "url": "https://medlineplus.gov/muscledisorders.html",
+      "lang": "en"
+    },
+    {
+      "name": "Pharmacology for Nurses: Angiotensin-Converting Enzyme (ACE) Inhibitors",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/pharmacology/pages/18-2-angiotensin-converting-enzyme-ace-inhibitors",
+      "lang": "en",
+      "license": {
+        "name": "CC BY-NC-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+      }
+    }
+  ],
+  "ai_drafted": true,
+  "verified": false,
+  "updated": "2026-12-07",
+  "factcheck": {
+    "checked": "2026-12-07",
+    "model": "qwen/qwen3.8-27b",
+    "counts": {
+      "supported": 0,
+      "not_found": 41,
+      "contradicted": 0,
+      "total": 41
+    },
+    "claims": {
+      "summary.0": {
+        "status": "not_found"
+      },
+      "key_points.0": {
+        "status": "not_found"
+      },
+      "key_points.1": {
+        "status": "not_found"
+      },
+      "key_points.2": {
+        "status": "not_found"
+      },
+      "key_points.3": {
+        "status": "not_found"
+      },
+      "key_points.4": {
+        "status": "not_found"
+      },
+      "sections.pathophysiology.0": {
+        "status": "not_found"
+      },
+      "sections.pathophysiology.1": {
+        "status": "not_found"
+      },
+      "sections.pathophysiology.2": {
+        "status": "not_found"
+      },
+      "sections.pathophysiology.3": {
+        "status": "not_found"
+      },
+      "sections.risk_factors.0": {
+        "status": "not_found"
+      },
+      "sections.risk_factors.1": {
+        "status": "not_found"
+      },
+      "sections.risk_factors.2": {
+        "status": "not_found"
+      },
+      "sections.risk_factors.3": {
+        "status": "not_found"
+      },
+      "sections.signs_symptoms.0": {
+        "status": "not_found"
+      },
+      "sections.signs_symptoms.1": {
+        "status": "not_found"
+      },
+      "sections.signs_symptoms.2": {
+        "status": "not_found"
+      },
+      "sections.signs_symptoms.3": {
+        "status": "not_found"
+      },
+      "sections.diagnostics.0": {
+        "status": "not_found"
+      },
+      "sections.diagnostics.1": {
+        "status": "not_found"
+      },
+      "sections.diagnostics.2": {
+        "status": "not_found"
+      },
+      "sections.diagnostics.3": {
+        "status": "not_found"
+      },
+      "sections.treatment.0": {
+        "status": "not_found"
+      },
+      "sections.treatment.1": {
+        "status": "not_found"
+      },
+      "sections.treatment.2": {
+        "status": "not_found"
+      },
+      "sections.treatment.3": {
+        "status": "not_found"
+      },
+      "sections.treatment.4": {
+        "status": "not_found"
+      },
+      "sections.complications.0": {
+        "status": "not_found"
+      },
+      "sections.complications.1": {
+        "status": "not_found"
+      },
+      "sections.complications.2": {
+        "status": "not_found"
+      },
+      "sections.complications.3": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.0": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.1": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.2": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.3": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.4": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.0": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.1": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.2": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.3": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.4": {
+        "status": "not_found"
+      }
+    }
+  }
+}
