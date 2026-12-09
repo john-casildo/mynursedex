@@ -1,0 +1,212 @@
+{
+  "id": "immunogenicity",
+  "category": "pharmacology",
+  "areas": [],
+  "es": {
+    "term": "Inmunogenicidad",
+    "aliases": [
+      "inmunogenicidad",
+      "respuesta inmune",
+      "anticuerpos",
+      "antígeno",
+      "reactividad inmunológica",
+      "sensibilidad"
+    ],
+    "summary": "Capacidad de una sustancia (antígeno, vacuna, fármaco biológico) de provocar una respuesta del sistema inmunitario.",
+    "key_points": [
+      "Depende de la naturaleza del antígeno, la vía de administración y la predisposición del paciente.",
+      "Una alta inmunogenicidad puede generar protección (vacunas) o reacciones adversas (hipersensibilidad).",
+      "Factores como edad, estado nutricional y uso de inmunosupresores modifican la respuesta.",
+      "Se monitoriza mediante signos clínicos y, en algunos casos, pruebas de anticuerpos."
+    ],
+    "sections": {
+      "mechanism": [
+        "El antígeno es procesado por células presentadoras y presentado a linfocitos T.",
+        "Los linfocitos B se activan y producen anticuerpos específicos.",
+        "Se genera memoria inmunológica que permite una respuesta más rápida en exposiciones futuras."
+      ],
+      "nursing_care": [
+        "Evaluar antecedentes de alergias antes de administrar vacunas o biológicos.",
+        "Observar al paciente durante los primeros 30‑60 min por signos de reacción (urticaria, dificultad respiratoria).",
+        "Registrar temperatura, presión arterial, frecuencia cardíaca y respiratoria cada 15 min si hay reacción.",
+        "Suspender la administración y notificar al médico si aparecen signos de anafilaxia."
+      ],
+      "patient_teaching": [
+        "Informar que pueden presentarse enrojecimiento, dolor o fiebre leve después de la vacunación.",
+        "Indicar que deben reportar hinchazón, dificultad para respirar o urticaria inmediata.",
+        "Recomendar mantener un registro de cualquier reacción posterior a la dosis."
+      ]
+    },
+    "care_plans": [
+      {
+        "diagnosis": "Riesgo de reacción alérgica",
+        "type": "risk",
+        "related_to": [
+          "exposición a antígenos",
+          "administración de vacunas",
+          "uso de fármacos biológicos"
+        ],
+        "evidenced_by": [],
+        "outcomes": [
+          "Sin signos de reacción alérgica durante 24 h post‑administración",
+          "Parámetros vitales dentro de límites normales"
+        ],
+        "interventions": [
+          {
+            "action": "Obtener historial de alergias y reacciones previas antes de la administración.",
+            "rationale": "Identifica pacientes con mayor riesgo de reacción."
+          },
+          {
+            "action": "Monitorear signos vitales y observar al paciente durante al menos 30 min después de la dosis.",
+            "rationale": "Detecta reacciones tempranas y permite intervención rápida."
+          },
+          {
+            "action": "Tener epinefrina y equipo de soporte listo en el área de administración.",
+            "rationale": "Facilita el tratamiento inmediato de anafilaxia."
+          },
+          {
+            "action": "Educar al paciente y familia sobre signos de reacción y cuándo buscar ayuda.",
+            "rationale": "Promueve la detección precoz y reduce complicaciones."
+          }
+        ]
+      }
+    ]
+  },
+  "en": {
+    "term": "Immunogenicity",
+    "aliases": [
+      "immunogenicity",
+      "immune response",
+      "antibodies",
+      "antigen",
+      "immune reactivity",
+      "sensitivity"
+    ],
+    "summary": "The ability of a substance (antigen, vaccine, biological drug) to provoke an immune system response.",
+    "key_points": [
+      "Depends on the nature of the antigen, route of administration, and patient predisposition.",
+      "High immunogenicity can provide protection (vaccines) or cause adverse reactions (hypersensitivity).",
+      "Factors such as age, nutritional status, and use of immunosuppressants modify the response.",
+      "It is monitored through clinical signs and, in some cases, antibody tests."
+    ],
+    "sections": {
+      "mechanism": [
+        "The antigen is processed by antigen-presenting cells and presented to T lymphocytes.",
+        "B lymphocytes are activated and produce specific antibodies.",
+        "Immunologic memory is generated, allowing a faster response upon future exposures."
+      ],
+      "nursing_care": [
+        "Assess allergy history before administering vaccines or biologics.",
+        "Observe the patient for the first 30‑60 min for signs of reaction (hives, breathing difficulty).",
+        "Record temperature, blood pressure, heart rate, and respiratory rate every 15 min if a reaction occurs.",
+        "Stop administration and notify the physician if anaphylaxis signs appear."
+      ],
+      "patient_teaching": [
+        "Inform that redness, pain, or mild fever may occur after vaccination.",
+        "Advise reporting swelling, breathing difficulty, or immediate hives.",
+        "Recommend keeping a record of any post‑dose reactions."
+      ]
+    },
+    "care_plans": [
+      {
+        "diagnosis": "Risk for allergy reaction",
+        "type": "risk",
+        "related_to": [
+          "exposure to antigens",
+          "vaccine administration",
+          "use of biological drugs"
+        ],
+        "evidenced_by": [],
+        "outcomes": [
+          "No signs of allergic reaction within 24 h post‑administration",
+          "Vital signs within normal limits"
+        ],
+        "interventions": [
+          {
+            "action": "Obtain allergy and prior reaction history before administration.",
+            "rationale": "Identifies patients at higher risk of reaction."
+          },
+          {
+            "action": "Monitor vital signs and observe the patient for at least 30 min after the dose.",
+            "rationale": "Detects early reactions and allows rapid intervention."
+          },
+          {
+            "action": "Have epinephrine and support equipment ready in the administration area.",
+            "rationale": "Facilitates immediate treatment of anaphylaxis."
+          },
+          {
+            "action": "Educate the patient and family about reaction signs and when to seek help.",
+            "rationale": "Promotes early detection and reduces complications."
+          }
+        ]
+      }
+    ]
+  },
+  "related": [
+    "hypersensitivity",
+    "vaccine-efficacy",
+    "antibody-formation",
+    "immune-response"
+  ],
+  "sources": [],
+  "ai_drafted": true,
+  "verified": false,
+  "updated": "2026-12-09",
+  "factcheck": {
+    "checked": "2026-12-09",
+    "model": "qwen/qwen3.8-27b",
+    "counts": {
+      "supported": 0,
+      "not_found": 15,
+      "contradicted": 0,
+      "total": 15
+    },
+    "claims": {
+      "summary.0": {
+        "status": "not_found"
+      },
+      "key_points.0": {
+        "status": "not_found"
+      },
+      "key_points.1": {
+        "status": "not_found"
+      },
+      "key_points.2": {
+        "status": "not_found"
+      },
+      "key_points.3": {
+        "status": "not_found"
+      },
+      "sections.mechanism.0": {
+        "status": "not_found"
+      },
+      "sections.mechanism.1": {
+        "status": "not_found"
+      },
+      "sections.mechanism.2": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.0": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.1": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.2": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.3": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.0": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.1": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.2": {
+        "status": "not_found"
+      }
+    }
+  }
+}
