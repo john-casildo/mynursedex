@@ -1,0 +1,513 @@
+{
+  "id": "macular-degeneration",
+  "category": "conditions",
+  "areas": [],
+  "es": {
+    "term": "Degeneración macular asociada a la edad (DMAE)",
+    "aliases": [
+      "degeneración macular",
+      "dmae",
+      "vision central",
+      "perdida visual",
+      "ojo"
+    ],
+    "summary": "Enfermedad ocular crónica que afecta la mácula, provocando pérdida progresiva de la visión central. Puede ser seca (más frecuente) o húmeda (más agresiva).",
+    "key_points": [
+      "La DMAE seca representa ~85% de los casos y progresa lentamente.",
+      "La DMAE húmeda implica neovascularización subretiniana y pérdida visual rápida.",
+      "Factores de riesgo: edad >55 años, antecedentes familiares, tabaquismo, hipertensión y colesterol alto.",
+      "Suplementos antioxidantes (vitamina C, luteína, zeaxantina, zinc, cobre) pueden ralentizar la progresión de la forma seca.",
+      "El tratamiento de la forma húmeda incluye anti‑VEGF intravítreo (bevacizumab, ranibizumab, aflibercept).",
+      "No hay cura; el manejo se centra en preservar la visión y prevenir complicaciones."
+    ],
+    "sections": {
+      "pathophysiology": [
+        "En la DMAE seca, la mácula se adelgaza y aparecen drusas de lípidos que alteran la función fotoreceptora.",
+        "En la DMAE húmeda, factores de crecimiento estimulan vasos sanguíneos anómalos bajo la mácula.",
+        "Los vasos neovasos son frágiles y filtran sangre y líquido, dañando la capa fotoreceptora."
+      ],
+      "risk_factors": [
+        "Edad avanzada (>55 años).",
+        "Antecedentes familiares de DMAE.",
+        "Tabaquismo activo o pasivo.",
+        "Hipertensión arterial y dislipidemia.",
+        "Exposición prolongada a luz ultravioleta sin protección."
+      ],
+      "signs_symptoms": [
+        "Visión central borrosa o distorsionada (metamorfopsia).",
+        "Dificultad para leer, reconocer caras o conducir.",
+        "Pérdida de agudeza visual sin dolor ocular.",
+        "En DMAE húmeda, aparición súbita de manchas oscuras o visión central ciega."
+      ],
+      "diagnostics": [
+        "Examen de agudeza visual y tabla de Snellen.",
+        "Fundoscopia: drusas (seca) o neovascularización y hemorragia (húmeda).",
+        "Tomografía de coherencia óptica (OCT) para medir engrosamiento macular.",
+        "Angiografía con fluoresceína para confirmar neovasos en DMAE húmeda."
+      ],
+      "treatment": [
+        "Suplementos AREDS2: vitamina C 500 mg, luteína 10 mg, zeaxantina 2 mg, zinc 80 mg, cobre 2 mg.",
+        "Anti‑VEGF intravítreo (bevacizumab, ranibizumab, aflibercept) en DMAE húmeda.",
+        "Fotocoagulación láser para lesiones neovasculares pequeñas.",
+        "Terapia fotodinámica con verteporfina para casos seleccionados.",
+        "Control de factores de riesgo: dejar de fumar, controlar presión arterial y lípidos."
+      ],
+      "complications": [
+        "Pérdida irreversible de visión central.",
+        "Dificultad para realizar actividades de la vida diaria (lectura, conducción).",
+        "Aumento del riesgo de caídas y lesiones secundarias.",
+        "Impacto psicológico: depresión y ansiedad."
+      ],
+      "nursing_care": [
+        "Evaluar agudeza visual y cambios en la visión central en cada visita.",
+        "Monitorear reacciones post‑inyección intravítrea (dolor, inflamación, aumento de presión intraocular).",
+        "Garantizar ambiente seguro: buena iluminación, eliminar obstáculos, usar ayudas visuales.",
+        "Facilitar adaptación a dispositivos de bajo visión (lupas, lectores de pantalla).",
+        "Coordinar citas con oftalmología y seguimiento de pruebas de OCT."
+      ],
+      "patient_teaching": [
+        "Importancia de la suplementación antioxidante según protocolo AREDS2.",
+        "Evitar el tabaquismo y controlar presión arterial y colesterol.",
+        "Uso de gafas de sol con filtro UV para proteger la retina.",
+        "Señalar signos de empeoramiento (visión súbita borrosa) y acudir al oftalmólogo.",
+        "Adaptar el hogar: iluminación adecuada, marcadores de contraste, evitar alfombras sueltas."
+      ]
+    },
+    "care_plans": [
+      {
+        "diagnosis": "Riesgo de caídas",
+        "type": "risk",
+        "related_to": [
+          "pérdida de visión central",
+          "edad avanzada",
+          "entorno doméstico inseguro",
+          "uso de lentes inadecuados"
+        ],
+        "evidenced_by": [],
+        "outcomes": [
+          "Seguridad del paciente: No presentar caídas durante el periodo de cuidado.",
+          "Movilidad segura: Mantener independencia al caminar con ayuda de dispositivos de apoyo."
+        ],
+        "interventions": [
+          {
+            "action": "Evaluar la visión y la capacidad de marcha al ingreso y cada cambio de estado.",
+            "rationale": "Detectar limitaciones visuales que aumenten el riesgo de tropiezos."
+          },
+          {
+            "action": "Asegurar iluminación adecuada y eliminar obstáculos del camino.",
+            "rationale": "Reduce la probabilidad de tropiezos y caídas."
+          },
+          {
+            "action": "Proveer dispositivos de asistencia (bastón, andador) según necesidad.",
+            "rationale": "Mejora el equilibrio y la estabilidad al caminar."
+          },
+          {
+            "action": "Enseñar al paciente técnicas de compensación visual (mirar por los bordes, usar lupa).",
+            "rationale": "Facilita la detección de peligros en el entorno."
+          },
+          {
+            "action": "Reforzar la educación sobre la importancia de solicitar ayuda para actividades de alto riesgo.",
+            "rationale": "Previene intentos de realizar tareas peligrosas sin apoyo."
+          }
+        ]
+      },
+      {
+        "diagnosis": "Riesgo de lesión",
+        "type": "risk",
+        "related_to": [
+          "visión central reducida",
+          "dificultad para reconocer objetos",
+          "uso de medicamentos que pueden afectar la visión"
+        ],
+        "evidenced_by": [],
+        "outcomes": [
+          "Integridad cutánea: Sin lesiones relacionadas con caídas o golpes.",
+          "Estado de salud: Mantener integridad física durante el periodo de tratamiento."
+        ],
+        "interventions": [
+          {
+            "action": "Realizar inspección diaria de la piel y extremidades para detectar abrasiones o contusiones.",
+            "rationale": "Identifica lesiones tempranas y permite intervención oportuna."
+          },
+          {
+            "action": "Colocar protectores de esquina y tapetes antideslizantes en áreas de alto riesgo.",
+            "rationale": "Minimiza el daño en caso de tropiezos."
+          },
+          {
+            "action": "Educar al paciente y familia sobre el uso correcto de ayudas visuales y técnicas de autocuidado.",
+            "rationale": "Promueve la autonomía segura y reduce la exposición a peligros."
+          },
+          {
+            "action": "Coordinar con terapia ocupacional para adaptar el entorno y entrenar el uso de dispositivos de bajo visión.",
+            "rationale": "Optimiza la funcionalidad y previene lesiones secundarias."
+          },
+          {
+            "action": "Monitorear signos de infección o inflamación tras inyecciones intravítreas.",
+            "rationale": "Previene complicaciones que puedan comprometer la integridad ocular y general."
+          }
+        ]
+      }
+    ]
+  },
+  "en": {
+    "term": "Age-related macular degeneration (AMD)",
+    "aliases": [
+      "macular degeneration",
+      "amd",
+      "central vision loss",
+      "eye"
+    ],
+    "summary": "Chronic eye disease affecting the macula, causing progressive loss of central vision. It can be dry (more common) or wet (more aggressive).",
+    "key_points": [
+      "Dry AMD accounts for ~85% of cases and progresses slowly.",
+      "Wet AMD involves subretinal neovascularization and rapid visual loss.",
+      "Risk factors: age >55 years, family history, smoking, hypertension, high cholesterol.",
+      "Antioxidant supplements (vitamin C, lutein, zeaxanthin, zinc, copper) may slow progression of the dry form.",
+      "Treatment of the wet form includes intravitreal anti‑VEGF (bevacizumab, ranibizumab, aflibercept).",
+      "No cure; management focuses on preserving vision and preventing complications."
+    ],
+    "sections": {
+      "pathophysiology": [
+        "In dry AMD, the macula thins and lipid drusen appear, disrupting photoreceptor function.",
+        "In wet AMD, growth factors stimulate abnormal blood vessels beneath the macula.",
+        "The neovessels are fragile and leak blood and fluid, damaging the photoreceptor layer."
+      ],
+      "risk_factors": [
+        "Advanced age (>55 years).",
+        "Family history of AMD.",
+        "Active or passive smoking.",
+        "Hypertension and dyslipidemia.",
+        "Prolonged exposure to ultraviolet light without protection."
+      ],
+      "signs_symptoms": [
+        "Blurry or distorted central vision (metamorphopsia).",
+        "Difficulty reading, recognizing faces, or driving.",
+        "Loss of visual acuity without eye pain.",
+        "In wet AMD, sudden appearance of dark spots or central vision loss."
+      ],
+      "diagnostics": [
+        "Visual acuity exam and Snellen chart.",
+        "Fundoscopy: drusen (dry) or neovascularization and hemorrhage (wet).",
+        "Optical coherence tomography (OCT) to measure macular thickness.",
+        "Fluorescein angiography to confirm neovessels in wet AMD."
+      ],
+      "treatment": [
+        "AREDS2 supplements: vitamin C 500 mg, lutein 10 mg, zeaxanthin 2 mg, zinc 80 mg, copper 2 mg.",
+        "Intravitreal anti‑VEGF (bevacizumab, ranibizumab, aflibercept) for wet AMD.",
+        "Laser photocoagulation for small neovascular lesions.",
+        "Photodynamic therapy with verteporfin for selected cases.",
+        "Control of risk factors: quit smoking, manage blood pressure and lipids."
+      ],
+      "complications": [
+        "Irreversible loss of central vision.",
+        "Difficulty performing daily activities (reading, driving).",
+        "Increased risk of falls and secondary injuries.",
+        "Psychological impact: depression and anxiety."
+      ],
+      "nursing_care": [
+        "Assess visual acuity and changes in central vision at each visit.",
+        "Monitor post‑intravitreal injection reactions (pain, inflammation, increased intraocular pressure).",
+        "Ensure a safe environment: good lighting, remove obstacles, use visual aids.",
+        "Facilitate adaptation to low‑vision devices (magnifiers, screen readers).",
+        "Coordinate appointments with ophthalmology and OCT follow‑up."
+      ],
+      "patient_teaching": [
+        "Importance of antioxidant supplementation per AREDS2 protocol.",
+        "Avoid smoking and control blood pressure and cholesterol.",
+        "Use UV‑filter sunglasses to protect the retina.",
+        "Recognize signs of worsening (sudden blurry vision) and seek ophthalmology care.",
+        "Adapt the home: adequate lighting, contrast markers, avoid loose rugs."
+      ]
+    },
+    "care_plans": [
+      {
+        "diagnosis": "Risk for falls",
+        "type": "risk",
+        "related_to": [
+          "central vision loss",
+          "advanced age",
+          "unsafe home environment",
+          "inadequate lenses"
+        ],
+        "evidenced_by": [],
+        "outcomes": [
+          "Patient safety: No falls during the care period.",
+          "Safe mobility: Maintain independence walking with support devices."
+        ],
+        "interventions": [
+          {
+            "action": "Assess vision and ambulation ability at admission and with any change in status.",
+            "rationale": "Detect visual limitations that increase tripping risk."
+          },
+          {
+            "action": "Ensure adequate lighting and remove obstacles from the path.",
+            "rationale": "Reduces the likelihood of tripping and falls."
+          },
+          {
+            "action": "Provide assistive devices (cane, walker) as needed.",
+            "rationale": "Improves balance and stability while walking."
+          },
+          {
+            "action": "Teach the patient visual compensation techniques (look to the sides, use a magnifier).",
+            "rationale": "Facilitates detection of hazards in the environment."
+          },
+          {
+            "action": "Reinforce education on the importance of seeking help for high‑risk activities.",
+            "rationale": "Prevents attempts at dangerous tasks without support."
+          }
+        ]
+      },
+      {
+        "diagnosis": "Risk for injury",
+        "type": "risk",
+        "related_to": [
+          "reduced central vision",
+          "difficulty recognizing objects",
+          "medications that may affect vision"
+        ],
+        "evidenced_by": [],
+        "outcomes": [
+          "Skin integrity: No injuries related to falls or impacts.",
+          "Health status: Maintain physical integrity during the treatment period."
+        ],
+        "interventions": [
+          {
+            "action": "Perform daily skin and extremity inspection to detect abrasions or bruises.",
+            "rationale": "Identifies early injuries and allows timely intervention."
+          },
+          {
+            "action": "Place corner guards and non‑slip mats in high‑risk areas.",
+            "rationale": "Minimizes damage in case of tripping."
+          },
+          {
+            "action": "Educate patient and family on proper use of visual aids and self‑care techniques.",
+            "rationale": "Promotes safe autonomy and reduces exposure to hazards."
+          },
+          {
+            "action": "Coordinate with occupational therapy to adapt the environment and train use of low‑vision devices.",
+            "rationale": "Optimizes functionality and prevents secondary injuries."
+          },
+          {
+            "action": "Monitor signs of infection or inflammation after intravitreal injections.",
+            "rationale": "Prevents complications that could compromise ocular and overall integrity."
+          }
+        ]
+      }
+    ]
+  },
+  "related": [
+    "age-related-macular-degeneration",
+    "anti-vegf-therapy",
+    "visual-impairment",
+    "dry-amd",
+    "wet-amd"
+  ],
+  "sources": [
+    {
+      "name": "MedlinePlus: Macular Degeneration",
+      "publisher": "National Library of Medicine",
+      "url": "https://medlineplus.gov/maculardegeneration.html",
+      "lang": "en"
+    },
+    {
+      "name": "MedlinePlus en español: Degeneración macular",
+      "publisher": "National Library of Medicine",
+      "url": "https://medlineplus.gov/spanish/maculardegeneration.html",
+      "lang": "es"
+    },
+    {
+      "name": "Pharmacology for Nurses: Introduction to the Eyes",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/pharmacology/pages/38-1-introduction-to-the-eyes",
+      "lang": "en",
+      "license": {
+        "name": "CC BY-NC-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+      }
+    },
+    {
+      "name": "Medical-Surgical Nursing: Disorders of the Eye",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/medical-surgical-nursing/pages/18-1-disorders-of-the-eye",
+      "lang": "en",
+      "license": {
+        "name": "CC BY-NC-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+      }
+    }
+  ],
+  "ai_drafted": true,
+  "verified": false,
+  "updated": "2026-12-11",
+  "factcheck": {
+    "checked": "2026-12-11",
+    "model": "qwen/qwen3.8-27b",
+    "counts": {
+      "supported": 15,
+      "not_found": 28,
+      "contradicted": 0,
+      "total": 43
+    },
+    "claims": {
+      "summary.0": {
+        "status": "not_found"
+      },
+      "summary.1": {
+        "status": "supported",
+        "quote": "Dry AMD can sometimes turn into wet AMD.",
+        "source": 0
+      },
+      "key_points.0": {
+        "status": "not_found"
+      },
+      "key_points.1": {
+        "status": "not_found"
+      },
+      "key_points.2": {
+        "status": "supported",
+        "quote": "Your risk of AMD goes up as you get older, especially after age 55.",
+        "source": 0
+      },
+      "key_points.3": {
+        "status": "not_found"
+      },
+      "key_points.4": {
+        "status": "not_found"
+      },
+      "key_points.5": {
+        "status": "not_found"
+      },
+      "sections.pathophysiology.0": {
+        "status": "supported",
+        "quote": "Dry AMD is the most common type. It happens when the macula gets thinner with age.",
+        "source": 0
+      },
+      "sections.pathophysiology.1": {
+        "status": "supported",
+        "quote": "Wet AMD happens when abnormal blood vessels grow under the macula.",
+        "source": 0
+      },
+      "sections.pathophysiology.2": {
+        "status": "not_found"
+      },
+      "sections.risk_factors.0": {
+        "status": "not_found"
+      },
+      "sections.risk_factors.1": {
+        "status": "supported",
+        "quote": "You are also more likely to get AMD if you: Have a family history of AMD Smoke Are White Have high cholesterol Have high blood pressure What causes macular degeneration?",
+        "source": 0
+      },
+      "sections.risk_factors.2": {
+        "status": "not_found"
+      },
+      "sections.risk_factors.3": {
+        "status": "not_found"
+      },
+      "sections.risk_factors.4": {
+        "status": "not_found"
+      },
+      "sections.signs_symptoms.0": {
+        "status": "supported",
+        "quote": "As the disease progresses, you may start to notice: Blurry central vision Straight lines that look wavy or crooked A blank or dark spot in the center of your vision Colors that look less bright Trouble seeing in dim light Wavy or crooked lines can be a sign of late AMD, either wet or dry.",
+        "source": 0
+      },
+      "sections.signs_symptoms.1": {
+        "status": "not_found"
+      },
+      "sections.signs_symptoms.2": {
+        "status": "not_found"
+      },
+      "sections.signs_symptoms.3": {
+        "status": "not_found"
+      },
+      "sections.diagnostics.0": {
+        "status": "supported",
+        "quote": "Test visual acuity Use of Snellen chart and penlight",
+        "source": 3
+      },
+      "sections.diagnostics.1": {
+        "status": "not_found"
+      },
+      "sections.diagnostics.2": {
+        "status": "supported",
+        "quote": "The diagnosis and monitoring of diabetic retinopathy involve several specialized tests, including a dilated eye examination, a visual acuity test, fundus photography to monitor changes in the blood vessels, a fluorescein angiography to identify areas of abnormal blood vessel growth, and optical coherence tomography (OCT) to observe the retinal thickness and the presence of fluid or swelling.",
+        "source": 3
+      },
+      "sections.diagnostics.3": {
+        "status": "not_found"
+      },
+      "sections.treatment.0": {
+        "status": "not_found"
+      },
+      "sections.treatment.1": {
+        "status": "not_found"
+      },
+      "sections.treatment.2": {
+        "status": "not_found"
+      },
+      "sections.treatment.3": {
+        "status": "not_found"
+      },
+      "sections.treatment.4": {
+        "status": "supported",
+        "quote": "Quit smoking (or don't start) Get regular exercise Eat a healthy diet that includes leafy green vegetables and fish Keep your blood pressure and cholesterol in a healthy range Get regular eye exams Maintain a healthy weight",
+        "source": 0
+      },
+      "sections.complications.0": {
+        "status": "not_found"
+      },
+      "sections.complications.1": {
+        "status": "supported",
+        "quote": "Central vision helps you see details straight ahead and do activities such as reading or driving.",
+        "source": 0
+      },
+      "sections.complications.2": {
+        "status": "not_found"
+      },
+      "sections.complications.3": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.0": {
+        "status": "supported",
+        "quote": "Test visual acuity Use of Snellen chart and penlight",
+        "source": 3
+      },
+      "sections.nursing_care.1": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.2": {
+        "status": "supported",
+        "quote": "Providing additional support, patient education , and appropriate visual aids can improve communication and ensure patient safety.",
+        "source": 3
+      },
+      "sections.nursing_care.3": {
+        "status": "supported",
+        "quote": "Services may include assistive devices , such as magnifiers and screen readers, as well as special lighting and training to help with daily activities.",
+        "source": 0
+      },
+      "sections.nursing_care.4": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.0": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.1": {
+        "status": "supported",
+        "quote": "Quit smoking (or don't start) Get regular exercise Eat a healthy diet that includes leafy green vegetables and fish Keep your blood pressure and cholesterol in a healthy range Get regular eye exams Maintain a healthy weight",
+        "source": 0
+      },
+      "sections.patient_teaching.2": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.3": {
+        "status": "supported",
+        "quote": "If you notice them, or any sudden change in your vision, see an eye care specialist right away.",
+        "source": 0
+      },
+      "sections.patient_teaching.4": {
+        "status": "not_found"
+      }
+    }
+  }
+}
