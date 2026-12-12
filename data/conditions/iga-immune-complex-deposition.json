@@ -1,0 +1,484 @@
+{
+  "id": "iga-immune-complex-deposition",
+  "category": "conditions",
+  "areas": [],
+  "es": {
+    "term": "Depósito de complejos inmunes de IgA",
+    "aliases": [
+      "iga",
+      "complejos inmunes",
+      "deposito",
+      "nefropatia",
+      "vasculitis"
+    ],
+    "summary": "Acumulación de complejos de inmunoglobulina A en los vasos o glomérulos, provocando inflamación y daño renal o sistémico.",
+    "key_points": [
+      "Se presenta con hematuria microscópica y proteinuria.",
+      "La IgA suele estar elevada en suero.",
+      "Biopsia renal muestra depósitos mesangiales de IgA.",
+      "Puede progresar a enfermedad renal crónica.",
+      "Tratamiento principal: control de presión arterial y manejo de proteinuria."
+    ],
+    "sections": {
+      "pathophysiology": [
+        "Antígenos desencadenan producción excesiva de IgA.",
+        "IgA forma complejos inmunes que se depositan en mesangio o vasos.",
+        "Activación del complemento C3 genera inflamación local.",
+        "Daño glomerular o vasculítico produce hematuria y proteinuria."
+      ],
+      "risk_factors": [
+        "Infecciones respiratorias recurrentes.",
+        "Predisposición genética (HLA‑DRB1*1501).",
+        "Exposición a antígenos alimentarios o ambientales.",
+        "Enfermedades autoinmunes asociadas."
+      ],
+      "signs_symptoms": [
+        "Hematuria macroscópica o microscópica.",
+        "Proteinuria leve a moderada.",
+        "Edema periférico, especialmente en tobillos.",
+        "Púrpura palpable (vasculitis de IgA).",
+        "Artralgias y dolor abdominal."
+      ],
+      "diagnostics": [
+        "Análisis de orina: sangre y proteína +/‑.",
+        "IgA sérica elevada (puede ser normal).",
+        "Biopsia renal: depósitos mesangiales de IgA en inmunofluorescencia.",
+        "Complemento C3 normal.",
+        "Función renal: creatinina y tasa de filtración glomerular."
+      ],
+      "treatment": [
+        "Inhibidores de la ECA o ARBs para reducir proteinuria y presión arterial.",
+        "Corticoides en casos de proteinuria >1 g/día o deterioro rápido.",
+        "Inmunosupresores (ciclosporina, micofenolato) según gravedad.",
+        "Control estricto de la presión arterial (<130/80 mmHg).",
+        "Dieta baja en sodio y proteínas según indicación."
+      ],
+      "complications": [
+        "Enfermedad renal crónica y falla renal.",
+        "Hipertensión persistente.",
+        "Síndrome nefrótico secundario.",
+        "Trombosis renal."
+      ],
+      "nursing_care": [
+        "Monitorear presión arterial cada 4 h.",
+        "Registrar ingesta y salida de líquidos y peso diario.",
+        "Evaluar edema y cambios en la diuresis.",
+        "Observar resultados de laboratorio (creatinina, proteinuria).",
+        "Administrar medicamentos antihipertensivos según prescripción."
+      ],
+      "patient_teaching": [
+        "Seguir dieta baja en sodio (<2 g/día).",
+        "Mantener hidratación adecuada, evitar deshidratación.",
+        "Tomar los medicamentos antihipertensivos y diuréticos según indicación.",
+        "Reportar sangre en la orina o aumento del edema.",
+        "Programar controles de laboratorio cada 3‑6 meses."
+      ]
+    },
+    "care_plans": [
+      {
+        "diagnosis": "Déficit de volumen de líquidos",
+        "type": "actual",
+        "related_to": [
+          "hematuria",
+          "proteinuria",
+          "edema"
+        ],
+        "evidenced_by": [
+          "edema periférico",
+          "peso corporal ↓",
+          "presión arterial baja"
+        ],
+        "outcomes": [
+          "Balance hídrico: mantener ingesta‑salida dentro de ±500 mL/día",
+          "Peso: mantener estable ±0.5 kg en 24 h"
+        ],
+        "interventions": [
+          {
+            "action": "Registrar ingesta y salida de líquidos cada turno",
+            "rationale": "Permite detectar déficit o exceso de volumen rápidamente"
+          },
+          {
+            "action": "Pesar al paciente diariamente a la misma hora",
+            "rationale": "Cambio de peso refleja alteraciones en el volumen intravascular"
+          },
+          {
+            "action": "Evaluar edema (ubicación, profundidad, pitting) cada 4 h",
+            "rationale": "Monitorea la acumulación de líquido intersticial"
+          },
+          {
+            "action": "Administrar diuréticos según orden médica y observar respuesta",
+            "rationale": "Facilita la eliminación de exceso de líquido"
+          },
+          {
+            "action": "Enseñar dieta baja en sodio y limitar líquidos si está indicado",
+            "rationale": "Reduce la retención de agua y mejora el control del volumen"
+          }
+        ]
+      },
+      {
+        "diagnosis": "Riesgo de perfusión renal ineficaz",
+        "type": "risk",
+        "related_to": [
+          "presión arterial alta",
+          "uso de nefrotóxicos",
+          "proteinuria persistente"
+        ],
+        "evidenced_by": [],
+        "outcomes": [
+          "Creatinina sérica: ≤1.2 mg/dL",
+          "Tasa de filtración glomerular: ≥90 mL/min/1.73 m²"
+        ],
+        "interventions": [
+          {
+            "action": "Monitorear creatinina y BUN cada 48 h",
+            "rationale": "Detecta deterioro temprano de la función renal"
+          },
+          {
+            "action": "Controlar la diuresis, reportar <0.5 mL/kg/h",
+            "rationale": "Indicador de perfusión renal insuficiente"
+          },
+          {
+            "action": "Evitar medicamentos nefrotóxicos (NSAIDs, contraste iodado) salvo indicación",
+            "rationale": "Previene daño adicional a los riñones"
+          },
+          {
+            "action": "Mantener hidratación adecuada, ofrecer 30‑35 mL/kg/día si no está contraindicada",
+            "rationale": "Asegura perfusión renal suficiente"
+          },
+          {
+            "action": "Educar al paciente sobre la importancia de controlar la presión arterial y evitar automedicación",
+            "rationale": "Reduce factores de riesgo de hipoperfusión renal"
+          }
+        ]
+      }
+    ]
+  },
+  "en": {
+    "term": "IgA immune complex deposition",
+    "aliases": [
+      "iga",
+      "immune complexes",
+      "deposit",
+      "nephropathy",
+      "vasculitis"
+    ],
+    "summary": "Accumulation of IgA immune complexes in vessels or glomeruli, causing inflammation and renal or systemic damage.",
+    "key_points": [
+      "Presents with microscopic hematuria and proteinuria.",
+      "Serum IgA is usually elevated.",
+      "Renal biopsy shows mesangial IgA deposits.",
+      "Can progress to chronic kidney disease.",
+      "Primary treatment: blood pressure control and proteinuria management."
+    ],
+    "sections": {
+      "pathophysiology": [
+        "Antigens trigger excessive IgA production.",
+        "IgA forms immune complexes that deposit in mesangium or vessels.",
+        "Complement C3 activation generates local inflammation.",
+        "Glomerular or vasculitic damage produces hematuria and proteinuria."
+      ],
+      "risk_factors": [
+        "Recurrent respiratory infections.",
+        "Genetic predisposition (HLA‑DRB1*1501).",
+        "Exposure to food or environmental antigens.",
+        "Associated autoimmune diseases."
+      ],
+      "signs_symptoms": [
+        "Macroscopic or microscopic hematuria.",
+        "Mild to moderate proteinuria.",
+        "Peripheral edema, especially ankles.",
+        "Palpable purpura (IgA vasculitis).",
+        "Arthralgia and abdominal pain."
+      ],
+      "diagnostics": [
+        "Urinalysis: blood and protein +/-.",
+        "Elevated serum IgA (may be normal).",
+        "Renal biopsy: mesangial IgA deposits on immunofluorescence.",
+        "Normal complement C3.",
+        "Renal function: creatinine and glomerular filtration rate."
+      ],
+      "treatment": [
+        "ACE inhibitors or ARBs to reduce proteinuria and blood pressure.",
+        "Corticosteroids in cases of proteinuria >1 g/day or rapid decline.",
+        "Immunosuppressants (cyclosporine, mycophenolate) as indicated by severity.",
+        "Strict blood pressure control (<130/80 mmHg).",
+        "Low‑sodium and protein diet as indicated."
+      ],
+      "complications": [
+        "Chronic kidney disease and renal failure.",
+        "Persistent hypertension.",
+        "Secondary nephrotic syndrome.",
+        "Renal thrombosis."
+      ],
+      "nursing_care": [
+        "Monitor blood pressure every 4 h.",
+        "Record fluid intake and output and daily weight.",
+        "Assess edema and changes in urine output.",
+        "Observe laboratory results (creatinine, proteinuria).",
+        "Administer antihypertensive medications as prescribed."
+      ],
+      "patient_teaching": [
+        "Follow a low‑sodium diet (<2 g/day).",
+        "Maintain adequate hydration, avoid dehydration.",
+        "Take antihypertensive and diuretic medications as directed.",
+        "Report blood in urine or increased edema.",
+        "Schedule laboratory checks every 3‑6 months."
+      ]
+    },
+    "care_plans": [
+      {
+        "diagnosis": "Deficient fluid volume",
+        "type": "actual",
+        "related_to": [
+          "hematuria",
+          "proteinuria",
+          "edema"
+        ],
+        "evidenced_by": [
+          "Peripheral edema",
+          "decreased body weight",
+          "low blood pressure"
+        ],
+        "outcomes": [
+          "Fluid balance: maintain intake‑output within ±500 mL/day",
+          "Weight: maintain stable ±0.5 kg in 24 h"
+        ],
+        "interventions": [
+          {
+            "action": "Record fluid intake and output each shift",
+            "rationale": "Allows rapid detection of volume deficit or excess"
+          },
+          {
+            "action": "Weigh patient daily at the same time",
+            "rationale": "Weight changes reflect intravascular volume alterations"
+          },
+          {
+            "action": "Assess edema (location, depth, pitting) every 4 h",
+            "rationale": "Monitors interstitial fluid accumulation"
+          },
+          {
+            "action": "Administer diuretics per order and observe response",
+            "rationale": "Facilitates removal of excess fluid"
+          },
+          {
+            "action": "Teach low‑sodium diet and limit fluids if indicated",
+            "rationale": "Reduces water retention and improves volume control"
+          }
+        ]
+      },
+      {
+        "diagnosis": "Risk for ineffective renal perfusion",
+        "type": "risk",
+        "related_to": [
+          "high blood pressure",
+          "use of nephrotoxins",
+          "persistent proteinuria"
+        ],
+        "evidenced_by": [],
+        "outcomes": [
+          "Serum creatinine: ≤1.2 mg/dL",
+          "Glomerular filtration rate: ≥90 mL/min/1.73 m²"
+        ],
+        "interventions": [
+          {
+            "action": "Monitor creatinine and BUN every 48 h",
+            "rationale": "Detects early decline in renal function"
+          },
+          {
+            "action": "Control urine output, report <0.5 mL/kg/h",
+            "rationale": "Indicator of inadequate renal perfusion"
+          },
+          {
+            "action": "Avoid nephrotoxic medications (NSAIDs, iodinated contrast) unless indicated",
+            "rationale": "Prevents additional kidney damage"
+          },
+          {
+            "action": "Maintain adequate hydration, offer 30‑35 mL/kg/day if not contraindicated",
+            "rationale": "Ensures sufficient renal perfusion"
+          },
+          {
+            "action": "Educate patient on importance of blood pressure control and avoiding self‑medication",
+            "rationale": "Reduces risk factors for renal hypoperfusion"
+          }
+        ]
+      }
+    ]
+  },
+  "related": [
+    "iga-nephropathy",
+    "henoch-schonlein-purpura",
+    "glomerulonephritis",
+    "immune-complex-disease",
+    "renal-insufficiency"
+  ],
+  "sources": [
+    {
+      "name": "Medical-Surgical Nursing: Immune Response",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/medical-surgical-nursing/pages/29-1-immune-response",
+      "lang": "en",
+      "license": {
+        "name": "CC BY-NC-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+      }
+    },
+    {
+      "name": "Pharmacology for Nurses: Introduction to the Inflammatory Response and Anti-inflammatory Drugs",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/pharmacology/pages/6-4-introduction-to-the-inflammatory-response-and-anti-inflammatory-drugs",
+      "lang": "en",
+      "license": {
+        "name": "CC BY-NC-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+      }
+    }
+  ],
+  "ai_drafted": true,
+  "verified": false,
+  "updated": "2026-12-12",
+  "factcheck": {
+    "checked": "2026-12-12",
+    "model": "qwen/qwen3.8-27b",
+    "counts": {
+      "supported": 2,
+      "not_found": 41,
+      "contradicted": 0,
+      "total": 43
+    },
+    "claims": {
+      "summary.0": {
+        "status": "not_found"
+      },
+      "key_points.0": {
+        "status": "not_found"
+      },
+      "key_points.1": {
+        "status": "not_found"
+      },
+      "key_points.2": {
+        "status": "not_found"
+      },
+      "key_points.3": {
+        "status": "not_found"
+      },
+      "key_points.4": {
+        "status": "not_found"
+      },
+      "sections.pathophysiology.0": {
+        "status": "not_found"
+      },
+      "sections.pathophysiology.1": {
+        "status": "not_found"
+      },
+      "sections.pathophysiology.2": {
+        "status": "not_found"
+      },
+      "sections.pathophysiology.3": {
+        "status": "not_found"
+      },
+      "sections.risk_factors.0": {
+        "status": "not_found"
+      },
+      "sections.risk_factors.1": {
+        "status": "not_found"
+      },
+      "sections.risk_factors.2": {
+        "status": "not_found"
+      },
+      "sections.risk_factors.3": {
+        "status": "not_found"
+      },
+      "sections.signs_symptoms.0": {
+        "status": "not_found"
+      },
+      "sections.signs_symptoms.1": {
+        "status": "not_found"
+      },
+      "sections.signs_symptoms.2": {
+        "status": "supported",
+        "quote": "Adverse Effects Abdominal pain Dyspepsia Peripheral edema Dizziness Rash Hepatotoxicity Renal toxicity GI bleeding Thrombocythemia Bronchospasm Photosensitivity Contraindications Hypersensitivity History",
+        "source": 1
+      },
+      "sections.signs_symptoms.3": {
+        "status": "not_found"
+      },
+      "sections.signs_symptoms.4": {
+        "status": "not_found"
+      },
+      "sections.diagnostics.0": {
+        "status": "not_found"
+      },
+      "sections.diagnostics.1": {
+        "status": "not_found"
+      },
+      "sections.diagnostics.2": {
+        "status": "not_found"
+      },
+      "sections.diagnostics.3": {
+        "status": "not_found"
+      },
+      "sections.diagnostics.4": {
+        "status": "not_found"
+      },
+      "sections.treatment.0": {
+        "status": "not_found"
+      },
+      "sections.treatment.1": {
+        "status": "not_found"
+      },
+      "sections.treatment.2": {
+        "status": "not_found"
+      },
+      "sections.treatment.3": {
+        "status": "not_found"
+      },
+      "sections.treatment.4": {
+        "status": "not_found"
+      },
+      "sections.complications.0": {
+        "status": "not_found"
+      },
+      "sections.complications.1": {
+        "status": "not_found"
+      },
+      "sections.complications.2": {
+        "status": "not_found"
+      },
+      "sections.complications.3": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.0": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.1": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.2": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.3": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.4": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.0": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.1": {
+        "status": "supported",
+        "quote": "Maintain adequate hydration by drinking plenty of water throughout the day to help the kidneys flush out excess uric acid from the body.",
+        "source": 1
+      },
+      "sections.patient_teaching.2": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.3": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.4": {
+        "status": "not_found"
+      }
+    }
+  }
+}

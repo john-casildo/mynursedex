@@ -1,0 +1,503 @@
+{
+  "id": "glomerulonephritis",
+  "category": "conditions",
+  "areas": [],
+  "es": {
+    "term": "Glomerulonefritis (GN)",
+    "aliases": [
+      "glomerulonefritis",
+      "gn",
+      "inflamación glomerular",
+      "nefritis glomerular",
+      "glomerulonefritis aguda",
+      "glomerulonefritis crónica"
+    ],
+    "summary": "Inflamación de los glomérulos renales que altera la filtración y puede conducir a insuficiencia renal.",
+    "key_points": [
+      "Daño inmunológico de los capilares glomerulares aumenta la permeabilidad.",
+      "Presenta hematuria, proteinuria y edema.",
+      "Puede ser aguda (post‑infecciosa) o crónica (asociada a diabetes, HTA).",
+      "El control de la presión arterial y el manejo de líquidos son esenciales.",
+      "El diagnóstico se confirma con biopsia renal y estudios de laboratorio."
+    ],
+    "sections": {
+      "pathophysiology": [
+        "Respuesta inmune (complejos inmunes o anticuerpos) daña la membrana basal glomerular.",
+        "Aumento de la permeabilidad capilar produce filtrado de eritrocitos y proteínas.",
+        "Reducción del filtrado glomerular (FG) genera retención de agua y solutos.",
+        "Activación del sistema renina‑angiotensina‑aldosterona eleva la presión arterial."
+      ],
+      "risk_factors": [
+        "Infecciones estreptocócicas (post‑estreptocócica).",
+        "Enfermedades autoinmunes (lupus, vasculitis).",
+        "Diabetes mellitus e hipertensión crónica.",
+        "Uso prolongado de fármacos nefrotóxicos (NSAIDs, antibióticos).",
+        "Historia familiar de enfermedad renal."
+      ],
+      "signs_symptoms": [
+        "Hematuria microscópica o macroscópica.",
+        "Proteinuria (a menudo <3 g/día en forma aguda).",
+        "Edema periférico, especialmente en tobillos y cara.",
+        "Hipertensión arterial sostenida.",
+        "Oliguria o disminución del gasto urinario."
+      ],
+      "diagnostics": [
+        "Análisis de orina: eritrocitos, cilindros eritrocitarios, proteinuria.",
+        "Serología: anticuerpos anti‑estreptolisina O, complemento bajo (C3).",
+        "Creatinina sérica y BUN elevados, FG disminuido.",
+        "Ecografía renal: tamaño renal normal o ligeramente aumentado.",
+        "Biopsia renal: inmunofluorescencia y patrón histológico."
+      ],
+      "treatment": [
+        "Control de la presión arterial con IECA o ARA II.",
+        "Diuréticos de asa (furosemida) para manejo de edema.",
+        "Corticoides y/o inmunosupresores (ciclofosfamida) según gravedad.",
+        "Antibióticos si hay infección activa subyacente.",
+        "Restricción de sodio (<2 g/día) y control de ingesta de líquidos."
+      ],
+      "complications": [
+        "Insuficiencia renal crónica o terminal.",
+        "Hipertensión secundaria resistente.",
+        "Desequilibrio electrolítico (hiperkalemia, hiponatremia).",
+        "Síndrome nefrótico (proteinuria masiva, hipoalbuminemia).",
+        "Enfermedad cardiovascular aumentada."
+      ],
+      "nursing_care": [
+        "Monitorear presión arterial cada 4 h y registrar valores.",
+        "Control de ingesta y salida; peso diario a la misma hora.",
+        "Evaluar edema (pitting) y registrar cambios.",
+        "Observar signos de sobrecarga de volumen: crepitantes, disnea.",
+        "Revisar resultados de laboratorio (creatinina, electrolitos) y notificar alteraciones."
+      ],
+      "patient_teaching": [
+        "Seguir dieta baja en sodio y limitar líquidos según indicación.",
+        "Tomar los medicamentos antihipertensivos y diuréticos exactamente como se prescriben.",
+        "Reportar aumento rápido de peso, hinchazón o disminución del volumen urinario.",
+        "Acudir a controles de laboratorio y consultas nefrológicas puntualmente.",
+        "Evitar automedicación con AINES y consultar antes de usar nuevos fármacos."
+      ]
+    },
+    "care_plans": [
+      {
+        "diagnosis": "Exceso de volumen de líquidos",
+        "type": "actual",
+        "related_to": [
+          "disminución de filtración glomerular",
+          "hipertensión",
+          "retención de sodio"
+        ],
+        "evidenced_by": [
+          "edema periférico",
+          "aumento de peso >0.5 kg en 24 h",
+          "presión arterial elevada",
+          "crepitantes pulmonares",
+          "ingesta > salida"
+        ],
+        "outcomes": [
+          "Peso estable ±0.5 kg en 48 h",
+          "Reducción del edema periférico en 48 h",
+          "Presión arterial <140/90 mmHg en 72 h"
+        ],
+        "interventions": [
+          {
+            "action": "Registrar ingesta y salida de líquidos cada 8 h y comparar con órdenes.",
+            "rationale": "Permite detectar desequilibrio de volumen y guiar la terapia diurética."
+          },
+          {
+            "action": "Pesar al paciente diariamente a la misma hora y registrar variaciones.",
+            "rationale": "El peso es un indicador sensible de cambios en el volumen extracelular."
+          },
+          {
+            "action": "Evaluar edema (pitting) en extremidades y registrar profundidad.",
+            "rationale": "Monitorea la respuesta al tratamiento y la progresión del exceso de líquido."
+          },
+          {
+            "action": "Elevar piernas del paciente 30 min cada 2 h si está hemodinámicamente estable.",
+            "rationale": "Facilita el retorno venoso y disminuye la acumulación de edema."
+          },
+          {
+            "action": "Administrar diurético de asa según prescripción y observar respuesta urinaria.",
+            "rationale": "Promueve la eliminación de exceso de sodio y agua."
+          },
+          {
+            "action": "Enseñar al paciente una dieta baja en sodio (<2 g/día) y registrar cumplimiento.",
+            "rationale": "Reduce la retención de agua y facilita el control del volumen."
+          }
+        ]
+      },
+      {
+        "diagnosis": "Riesgo de desequilibrio electrolítico",
+        "type": "risk",
+        "related_to": [
+          "disminución de filtración glomerular",
+          "uso de diuréticos de asa",
+          "pérdida de proteínas en orina"
+        ],
+        "evidenced_by": [],
+        "outcomes": [
+          "Electrolitos séricos dentro de rango normal en 72 h",
+          "Sin signos de arritmia ni neuromuscular asociados a desequilibrio"
+        ],
+        "interventions": [
+          {
+            "action": "Obtener y registrar niveles de potasio, sodio, calcio y fósforo cada 24 h.",
+            "rationale": "Detecta tempranamente alteraciones que pueden requerir intervención."
+          },
+          {
+            "action": "Monitorear ECG para cambios de onda T o arritmias si K⁺ >5.5 mEq/L.",
+            "rationale": "El exceso de potasio puede producir alteraciones cardíacas graves."
+          },
+          {
+            "action": "Evaluar signos y síntomas de hiperkalemia (debilidad, parestesias).",
+            "rationale": "Permite intervención rápida antes de complicaciones graves."
+          },
+          {
+            "action": "Educar al paciente sobre alimentos ricos en potasio y su moderación.",
+            "rationale": "Ayuda a controlar la ingesta dietética y prevenir hiperkalemia."
+          },
+          {
+            "action": "Colaborar con el médico para ajustar la dosis de diuréticos según resultados de laboratorio.",
+            "rationale": "Evita pérdidas excesivas de electrolitos y mantiene el equilibrio."
+          },
+          {
+            "action": "Documentar cualquier cambio en el estado mental o muscular y notificar al equipo.",
+            "rationale": "Los desequilibrios electrolíticos pueden manifestarse con alteraciones neurológicas."
+          }
+        ]
+      }
+    ]
+  },
+  "en": {
+    "term": "Glomerulonephritis (GN)",
+    "aliases": [
+      "glomerulonephritis",
+      "gn",
+      "glomerular inflammation",
+      "acute glomerulonephritis",
+      "chronic glomerulonephritis"
+    ],
+    "summary": "Inflammation of the renal glomeruli that alters filtration and can lead to renal failure.",
+    "key_points": [
+      "Immune-mediated damage to glomerular capillaries increases permeability.",
+      "Presents with hematuria, proteinuria, and edema.",
+      "Can be acute (post‑infectious) or chronic (associated with diabetes, HTN).",
+      "Blood pressure control and fluid management are essential.",
+      "Diagnosis is confirmed with renal biopsy and laboratory studies."
+    ],
+    "sections": {
+      "pathophysiology": [
+        "Immune response (immune complexes or antibodies) damages the glomerular basement membrane.",
+        "Increased capillary permeability produces filtration of erythrocytes and proteins.",
+        "Reduced glomerular filtration rate (GFR) leads to retention of water and solutes.",
+        "Activation of the renin‑angiotensin‑aldosterone system raises blood pressure."
+      ],
+      "risk_factors": [
+        "Streptococcal infections (post‑streptococcal).",
+        "Autoimmune diseases (lupus, vasculitis).",
+        "Diabetes mellitus and chronic hypertension.",
+        "Prolonged use of nephrotoxic drugs (NSAIDs, antibiotics).",
+        "Family history of kidney disease."
+      ],
+      "signs_symptoms": [
+        "Microscopic or macroscopic hematuria.",
+        "Proteinuria (often <3 g/day in acute form).",
+        "Peripheral edema, especially in ankles and face.",
+        "Sustained arterial hypertension.",
+        "Oliguria or decreased urine output."
+      ],
+      "diagnostics": [
+        "Urinalysis: erythrocytes, red cell casts, proteinuria.",
+        "Serology: anti‑streptolysin O antibodies, low complement (C3).",
+        "Elevated serum creatinine and BUN, decreased GFR.",
+        "Renal ultrasound: normal or slightly enlarged kidneys.",
+        "Renal biopsy: immunofluorescence and histologic pattern."
+      ],
+      "treatment": [
+        "Blood pressure control with ACE inhibitors or ARBs.",
+        "Loop diuretics (furosemide) for edema management.",
+        "Corticosteroids and/or immunosuppressants (cyclophosphamide) as indicated by severity.",
+        "Antibiotics if an active underlying infection is present.",
+        "Sodium restriction (<2 g/day) and fluid intake control."
+      ],
+      "complications": [
+        "Chronic or end‑stage renal failure.",
+        "Resistant secondary hypertension.",
+        "Electrolyte imbalance (hyperkalemia, hyponatremia).",
+        "Nephrotic syndrome (massive proteinuria, hypoalbuminemia).",
+        "Increased cardiovascular disease."
+      ],
+      "nursing_care": [
+        "Monitor blood pressure every 4 h and record values.",
+        "Track intake and output; daily weight at the same time.",
+        "Assess edema (pitting) and record changes.",
+        "Observe signs of volume overload: crackles, dyspnea.",
+        "Review laboratory results (creatinine, electrolytes) and report abnormalities."
+      ],
+      "patient_teaching": [
+        "Follow a low‑sodium diet and limit fluids as directed.",
+        "Take antihypertensive and diuretic medications exactly as prescribed.",
+        "Report rapid weight gain, swelling, or decreased urine output.",
+        "Attend scheduled lab tests and nephrology appointments promptly.",
+        "Avoid self‑medication with NSAIDs and consult before starting new drugs."
+      ]
+    },
+    "care_plans": [
+      {
+        "diagnosis": "Excess fluid volume",
+        "type": "actual",
+        "related_to": [
+          "decreased glomerular filtration",
+          "hypertension",
+          "sodium retention"
+        ],
+        "evidenced_by": [
+          "peripheral edema",
+          "weight gain >0.5 kg in 24 h",
+          "elevated blood pressure",
+          "pulmonary crackles",
+          "intake > output"
+        ],
+        "outcomes": [
+          "Stable weight ±0.5 kg in 48 h",
+          "Reduction of peripheral edema in 48 h",
+          "Blood pressure <140/90 mmHg in 72 h"
+        ],
+        "interventions": [
+          {
+            "action": "Record fluid intake and output every 8 h and compare with orders.",
+            "rationale": "Allows detection of volume imbalance and guides diuretic therapy."
+          },
+          {
+            "action": "Weigh the patient daily at the same time and record changes.",
+            "rationale": "Weight is a sensitive indicator of extracellular fluid changes."
+          },
+          {
+            "action": "Assess edema (pitting) in extremities and record depth.",
+            "rationale": "Monitors response to treatment and progression of fluid overload."
+          },
+          {
+            "action": "Elevate patient’s legs 30 min every 2 h if hemodynamically stable.",
+            "rationale": "Facilitates venous return and reduces edema accumulation."
+          },
+          {
+            "action": "Administer loop diuretic as prescribed and observe urine output.",
+            "rationale": "Promotes elimination of excess sodium and water."
+          },
+          {
+            "action": "Teach the patient a low‑sodium diet (<2 g/day) and record compliance.",
+            "rationale": "Reduces water retention and facilitates volume control."
+          }
+        ]
+      },
+      {
+        "diagnosis": "Risk for electrolyte imbalance",
+        "type": "risk",
+        "related_to": [
+          "decreased glomerular filtration",
+          "loop diuretic use",
+          "protein loss in urine"
+        ],
+        "evidenced_by": [],
+        "outcomes": [
+          "Serum electrolytes within normal range in 72 h",
+          "No signs of arrhythmia or neuromuscular symptoms related to imbalance"
+        ],
+        "interventions": [
+          {
+            "action": "Obtain and record potassium, sodium, calcium, and phosphorus levels every 24 h.",
+            "rationale": "Detects early alterations that may require intervention."
+          },
+          {
+            "action": "Monitor ECG for T‑wave changes or arrhythmias if K⁺ >5.5 mEq/L.",
+            "rationale": "Hyperkalemia can cause serious cardiac changes."
+          },
+          {
+            "action": "Assess signs and symptoms of hyperkalemia (weakness, paresthesias).",
+            "rationale": "Allows rapid intervention before severe complications."
+          },
+          {
+            "action": "Educate the patient about potassium‑rich foods and moderation.",
+            "rationale": "Helps control dietary intake and prevent hyperkalemia."
+          },
+          {
+            "action": "Collaborate with the physician to adjust diuretic dosage based on lab results.",
+            "rationale": "Prevents excessive electrolyte loss and maintains balance."
+          },
+          {
+            "action": "Document any changes in mental or muscular status and notify the team.",
+            "rationale": "Electrolyte imbalances can manifest with neurological changes."
+          }
+        ]
+      }
+    ]
+  },
+  "related": [
+    "nephrotic-syndrome",
+    "acute-kidney-injury",
+    "hematuria",
+    "proteinuria",
+    "hypertension"
+  ],
+  "sources": [
+    {
+      "name": "MedlinePlus: Kidney Diseases",
+      "publisher": "National Library of Medicine",
+      "url": "https://medlineplus.gov/kidneydiseases.html",
+      "lang": "en"
+    }
+  ],
+  "ai_drafted": true,
+  "verified": false,
+  "updated": "2026-12-12",
+  "factcheck": {
+    "checked": "2026-12-12",
+    "model": "qwen/qwen3.8-27b",
+    "counts": {
+      "supported": 2,
+      "not_found": 43,
+      "contradicted": 0,
+      "total": 45
+    },
+    "claims": {
+      "summary.0": {
+        "status": "not_found"
+      },
+      "key_points.0": {
+        "status": "not_found"
+      },
+      "key_points.1": {
+        "status": "not_found"
+      },
+      "key_points.2": {
+        "status": "not_found"
+      },
+      "key_points.3": {
+        "status": "not_found"
+      },
+      "key_points.4": {
+        "status": "not_found"
+      },
+      "sections.pathophysiology.0": {
+        "status": "not_found"
+      },
+      "sections.pathophysiology.1": {
+        "status": "not_found"
+      },
+      "sections.pathophysiology.2": {
+        "status": "not_found"
+      },
+      "sections.pathophysiology.3": {
+        "status": "not_found"
+      },
+      "sections.risk_factors.0": {
+        "status": "not_found"
+      },
+      "sections.risk_factors.1": {
+        "status": "not_found"
+      },
+      "sections.risk_factors.2": {
+        "status": "supported",
+        "quote": "You have a higher risk of kidney disease if you have diabetes , high blood pressure , or a close family member with kidney disease.",
+        "source": 0
+      },
+      "sections.risk_factors.3": {
+        "status": "not_found"
+      },
+      "sections.risk_factors.4": {
+        "status": "supported",
+        "quote": "You have a higher risk of kidney disease if you have diabetes , high blood pressure , or a close family member with kidney disease.",
+        "source": 0
+      },
+      "sections.signs_symptoms.0": {
+        "status": "not_found"
+      },
+      "sections.signs_symptoms.1": {
+        "status": "not_found"
+      },
+      "sections.signs_symptoms.2": {
+        "status": "not_found"
+      },
+      "sections.signs_symptoms.3": {
+        "status": "not_found"
+      },
+      "sections.signs_symptoms.4": {
+        "status": "not_found"
+      },
+      "sections.diagnostics.0": {
+        "status": "not_found"
+      },
+      "sections.diagnostics.1": {
+        "status": "not_found"
+      },
+      "sections.diagnostics.2": {
+        "status": "not_found"
+      },
+      "sections.diagnostics.3": {
+        "status": "not_found"
+      },
+      "sections.diagnostics.4": {
+        "status": "not_found"
+      },
+      "sections.treatment.0": {
+        "status": "not_found"
+      },
+      "sections.treatment.1": {
+        "status": "not_found"
+      },
+      "sections.treatment.2": {
+        "status": "not_found"
+      },
+      "sections.treatment.3": {
+        "status": "not_found"
+      },
+      "sections.treatment.4": {
+        "status": "not_found"
+      },
+      "sections.complications.0": {
+        "status": "not_found"
+      },
+      "sections.complications.1": {
+        "status": "not_found"
+      },
+      "sections.complications.2": {
+        "status": "not_found"
+      },
+      "sections.complications.3": {
+        "status": "not_found"
+      },
+      "sections.complications.4": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.0": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.1": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.2": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.3": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.4": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.0": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.1": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.2": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.3": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.4": {
+        "status": "not_found"
+      }
+    }
+  }
+}

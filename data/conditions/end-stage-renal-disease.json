@@ -1,0 +1,522 @@
+{
+  "id": "end-stage-renal-disease",
+  "category": "conditions",
+  "areas": [],
+  "es": {
+    "term": "Enfermedad renal en etapa terminal (ERET)",
+    "aliases": [
+      "enfermedad renal",
+      "insuficiencia renal",
+      "uremia",
+      "dialisis",
+      "renal"
+    ],
+    "summary": "Pérdida irreversible de la función renal con GFR <15 mL/min/1.73 m² que requiere diálisis o trasplante. Se acumulan desechos, líquidos y electrolitos, provocando complicaciones sistémicas.",
+    "key_points": [
+      "GFR <15 mL/min/1.73 m² indica etapa terminal.",
+      "Necesita terapia de reemplazo renal (diálisis o trasplante).",
+      "Retención de líquidos y desequilibrio electrolítico son hallazgos frecuentes.",
+      "Anemia, hipertensión y enfermedad ósea‑mineral son comorbilidades comunes.",
+      "Educación dietética y control de peso son esenciales para el manejo."
+    ],
+    "sections": {
+      "pathophysiology": [
+        "Daño irreversible a nefronas → disminución de filtración glomerular.",
+        "Acumulación de urea, creatinina y electrolitos en sangre (uremia).",
+        "Retención de sodio y agua → edema e hipertensión.",
+        "Disminución de eritropoyetina → anemia.",
+        "Alteración del metabolismo de calcio‑fosfato → enfermedad ósea‑mineral."
+      ],
+      "risk_factors": [
+        "Diabetes mellitus tipo 2.",
+        "Hipertensión arterial crónica.",
+        "Glomerulonefritis y enfermedad poliquística renal.",
+        "Uso prolongado de AINEs o inhibidores de la ECA.",
+        "Historia familiar de enfermedad renal."
+      ],
+      "signs_symptoms": [
+        "Edema periférico y pulmonar.",
+        "Hipertensión persistente.",
+        "Fatiga, náuseas y pérdida de apetito.",
+        "Uremia con aliento a amoníaco.",
+        "Anemia y prurito cutáneo."
+      ],
+      "diagnostics": [
+        "Creatinina sérica ↑, BUN ↑; GFR <15 mL/min/1.73 m².",
+        "Electrolitos: hiperpotasemia, hipocalcemia, hiperfosfatemia.",
+        "Análisis de orina: proteinuria y sedimentación.",
+        "Ecografía renal: riñones pequeños y de ecogenicidad aumentada.",
+        "Hemoglobina ↓ (anemia) y ferritina baja."
+      ],
+      "treatment": [
+        "Diálisis peritoneal o hemodiálisis según indicación.",
+        "Trasplante renal cuando sea candidato.",
+        "Control estricto de presión arterial (IECA/ARA II).",
+        "Suplementación con eritropoyetina y hierro.",
+        "Quelantes de fosfato y suplementos de calcio‑vitamina D."
+      ],
+      "complications": [
+        "Hiperkalemia y arritmias cardíacas.",
+        "Acidosis metabólica.",
+        "Enfermedad ósea‑mineral renal.",
+        "Enfermedad cardiovascular acelerada.",
+        "Infecciones relacionadas al acceso de diálisis."
+      ],
+      "nursing_care": [
+        "Monitorear peso diario, ingesta y eliminación de líquidos.",
+        "Evaluar signos de edema, crepitantes y presión arterial.",
+        "Controlar laboratorio de electrolitos, BUN, creatinina y hemoglobina.",
+        "Cuidar el acceso de diálisis: inspección y asepsia.",
+        "Registrar signos de hiperkalemia: debilidad muscular, arritmias."
+      ],
+      "patient_teaching": [
+        "Restricción de sodio (<2 g/día) y líquidos según indicación.",
+        "Dieta baja en potasio y fósforo; evitar alimentos procesados.",
+        "Importancia de la adherencia a la diálisis y medicación.",
+        "Reconocer signos de hiperkalemia y edema y reportarlos.",
+        "Planificar trasplante y cuidados post‑operatorios."
+      ]
+    },
+    "care_plans": [
+      {
+        "diagnosis": "Exceso de volumen de líquidos",
+        "type": "actual",
+        "related_to": [
+          "retención de sodio",
+          "disminución de filtración glomerular",
+          "hipertensión"
+        ],
+        "evidenced_by": [
+          "edema periférico",
+          "aumento de peso >0.5 kg en 48 h",
+          "disminución de la diuresis",
+          "crepitantes pulmonares"
+        ],
+        "outcomes": [
+          "Control del equilibrio hídrico: peso estable ±0.5 kg en 3 días",
+          "Reducción del edema periférico en 48 h"
+        ],
+        "interventions": [
+          {
+            "action": "Registrar peso diario, ingesta y eliminación de líquidos.",
+            "rationale": "Permite detectar cambios de volumen rápidamente."
+          },
+          {
+            "action": "Evaluar edema y auscultar campos pulmonares cada turno.",
+            "rationale": "Identifica acumulación de líquido y compromete la función respiratoria."
+          },
+          {
+            "action": "Administrar diuréticos según prescripción y observar respuesta.",
+            "rationale": "Facilita la eliminación de exceso de sodio y agua."
+          },
+          {
+            "action": "Educar al paciente sobre restricción de sodio y líquidos.",
+            "rationale": "Reduce la ingesta que contribuye al exceso de volumen."
+          },
+          {
+            "action": "Monitorear presión arterial cada 4 h.",
+            "rationale": "La hipertensión es un indicador de sobrecarga de volumen."
+          }
+        ]
+      },
+      {
+        "diagnosis": "Riesgo de desequilibrio electrolítico",
+        "type": "risk",
+        "related_to": [
+          "insuficiencia renal",
+          "diálisis",
+          "uso de inhibidores de la ECA",
+          "dietas altas en potasio"
+        ],
+        "evidenced_by": [],
+        "outcomes": [
+          "Niveles de potasio dentro de rango (3.5‑5.0 mEq/L) en 48 h",
+          "Niveles de calcio y fosfato estables según laboratorio"
+        ],
+        "interventions": [
+          {
+            "action": "Obtener y registrar electrolitos séricos cada 24 h.",
+            "rationale": "Detecta alteraciones tempranas y guía intervenciones."
+          },
+          {
+            "action": "Limitar alimentos ricos en potasio y fósforo según plan dietético.",
+            "rationale": "Previene hiperkalemia e hiperfosfatemia."
+          },
+          {
+            "action": "Administrar quelantes de fosfato y suplementos de calcio‑vitamina D según prescripción.",
+            "rationale": "Mantiene el equilibrio mineral y óseo."
+          },
+          {
+            "action": "Evaluar ECG si K⁺ >5.5 mEq/L o síntomas de arritmia.",
+            "rationale": "Hiperkalemia puede producir cambios cardíacos peligrosos."
+          },
+          {
+            "action": "Enseñar al paciente signos de desequilibrio electrolítico (debilidad, parestesias, palpitaciones).",
+            "rationale": "Facilita la detección precoz y la búsqueda de ayuda."
+          }
+        ]
+      }
+    ]
+  },
+  "en": {
+    "term": "End-Stage Renal Disease (ESRD)",
+    "aliases": [
+      "renal disease",
+      "renal failure",
+      "uremia",
+      "dialysis",
+      "renal"
+    ],
+    "summary": "Irreversible loss of kidney function with GFR <15 mL/min/1.73 m² requiring dialysis or transplant. Accumulation of waste, fluid, and electrolytes causes systemic complications.",
+    "key_points": [
+      "GFR <15 mL/min/1.73 m² indicates terminal stage.",
+      "Requires renal replacement therapy (dialysis or transplant).",
+      "Fluid retention and electrolyte imbalance are common findings.",
+      "Anemia, hypertension, and bone‑mineral disease are common comorbidities.",
+      "Dietary education and weight control are essential for management."
+    ],
+    "sections": {
+      "pathophysiology": [
+        "Irreversible damage to nephrons → decreased glomerular filtration.",
+        "Accumulation of urea, creatinine, and electrolytes in blood (uremia).",
+        "Sodium and water retention → edema and hypertension.",
+        "Reduced erythropoietin → anemia.",
+        "Altered calcium‑phosphate metabolism → bone‑mineral disease."
+      ],
+      "risk_factors": [
+        "Type 2 diabetes mellitus.",
+        "Chronic hypertension.",
+        "Glomerulonephritis and polycystic kidney disease.",
+        "Prolonged use of NSAIDs or ACE inhibitors.",
+        "Family history of kidney disease."
+      ],
+      "signs_symptoms": [
+        "Peripheral and pulmonary edema.",
+        "Persistent hypertension.",
+        "Fatigue, nausea, and loss of appetite.",
+        "Uremic breath with ammonia odor.",
+        "Anemia and pruritus."
+      ],
+      "diagnostics": [
+        "Serum creatinine ↑, BUN ↑; GFR <15 mL/min/1.73 m².",
+        "Electrolytes: hyperkalemia, hypocalcemia, hyperphosphatemia.",
+        "Urinalysis: proteinuria and sedimentation.",
+        "Renal ultrasound: small kidneys with increased echogenicity.",
+        "Hemoglobin ↓ (anemia) and low ferritin."
+      ],
+      "treatment": [
+        "Peritoneal or hemodialysis as indicated.",
+        "Kidney transplant when eligible.",
+        "Strict blood pressure control (ACEI/ARB).",
+        "Erythropoietin and iron supplementation.",
+        "Phosphate binders and calcium‑vitamin D supplements."
+      ],
+      "complications": [
+        "Hyperkalemia and cardiac arrhythmias.",
+        "Metabolic acidosis.",
+        "Renal bone‑mineral disease.",
+        "Accelerated cardiovascular disease.",
+        "Infections related to dialysis access."
+      ],
+      "nursing_care": [
+        "Monitor daily weight, fluid intake, and output.",
+        "Assess edema, crackles, and blood pressure.",
+        "Check electrolytes, BUN, creatinine, and hemoglobin labs.",
+        "Care for dialysis access: inspection and asepsis.",
+        "Document signs of hyperkalemia: muscle weakness, arrhythmias."
+      ],
+      "patient_teaching": [
+        "Sodium restriction (<2 g/day) and fluid restriction as ordered.",
+        "Low‑potassium and low‑phosphorus diet; avoid processed foods.",
+        "Importance of adherence to dialysis and medications.",
+        "Recognize signs of hyperkalemia and edema and report them.",
+        "Plan for transplant and postoperative care."
+      ]
+    },
+    "care_plans": [
+      {
+        "diagnosis": "Excess fluid volume",
+        "type": "actual",
+        "related_to": [
+          "sodium retention",
+          "decreased glomerular filtration",
+          "hypertension"
+        ],
+        "evidenced_by": [
+          "peripheral edema",
+          "weight gain >0.5 kg in 48 h",
+          "decreased urine output",
+          "pulmonary crackles"
+        ],
+        "outcomes": [
+          "Maintain fluid balance: weight stable ±0.5 kg in 3 days",
+          "Reduce peripheral edema within 48 h"
+        ],
+        "interventions": [
+          {
+            "action": "Record daily weight, fluid intake, and output.",
+            "rationale": "Detects volume changes quickly."
+          },
+          {
+            "action": "Assess edema and auscultate lung fields each shift.",
+            "rationale": "Identifies fluid accumulation and respiratory compromise."
+          },
+          {
+            "action": "Administer diuretics as prescribed and monitor response.",
+            "rationale": "Facilitates excess sodium and water elimination."
+          },
+          {
+            "action": "Educate patient on sodium and fluid restriction.",
+            "rationale": "Reduces intake contributing to volume overload."
+          },
+          {
+            "action": "Monitor blood pressure every 4 h.",
+            "rationale": "Hypertension indicates volume overload."
+          }
+        ]
+      },
+      {
+        "diagnosis": "Risk for electrolyte imbalance",
+        "type": "risk",
+        "related_to": [
+          "renal failure",
+          "dialysis",
+          "ACE inhibitor use",
+          "high‑potassium diets"
+        ],
+        "evidenced_by": [],
+        "outcomes": [
+          "Potassium levels within 3.5‑5.0 mEq/L in 48 h",
+          "Stable calcium and phosphate per labs"
+        ],
+        "interventions": [
+          {
+            "action": "Obtain and record serum electrolytes every 24 h.",
+            "rationale": "Detects early changes and guides interventions."
+          },
+          {
+            "action": "Limit potassium‑ and phosphorus‑rich foods per diet plan.",
+            "rationale": "Prevents hyperkalemia and hyperphosphatemia."
+          },
+          {
+            "action": "Administer phosphate binders and calcium‑vitamin D supplements as prescribed.",
+            "rationale": "Maintains mineral and bone balance."
+          },
+          {
+            "action": "Evaluate ECG if K⁺ >5.5 mEq/L or arrhythmia symptoms.",
+            "rationale": "Hyperkalemia can cause dangerous cardiac changes."
+          },
+          {
+            "action": "Teach patient signs of electrolyte imbalance (weakness, paresthesias, palpitations).",
+            "rationale": "Facilitates early detection and seeking help."
+          }
+        ]
+      }
+    ]
+  },
+  "related": [
+    "chronic-kidney-disease",
+    "dialysis",
+    "hyperkalemia",
+    "anemia",
+    "bone-mineral-disorder"
+  ],
+  "sources": [
+    {
+      "name": "MedlinePlus: Kidney Failure",
+      "publisher": "National Library of Medicine",
+      "url": "https://medlineplus.gov/kidneyfailure.html",
+      "lang": "en"
+    },
+    {
+      "name": "Pharmacology for Nurses: Introduction to the Renal System",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/pharmacology/pages/33-1-introduction-to-the-renal-system",
+      "lang": "en",
+      "license": {
+        "name": "CC BY-NC-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+      }
+    },
+    {
+      "name": "Fundamentals of Nursing: Specific Developmental Theories",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/fundamentals-nursing/pages/38-2-specific-developmental-theories",
+      "lang": "en",
+      "license": {
+        "name": "CC BY-NC-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+      }
+    }
+  ],
+  "ai_drafted": true,
+  "verified": false,
+  "updated": "2026-12-12",
+  "factcheck": {
+    "checked": "2026-12-12",
+    "model": "qwen/qwen3.8-27b",
+    "counts": {
+      "supported": 6,
+      "not_found": 40,
+      "contradicted": 1,
+      "total": 47
+    },
+    "claims": {
+      "summary.0": {
+        "status": "not_found"
+      },
+      "summary.1": {
+        "status": "not_found"
+      },
+      "key_points.0": {
+        "status": "not_found"
+      },
+      "key_points.1": {
+        "status": "supported",
+        "quote": "If your kidneys fail, you need treatment to replace the work they normally do.",
+        "source": 0
+      },
+      "key_points.2": {
+        "status": "not_found"
+      },
+      "key_points.3": {
+        "status": "not_found"
+      },
+      "key_points.4": {
+        "status": "not_found"
+      },
+      "sections.pathophysiology.0": {
+        "status": "not_found"
+      },
+      "sections.pathophysiology.1": {
+        "status": "not_found"
+      },
+      "sections.pathophysiology.2": {
+        "status": "supported",
+        "quote": "Common manifestations include proteinuria, decreased GFR, hypertension, and edema.",
+        "source": 1
+      },
+      "sections.pathophysiology.3": {
+        "status": "not_found"
+      },
+      "sections.pathophysiology.4": {
+        "status": "supported",
+        "quote": "Deficient vitamin D levels are associated with altered calcium balance and bone metabolism (Kim et al., 2021).",
+        "source": 1
+      },
+      "sections.risk_factors.0": {
+        "status": "not_found"
+      },
+      "sections.risk_factors.1": {
+        "status": "not_found"
+      },
+      "sections.risk_factors.2": {
+        "status": "not_found"
+      },
+      "sections.risk_factors.3": {
+        "status": "not_found"
+      },
+      "sections.risk_factors.4": {
+        "status": "not_found"
+      },
+      "sections.signs_symptoms.0": {
+        "status": "not_found"
+      },
+      "sections.signs_symptoms.1": {
+        "status": "supported",
+        "quote": "The disease course is complicated by hypertension, progressive loss of kidney function, and pain.",
+        "source": 1
+      },
+      "sections.signs_symptoms.2": {
+        "status": "not_found"
+      },
+      "sections.signs_symptoms.3": {
+        "status": "not_found"
+      },
+      "sections.signs_symptoms.4": {
+        "status": "not_found"
+      },
+      "sections.diagnostics.0": {
+        "status": "not_found"
+      },
+      "sections.diagnostics.1": {
+        "status": "not_found"
+      },
+      "sections.diagnostics.2": {
+        "status": "supported",
+        "quote": "Common manifestations include proteinuria, decreased GFR, hypertension, and edema.",
+        "source": 1
+      },
+      "sections.diagnostics.3": {
+        "status": "not_found"
+      },
+      "sections.diagnostics.4": {
+        "status": "not_found"
+      },
+      "sections.treatment.0": {
+        "status": "not_found"
+      },
+      "sections.treatment.1": {
+        "status": "supported",
+        "quote": "The treatment options are dialysis or a kidney transplant .",
+        "source": 0
+      },
+      "sections.treatment.2": {
+        "status": "not_found"
+      },
+      "sections.treatment.3": {
+        "status": "not_found"
+      },
+      "sections.treatment.4": {
+        "status": "not_found"
+      },
+      "sections.complications.0": {
+        "status": "not_found"
+      },
+      "sections.complications.1": {
+        "status": "not_found"
+      },
+      "sections.complications.2": {
+        "status": "not_found"
+      },
+      "sections.complications.3": {
+        "status": "not_found"
+      },
+      "sections.complications.4": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.0": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.1": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.2": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.3": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.4": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.0": {
+        "status": "contradicted",
+        "quote": "Preventive measures include maintaining oral fluid intake at 64–96 fluid ounces per day (or approximately 2–3 liters), avoiding additional calcium intake, and limiting dietary sodium and protein (National Kidney Foundation, 2019).",
+        "source": 1
+      },
+      "sections.patient_teaching.1": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.2": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.3": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.4": {
+        "status": "not_found"
+      }
+    }
+  }
+}

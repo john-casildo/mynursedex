@@ -1,0 +1,433 @@
+{
+  "id": "photoaging",
+  "category": "conditions",
+  "areas": [],
+  "es": {
+    "term": "Fotoenvejecimiento",
+    "aliases": [
+      "fotoenvejecimiento",
+      "envejecimiento cutáneo",
+      "daño solar",
+      "cambio foto",
+      "piel fotoenvejecida",
+      "exposición uv"
+    ],
+    "summary": "Alteración prematura de la piel causada por exposición crónica a la radiación ultravioleta (UV) que acelera el envejecimiento natural.",
+    "key_points": [
+      "La radiación UVA penetra la dermis y genera radicales libres que degradan colágeno y elastina.",
+      "Los signos clínicos incluyen arrugas finas, manchas pigmentarias y pérdida de turgencia.",
+      "Factores de riesgo: exposición solar sin protección, fototipo I‑II y antecedentes de quemaduras solares.",
+      "Prevención primaria: protector solar SPF ≥30, ropa protectora y evitar el sol entre 10‑16 h.",
+      "El tratamiento incluye antioxidantes tópicos, retinoides y procedimientos láser."
+    ],
+    "sections": {
+      "pathophysiology": [
+        "La radiación UV induce daño del ADN y formación de radicales libres.",
+        "Se activa la metaloproteinasa de matriz (MMP) que degrada colágeno y elastina.",
+        "Disminuye la síntesis de fibras de colágeno y aumenta la pigmentación por melanina."
+      ],
+      "risk_factors": [
+        "Exposición solar crónica sin protector.",
+        "Fototipo I‑II (piel clara, quemaduras fáciles).",
+        "Uso frecuente de camas de bronceado.",
+        "Historia de quemaduras solares en la infancia o adolescencia."
+      ],
+      "signs_symptoms": [
+        "Arrugas finas y líneas de expresión en áreas expuestas.",
+        "Manchas hiperpigmentadas (lentigos solares, melasma).",
+        "Pérdida de elasticidad y textura áspera.",
+        "Telangiectasias y vasos dilatados visibles."
+      ],
+      "diagnostics": [
+        "Inspección visual y dermatoscopia para evaluar pigmentación y textura.",
+        "Biopsia cutánea solo si se sospecha lesión premaligna.",
+        "No se requieren pruebas de laboratorio rutinarias."
+      ],
+      "treatment": [
+        "Protector solar de amplio espectro (UVA/UVB) SPF ≥30, reaplicar cada 2 h.",
+        "Retinoides tópicos (tretinoína) para estimular renovación celular.",
+        "Antioxidantes tópicos (vitamina C, ácido ferúlico) para neutralizar radicales libres.",
+        "Procedimientos dermatológicos: láser fraccionado, peel químico, microdermoabrasión."
+      ],
+      "complications": [
+        "Daño cutáneo irreversible y envejecimiento prematuro.",
+        "Aumento del riesgo de cáncer de piel (carcinoma basocelular, escamoso, melanoma).",
+        "Hipopigmentación o hiperpigmentación post‑inflamatoria."
+      ],
+      "nursing_care": [
+        "Evaluar la piel diariamente: observar arrugas, manchas y textura.",
+        "Registrar ubicación y grado de daño usando escala de fotoenvejecimiento.",
+        "Enseñar al paciente la correcta aplicación del protector solar (30 mg/cm²).",
+        "Promover hidratación cutánea con emolientes sin fragancia.",
+        "Monitorear reacciones adversas a retinoides (irritación, descamación)."
+      ],
+      "patient_teaching": [
+        "Aplicar protector solar 15 min antes de la exposición y cada 2 h.",
+        "Usar ropa de manga larga, sombrero de ala ancha y gafas de sol UV400.",
+        "Evitar camas de bronceado y exposición directa entre 10:00 y 16:00 h.",
+        "Buscar sombra siempre que sea posible y re‑aplicar protector después de nadar o sudar.",
+        "Informar signos de lesión sospechosa (cambio de color, borde irregular) y acudir al médico."
+      ]
+    },
+    "care_plans": [
+      {
+        "diagnosis": "Deterioro de la integridad cutánea",
+        "type": "actual",
+        "related_to": [
+          "exposición solar crónica",
+          "uso insuficiente de protector solar",
+          "fototipo claro",
+          "daño UV acumulado"
+        ],
+        "evidenced_by": [
+          "arrugas finas",
+          "manchas pigmentarias",
+          "pérdida de elasticidad",
+          "textura áspera"
+        ],
+        "outcomes": [
+          "Integridad cutánea: la piel mostrará menos de 2 nuevas manchas pigmentarias en 4 semanas",
+          "Conocimiento: el paciente demostrará correcta aplicación del protector solar en 100 % de las oportunidades"
+        ],
+        "interventions": [
+          {
+            "action": "Evaluar la piel diariamente y registrar cambios en una hoja de seguimiento.",
+            "rationale": "Permite detectar progresión del daño y evaluar la efectividad de las intervenciones."
+          },
+          {
+            "action": "Aplicar y enseñar la técnica de aplicación del protector solar (30 mg/cm²).",
+            "rationale": "Una dosis adecuada protege contra la radiación UVA/UVB y reduce el daño cutáneo."
+          },
+          {
+            "action": "Proveer hidratantes emolientes sin fragancia después del baño.",
+            "rationale": "Mantiene la barrera cutánea y mejora la elasticidad de la piel."
+          },
+          {
+            "action": "Educar sobre el uso de ropa protectora y sombreros de ala ancha.",
+            "rationale": "Reduce la exposición directa a la radiación UV."
+          },
+          {
+            "action": "Monitorear reacciones a retinoides tópicos y reportar irritación.",
+            "rationale": "Previene complicaciones y permite ajustar la terapia."
+          }
+        ]
+      },
+      {
+        "diagnosis": "Riesgo de infección",
+        "type": "risk",
+        "related_to": [
+          "daño de la barrera cutánea por UV",
+          "presencia de microlesiones",
+          "uso de tratamientos invasivos (láser, peel)"
+        ],
+        "evidenced_by": [],
+        "outcomes": [
+          "Prevención de infección: el paciente permanecerá sin signos de infección (rubor, calor, secreción) durante el periodo de tratamiento",
+          "Conocimiento: el paciente identificará tres signos de infección cutánea y buscará ayuda inmediata"
+        ],
+        "interventions": [
+          {
+            "action": "Mantener la zona tratada limpia y seca; usar apósitos estériles si es necesario.",
+            "rationale": "Reduce la colonización bacteriana y previene infección."
+          },
+          {
+            "action": "Enseñar al paciente la técnica de higiene adecuada y signos de infección.",
+            "rationale": "Facilita la detección temprana y el autocuidado."
+          },
+          {
+            "action": "Evaluar signos locales de infección cada turno (rubor, calor, edema, secreción).",
+            "rationale": "Permite intervención oportuna ante cualquier complicación."
+          },
+          {
+            "action": "Evitar el uso de productos irritantes o con alcohol en la piel dañada.",
+            "rationale": "Previene irritación adicional que favorece la infección."
+          },
+          {
+            "action": "Coordinar con el médico la posible prescripción de antibiótico tópico si aparecen signos de infección.",
+            "rationale": "Intervención temprana reduce la progresión a infección sistémica."
+          }
+        ]
+      }
+    ]
+  },
+  "en": {
+    "term": "Photoaging (UV)",
+    "aliases": [
+      "photoaging",
+      "skin aging",
+      "sun damage",
+      "photoaging skin",
+      "exposure uv"
+    ],
+    "summary": "Premature alteration of the skin caused by chronic exposure to ultraviolet (UV) radiation that accelerates natural aging.",
+    "key_points": [
+      "UVA radiation penetrates the dermis and generates free radicals that degrade collagen and elastin.",
+      "Clinical signs include fine wrinkles, pigmentary spots and loss of turgor.",
+      "Risk factors: unprotected sun exposure, Fitzpatrick skin types I‑II and history of sunburns.",
+      "Primary prevention: broad‑spectrum sunscreen SPF ≥30, protective clothing and avoiding sun between 10‑16 h.",
+      "Treatment includes topical antioxidants, retinoids and laser procedures."
+    ],
+    "sections": {
+      "pathophysiology": [
+        "UV radiation induces DNA damage and free radical formation.",
+        "Matrix metalloproteinase (MMP) activation degrades collagen and elastin.",
+        "Collagen fiber synthesis decreases and pigmentation increases due to melanin."
+      ],
+      "risk_factors": [
+        "Chronic sun exposure without protection.",
+        "Fitzpatrick skin types I‑II (fair skin, easy to burn).",
+        "Frequent use of tanning beds.",
+        "History of sunburns in childhood or adolescence."
+      ],
+      "signs_symptoms": [
+        "Fine wrinkles and expression lines in exposed areas.",
+        "Hyperpigmented spots (solar lentigines, melasma).",
+        "Loss of elasticity and rough texture.",
+        "Visible telangiectasias and dilated vessels."
+      ],
+      "diagnostics": [
+        "Visual inspection and dermoscopy to assess pigmentation and texture.",
+        "Skin biopsy only if a premalignant lesion is suspected.",
+        "No routine laboratory tests are required."
+      ],
+      "treatment": [
+        "Broad‑spectrum sunscreen (UVA/UVB) SPF ≥30, reapply every 2 h.",
+        "Topical retinoids (tretinoin) to stimulate cell turnover.",
+        "Topical antioxidants (vitamin C, ferulic acid) to neutralize free radicals.",
+        "Dermatologic procedures: fractional laser, chemical peel, microdermabrasion."
+      ],
+      "complications": [
+        "Irreversible skin damage and premature aging.",
+        "Increased risk of skin cancer (basal cell carcinoma, squamous cell carcinoma, melanoma).",
+        "Post‑inflammatory hypopigmentation or hyperpigmentation."
+      ],
+      "nursing_care": [
+        "Assess the skin daily: observe wrinkles, spots and texture.",
+        "Document location and degree of damage using a photoaging scale.",
+        "Teach the patient proper sunscreen application (30 mg/cm²).",
+        "Promote skin hydration with fragrance‑free emollients.",
+        "Monitor adverse reactions to retinoids (irritation, peeling)."
+      ],
+      "patient_teaching": [
+        "Apply sunscreen 15 min before exposure and every 2 h.",
+        "Wear long‑sleeved clothing, wide‑brimmed hat and UV400 sunglasses.",
+        "Avoid direct sun between 10:00 and 16:00 h and tanning beds.",
+        "Seek shade whenever possible and reapply sunscreen after swimming or sweating.",
+        "Report suspicious lesion changes (color change, irregular border) and seek medical care."
+      ]
+    },
+    "care_plans": [
+      {
+        "diagnosis": "Impaired skin integrity",
+        "type": "actual",
+        "related_to": [
+          "chronic sun exposure",
+          "insufficient sunscreen use",
+          "fair skin type",
+          "accumulated UV damage"
+        ],
+        "evidenced_by": [
+          "fine wrinkles",
+          "pigmentary spots",
+          "loss of elasticity",
+          "rough texture"
+        ],
+        "outcomes": [
+          "Skin integrity: the skin will show fewer than 2 new pigmentary spots in 4 weeks",
+          "Knowledge: the patient will demonstrate correct sunscreen application 100 % of the time"
+        ],
+        "interventions": [
+          {
+            "action": "Assess the skin daily and record changes on a tracking sheet.",
+            "rationale": "Allows detection of progression and evaluation of intervention effectiveness."
+          },
+          {
+            "action": "Apply and teach proper sunscreen application technique (30 mg/cm²).",
+            "rationale": "Adequate dosing protects against UVA/UVB radiation and reduces skin damage."
+          },
+          {
+            "action": "Provide fragrance‑free emollients after bathing.",
+            "rationale": "Maintains the skin barrier and improves elasticity."
+          },
+          {
+            "action": "Educate on protective clothing and wide‑brimmed hats.",
+            "rationale": "Reduces direct UV exposure."
+          },
+          {
+            "action": "Monitor reactions to topical retinoids and report irritation.",
+            "rationale": "Prevents complications and allows therapy adjustment."
+          }
+        ]
+      },
+      {
+        "diagnosis": "Risk for infection",
+        "type": "risk",
+        "related_to": [
+          "UV‑induced barrier damage",
+          "presence of microlesions",
+          "use of invasive treatments (laser, peel)"
+        ],
+        "evidenced_by": [],
+        "outcomes": [
+          "Infection prevention: the patient will remain free of infection signs (redness, warmth, drainage) during treatment",
+          "Knowledge: the patient will identify three signs of cutaneous infection and seek help immediately"
+        ],
+        "interventions": [
+          {
+            "action": "Keep the treated area clean and dry; use sterile dressings if needed.",
+            "rationale": "Reduces bacterial colonization and prevents infection."
+          },
+          {
+            "action": "Teach the patient proper hygiene technique and infection signs.",
+            "rationale": "Facilitates early detection and self‑care."
+          },
+          {
+            "action": "Assess local infection signs each shift (redness, warmth, edema, drainage).",
+            "rationale": "Allows timely intervention for any complication."
+          },
+          {
+            "action": "Avoid irritants or alcohol‑based products on damaged skin.",
+            "rationale": "Prevents additional irritation that favors infection."
+          },
+          {
+            "action": "Coordinate with the physician for possible topical antibiotic if infection signs appear.",
+            "rationale": "Early intervention reduces progression to systemic infection."
+          }
+        ]
+      }
+    ]
+  },
+  "related": [
+    "skin-cancer",
+    "uv-radiation",
+    "collagen-degradation",
+    "antioxidant-therapy"
+  ],
+  "sources": [],
+  "ai_drafted": true,
+  "verified": false,
+  "updated": "2026-12-12",
+  "factcheck": {
+    "checked": "2026-12-12",
+    "model": "qwen/qwen3.8-27b",
+    "counts": {
+      "supported": 0,
+      "not_found": 37,
+      "contradicted": 0,
+      "total": 37
+    },
+    "claims": {
+      "summary.0": {
+        "status": "not_found"
+      },
+      "key_points.0": {
+        "status": "not_found"
+      },
+      "key_points.1": {
+        "status": "not_found"
+      },
+      "key_points.2": {
+        "status": "not_found"
+      },
+      "key_points.3": {
+        "status": "not_found"
+      },
+      "key_points.4": {
+        "status": "not_found"
+      },
+      "sections.pathophysiology.0": {
+        "status": "not_found"
+      },
+      "sections.pathophysiology.1": {
+        "status": "not_found"
+      },
+      "sections.pathophysiology.2": {
+        "status": "not_found"
+      },
+      "sections.risk_factors.0": {
+        "status": "not_found"
+      },
+      "sections.risk_factors.1": {
+        "status": "not_found"
+      },
+      "sections.risk_factors.2": {
+        "status": "not_found"
+      },
+      "sections.risk_factors.3": {
+        "status": "not_found"
+      },
+      "sections.signs_symptoms.0": {
+        "status": "not_found"
+      },
+      "sections.signs_symptoms.1": {
+        "status": "not_found"
+      },
+      "sections.signs_symptoms.2": {
+        "status": "not_found"
+      },
+      "sections.signs_symptoms.3": {
+        "status": "not_found"
+      },
+      "sections.diagnostics.0": {
+        "status": "not_found"
+      },
+      "sections.diagnostics.1": {
+        "status": "not_found"
+      },
+      "sections.diagnostics.2": {
+        "status": "not_found"
+      },
+      "sections.treatment.0": {
+        "status": "not_found"
+      },
+      "sections.treatment.1": {
+        "status": "not_found"
+      },
+      "sections.treatment.2": {
+        "status": "not_found"
+      },
+      "sections.treatment.3": {
+        "status": "not_found"
+      },
+      "sections.complications.0": {
+        "status": "not_found"
+      },
+      "sections.complications.1": {
+        "status": "not_found"
+      },
+      "sections.complications.2": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.0": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.1": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.2": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.3": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.4": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.0": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.1": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.2": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.3": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.4": {
+        "status": "not_found"
+      }
+    }
+  }
+}
