@@ -1,0 +1,459 @@
+{
+  "id": "ocular-surface-disease",
+  "category": "conditions",
+  "areas": [],
+  "es": {
+    "term": "Enfermedad de la superficie ocular (ESO)",
+    "aliases": [
+      "ojo seco",
+      "queratoconjuntivitis",
+      "síndrome de ojo seco",
+      "superficie ocular",
+      "inflamación ocular"
+    ],
+    "summary": "Alteración crónica de la película lagrimal que produce inflamación y daño epitelial de la córnea y conjuntiva.",
+    "key_points": [
+      "Disminución de la producción o aumento de la evaporación lagrimal.",
+      "Inflamación de la superficie ocular mediada por citocinas.",
+      "Síntomas: ardor, visión borrosa, sensación de cuerpo extraño.",
+      "Tratamiento: lubricantes, antiinflamatorios tópicos y control de factores ambientales."
+    ],
+    "sections": {
+      "pathophysiology": [
+        "Disfunción de las glándulas lagrimales o meibomianas reduce la capa acuosa o lipídica.",
+        "Aumento de la osmolaridad tear aumenta la producción de interleucinas proinflamatorias.",
+        "Daño epitelial corneal y conjuntival con exposición y ulceración."
+      ],
+      "risk_factors": [
+        "Edad > 50 años, menopausia, uso prolongado de lentes de contacto.",
+        "Ambientes con bajo nivel de humedad o viento.",
+        "Medicamentos sistémicos: antihistamínicos, anticolinérgicos, isotretinoína.",
+        "Enfermedades autoinmunes: síndrome de Sjögren, artritis reumatoide."
+      ],
+      "signs_symptoms": [
+        "Sensación de ardor, picor y cuerpo extraño.",
+        "Visión borrosa intermitente, especialmente al final del día.",
+        "Enrojecimiento y lagrimeo compensatorio.",
+        "Puntos de erosión epitelial en fluoresceína."
+      ],
+      "diagnostics": [
+        "Prueba de Schirmer I: <5 mm en 5 min indica hiposecreción.",
+        "Tiempo de ruptura de película lagrimal (TBUT) <10 s sugiere evaporación aumentada.",
+        "Tinción con fluoresceína: áreas de erosión corneal.",
+        "Evaluación de osmolaridad lagrimal: >308 mOsm/L indica ojo seco."
+      ],
+      "treatment": [
+        "Lubricantes: lágrimas artificiales (hidroxipropilmetilcelulosa, carboximetilcelulosa).",
+        "Anti‑inflamatorios tópicos: diclofenaco, ketorolaco, ciclosporina 0.05%, lifitegrast 5%.",
+        "Cauterización de glándulas de Meibomio o terapia de calor para disfunción meibomiana.",
+        "Modificación ambiental: humidificador, gafas de protección."
+      ],
+      "complications": [
+        "Úlceras corneales y cicatrices que pueden causar pérdida visual.",
+        "Queratitis infecciosa secundaria.",
+        "Disminución de la calidad de vida y productividad.",
+        "Desarrollo de neovascularización corneal."
+      ],
+      "nursing_care": [
+        "Evaluar frecuencia, duración y factores desencadenantes de los síntomas.",
+        "Registrar resultados de Schirmer, TBUT y fluoresceína.",
+        "Aplicar lágrimas artificiales según prescripción, evitando contacto con párpado.",
+        "Monitorear respuesta a antiinflamatorios tópicos y signos de irritación.",
+        "Mantener ambiente con humedad ≥40% y evitar corrientes de aire."
+      ],
+      "patient_teaching": [
+        "Instruir uso correcto de lágrimas artificiales: 1‑2 gotas cada 2‑4 h, sin tocar el frasco.",
+        "Enseñar técnicas de compresas tibias y masaje de párpados para disfunción meibomiana.",
+        "Recomendar pausas visuales cada 20 min (regla 20‑20‑20).",
+        "Advertir sobre signos de infección (dolor intenso, secreción purulenta) y buscar atención."
+      ]
+    },
+    "care_plans": [
+      {
+        "diagnosis": "Riesgo de infección",
+        "type": "risk",
+        "related_to": [
+          "uso prolongado de lentes de contacto",
+          "ambiente seco",
+          "corticoides tópicos",
+          "daño epitelial corneal"
+        ],
+        "evidenced_by": [],
+        "outcomes": [
+          "Integridad de la superficie ocular: sin signos de infección en 48 h",
+          "Confort ocular: puntuación ≤2 en escala de 0‑10 en 72 h"
+        ],
+        "interventions": [
+          {
+            "action": "Aplicar lágrimas artificiales según orden y registrar frecuencia.",
+            "rationale": "Mantiene hidratación y reduce colonización bacteriana."
+          },
+          {
+            "action": "Enseñar al paciente la técnica de higiene de lentes de contacto y su reemplazo regular.",
+            "rationale": "Previene la introducción de microorganismos en la superficie ocular."
+          },
+          {
+            "action": "Observar y documentar enrojecimiento, secreción o aumento del dolor.",
+            "rationale": "Detección temprana de infección permite intervención oportuna."
+          },
+          {
+            "action": "Mantener el ambiente del consultorio con humedad adecuada y sin corrientes de aire.",
+            "rationale": "Reduce la evaporación lagrimal y la vulnerabilidad a patógenos."
+          }
+        ]
+      },
+      {
+        "diagnosis": "Deterioro de la integridad tisular",
+        "type": "actual",
+        "related_to": [
+          "hiperosmolaridad lagrimal",
+          "inflamación crónica",
+          "deficiencia de película lagrimal"
+        ],
+        "evidenced_by": [
+          "erosiones corneales en fluoresceína",
+          "enrojecimiento persistente",
+          "sensación de cuerpo extraño"
+        ],
+        "outcomes": [
+          "Integridad de la superficie ocular: ausencia de erosiones en fluoresceína en 7 días",
+          "Confort ocular: puntuación ≤3 en escala de 0‑10 en 5 días"
+        ],
+        "interventions": [
+          {
+            "action": "Administrar antiinflamatorio tópico (ciclosporina o lifitegrast) según prescripción.",
+            "rationale": "Reduce la respuesta inflamatoria y favorece la reparación epitelial."
+          },
+          {
+            "action": "Aplicar compresas tibias y masaje de párpados 2‑3 veces al día.",
+            "rationale": "Mejora la función de las glándulas de Meibio y la capa lipídica."
+          },
+          {
+            "action": "Evaluar y registrar la zona y extensión de erosiones con fluoresceína cada 24 h.",
+            "rationale": "Monitorea la curación y permite ajustar el plan de cuidados."
+          },
+          {
+            "action": "Educar al paciente sobre evitar frotar los ojos y usar gafas de sol.",
+            "rationale": "Previene trauma mecánico adicional a la superficie ocular."
+          },
+          {
+            "action": "Coordinar seguimiento con oftalmología para ajuste de terapia y pruebas de osmolaridad.",
+            "rationale": "Garantiza manejo especializado y prevención de complicaciones."
+          }
+        ]
+      }
+    ]
+  },
+  "en": {
+    "term": "Dry Eye Disease (DED)",
+    "aliases": [
+      "dry eye",
+      "keratoconjunctivitis sicca",
+      "dry eye syndrome",
+      "ocular surface",
+      "ocular inflammation"
+    ],
+    "summary": "Chronic alteration of the tear film that causes inflammation and epithelial damage to the cornea and conjunctiva.",
+    "key_points": [
+      "Reduced tear production or increased tear evaporation.",
+      "Inflammation of the ocular surface mediated by cytokines.",
+      "Symptoms: burning, blurred vision, foreign body sensation.",
+      "Treatment: lubricants, topical anti‑inflammatories, and control of environmental factors."
+    ],
+    "sections": {
+      "pathophysiology": [
+        "Dysfunction of the lacrimal or meibomian glands reduces the aqueous or lipid layer.",
+        "Increased tear osmolarity stimulates production of pro‑inflammatory interleukins.",
+        "Corneal and conjunctival epithelial damage with exposure and ulceration."
+      ],
+      "risk_factors": [
+        "Age > 50 years, menopause, prolonged contact lens wear.",
+        "Low humidity or windy environments.",
+        "Systemic medications: antihistamines, anticholinergics, isotretinoin.",
+        "Autoimmune diseases: Sjögren's syndrome (SS), rheumatoid arthritis."
+      ],
+      "signs_symptoms": [
+        "Burning, itching, and foreign body sensation.",
+        "Intermittent blurred vision, especially at the end of the day.",
+        "Redness and compensatory tearing.",
+        "Epithelial erosion points on fluorescein."
+      ],
+      "diagnostics": [
+        "Schirmer I test: <5 mm in 5 min indicates hyposecretion.",
+        "Tear film breakup time (TBUT) <10 s suggests increased evaporation.",
+        "Fluorescein staining: corneal erosion areas.",
+        "Tear osmolarity measurement: >308 mOsm/L indicates dry eye."
+      ],
+      "treatment": [
+        "Lubricants: artificial tears (hydroxypropyl methylcellulose, carboxymethylcellulose).",
+        "Topical anti‑inflammatories: diclofenac (Voltaren), ketorolac (Ketorolac), cyclosporine 0.05% (Restasis), lifitegrast 5% (Xiidra).",
+        "Meibomian gland cautery or heat therapy for meibomian dysfunction.",
+        "Environmental modification: humidifier, protective eyewear."
+      ],
+      "complications": [
+        "Corneal ulcers and scarring that may cause visual loss.",
+        "Secondary infectious keratitis.",
+        "Reduced quality of life and productivity.",
+        "Development of corneal neovascularization."
+      ],
+      "nursing_care": [
+        "Assess frequency, duration, and triggers of symptoms.",
+        "Document Schirmer, TBUT, and fluorescein results.",
+        "Apply artificial tears per prescription, avoiding contact with eyelid.",
+        "Monitor response to topical anti‑inflammatories and signs of irritation.",
+        "Maintain environment with ≥40% humidity and avoid drafts."
+      ],
+      "patient_teaching": [
+        "Instruct proper use of artificial tears: 1‑2 drops every 2‑4 h, do not touch the bottle.",
+        "Teach warm compresses and eyelid massage for meibomian dysfunction.",
+        "Recommend visual breaks every 20 min (20‑20‑20 rule).",
+        "Warn about infection signs (severe pain, purulent discharge) and seek care."
+      ]
+    },
+    "care_plans": [
+      {
+        "diagnosis": "Risk for infection",
+        "type": "risk",
+        "related_to": [
+          "prolonged contact lens wear",
+          "dry environment",
+          "topical steroids",
+          "corneal epithelial damage"
+        ],
+        "evidenced_by": [],
+        "outcomes": [
+          "Ocular surface integrity: no signs of infection in 48 h",
+          "Ocular comfort: score ≤2 on 0‑10 scale in 72 h"
+        ],
+        "interventions": [
+          {
+            "action": "Apply artificial tears as ordered and record frequency.",
+            "rationale": "Maintains hydration and reduces bacterial colonization."
+          },
+          {
+            "action": "Teach patient contact lens hygiene and regular replacement.",
+            "rationale": "Prevents introduction of microorganisms to the ocular surface."
+          },
+          {
+            "action": "Observe and document redness, discharge, or increased pain.",
+            "rationale": "Early detection of infection allows timely intervention."
+          },
+          {
+            "action": "Maintain clinic environment with adequate humidity and no drafts.",
+            "rationale": "Reduces tear evaporation and vulnerability to pathogens."
+          }
+        ]
+      },
+      {
+        "diagnosis": "Impaired tissue integrity",
+        "type": "actual",
+        "related_to": [
+          "tear hyperosmolarity",
+          "chronic inflammation",
+          "tear film deficiency"
+        ],
+        "evidenced_by": [
+          "corneal erosions on fluorescein",
+          "persistent redness",
+          "foreign body sensation"
+        ],
+        "outcomes": [
+          "Ocular surface integrity: no fluorescein erosions in 7 days",
+          "Ocular comfort: score ≤3 on 0‑10 scale in 5 days"
+        ],
+        "interventions": [
+          {
+            "action": "Administer topical anti‑inflammatory (cyclosporine or lifitegrast) per prescription.",
+            "rationale": "Reduces inflammatory response and promotes epithelial repair."
+          },
+          {
+            "action": "Apply warm compresses and eyelid massage 2‑3 times daily.",
+            "rationale": "Improves meibomian gland function and lipid layer."
+          },
+          {
+            "action": "Assess and record erosion zone and extent with fluorescein every 24 h.",
+            "rationale": "Monitors healing and allows plan adjustment."
+          },
+          {
+            "action": "Educate patient to avoid rubbing eyes and use sunglasses.",
+            "rationale": "Prevents additional mechanical trauma to the ocular surface."
+          },
+          {
+            "action": "Coordinate follow‑up with ophthalmology for therapy adjustment and osmolarity testing.",
+            "rationale": "Ensures specialized management and complication prevention."
+          }
+        ]
+      }
+    ]
+  },
+  "related": [
+    "dry-eye-syndrome",
+    "meibomian-gland-dysfunction",
+    "keratitis",
+    "ocular-inflammation"
+  ],
+  "sources": [
+    {
+      "name": "Pharmacology for Nurses: Ocular Anti-inflammatories and Anti-infectives",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/pharmacology/pages/38-2-ocular-anti-inflammatories-and-anti-infectives",
+      "lang": "en",
+      "license": {
+        "name": "CC BY-NC-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+      }
+    },
+    {
+      "name": "Medical-Surgical Nursing: Disorders of the Eye",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/medical-surgical-nursing/pages/18-1-disorders-of-the-eye",
+      "lang": "en",
+      "license": {
+        "name": "CC BY-NC-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+      }
+    }
+  ],
+  "ai_drafted": true,
+  "verified": false,
+  "updated": "2026-12-12",
+  "factcheck": {
+    "checked": "2026-12-13",
+    "model": "qwen/qwen3.8-27b",
+    "counts": {
+      "supported": 7,
+      "not_found": 29,
+      "contradicted": 1,
+      "total": 37
+    },
+    "claims": {
+      "summary.0": {
+        "status": "not_found"
+      },
+      "key_points.0": {
+        "status": "supported",
+        "quote": "In dry eye, there may be decreased tear production from the lacrimal glands or increased evaporation of tears due to factors such as reduced lipid layer integrity.",
+        "source": 1
+      },
+      "key_points.1": {
+        "status": "not_found"
+      },
+      "key_points.2": {
+        "status": "supported",
+        "quote": "Signs and symptoms of dry eye include: blurred vision, burning, dryness, excessive tearing, foreign body sensation, redness, scratchiness, and sensitivity to light.",
+        "source": 1
+      },
+      "key_points.3": {
+        "status": "not_found"
+      },
+      "sections.pathophysiology.0": {
+        "status": "not_found"
+      },
+      "sections.pathophysiology.1": {
+        "status": "not_found"
+      },
+      "sections.pathophysiology.2": {
+        "status": "supported",
+        "quote": "In some susceptible clients, such as those with corneal denervation, dry eye syndrome, diabetes mellitus, or rheumatoid arthritis, continued use of topical NSAIDs over 14 days may result in epithelial breakdown, corneal thinning, erosion, ulceration, or perforation.",
+        "source": 0
+      },
+      "sections.risk_factors.0": {
+        "status": "not_found"
+      },
+      "sections.risk_factors.1": {
+        "status": "not_found"
+      },
+      "sections.risk_factors.2": {
+        "status": "not_found"
+      },
+      "sections.risk_factors.3": {
+        "status": "not_found"
+      },
+      "sections.signs_symptoms.0": {
+        "status": "supported",
+        "quote": "Adverse Effects Ocular burning or stinging Blurry vision Hyperemia (redness) of the conjunctiva Eye pain Foreign body sensation Pruritus of eyes Excessive watering of the eyes",
+        "source": 0
+      },
+      "sections.signs_symptoms.1": {
+        "status": "not_found"
+      },
+      "sections.signs_symptoms.2": {
+        "status": "supported",
+        "quote": "Assess for therapeutic effects (e.g., decreased eye pain, redness, and tearing along with increased visual acuity).",
+        "source": 0
+      },
+      "sections.signs_symptoms.3": {
+        "status": "not_found"
+      },
+      "sections.diagnostics.0": {
+        "status": "not_found"
+      },
+      "sections.diagnostics.1": {
+        "status": "not_found"
+      },
+      "sections.diagnostics.2": {
+        "status": "not_found"
+      },
+      "sections.diagnostics.3": {
+        "status": "not_found"
+      },
+      "sections.treatment.0": {
+        "status": "not_found"
+      },
+      "sections.treatment.1": {
+        "status": "not_found"
+      },
+      "sections.treatment.2": {
+        "status": "not_found"
+      },
+      "sections.treatment.3": {
+        "status": "not_found"
+      },
+      "sections.complications.0": {
+        "status": "supported",
+        "quote": "If left untreated, these infections can cause serious eye problems, including corneal scarring, ocular perforation, and blindness as early as 24 hours after birth.",
+        "source": 0
+      },
+      "sections.complications.1": {
+        "status": "not_found"
+      },
+      "sections.complications.2": {
+        "status": "not_found"
+      },
+      "sections.complications.3": {
+        "status": "contradicted",
+        "quote": "Neovascularization is the growth of abnormal blood vessels on the retina's surface.",
+        "source": 1
+      },
+      "sections.nursing_care.0": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.1": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.2": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.3": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.4": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.0": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.1": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.2": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.3": {
+        "status": "supported",
+        "quote": "If purulent discharge, inflammation, or pain becomes worse, the client should discontinue the drug and contact a health care provider.",
+        "source": 0
+      }
+    }
+  }
+}

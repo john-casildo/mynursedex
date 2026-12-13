@@ -1,0 +1,499 @@
+{
+  "id": "organ-dysfunction",
+  "category": "conditions",
+  "areas": [],
+  "es": {
+    "term": "Esteatosis hepática (EH)",
+    "aliases": [
+      "esteatosis",
+      "hígado graso",
+      "masld",
+      "alcohol",
+      "fatty liver"
+    ],
+    "summary": "Acumulación excesiva de grasa en los hepatocitos que puede progresar a inflamación y fibrosis. Se clasifica en MASLD (no alcohólica) y ALD (asociada al alcohol).",
+    "key_points": [
+      "Acumulación de triglicéridos en hepatocitos",
+      "Insulin resistance y dieta alta en fructosa son desencadenantes principales",
+      "Puede evolucionar a esteatohepatitis, fibrosis y cirrosis",
+      "Control de peso, ejercicio y abstinencia de alcohol son pilares del tratamiento"
+    ],
+    "sections": {
+      "pathophysiology": [
+        "Aumento de lipólisis por resistencia a la insulina → exceso de ácidos grasos libres",
+        "Acumulación de triglicéridos en hepatocitos produce esteatosis",
+        "Estrés oxidativo genera inflamación y daño celular",
+        "Progresión a esteatohepatitis (MASH) y fibrosis"
+      ],
+      "risk_factors": [
+        "Obesidad (IMC ≥ 30 kg/m²)",
+        "Diabetes tipo 2 o prediabetes",
+        "Hipertrigliceridemia (>150 mg/dL)",
+        "Consumo excesivo de alcohol (>30 g/día en hombres)",
+        "Síndrome metabólico y dieta alta en fructosa"
+      ],
+      "signs_symptoms": [
+        "Hepatomegalia y dolor en hipocondrio derecho",
+        "Fatiga y malestar general",
+        "Ictericia leve en etapas avanzadas",
+        "Elevación de enzimas hepáticas (ALT, AST)",
+        "Ascitis en enfermedad avanzada"
+      ],
+      "diagnostics": [
+        "Ecografía hepática: aumento de ecogenicidad",
+        "Pruebas de función hepática: ALT > 40 U/L, AST > 35 U/L",
+        "FibroScan o elastografía para evaluar fibrosis",
+        "Perfil metabólico: glucosa >100 mg/dL, triglicéridos >150 mg/dL",
+        "Biopsia hepática solo si diagnóstico incierto"
+      ],
+      "treatment": [
+        "Dieta hipocalórica (≈30 kcal/kg/día) y baja en grasas saturadas",
+        "Ejercicio aeróbico ≥150 min/semana",
+        "Control estricto de glucemia y lípidos (estatinas si está indicado)",
+        "Abstinencia total de alcohol",
+        "Vitamina E (800 UI/día) en MASH bajo supervisión"
+      ],
+      "complications": [
+        "Fibrosis y cirrosis hepática",
+        "Insuficiencia hepática y encefalopatía hepática",
+        "Carcinoma hepatocelular",
+        "Hipertensión portal y varices esofágicas"
+      ],
+      "nursing_care": [
+        "Monitorear signos vitales y nivel de conciencia cada 8 h",
+        "Evaluar dolor abdominal y presencia de ascitis",
+        "Registrar ingesta y salida de líquidos y peso diario",
+        "Observar edema periférico y turgor cutáneo",
+        "Educar sobre dieta y abstinencia de alcohol"
+      ],
+      "patient_teaching": [
+        "Seguir dieta baja en grasas y azúcares simples",
+        "Beber al menos 2 L de agua al día y evitar bebidas alcohólicas",
+        "Realizar actividad física regular y progresiva",
+        "Reconocer signos de complicación (ictericia, dolor intenso, edema)",
+        "Acudir a controles médicos y pruebas de imagen periódicas"
+      ]
+    },
+    "care_plans": [
+      {
+        "diagnosis": "Riesgo de déficit de volumen de líquidos",
+        "type": "risk",
+        "related_to": [
+          "hidratación insuficiente",
+          "náuseas y vómitos",
+          "ascitis",
+          "diarrea"
+        ],
+        "evidenced_by": [],
+        "outcomes": [
+          "Balance hídrico: ingesta y eliminación de líquidos dentro del rango esperado",
+          "Peso corporal: variación < 2 % en 24 h"
+        ],
+        "interventions": [
+          {
+            "action": "Evaluar ingesta y salida de líquidos cada 8 h",
+            "rationale": "Permite detectar desequilibrios tempranos y guiar la reposición."
+          },
+          {
+            "action": "Registrar peso diario a la misma hora y con ropa ligera",
+            "rationale": "Cambio de peso refleja alteraciones en el volumen de líquidos."
+          },
+          {
+            "action": "Observar signos de deshidratación (turgor, mucosas secas, hipotensión)",
+            "rationale": "Identifica rápidamente la necesidad de intervención."
+          },
+          {
+            "action": "Administrar fluidos IV según prescripción y monitorizar respuesta hemodinámica",
+            "rationale": "Corrige déficit y previene complicaciones renales."
+          },
+          {
+            "action": "Enseñar al paciente técnicas de hidratación oral (pequeñas tomas frecuentes)",
+            "rationale": "Fomenta la autogestión y reduce riesgo de deshidratación."
+          }
+        ]
+      },
+      {
+        "diagnosis": "Intolerancia a la actividad",
+        "type": "actual",
+        "related_to": [],
+        "evidenced_by": [
+          "fatiga al realizar actividades cotidianas",
+          "disnea leve al caminar",
+          "dolor abdominal después del esfuerzo"
+        ],
+        "outcomes": [
+          "Capacidad de ejercicio: tolerar caminata de 30 min sin aumento de fatiga",
+          "Nivel de energía: reportar aumento ≥2 puntos en escala de 0‑10 en 1 semana"
+        ],
+        "interventions": [
+          {
+            "action": "Evaluar nivel de fatiga y tolerancia al ejercicio usando escala de Borg",
+            "rationale": "Provee medida objetiva para planificar actividades."
+          },
+          {
+            "action": "Planificar actividades de bajo impacto y aumentar la duración gradualmente",
+            "rationale": "Previene sobrecarga y mejora la resistencia progresivamente."
+          },
+          {
+            "action": "Monitorear signos vitales antes y después de la actividad física",
+            "rationale": "Detecta respuestas adversas como taquicardia o hipotensión."
+          },
+          {
+            "action": "Proveer educación sobre la importancia del descanso intercalado y distribución de tareas",
+            "rationale": "Reduce la fatiga acumulada y mejora la adherencia al plan."
+          },
+          {
+            "action": "Coordinar con fisioterapeuta para diseñar programa de ejercicio individualizado",
+            "rationale": "Asegura que el programa sea seguro y efectivo para el paciente."
+          }
+        ]
+      }
+    ]
+  },
+  "en": {
+    "term": "Fatty liver (EH)",
+    "aliases": [
+      "fatty liver",
+      "steatosis",
+      "masld",
+      "ald",
+      "fatty liver disease"
+    ],
+    "summary": "Excessive accumulation of fat in hepatocytes that can progress to inflammation and fibrosis. It is classified as MASLD (non‑alcoholic) and ALD (alcohol‑associated).",
+    "key_points": [
+      "Accumulation of triglycerides in hepatocytes",
+      "Insulin resistance and high‑fructose diet are main triggers",
+      "Can evolve to steatohepatitis, fibrosis, and cirrhosis",
+      "Weight control, exercise, and alcohol abstinence are pillars of treatment"
+    ],
+    "sections": {
+      "pathophysiology": [
+        "Increased lipolysis due to insulin resistance → excess free fatty acids",
+        "Triglyceride accumulation in hepatocytes causes steatosis",
+        "Oxidative stress generates inflammation and cellular damage",
+        "Progression to steatohepatitis (MASH) and fibrosis"
+      ],
+      "risk_factors": [
+        "Obesity (BMI ≥ 30 kg/m²)",
+        "Type 2 diabetes or prediabetes",
+        "Hypertriglyceridemia (>150 mg/dL)",
+        "Excessive alcohol consumption (>30 g/day in men)",
+        "Metabolic syndrome and high‑fructose diet"
+      ],
+      "signs_symptoms": [
+        "Hepatomegaly and right‑hypochondriac pain",
+        "Fatigue and general malaise",
+        "Mild jaundice in advanced stages",
+        "Elevated liver enzymes (ALT, AST)",
+        "Ascites in advanced disease"
+      ],
+      "diagnostics": [
+        "Abdominal ultrasound: increased echogenicity",
+        "Liver function tests: ALT > 40 U/L, AST > 35 U/L",
+        "FibroScan or elastography to assess fibrosis",
+        "Metabolic profile: glucose > 100 mg/dL, triglycerides > 150 mg/dL",
+        "Liver biopsy only if diagnosis is uncertain"
+      ],
+      "treatment": [
+        "Hypocaloric diet (≈30 kcal/kg/day) low in saturated fats",
+        "Aerobic exercise ≥150 min/week",
+        "Strict control of glucose and lipids (statins if indicated)",
+        "Total alcohol abstinence",
+        "Vitamin E (800 IU/day) in MASH under supervision"
+      ],
+      "complications": [
+        "Hepatic fibrosis and cirrhosis",
+        "Hepatic failure and hepatic encephalopathy",
+        "Hepatocellular carcinoma",
+        "Portal hypertension and esophageal varices"
+      ],
+      "nursing_care": [
+        "Monitor vital signs and level of consciousness every 8 h",
+        "Assess abdominal pain and presence of ascites",
+        "Record fluid intake and output and daily weight",
+        "Observe peripheral edema and skin turgor",
+        "Educate on diet and alcohol abstinence"
+      ],
+      "patient_teaching": [
+        "Follow a low‑fat and low‑simple‑sugar diet",
+        "Drink at least 2 L of water daily and avoid alcoholic beverages",
+        "Engage in regular and progressive physical activity",
+        "Recognize signs of complications (jaundice, severe pain, edema)",
+        "Attend medical appointments and periodic imaging tests"
+      ]
+    },
+    "care_plans": [
+      {
+        "diagnosis": "Risk for deficient fluid volume",
+        "type": "risk",
+        "related_to": [
+          "insufficient hydration",
+          "nausea and vomiting",
+          "ascites",
+          "diarrhea"
+        ],
+        "evidenced_by": [],
+        "outcomes": [
+          "Fluid balance: intake and output within expected range",
+          "Body weight: variation < 2 % in 24 h"
+        ],
+        "interventions": [
+          {
+            "action": "Assess fluid intake and output every 8 h",
+            "rationale": "Detects early imbalances and guides replacement."
+          },
+          {
+            "action": "Record daily weight at the same time and with light clothing",
+            "rationale": "Weight change reflects fluid volume alterations."
+          },
+          {
+            "action": "Observe signs of dehydration (turgor, dry mucous membranes, hypotension)",
+            "rationale": "Rapidly identifies need for intervention."
+          },
+          {
+            "action": "Administer IV fluids per prescription and monitor hemodynamic response",
+            "rationale": "Corrects deficit and prevents renal complications."
+          },
+          {
+            "action": "Teach patient oral hydration techniques (small frequent sips)",
+            "rationale": "Promotes self‑management and reduces dehydration risk."
+          }
+        ]
+      },
+      {
+        "diagnosis": "Activity intolerance",
+        "type": "actual",
+        "related_to": [],
+        "evidenced_by": [
+          "fatigue during daily activities",
+          "mild dyspnea when walking",
+          "abdominal pain after exertion"
+        ],
+        "outcomes": [
+          "Exercise capacity: tolerate 30‑minute walk without increased fatigue",
+          "Energy level: report increase ≥2 points on 0‑10 scale in 1 week"
+        ],
+        "interventions": [
+          {
+            "action": "Assess fatigue level and exercise tolerance using Borg scale",
+            "rationale": "Provides objective measure to plan activities."
+          },
+          {
+            "action": "Plan low‑impact activities and gradually increase duration",
+            "rationale": "Prevents overload and improves endurance progressively."
+          },
+          {
+            "action": "Monitor vital signs before and after physical activity",
+            "rationale": "Detects adverse responses such as tachycardia or hypotension."
+          },
+          {
+            "action": "Provide education on importance of intermittent rest and task distribution",
+            "rationale": "Reduces accumulated fatigue and improves adherence."
+          },
+          {
+            "action": "Coordinate with physiotherapist to design individualized exercise program",
+            "rationale": "Ensures program is safe and effective for the patient."
+          }
+        ]
+      }
+    ]
+  },
+  "related": [
+    "nonalcoholic-fatty-liver-disease",
+    "steatohepatitis",
+    "cirrhosis",
+    "insulin-resistance",
+    "obesity"
+  ],
+  "sources": [
+    {
+      "name": "MedlinePlus: Steatotic Liver Disease",
+      "publisher": "National Library of Medicine",
+      "url": "https://medlineplus.gov/steatoticliverdisease.html",
+      "lang": "en"
+    },
+    {
+      "name": "Fundamentals of Nursing: Organizational Frameworks and Structure",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/fundamentals-nursing/pages/3-2-organizational-frameworks-and-structure",
+      "lang": "en",
+      "license": {
+        "name": "CC BY-NC-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+      }
+    },
+    {
+      "name": "Medical-Surgical Nursing: Assessment and Management of the Critically Ill Patient",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/medical-surgical-nursing/pages/35-1-assessment-and-management-of-the-critically-ill-patient",
+      "lang": "en",
+      "license": {
+        "name": "CC BY-NC-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+      }
+    }
+  ],
+  "ai_drafted": true,
+  "verified": false,
+  "updated": "2026-12-12",
+  "factcheck": {
+    "checked": "2026-12-13",
+    "model": "qwen/qwen3.8-27b",
+    "counts": {
+      "supported": 7,
+      "not_found": 36,
+      "contradicted": 1,
+      "total": 44
+    },
+    "claims": {
+      "summary.0": {
+        "status": "supported",
+        "quote": "In addition to fat in your liver, MASH may cause inflammation and liver damage.",
+        "source": 0
+      },
+      "summary.1": {
+        "status": "supported",
+        "quote": "Steatotic Liver Disease Also called: Alcohol-associated liver disease, Alcoholic fatty liver disease, ALD, Fatty Liver Disease, MASLD, Metabolic dysfunction-associated steatotic liver disease, NAFLD, Nonalcoholic fatty liver disease, SLD Summary What is steatotic liver disease?",
+        "source": 0
+      },
+      "key_points.0": {
+        "status": "not_found"
+      },
+      "key_points.1": {
+        "status": "not_found"
+      },
+      "key_points.2": {
+        "status": "supported",
+        "quote": "This scarring sometimes leads to cirrhosis or liver cancer .",
+        "source": 0
+      },
+      "key_points.3": {
+        "status": "not_found"
+      },
+      "sections.pathophysiology.0": {
+        "status": "not_found"
+      },
+      "sections.pathophysiology.1": {
+        "status": "not_found"
+      },
+      "sections.pathophysiology.2": {
+        "status": "not_found"
+      },
+      "sections.pathophysiology.3": {
+        "status": "supported",
+        "quote": "Metabolic dysfunction-associated steatohepatitis, or MASH (previously called nonalcoholic steatohepatitis or NASH), is when MASLD gets worse.",
+        "source": 0
+      },
+      "sections.risk_factors.0": {
+        "status": "not_found"
+      },
+      "sections.risk_factors.1": {
+        "status": "supported",
+        "quote": "The cause of MASLD is unknown, but it is more common in people who: Have type 2 diabetes and prediabetes Have obesity Are middle aged or older (although children can also get it) Have high cholesterol or triglycerides Have high blood pressure Take certain medicines, such as corticosteroids and some cancer medicines Have certain metabolic disorders , including metabolic syndrome Have rapid weight loss Have certain infections, such as hepatitis C H",
+        "source": 0
+      },
+      "sections.risk_factors.2": {
+        "status": "not_found"
+      },
+      "sections.risk_factors.3": {
+        "status": "not_found"
+      },
+      "sections.risk_factors.4": {
+        "status": "not_found"
+      },
+      "sections.signs_symptoms.0": {
+        "status": "not_found"
+      },
+      "sections.signs_symptoms.1": {
+        "status": "not_found"
+      },
+      "sections.signs_symptoms.2": {
+        "status": "not_found"
+      },
+      "sections.signs_symptoms.3": {
+        "status": "not_found"
+      },
+      "sections.signs_symptoms.4": {
+        "status": "not_found"
+      },
+      "sections.diagnostics.0": {
+        "status": "not_found"
+      },
+      "sections.diagnostics.1": {
+        "status": "not_found"
+      },
+      "sections.diagnostics.2": {
+        "status": "not_found"
+      },
+      "sections.diagnostics.3": {
+        "status": "not_found"
+      },
+      "sections.diagnostics.4": {
+        "status": "not_found"
+      },
+      "sections.treatment.0": {
+        "status": "not_found"
+      },
+      "sections.treatment.1": {
+        "status": "not_found"
+      },
+      "sections.treatment.2": {
+        "status": "not_found"
+      },
+      "sections.treatment.3": {
+        "status": "not_found"
+      },
+      "sections.treatment.4": {
+        "status": "not_found"
+      },
+      "sections.complications.0": {
+        "status": "supported",
+        "quote": "This can lead to fibrosis, or scarring, of the liver. This scarring sometimes leads to cirrhosis or liver cancer .",
+        "source": 0
+      },
+      "sections.complications.1": {
+        "status": "not_found"
+      },
+      "sections.complications.2": {
+        "status": "not_found"
+      },
+      "sections.complications.3": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.0": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.1": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.2": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.3": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.4": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.0": {
+        "status": "contradicted",
+        "quote": "If you have any type of steatotic liver disease, there are some lifestyle changes that can help: Eat a healthy diet, limiting salt and sugar, plus eating lots of fruits, vegetables, and whole grains.",
+        "source": 0
+      },
+      "sections.patient_teaching.1": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.2": {
+        "status": "supported",
+        "quote": "Get regular exercise , which can help you lose weight and reduce fat in the liver.",
+        "source": 0
+      },
+      "sections.patient_teaching.3": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.4": {
+        "status": "not_found"
+      }
+    }
+  }
+}

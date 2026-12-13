@@ -1,0 +1,479 @@
+{
+  "id": "nephrotic-syndrome",
+  "category": "conditions",
+  "areas": [],
+  "es": {
+    "term": "Síndrome nefrótico (SN)",
+    "aliases": [
+      "nefrotico",
+      "síndrome nefrótico",
+      "edema",
+      "proteinuria"
+    ],
+    "summary": "Trastorno renal caracterizado por proteinuria masiva, hipoalbuminemia, edema e hiperlipidemia.",
+    "key_points": [
+      "Proteinuria >3.5 g/24 h y albúmina sérica <3 g/dL.",
+      "Edema generalizado por retención de sodio y agua.",
+      "Hipertensión y riesgo de trombosis venosa.",
+      "Diuréticos y control de lípidos son pilares del tratamiento."
+    ],
+    "sections": {
+      "pathophysiology": [
+        "Daño glomerular aumenta la permeabilidad a proteínas.",
+        "Pérdida de albúmina reduce la presión oncótica plasmática.",
+        "Retención de sodio y agua produce edema.",
+        "Hiperlipidemia secundaria a aumento de síntesis hepática de lipoproteínas."
+      ],
+      "risk_factors": [
+        "Enfermedades glomerulares (nefropatía membranosa, lupus).",
+        "Diabetes mellitus e hipertensión arterial.",
+        "Historia familiar de enfermedad renal.",
+        "Uso prolongado de antiinflamatorios no esteroideos."
+      ],
+      "signs_symptoms": [
+        "Edema periférico y/o ascitis.",
+        "Orina espumosa por proteinuria.",
+        "Hipertensión arterial.",
+        "Fatiga y pérdida de apetito."
+      ],
+      "diagnostics": [
+        "Proteinuria >3.5 g/24 h en muestra de orina.",
+        "Albúmina sérica <3 g/dL.",
+        "Colesterol total >200 mg/dL y triglicéridos elevados.",
+        "Ecografía renal: tamaño renal normal o ligeramente aumentado."
+      ],
+      "treatment": [
+        "Diuréticos de asa (furosemida) para controlar edema.",
+        "Diuréticos ahorradores de potasio (espironolactona, triamtereno) si hay hipopotasemia.",
+        "Inhibidores de la enzima convertidora (IECA) o bloqueadores del receptor de angiotensina (ARA) para reducir proteinuria.",
+        "Estatinas para hiperlipidemia.",
+        "Suplementación de albúmina en casos de hipoalbuminemia severa."
+      ],
+      "complications": [
+        "Trombosis venosa profunda y embolia pulmonar.",
+        "Infecciones por pérdida de inmunoglobulinas.",
+        "Insuficiencia renal progresiva.",
+        "Síndrome de hipercoagulabilidad."
+      ],
+      "nursing_care": [
+        "Monitorear peso diario y registrar cambios de edema.",
+        "Controlar presión arterial cada 4 h y registrar valores.",
+        "Evaluar signos de desequilibrio electrolítico (palpitaciones, debilidad).",
+        "Administrar diuréticos según orden y observar respuesta urinaria.",
+        "Mantener registro de ingesta y salida de líquidos."
+      ],
+      "patient_teaching": [
+        "Explicar la importancia de la dieta baja en sodio (<2 g/día).",
+        "Instruir sobre la toma puntual de diuréticos y evitar automedicación.",
+        "Enseñar a registrar peso diario y reportar aumentos >1 kg en 24 h.",
+        "Advertir signos de infección o trombosis y cuándo buscar ayuda."
+      ]
+    },
+    "care_plans": [
+      {
+        "diagnosis": "Exceso de volumen de líquidos",
+        "type": "actual",
+        "related_to": [],
+        "evidenced_by": [
+          "edema periférico +2",
+          "peso corporal ↑2 kg en 3 días",
+          "presión arterial 150/95 mmHg"
+        ],
+        "outcomes": [
+          "Peso corporal: reducción de 2 kg en 5 días",
+          "Edema: disminución a <1+ en 72 h"
+        ],
+        "interventions": [
+          {
+            "action": "Registrar peso diario a la misma hora y comparar con la línea base.",
+            "rationale": "Permite detectar retención de líquidos tempranamente."
+          },
+          {
+            "action": "Evaluar edema en extremidades y abdomen, anotando grado y extensión.",
+            "rationale": "Monitorea la respuesta al tratamiento diurético."
+          },
+          {
+            "action": "Administrar furosemida según prescripción y observar diuresis cada 2 h.",
+            "rationale": "Facilita la eliminación de exceso de sodio y agua."
+          },
+          {
+            "action": "Limitar ingesta de sodio a <2 g/día y registrar consumo de líquidos.",
+            "rationale": "Reduce la retención hídrica y mejora control del edema."
+          },
+          {
+            "action": "Controlar presión arterial cada 4 h y notificar valores >140/90 mmHg.",
+            "rationale": "La hipertensión agrava la retención de líquidos."
+          }
+        ]
+      },
+      {
+        "diagnosis": "Riesgo de desequilibrio electrolítico",
+        "type": "risk",
+        "related_to": [
+          "uso de diuréticos de asa",
+          "hipoalbuminemia",
+          "pérdida renal de electrolitos"
+        ],
+        "evidenced_by": [],
+        "outcomes": [
+          "Niveles de potasio: mantener K⁺ 3.5‑5.0 mEq/L",
+          "Sodio sérico: mantener Na⁺ 135‑145 mEq/L"
+        ],
+        "interventions": [
+          {
+            "action": "Obtener y registrar electrolitos séricos (Na⁺, K⁺, Cl⁻) al iniciar y cada 48 h.",
+            "rationale": "Detecta alteraciones tempranas y guía ajustes de diuréticos."
+          },
+          {
+            "action": "Administrar espironolactona o triamtereno según orden para preservar K⁺.",
+            "rationale": "Previene hipopotasemia asociada a diuréticos de asa."
+          },
+          {
+            "action": "Enseñar al paciente a reconocer síntomas de hipopotasemia (calambres, debilidad).",
+            "rationale": "Facilita la detección precoz y la búsqueda de ayuda."
+          },
+          {
+            "action": "Promover consumo de alimentos ricos en potasio (plátano, papaya) si no está contraindicados.",
+            "rationale": "Ayuda a mantener niveles de K⁺ dentro del rango normal."
+          },
+          {
+            "action": "Monitorear ritmo cardíaco y presión arterial durante la terapia diurética.",
+            "rationale": "Alteraciones electrolíticas pueden producir arritmias."
+          }
+        ]
+      }
+    ]
+  },
+  "en": {
+    "term": "Nephrotic Syndrome (NS)",
+    "aliases": [
+      "nephrotic",
+      "nephrotic syndrome",
+      "edema",
+      "proteinuria"
+    ],
+    "summary": "Renal disorder characterized by massive proteinuria, hypoalbuminemia, edema, and hyperlipidemia.",
+    "key_points": [
+      "Proteinuria >3.5 g/24 h and serum albumin <3 g/dL.",
+      "Generalized edema due to sodium and water retention.",
+      "Hypertension and risk of venous thrombosis.",
+      "Diuretics and lipid control are pillars of treatment."
+    ],
+    "sections": {
+      "pathophysiology": [
+        "Glomerular damage increases protein permeability.",
+        "Albumin loss reduces plasma oncotic pressure.",
+        "Sodium and water retention produce edema.",
+        "Hyperlipidemia secondary to increased hepatic lipoprotein synthesis."
+      ],
+      "risk_factors": [
+        "Glomerular diseases (membranous nephropathy, lupus).",
+        "Diabetes mellitus and hypertension.",
+        "Family history of kidney disease.",
+        "Prolonged use of nonsteroidal anti‑inflammatory drugs."
+      ],
+      "signs_symptoms": [
+        "Peripheral edema and/or ascites.",
+        "Foamy urine due to proteinuria.",
+        "Hypertension.",
+        "Fatigue and loss of appetite."
+      ],
+      "diagnostics": [
+        "Proteinuria >3.5 g/24 h in a urine sample.",
+        "Serum albumin <3 g/dL.",
+        "Total cholesterol >200 mg/dL and elevated triglycerides.",
+        "Renal ultrasound: normal or slightly enlarged kidney size."
+      ],
+      "treatment": [
+        "Loop diuretics (furosemide) to control edema.",
+        "Potassium‑sparing diuretics (spironolactone, triamterene) if hypokalemia is present.",
+        "ACE inhibitors or angiotensin receptor blockers to reduce proteinuria.",
+        "Statins for hyperlipidemia.",
+        "Albumin supplementation in cases of severe hypoalbuminemia."
+      ],
+      "complications": [
+        "Deep venous thrombosis and pulmonary embolism.",
+        "Infections due to loss of immunoglobulins.",
+        "Progressive renal failure.",
+        "Hypercoagulability syndrome."
+      ],
+      "nursing_care": [
+        "Monitor daily weight and record changes in edema.",
+        "Check blood pressure every 4 h and record values.",
+        "Assess for signs of electrolyte imbalance (palpitations, weakness).",
+        "Administer diuretics as ordered and observe urine output response.",
+        "Maintain a record of fluid intake and output."
+      ],
+      "patient_teaching": [
+        "Explain the importance of a low‑sodium diet (<2 g/day).",
+        "Instruct on timely diuretic dosing and avoid self‑medication.",
+        "Teach how to record daily weight and report increases >1 kg in 24 h.",
+        "Warn about signs of infection or thrombosis and when to seek help."
+      ]
+    },
+    "care_plans": [
+      {
+        "diagnosis": "Excess fluid volume",
+        "type": "actual",
+        "related_to": [],
+        "evidenced_by": [
+          "Peripheral edema +2",
+          "Body weight ↑2 kg in 3 days",
+          "Blood pressure 150/95 mmHg"
+        ],
+        "outcomes": [
+          "Body weight: reduce 2 kg in 5 days",
+          "Edema: decrease to <1+ in 72 h"
+        ],
+        "interventions": [
+          {
+            "action": "Record daily weight at the same time and compare with baseline.",
+            "rationale": "Allows early detection of fluid retention."
+          },
+          {
+            "action": "Assess edema in extremities and abdomen, noting degree and extent.",
+            "rationale": "Monitors response to diuretic therapy."
+          },
+          {
+            "action": "Administer furosemide as prescribed and observe diuresis every 2 h.",
+            "rationale": "Facilitates removal of excess sodium and water."
+          },
+          {
+            "action": "Limit sodium intake to <2 g/day and record fluid consumption.",
+            "rationale": "Reduces fluid retention and improves edema control."
+          },
+          {
+            "action": "Check blood pressure every 4 h and notify values >140/90 mmHg.",
+            "rationale": "Hypertension worsens fluid retention."
+          }
+        ]
+      },
+      {
+        "diagnosis": "Risk for electrolyte imbalance",
+        "type": "risk",
+        "related_to": [
+          "use of loop diuretics",
+          "hypoalbuminemia",
+          "renal loss of electrolytes"
+        ],
+        "evidenced_by": [],
+        "outcomes": [
+          "Potassium levels: maintain K⁺ 3.5‑5.0 mEq/L",
+          "Serum sodium: maintain Na⁺ 135‑145 mEq/L"
+        ],
+        "interventions": [
+          {
+            "action": "Obtain and record serum electrolytes (Na⁺, K⁺, Cl⁻) at initiation and every 48 h.",
+            "rationale": "Detects early changes and guides diuretic adjustments."
+          },
+          {
+            "action": "Administer spironolactone or triamterene as ordered to preserve K⁺.",
+            "rationale": "Prevents hypokalemia associated with loop diuretics."
+          },
+          {
+            "action": "Teach the patient to recognize symptoms of hypokalemia (cramps, weakness).",
+            "rationale": "Facilitates early detection and seeking help."
+          },
+          {
+            "action": "Encourage consumption of potassium‑rich foods (banana, papaya) if not contraindicated.",
+            "rationale": "Helps maintain K⁺ within normal range."
+          },
+          {
+            "action": "Monitor heart rhythm and blood pressure during diuretic therapy.",
+            "rationale": "Electrolyte disturbances can cause arrhythmias."
+          }
+        ]
+      }
+    ]
+  },
+  "related": [
+    "proteinuria",
+    "hypoalbuminemia",
+    "edema",
+    "hyperlipidemia",
+    "thromboembolism"
+  ],
+  "sources": [
+    {
+      "name": "MedlinePlus: Kidney Diseases",
+      "publisher": "National Library of Medicine",
+      "url": "https://medlineplus.gov/kidneydiseases.html",
+      "lang": "en"
+    },
+    {
+      "name": "Pharmacology for Nurses: Introduction to Diuretics",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/pharmacology/pages/34-1-introduction-to-diuretics",
+      "lang": "en",
+      "license": {
+        "name": "CC BY-NC-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+      }
+    },
+    {
+      "name": "Pharmacology for Nurses: Potassium-Sparing Diuretics",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/pharmacology/pages/34-4-potassium-sparing-diuretics",
+      "lang": "en",
+      "license": {
+        "name": "CC BY-NC-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+      }
+    }
+  ],
+  "ai_drafted": true,
+  "verified": false,
+  "updated": "2026-12-12",
+  "factcheck": {
+    "checked": "2026-12-13",
+    "model": "qwen/qwen3.8-27b",
+    "counts": {
+      "supported": 11,
+      "not_found": 27,
+      "contradicted": 1,
+      "total": 39
+    },
+    "claims": {
+      "summary.0": {
+        "status": "not_found"
+      },
+      "key_points.0": {
+        "status": "not_found"
+      },
+      "key_points.1": {
+        "status": "supported",
+        "quote": "There is not a consensus regarding the use of diuretic therapy to treat edema secondary to sodium retention and hypoalbuminemia associated with nephrotic syndrome.",
+        "source": 1
+      },
+      "key_points.2": {
+        "status": "not_found"
+      },
+      "key_points.3": {
+        "status": "not_found"
+      },
+      "sections.pathophysiology.0": {
+        "status": "not_found"
+      },
+      "sections.pathophysiology.1": {
+        "status": "not_found"
+      },
+      "sections.pathophysiology.2": {
+        "status": "supported",
+        "quote": "There is not a consensus regarding the use of diuretic therapy to treat edema secondary to sodium retention and hypoalbuminemia associated with nephrotic syndrome.",
+        "source": 1
+      },
+      "sections.pathophysiology.3": {
+        "status": "not_found"
+      },
+      "sections.risk_factors.0": {
+        "status": "not_found"
+      },
+      "sections.risk_factors.1": {
+        "status": "supported",
+        "quote": "You have a higher risk of kidney disease if you have diabetes , high blood pressure , or a close family member with kidney disease.",
+        "source": 0
+      },
+      "sections.risk_factors.2": {
+        "status": "supported",
+        "quote": "You have a higher risk of kidney disease if you have diabetes , high blood pressure , or a close family member with kidney disease.",
+        "source": 0
+      },
+      "sections.risk_factors.3": {
+        "status": "supported",
+        "quote": "Take nonsteroid anti-inflammatory medications without consulting their health care provider because these can increase potassium levels.",
+        "source": 2
+      },
+      "sections.signs_symptoms.0": {
+        "status": "supported",
+        "quote": "Triamterene is used to treat edema associated with heart failure, nephrotic syndrome, ascites due to cirrhosis, hypertension, and hyperkalemia.",
+        "source": 2
+      },
+      "sections.signs_symptoms.1": {
+        "status": "not_found"
+      },
+      "sections.signs_symptoms.2": {
+        "status": "supported",
+        "quote": "Nephrotic syndrome is a disorder associated with proteinuria, edema, and hypertension.",
+        "source": 1
+      },
+      "sections.signs_symptoms.3": {
+        "status": "not_found"
+      },
+      "sections.diagnostics.0": {
+        "status": "not_found"
+      },
+      "sections.diagnostics.1": {
+        "status": "not_found"
+      },
+      "sections.diagnostics.2": {
+        "status": "not_found"
+      },
+      "sections.diagnostics.3": {
+        "status": "not_found"
+      },
+      "sections.treatment.0": {
+        "status": "supported",
+        "quote": "Loop diuretics are often used with thiazide or thiazide-like drugs to reduce edema because the combined action may be more effective than either drug type by itself."
+      },
+      "sections.treatment.1": {
+        "status": "supported",
+        "quote": "Spironolactone is a potassium-sparing diuretic that competes with the aldosterone (mineralocorticoid) receptors in the distal tubule and collecting duct of the nephron.",
+        "source": 2
+      },
+      "sections.treatment.2": {
+        "status": "supported",
+        "quote": "Angiotensin-converting enzyme (ACE) inhibitor drugs or angiotensin II receptor blocker drugs may be used to decrease the renal excretion of albumin, thereby improving the action of the diuretics.",
+        "source": 1
+      },
+      "sections.treatment.3": {
+        "status": "not_found"
+      },
+      "sections.treatment.4": {
+        "status": "not_found"
+      },
+      "sections.complications.0": {
+        "status": "not_found"
+      },
+      "sections.complications.1": {
+        "status": "not_found"
+      },
+      "sections.complications.2": {
+        "status": "not_found"
+      },
+      "sections.complications.3": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.0": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.1": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.2": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.3": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.4": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.0": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.1": {
+        "status": "supported",
+        "quote": "Take the drug early in the day to avoid nocturia .",
+        "source": 1
+      },
+      "sections.patient_teaching.2": {
+        "status": "contradicted",
+        "quote": "Report weight increase of more than 2–3 pounds per day or more than 5 pounds in 1 week.",
+        "source": 1
+      },
+      "sections.patient_teaching.3": {
+        "status": "not_found"
+      }
+    }
+  }
+}
