@@ -1,0 +1,538 @@
+{
+  "id": "arthritis",
+  "category": "conditions",
+  "areas": [],
+  "es": {
+    "term": "Artritis (incl. osteoartritis)",
+    "aliases": [
+      "artritis",
+      "osteoartritis",
+      "dolor articular",
+      "inflamación articular",
+      "rigidez"
+    ],
+    "summary": "Inflamación y degeneración del cartílago articular que produce dolor, rigidez y limitación funcional. La osteoartritis es la forma más frecuente y está asociada al envejecimiento y al uso excesivo de la articulación.",
+    "key_points": [
+      "Degeneración del cartílago y osteofitos son hallazgos típicos",
+      "Dolor aumenta con la actividad y mejora con el reposo",
+      "Factores de riesgo: edad, sobrepeso, lesiones previas, genética",
+      "Diagnóstico se basa en historia, examen físico y radiografía",
+      "Tratamiento incluye AINE, fisioterapia y control del peso"
+    ],
+    "sections": {
+      "pathophysiology": [
+        "Desgaste progresivo del cartílago articular por desequilibrio entre síntesis y degradación",
+        "Exposición del hueso subcondral genera osteofitos y esclerosis",
+        "Inflamación de la membrana sinovial produce dolor y rigidez"
+      ],
+      "risk_factors": [
+        "Edad avanzada (>45 años)",
+        "Obesidad (IMC >30)",
+        "Lesiones articulares previas",
+        "Genética (mutaciones en COL2A1)",
+        "Actividades de alto impacto repetitivo"
+      ],
+      "signs_symptoms": [
+        "Dolor articular que empeora con el uso y mejora con reposo",
+        "Rigidez matutina <30 minutos",
+        "Crepitación al mover la articulación",
+        "Limitación del rango de movimiento",
+        "Edema leve y sensibilidad"
+      ],
+      "diagnostics": [
+        "Radiografía: estrechamiento del espacio articular, osteofitos, esclerosis subcondral",
+        "Artrocentesis: líquido claro, descarta gota o infección",
+        "Laboratorio: RF y anti-CCP negativos, ESR/CRP normales o levemente elevados"
+      ],
+      "treatment": [
+        "AINEs (ibuprofeno, naproxeno) para analgesia e inflamación",
+        "Paracetamol como alternativa o complemento",
+        "Fisioterapia: ejercicios de fortalecimiento y rango de movimiento",
+        "Control de peso y educación sobre ergonomía",
+        "Suplementos (glucosamina, condroitina) según preferencia",
+        "Infiltraciones de corticoides intraarticulares en casos refractarios"
+      ],
+      "complications": [
+        "Discapacidad funcional y pérdida de independencia",
+        "Deformidades articulares (ej. nudillos en manos)",
+        "Dolor crónico y uso prolongado de AINEs con riesgo gastrointestinal",
+        "Mayor riesgo de caídas por limitación de movilidad"
+      ],
+      "nursing_care": [
+        "Evaluar dolor usando escala numérica y localizar zona afectada",
+        "Monitorear rango de movimiento y presencia de crepitación",
+        "Observar signos de efectos adversos de AINEs (hemorragia gastrointestinal)",
+        "Promover uso de dispositivos de apoyo (bastón, férula)",
+        "Fomentar movilización temprana y ejercicios de bajo impacto"
+      ],
+      "patient_teaching": [
+        "Mantener peso corporal adecuado (<IMC 25) para reducir carga articular",
+        "Realizar ejercicios de fortalecimiento y estiramiento 3‑5 veces/semana",
+        "Aplicar calor local antes de la actividad y frío después para aliviar dolor",
+        "Tomar AINEs con alimentos y reportar cualquier molestia gastrointestinal",
+        "Evitar actividades de alto impacto y usar calzado adecuado"
+      ]
+    },
+    "care_plans": [
+      {
+        "diagnosis": "Dolor crónico",
+        "type": "actual",
+        "related_to": [
+          "inflamación articular",
+          "desgaste del cartílago",
+          "uso excesivo de la articulación"
+        ],
+        "evidenced_by": [
+          "dolor persistente >3 meses",
+          "limitación del movimiento",
+          "expresión verbal de dolor"
+        ],
+        "outcomes": [
+          "Control del dolor: escala ≤3/10 en reposo",
+          "Mejora del rango de movimiento: aumento ≥10° en articulación afectada"
+        ],
+        "interventions": [
+          {
+            "action": "Evaluar dolor cada 4 h usando escala numérica",
+            "rationale": "Permite monitorear la efectividad del tratamiento y ajustar intervenciones"
+          },
+          {
+            "action": "Administrar AINEs según prescripción y con alimentos",
+            "rationale": "Reduce inflamación y alivia el dolor"
+          },
+          {
+            "action": "Aplicar calor local 15 min antes de la actividad física",
+            "rationale": "Facilita la elasticidad del tejido y disminuye la rigidez"
+          },
+          {
+            "action": "Enseñar técnicas de relajación y respiración profunda",
+            "rationale": "Disminuye la percepción del dolor mediante control del estrés"
+          },
+          {
+            "action": "Fomentar ejercicios de rango de movimiento guiados por fisioterapia",
+            "rationale": "Mejora la movilidad y reduce la sensación dolorosa"
+          },
+          {
+            "action": "Registrar respuesta al tratamiento y notificar al médico ante dolor persistente",
+            "rationale": "Garantiza intervención oportuna y ajuste terapéutico"
+          }
+        ]
+      },
+      {
+        "diagnosis": "Intolerancia a la actividad",
+        "type": "actual",
+        "related_to": [
+          "dolor articular",
+          "rigidez matutina",
+          "fatiga"
+        ],
+        "evidenced_by": [
+          "cansancio al realizar actividades de la vida diaria",
+          "disminución de la tolerancia al ejercicio",
+          "quejas de fatiga al caminar"
+        ],
+        "outcomes": [
+          "Aumento de la tolerancia a la actividad: caminar 30 min sin dolor",
+          "Mantener independencia en ADL (actividades de la vida diaria)"
+        ],
+        "interventions": [
+          {
+            "action": "Evaluar nivel de tolerancia a la actividad mediante pruebas de caminata de 6 min",
+            "rationale": "Establece línea base y progresa el plan de ejercicio"
+          },
+          {
+            "action": "Planificar actividades graduales de bajo impacto (natación, ciclismo estático)",
+            "rationale": "Mejora la resistencia sin sobrecargar la articulación"
+          },
+          {
+            "action": "Enseñar técnicas de pacing y división de tareas diarias",
+            "rationale": "Previene la fatiga excesiva y permite descanso adecuado"
+          },
+          {
+            "action": "Proveer dispositivos de asistencia (bastón, andador) según necesidad",
+            "rationale": "Reduce la carga articular y facilita la movilidad"
+          },
+          {
+            "action": "Monitorear signos de sobreesfuerzo (dolor creciente, edema) durante la actividad",
+            "rationale": "Permite ajustar la intensidad y prevenir lesiones"
+          },
+          {
+            "action": "Reforzar educación sobre control de peso y nutrición equilibrada",
+            "rationale": "Disminuye la carga mecánica sobre las articulaciones"
+          }
+        ]
+      }
+    ]
+  },
+  "en": {
+    "term": "Arthritis (OA)",
+    "aliases": [
+      "arthritis",
+      "osteoarthritis",
+      "joint pain",
+      "joint inflammation",
+      "stiffness"
+    ],
+    "summary": "Inflammation and degeneration of joint cartilage that produces pain, stiffness, and functional limitation. Osteoarthritis is the most common form and is associated with aging and excessive joint use.",
+    "key_points": [
+      "Cartilage degeneration and osteophytes are typical findings",
+      "Pain worsens with activity and improves with rest",
+      "Risk factors: age, overweight, prior injuries, genetics",
+      "Diagnosis is based on history, physical exam, and X‑ray",
+      "Treatment includes NSAIDs, physical therapy, and weight control"
+    ],
+    "sections": {
+      "pathophysiology": [
+        "Progressive wear of joint cartilage due to imbalance between synthesis and degradation",
+        "Exposure of subchondral bone generates osteophytes and sclerosis",
+        "Synovial membrane inflammation causes pain and stiffness"
+      ],
+      "risk_factors": [
+        "Advanced age (>45 years)",
+        "Obesity (BMI >30)",
+        "Prior joint injuries",
+        "Genetics (COL2A1 mutations)",
+        "Repetitive high‑impact activities"
+      ],
+      "signs_symptoms": [
+        "Joint pain that worsens with use and improves with rest",
+        "Morning stiffness <30 minutes",
+        "Crepitus when moving the joint",
+        "Limited range of motion",
+        "Mild edema and tenderness"
+      ],
+      "diagnostics": [
+        "X‑ray: narrowing of joint space, osteophytes, subchondral sclerosis",
+        "Arthrocentesis: clear fluid, rules out gout or infection",
+        "Lab: RF and anti‑CCP negative, ESR/CRP normal or slightly elevated"
+      ],
+      "treatment": [
+        "NSAIDs (ibuprofen, naproxen) for analgesia and inflammation",
+        "Acetaminophen as alternative or adjunct",
+        "Physical therapy: strengthening and range‑of‑motion exercises",
+        "Weight control and ergonomics education",
+        "Supplements (glucosamine, chondroitin) as preferred",
+        "Intraarticular steroid injections for refractory cases"
+      ],
+      "complications": [
+        "Functional disability and loss of independence",
+        "Joint deformities (e.g., hand bumping)",
+        "Chronic pain and prolonged NSAID use with GI risk",
+        "Increased fall risk due to limited mobility"
+      ],
+      "nursing_care": [
+        "Assess pain using numeric scale and locate affected area",
+        "Monitor range of motion and presence of crepitus",
+        "Observe for NSAID adverse effects (GI bleeding)",
+        "Encourage use of supportive devices (walker, splint)",
+        "Promote early mobilization and low‑impact exercises"
+      ],
+      "patient_teaching": [
+        "Maintain appropriate body weight (<BMI 25) to reduce joint load",
+        "Perform strengthening and stretching exercises 3‑5 times per week",
+        "Apply local heat before activity and cold after to relieve pain",
+        "Take NSAIDs with food and report any GI discomfort",
+        "Avoid high‑impact activities and wear proper footwear"
+      ]
+    },
+    "care_plans": [
+      {
+        "diagnosis": "Chronic pain",
+        "type": "actual",
+        "related_to": [
+          "joint inflammation",
+          "cartilage wear",
+          "excessive joint use"
+        ],
+        "evidenced_by": [
+          "pain persisting >3 months",
+          "movement limitation",
+          "verbal expression of pain"
+        ],
+        "outcomes": [
+          "Pain control: numeric scale ≤3/10 at rest",
+          "Improved range of motion: increase ≥10° in affected joint"
+        ],
+        "interventions": [
+          {
+            "action": "Assess pain every 4 h using numeric scale",
+            "rationale": "Monitors treatment effectiveness and adjusts interventions"
+          },
+          {
+            "action": "Administer NSAIDs per prescription and with food",
+            "rationale": "Reduces inflammation and alleviates pain"
+          },
+          {
+            "action": "Apply local heat 15 min before physical activity",
+            "rationale": "Improves tissue elasticity and reduces stiffness"
+          },
+          {
+            "action": "Teach relaxation and deep‑breathing techniques",
+            "rationale": "Reduces pain perception through stress control"
+          },
+          {
+            "action": "Encourage guided range‑of‑motion exercises by PT",
+            "rationale": "Improves mobility and reduces pain sensation"
+          },
+          {
+            "action": "Document treatment response and notify physician if pain persists",
+            "rationale": "Ensures timely intervention and therapeutic adjustment"
+          }
+        ]
+      },
+      {
+        "diagnosis": "Activity intolerance",
+        "type": "actual",
+        "related_to": [
+          "joint pain",
+          "morning stiffness",
+          "fatigue"
+        ],
+        "evidenced_by": [
+          "fatigue during daily activities",
+          "reduced exercise tolerance",
+          "fatigue complaints when walking"
+        ],
+        "outcomes": [
+          "Increased activity tolerance: walk 30 min without pain",
+          "Maintain independence in ADLs"
+        ],
+        "interventions": [
+          {
+            "action": "Assess activity tolerance with 6‑minute walk test",
+            "rationale": "Establish baseline and progress exercise plan"
+          },
+          {
+            "action": "Plan gradual low‑impact activities (swimming, stationary cycling)",
+            "rationale": "Improves endurance without overloading the joint"
+          },
+          {
+            "action": "Teach pacing and task division techniques",
+            "rationale": "Prevents excessive fatigue and allows adequate rest"
+          },
+          {
+            "action": "Provide assistive devices (walker, cane) as needed",
+            "rationale": "Reduces joint load and facilitates mobility"
+          },
+          {
+            "action": "Monitor signs of overexertion (increasing pain, edema) during activity",
+            "rationale": "Allows intensity adjustment and injury prevention"
+          },
+          {
+            "action": "Reinforce education on weight control and balanced nutrition",
+            "rationale": "Reduces mechanical load on joints"
+          }
+        ]
+      }
+    ]
+  },
+  "related": [
+    "osteoarthritis",
+    "rheumatoid-arthritis",
+    "joint-degeneration"
+  ],
+  "sources": [
+    {
+      "name": "MedlinePlus en español: Artritis",
+      "publisher": "National Library of Medicine",
+      "url": "https://medlineplus.gov/spanish/arthritis.html",
+      "lang": "es"
+    },
+    {
+      "name": "Medical-Surgical Nursing: Osteoarthritis",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/medical-surgical-nursing/pages/13-2-osteoarthritis",
+      "lang": "en",
+      "license": {
+        "name": "CC BY-NC-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+      }
+    },
+    {
+      "name": "Clinical Nursing Skills: Recognizing Common Musculoskeletal Disorders",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/clinical-nursing-skills/pages/25-3-recognizing-common-musculoskeletal-disorders",
+      "lang": "en",
+      "license": {
+        "name": "CC BY-NC-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+      }
+    }
+  ],
+  "ai_drafted": true,
+  "verified": false,
+  "updated": "2026-12-13",
+  "factcheck": {
+    "checked": "2026-12-13",
+    "model": "qwen/qwen3.8-27b",
+    "counts": {
+      "supported": 15,
+      "not_found": 27,
+      "contradicted": 1,
+      "total": 43
+    },
+    "claims": {
+      "summary.0": {
+        "status": "supported",
+        "quote": "The constant cycle of inflammation and joint damage leads to a loss of the articular cartilage cushion, creating pain, inflammation, and limited joint movement.",
+        "source": 2
+      },
+      "summary.1": {
+        "status": "not_found"
+      },
+      "key_points.0": {
+        "status": "not_found"
+      },
+      "key_points.1": {
+        "status": "supported",
+        "quote": "The main clinical manifestation of OA is joint pain, which is often more apparent during activity or at the end of the day.",
+        "source": 1
+      },
+      "key_points.2": {
+        "status": "supported",
+        "quote": "Certain factors have been linked to an increased risk of developing OA, including advanced age, family history of OA, female sex, history of joint injury, obesity, overuse of joints (e.g., from sports or repetitive motions), and sedentary lifestyle.",
+        "source": 1
+      },
+      "key_points.3": {
+        "status": "not_found"
+      },
+      "key_points.4": {
+        "status": "supported",
+        "quote": "Treatment may include prescribed NSAID therapy, foot orthotics, and motion control shoes.",
+        "source": 2
+      },
+      "sections.pathophysiology.0": {
+        "status": "not_found"
+      },
+      "sections.pathophysiology.1": {
+        "status": "not_found"
+      },
+      "sections.pathophysiology.2": {
+        "status": "not_found"
+      },
+      "sections.risk_factors.0": {
+        "status": "not_found"
+      },
+      "sections.risk_factors.1": {
+        "status": "not_found"
+      },
+      "sections.risk_factors.2": {
+        "status": "not_found"
+      },
+      "sections.risk_factors.3": {
+        "status": "not_found"
+      },
+      "sections.risk_factors.4": {
+        "status": "supported",
+        "quote": "Certain factors have been linked to an increased risk of developing OA, including advanced age, family history of OA, female sex, history of joint injury, obesity, overuse of joints (e.g., from sports or repetitive motions), and sedentary lifestyle.",
+        "source": 1
+      },
+      "sections.signs_symptoms.0": {
+        "status": "not_found"
+      },
+      "sections.signs_symptoms.1": {
+        "status": "not_found"
+      },
+      "sections.signs_symptoms.2": {
+        "status": "not_found"
+      },
+      "sections.signs_symptoms.3": {
+        "status": "supported",
+        "quote": "Other common clinical manifestations of OA include joint stiffness, most often occurring first thing in the morning or after long periods of immobility; limited joint range of motion or flexibility; muscle weakness; joint instability (e.g., knee “giving out”); “grating” sensation with joint movement,",
+        "source": 1
+      },
+      "sections.signs_symptoms.4": {
+        "status": "supported",
+        "quote": "In addition to patient-reported joint pain, the nurse should regularly assess for joint swelling or tenderness.",
+        "source": 1
+      },
+      "sections.diagnostics.0": {
+        "status": "not_found"
+      },
+      "sections.diagnostics.1": {
+        "status": "supported",
+        "quote": "Arthrocentesis may assist in ruling out other conditions such as gout, rheumatoid arthritis , or lupus ( Figure 13.8 ).",
+        "source": 1
+      },
+      "sections.diagnostics.2": {
+        "status": "contradicted",
+        "quote": "Specifically, there is usually an elevation in both C-reactive protein and erythrocyte sedimentation rate (ESR).",
+        "source": 1
+      },
+      "sections.treatment.0": {
+        "status": "supported",
+        "quote": "Nonsteroidal anti-inflammatory drugs (NSAIDs) Assists with mild to moderate pain associated with OA and has anti-inflammatory effects",
+        "source": 1
+      },
+      "sections.treatment.1": {
+        "status": "supported",
+        "quote": "Acetaminophen (e.g., Tylenol) Assists with mild to moderate pain associated with OA",
+        "source": 1
+      },
+      "sections.treatment.2": {
+        "status": "not_found"
+      },
+      "sections.treatment.3": {
+        "status": "not_found"
+      },
+      "sections.treatment.4": {
+        "status": "not_found"
+      },
+      "sections.treatment.5": {
+        "status": "not_found"
+      },
+      "sections.complications.0": {
+        "status": "supported",
+        "quote": "This results in diminished independence and a need for assistance, something that may be hard for the patient to come to terms with.",
+        "source": 1
+      },
+      "sections.complications.1": {
+        "status": "not_found"
+      },
+      "sections.complications.2": {
+        "status": "not_found"
+      },
+      "sections.complications.3": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.0": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.1": {
+        "status": "supported",
+        "quote": "The nurse will also perform passive range of motion exercises and assess for pain, limited movement, and abnormal popping or clicking sounds.",
+        "source": 1
+      },
+      "sections.nursing_care.2": {
+        "status": "supported",
+        "quote": "The nurse will provide education to patients with OA about the use of NSAIDs, as overuse of NSAIDs has been linked to an increased risk of GI bleeding, especially in OA patients; and provide education to patients to mitigate the risk of this adverse effect.",
+        "source": 1
+      },
+      "sections.nursing_care.3": {
+        "status": "supported",
+        "quote": "I also educated her on how to use a walker for additional support, which helped empower her to move and slowly gain confidence for the larger-scale rehab required.",
+        "source": 1
+      },
+      "sections.nursing_care.4": {
+        "status": "supported",
+        "quote": "Treatments may include weight loss, low-impact exercise, and medications such as acetaminophen, nonsteroidal anti-inflammatory drugs (NSAIDs), and celecoxib.",
+        "source": 2
+      },
+      "sections.patient_teaching.0": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.1": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.2": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.3": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.4": {
+        "status": "not_found"
+      }
+    }
+  }
+}

@@ -1,0 +1,519 @@
+{
+  "id": "obesity",
+  "category": "conditions",
+  "areas": [],
+  "es": {
+    "term": "Obesidad",
+    "aliases": [
+      "obesidad",
+      "imc",
+      "peso excesivo",
+      "sobrepeso",
+      "indice masa corporal",
+      "obesidad grave",
+      "exceso de grasa"
+    ],
+    "summary": "La obesidad es una enfermedad crónica caracterizada por exceso de tejido adiposo (IMC ≥30 kg/m²). Aumenta el riesgo de múltiples comorbilidades.",
+    "key_points": [
+      "IMC ≥30 kg/m² define obesidad; ≥40 kg/m² obesidad grave.",
+      "El exceso calórico crónico aumenta número y tamaño de adipocitos.",
+      "Factores genéticos, hormonales, ambientales y algunos fármacos favorecen su desarrollo.",
+      "Complicaciones frecuentes: diabetes tipo 2, HTA, enfermedad cardiovascular, apnea del sueño.",
+      "Manejo integral: dieta hipocalórica, actividad física, terapia conductual y, según caso, fármacos o cirugía bariátrica."
+    ],
+    "sections": {
+      "pathophysiology": [
+        "Ingesta calórica > gasto energético produce almacenamiento de triglicéridos en adipocitos.",
+        "Los adipocitos aumentan de tamaño (hipertrofia) y número (hiperplasia).",
+        "Se altera la secreción de adipocinas, favoreciendo resistencia a la insulina e inflamación sistémica."
+      ],
+      "risk_factors": [
+        "Genética y antecedentes familiares de obesidad.",
+        "Dieta alta en calorías, azúcares y grasas saturadas.",
+        "Sedentarismo y bajo nivel de actividad física.",
+        "Uso crónico de fármacos como corticoides, antipsicóticos y algunos antidiabéticos."
+      ],
+      "signs_symptoms": [
+        "IMC ≥30 kg/m²; aumento de circunferencia de cintura (>102 cm hombres, >88 cm mujeres).",
+        "Disnea al realizar actividades leves.",
+        "Fatiga, dolor articular y limitación de la movilidad.",
+        "Alteraciones cutáneas por irritación en pliegues."
+      ],
+      "diagnostics": [
+        "Cálculo de IMC = peso (kg) / estatura² (m²).",
+        "Medición de circunferencia de cintura y relación cintura‑cadera.",
+        "Laboratorio: glucosa en ayunas mg/dL, HbA1c %, perfil lipídico, función hepática y renal.",
+        "Presión arterial y evaluación de comorbilidades (ECG, estudio del sueño si se sospecha apnea)."
+      ],
+      "treatment": [
+        "Modificación de la dieta: déficit calórico de 500‑750 kcal/día, dieta balanceada rica en frutas, verduras y fibra.",
+        "Ejercicio aeróbico ≥150 min/semana y entrenamiento de fuerza 2‑3 veces/semana.",
+        "Terapia conductual: establecimiento de metas, registro de alimentos y apoyo grupal.",
+        "Fármacos aprobados: orlistat, liraglutida, fentermina‑topiramato (según indicación).",
+        "Cirugía bariátrica (bypass gástrico, manga gástrica) en obesidad grave con comorbilidades."
+      ],
+      "complications": [
+        "Diabetes mellitus tipo 2.",
+        "Hipertensión arterial y enfermedad coronaria.",
+        "Apnea obstructiva del sueño.",
+        "Osteoartritis y dolor musculoesquelético.",
+        "Dislipidemia y síndrome metabólico."
+      ],
+      "nursing_care": [
+        "Valoración del IMC, circunferencia de cintura y signos de edema o úlceras por presión.",
+        "Monitoreo de signos vitales, glucosa y lípidos según orden médica.",
+        "Promover actividad física gradual: caminar, ejercicios de bajo impacto.",
+        "Educación sobre registro de ingesta y control de porciones.",
+        "Evaluar integridad cutánea en pliegues y proporcionar cuidados preventivos."
+      ],
+      "patient_teaching": [
+        "Planificar comidas balanceadas y leer etiquetas nutricionales.",
+        "Establecer metas realistas de pérdida de peso (0.5‑1 kg/semana).",
+        "Incorporar actividad física diaria, usar calzado adecuado y evitar periodos prolongados de sedentarismo.",
+        "Reconocer signos de complicaciones (dolor torácico, disnea, cambios en la glucosa).",
+        "Fomentar apoyo familiar y participación en grupos de control de peso."
+      ]
+    },
+    "care_plans": [
+      {
+        "diagnosis": "Intolerancia a la actividad",
+        "type": "actual",
+        "related_to": [
+          "exceso de peso",
+          "dolor articular",
+          "fatiga",
+          "disminución de capacidad aeróbica"
+        ],
+        "evidenced_by": [
+          "fatiga al caminar",
+          "disnea al subir escaleras",
+          "limitación de actividades diarias"
+        ],
+        "outcomes": [
+          "Aumentar la tolerancia a la actividad: caminar 30 min sin fatiga en 4 semanas",
+          "Mantener saturación de oxígeno ≥95% durante la actividad"
+        ],
+        "interventions": [
+          {
+            "action": "Evaluar nivel basal de tolerancia al ejercicio mediante prueba de caminata de 6 min.",
+            "rationale": "Establece línea base para planificar progresión segura."
+          },
+          {
+            "action": "Diseñar programa de actividad física gradual (ej. caminar 5 min, aumentar 5 min cada semana).",
+            "rationale": "Mejora la capacidad aeróbica y reduce la fatiga."
+          },
+          {
+            "action": "Monitorear signos vitales y saturación antes, durante y después del ejercicio.",
+            "rationale": "Detecta intolerancia cardiovascular o respiratoria temprana."
+          },
+          {
+            "action": "Enseñar técnicas de respiración diafragmática durante la actividad.",
+            "rationale": "Reduce la disnea y mejora la eficiencia respiratoria."
+          },
+          {
+            "action": "Registrar nivel de esfuerzo percibido (escala de Borg) en cada sesión.",
+            "rationale": "Facilita la auto‑monitorización y ajuste del programa."
+          }
+        ]
+      },
+      {
+        "diagnosis": "Riesgo de lesión",
+        "type": "risk",
+        "related_to": [
+          "obesidad",
+          "movilidad limitada",
+          "comorbilidades cardiovasculares",
+          "uso de calzado inadecuado"
+        ],
+        "evidenced_by": [],
+        "outcomes": [
+          "Mantener integridad cutánea sin úlceras por presión durante la hospitalización",
+          "No presentar caídas ni lesiones relacionadas con la movilidad en 30 días"
+        ],
+        "interventions": [
+          {
+            "action": "Evaluar riesgo de caídas mediante escala de Morse al ingreso.",
+            "rationale": "Identifica factores de riesgo y permite intervenciones tempranas."
+          },
+          {
+            "action": "Colocar al paciente en posición semisentada o con apoyo lumbar para reducir presión en sacro.",
+            "rationale": "Disminuye riesgo de úlceras por presión en áreas de carga."
+          },
+          {
+            "action": "Proveer calzado antideslizante y asegurar que la habitación esté libre de obstáculos.",
+            "rationale": "Previene caídas al movilizarse."
+          },
+          {
+            "action": "Enseñar técnicas de levantamiento seguro y uso de dispositivos de asistencia (bastón, andador).",
+            "rationale": "Reduce esfuerzo físico y riesgo de torceduras o caídas."
+          },
+          {
+            "action": "Revisar e hidratar la piel diariamente, especialmente en pliegues cutáneos.",
+            "rationale": "Mantiene la integridad cutánea y previene irritación."
+          }
+        ]
+      }
+    ]
+  },
+  "en": {
+    "term": "Obesity",
+    "aliases": [
+      "obesity",
+      "bmi",
+      "excess weight",
+      "overweight",
+      "body mass index",
+      "severe obesity",
+      "fat excess"
+    ],
+    "summary": "Obesity is a chronic disease characterized by excess adipose tissue (BMI ≥30 kg/m²). It increases the risk of multiple comorbidities.",
+    "key_points": [
+      "BMI ≥30 kg/m² defines obesity; ≥40 kg/m² severe obesity.",
+      "Chronic caloric excess increases number and size of adipocytes.",
+      "Genetic, hormonal, environmental factors and some medications favor its development.",
+      "Common complications: type 2 diabetes, HTN, cardiovascular disease, sleep apnea.",
+      "Comprehensive management: hypocaloric diet, physical activity, behavioral therapy and, as indicated, medications or bariatric surgery."
+    ],
+    "sections": {
+      "pathophysiology": [
+        "Excess caloric intake > energy expenditure leads to triglyceride storage in adipocytes.",
+        "Adipocytes enlarge (hypertrophy) and increase in number (hyperplasia).",
+        "Adipokine secretion is altered, promoting insulin resistance and systemic inflammation."
+      ],
+      "risk_factors": [
+        "Genetics and family history of obesity.",
+        "High‑calorie diet, sugars and saturated fats.",
+        "Sedentary lifestyle and low physical activity.",
+        "Chronic use of medications such as corticosteroids, antipsychotics and some antidiabetics."
+      ],
+      "signs_symptoms": [
+        "BMI ≥30 kg/m²; increased waist circumference (>102 cm men, >88 cm women).",
+        "Dyspnea with mild activities.",
+        "Fatigue, joint pain and mobility limitation.",
+        "Cutaneous changes from irritation in skin folds."
+      ],
+      "diagnostics": [
+        "BMI calculation = weight (kg) / height² (m²).",
+        "Waist circumference and waist‑to‑hip ratio measurement.",
+        "Laboratory: fasting glucose mg/dL, HbA1c %, lipid profile, liver and kidney function.",
+        "Blood pressure and evaluation of comorbidities (ECG, sleep study if apnea suspected)."
+      ],
+      "treatment": [
+        "Diet modification: 500‑750 kcal/day deficit, balanced diet rich in fruits, vegetables and fiber.",
+        "Aerobic exercise ≥150 min/week and strength training 2‑3 times/week.",
+        "Behavioral therapy: goal setting, food logging and group support.",
+        "Approved medications: orlistat, liraglutide, phentermine‑topiramate (as indicated).",
+        "Bariatric surgery (gastric bypass, sleeve gastrectomy) for severe obesity with comorbidities."
+      ],
+      "complications": [
+        "Type 2 diabetes mellitus.",
+        "Hypertension and coronary artery disease.",
+        "Obstructive sleep apnea.",
+        "Osteoarthritis and musculoskeletal pain.",
+        "Dyslipidemia and metabolic syndrome."
+      ],
+      "nursing_care": [
+        "Assess BMI, waist circumference and signs of edema or pressure ulcers.",
+        "Monitor vital signs, glucose and lipids as ordered.",
+        "Promote gradual physical activity: walking, low‑impact exercises.",
+        "Educate on food logging and portion control.",
+        "Assess skin integrity in folds and provide preventive care."
+      ],
+      "patient_teaching": [
+        "Plan balanced meals and read nutrition labels.",
+        "Set realistic weight‑loss goals (0.5‑1 kg/week).",
+        "Incorporate daily physical activity, wear appropriate footwear and avoid prolonged sedentary periods.",
+        "Recognize signs of complications (chest pain, dyspnea, glucose changes).",
+        "Encourage family support and participation in weight‑control groups."
+      ]
+    },
+    "care_plans": [
+      {
+        "diagnosis": "Activity intolerance",
+        "type": "actual",
+        "related_to": [
+          "excess weight",
+          "joint pain",
+          "fatigue",
+          "decreased aerobic capacity"
+        ],
+        "evidenced_by": [
+          "fatigue when walking",
+          "dyspnea climbing stairs",
+          "limitations in daily activities"
+        ],
+        "outcomes": [
+          "Increase activity tolerance: walk 30 min without fatigue in 4 weeks",
+          "Maintain SpO₂ ≥95% during activity"
+        ],
+        "interventions": [
+          {
+            "action": "Assess baseline exercise tolerance with a 6‑minute walk test.",
+            "rationale": "Establishes a baseline for safe progression."
+          },
+          {
+            "action": "Design a gradual physical activity program (e.g., walk 5 min, increase 5 min each week).",
+            "rationale": "Improves aerobic capacity and reduces fatigue."
+          },
+          {
+            "action": "Monitor vital signs and SpO₂ before, during and after exercise.",
+            "rationale": "Detects early cardiovascular or respiratory intolerance."
+          },
+          {
+            "action": "Teach diaphragmatic breathing techniques during activity.",
+            "rationale": "Reduces dyspnea and improves respiratory efficiency."
+          },
+          {
+            "action": "Record perceived exertion (Borg scale) each session.",
+            "rationale": "Facilitates self‑monitoring and program adjustment."
+          }
+        ]
+      },
+      {
+        "diagnosis": "Risk for injury",
+        "type": "risk",
+        "related_to": [
+          "obesity",
+          "limited mobility",
+          "cardiovascular comorbidities",
+          "inadequate footwear"
+        ],
+        "evidenced_by": [],
+        "outcomes": [
+          "Maintain skin integrity without pressure ulcers during hospitalization",
+          "No falls or mobility‑related injuries within 30 days"
+        ],
+        "interventions": [
+          {
+            "action": "Assess fall risk using the Morse scale upon admission.",
+            "rationale": "Identifies risk factors and enables early interventions."
+          },
+          {
+            "action": "Place the patient in a semi‑upright or lumbar‑support position to reduce sacral pressure.",
+            "rationale": "Decreases pressure ulcer risk in load areas."
+          },
+          {
+            "action": "Provide non‑slip footwear and ensure the room is free of obstacles.",
+            "rationale": "Prevents falls during mobilization."
+          },
+          {
+            "action": "Teach safe lifting techniques and use of assistive devices (stick, walker).",
+            "rationale": "Reduces physical effort and risk of sprains or falls."
+          },
+          {
+            "action": "Review and moisturize skin daily, especially in skin folds.",
+            "rationale": "Maintains skin integrity and prevents irritation."
+          }
+        ]
+      }
+    ]
+  },
+  "related": [
+    "type-2-diabetes-mellitus",
+    "hypertension",
+    "sleep-apnea"
+  ],
+  "sources": [
+    {
+      "name": "MedlinePlus en español: Obesidad",
+      "publisher": "National Library of Medicine",
+      "url": "https://medlineplus.gov/spanish/obesity.html",
+      "lang": "es"
+    },
+    {
+      "name": "Pharmacology for Nurses: Introduction to Weight Management",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/pharmacology/pages/32-1-introduction-to-weight-management",
+      "lang": "en",
+      "license": {
+        "name": "CC BY-NC-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+      }
+    },
+    {
+      "name": "Medical-Surgical Nursing: Nutritional Disorders",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/medical-surgical-nursing/pages/19-1-nutritional-disorders",
+      "lang": "en",
+      "license": {
+        "name": "CC BY-NC-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+      }
+    }
+  ],
+  "ai_drafted": true,
+  "verified": false,
+  "updated": "2026-12-13",
+  "factcheck": {
+    "checked": "2026-12-13",
+    "model": "qwen/qwen3.8-27b",
+    "counts": {
+      "supported": 16,
+      "not_found": 25,
+      "contradicted": 1,
+      "total": 42
+    },
+    "claims": {
+      "summary.0": {
+        "status": "not_found"
+      },
+      "summary.1": {
+        "status": "supported",
+        "quote": "Health care professionals should focus on the consequences, complications, and comorbidities of overweight and obesity, while being certain that they are not simply promoting a \"thin body ideal.\"",
+        "source": 1
+      },
+      "key_points.0": {
+        "status": "not_found"
+      },
+      "key_points.1": {
+        "status": "not_found"
+      },
+      "key_points.2": {
+        "status": "not_found"
+      },
+      "key_points.3": {
+        "status": "not_found"
+      },
+      "key_points.4": {
+        "status": "supported",
+        "quote": "Medical therapy includes dietary modification, behavior intervention, medications, and possible surgical intervention.",
+        "source": 2
+      },
+      "sections.pathophysiology.0": {
+        "status": "not_found"
+      },
+      "sections.pathophysiology.1": {
+        "status": "supported",
+        "quote": "Hyperplasia of adipose tissue is an increase in the number of fat cells in the body.",
+        "source": 1
+      },
+      "sections.pathophysiology.2": {
+        "status": "supported",
+        "quote": "Excess adipose tissue secretes hormones that start an inflammatory process in the body that may lead to chronic inflammation and insulin resistance .",
+        "source": 1
+      },
+      "sections.risk_factors.0": {
+        "status": "supported",
+        "quote": "Targeted subjective information focuses on screening for any underlying causes contributing to obesity , such as childhood weight history, family history, sleep patterns, prior weight loss efforts and results, physical activity, surgical history, social history of alcohol and tobacco use, and medications that can cause weight gain.",
+        "source": 2
+      },
+      "sections.risk_factors.1": {
+        "status": "supported",
+        "quote": "Unfortunately, high-calorie, high-sugar, high-fat, processed foods are often less costly than healthier foods.",
+        "source": 1
+      },
+      "sections.risk_factors.2": {
+        "status": "supported",
+        "quote": "Limiting sedentary activities is key to enhancing weight loss.",
+        "source": 1
+      },
+      "sections.risk_factors.3": {
+        "status": "not_found"
+      },
+      "sections.signs_symptoms.0": {
+        "status": "not_found"
+      },
+      "sections.signs_symptoms.1": {
+        "status": "not_found"
+      },
+      "sections.signs_symptoms.2": {
+        "status": "supported",
+        "quote": "The added weight on the soft tissues, bones, joints, tendons, and ligaments causes stiffness and pain.",
+        "source": 1
+      },
+      "sections.signs_symptoms.3": {
+        "status": "not_found"
+      },
+      "sections.diagnostics.0": {
+        "status": "not_found"
+      },
+      "sections.diagnostics.1": {
+        "status": "not_found"
+      },
+      "sections.diagnostics.2": {
+        "status": "supported",
+        "quote": "Laboratory studies that may be performed include a basic metabolic panel, liver function study, kidney function study, lipid profile, thyroid-stimulating hormone and other hormone-level studies, vitamin D levels, urinalysis, hemoglobin A 1c , and C-reactive protein.",
+        "source": 2
+      },
+      "sections.diagnostics.3": {
+        "status": "not_found"
+      },
+      "sections.treatment.0": {
+        "status": "not_found"
+      },
+      "sections.treatment.1": {
+        "status": "contradicted",
+        "quote": "Goals of nursing care for a patient with obesity may include The patient will have 30 minutes of activity three times a week.",
+        "source": 2
+      },
+      "sections.treatment.2": {
+        "status": "supported",
+        "quote": "Ways the nurse can reinforce treatment include encouraging healthy eating, reinforcing the importance of positive self-esteem and self-care, developing a food diary for the patient to use, and being realistic about weight-loss goals.",
+        "source": 2
+      },
+      "sections.treatment.3": {
+        "status": "supported",
+        "quote": "FDA-Approved Weight Loss Medication Mechanism of Action Contraindications Orlistat (Alli, Xenical) Blocks absorption of fat during digestion Digestive problems, cholestasis, hypothyroidism, kidney stones, seizures Phentermine-topiramate (Qsymia) Lessens hunger; makes patients feel full sooner Glaucoma, hyperthyroidism, mood disorders, cardiac disease, kidney disease Do not use if pregnant or breastfeeding.",
+        "source": 2
+      },
+      "sections.treatment.4": {
+        "status": "not_found"
+      },
+      "sections.complications.0": {
+        "status": "supported",
+        "quote": "Obesity raises the incidence of developing type 2 diabetes 7–12 times that of a person of a healthy weight (Cleveland Clinic, 2022).",
+        "source": 1
+      },
+      "sections.complications.1": {
+        "status": "supported",
+        "quote": "In addition to steering the body to metabolic syndrome, increased BMI coupled with hyperglycemia, hyperlipidemia, hypertension, and/or chronic inflammation increases the risk of atherosclerosis, cardiovascular disease, and coronary artery disease.",
+        "source": 1
+      },
+      "sections.complications.2": {
+        "status": "supported",
+        "quote": "Excess body fat also puts additional strain on the respiratory system, contributing to obesity hypoventilation syndrome , sleep apnea , and asthma.",
+        "source": 1
+      },
+      "sections.complications.3": {
+        "status": "supported",
+        "quote": "This may lead to injuries and diseases such as low back pain, osteoarthritis, and gout, further impeding mobility.",
+        "source": 1
+      },
+      "sections.complications.4": {
+        "status": "supported",
+        "quote": "These risk factors are often grouped together in a condition called metabolic syndrome , which is a collection of risk factors, including overweight and obesity, that drastically increases the chance of a person developing hypertension, diabetes, heart disease, and stroke.",
+        "source": 1
+      },
+      "sections.nursing_care.0": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.1": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.2": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.3": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.4": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.0": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.1": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.2": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.3": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.4": {
+        "status": "not_found"
+      }
+    }
+  }
+}

@@ -1,0 +1,462 @@
+{
+  "id": "purpura",
+  "category": "conditions",
+  "areas": [],
+  "es": {
+    "term": "Púrpura",
+    "aliases": [
+      "purpura",
+      "púrpura",
+      "moretones",
+      "hematomas",
+      "sangrado",
+      "corte"
+    ],
+    "summary": "Mancha rojiza‑violeta en la piel causada por sangrado subcutáneo, a menudo asociada a trombocitopenia.",
+    "key_points": [
+      "Plaquetas <150,000/µL aumentan riesgo de púrpura.",
+      "ITP es causa autoinmune frecuente.",
+      "Purpura puede acompañarse de epistaxis y sangrado de mucosas.",
+      "El diagnóstico se confirma con hemograma y frotis sanguíneo.",
+      "El tratamiento incluye corticoides, IVIG y, si es necesario, splenectomía."
+    ],
+    "sections": {
+      "pathophysiology": [
+        "Anticuerpos IgG se unen a plaquetas y las destruyen en bazo y hígado.",
+        "Disminución de plaquetas impide la formación de tapones plaquetarios.",
+        "El sangrado capilar produce manchas purpúreas de 0,5‑1 cm.",
+        "En casos graves, la pérdida de sangre puede causar anemia."
+      ],
+      "risk_factors": [
+        "Trombocitopenia idiopática o secundaria.",
+        "Uso de heparina, aspirina u otros antiagregantes.",
+        "Infecciones virales (p. ej., VIH, hepatitis C).",
+        "Enfermedades autoinmunes como lupus eritematoso sistémico."
+      ],
+      "signs_symptoms": [
+        "Manchas rojas‑violeta planas (purpura) de 0,5‑1 cm.",
+        "Equimosis mayores (ecchymosis) >1 cm.",
+        "Sangrado de mucosas: encías, nariz, gastrointestinal.",
+        "Fatiga por anemia secundaria."
+      ],
+      "diagnostics": [
+        "Hemograma completo: plaquetas <150,000/µL.",
+        "Frotis sanguíneo: plaquetas agrandadas o fragmentadas.",
+        "Pruebas de coagulación (TP, TTP) normales en ITP.",
+        "Serología para anticuerpos anti‑plaquetas si se sospecha ITP."
+      ],
+      "treatment": [
+        "Corticoides sistémicos (p. ej., prednisona).",
+        "Inmunoglobulina intravenosa (IVIG) para casos agudos.",
+        "Agentes trombopoyéticos (eltrombopag, romiplostim) en casos crónicos.",
+        "Transfusión de plaquetas si sangrado activo y plaquetas <10,000/µL."
+      ],
+      "complications": [
+        "Hemorragia intracraneal o gastrointestinal.",
+        "Anemia por pérdida crónica de sangre.",
+        "Infección secundaria si se rompe la piel."
+      ],
+      "nursing_care": [
+        "Monitorear plaquetas y hemoglobina cada 24 h en fase aguda.",
+        "Evaluar sitio de purpura por signos de infección (eritema, calor).",
+        "Aplicar presión suave si hay sangrado activo.",
+        "Mantener reposo en cama si plaquetas <20,000/µL para prevenir caídas."
+      ],
+      "patient_teaching": [
+        "Evitar actividades que puedan causar traumatismo.",
+        "Reportar sangrado nasal, hematuria o sangre en heces.",
+        "No usar aspirina, ibuprofeno u otros AINES sin autorización.",
+        "Informar al médico sobre cualquier infección o fiebre."
+      ]
+    },
+    "care_plans": [
+      {
+        "diagnosis": "Riesgo de sangrado",
+        "type": "risk",
+        "related_to": [
+          "trombocitopenia",
+          "purpura extensa",
+          "uso de anticoagulantes"
+        ],
+        "evidenced_by": [],
+        "outcomes": [
+          "Hemostasia: ausencia de sangrado activo en 48 h",
+          "Plaquetas: aumento a >50,000/µL en 7 días"
+        ],
+        "interventions": [
+          {
+            "action": "Evaluar sitio de purpura cada 4 h para detectar sangrado activo.",
+            "rationale": "La detección temprana permite intervención rápida."
+          },
+          {
+            "action": "Mantener al paciente en posición supina con piernas elevadas si hay sangrado activo.",
+            "rationale": "Facilita el retorno venoso y reduce la presión capilar."
+          },
+          {
+            "action": "Administrar corticoides según prescripción y observar respuesta plaquetaria.",
+            "rationale": "Reduce la destrucción inmunológica de plaquetas."
+          },
+          {
+            "action": "Evitar procedimientos invasivos (venopunción, catéter) cuando plaquetas <20,000/µL.",
+            "rationale": "Minimiza riesgo de hemorragia."
+          },
+          {
+            "action": "Educar al paciente sobre signos de sangrado y cuándo buscar ayuda.",
+            "rationale": "Promueve autocuidado y detección precoz."
+          }
+        ]
+      },
+      {
+        "diagnosis": "Riesgo de infección",
+        "type": "risk",
+        "related_to": [
+          "lesiones cutáneas por purpura",
+          "uso de corticoides",
+          "inmunosupresión"
+        ],
+        "evidenced_by": [],
+        "outcomes": [
+          "Integridad cutánea: ausencia de signos de infección en 72 h",
+          "Temperatura: <37.5 °C durante la hospitalización"
+        ],
+        "interventions": [
+          {
+            "action": "Inspeccionar la piel diariamente en busca de eritema, calor o exudado.",
+            "rationale": "Identifica infección cutánea temprana."
+          },
+          {
+            "action": "Mantener la zona de purpura limpia y seca; usar apósitos estériles si hay ruptura.",
+            "rationale": "Previene colonización bacteriana."
+          },
+          {
+            "action": "Limitar el uso de corticoides a la dosis mínima eficaz.",
+            "rationale": "Reduce la supresión inmunológica."
+          },
+          {
+            "action": "Promover una nutrición adecuada (proteínas ≥ 1.2 g/kg/día).",
+            "rationale": "Apoya la respuesta inmune y la cicatrización."
+          },
+          {
+            "action": "Educar al paciente sobre higiene de manos y evitar tocar lesiones.",
+            "rationale": "Disminuye la transmisión de microorganismos."
+          }
+        ]
+      }
+    ]
+  },
+  "en": {
+    "term": "Purpura",
+    "aliases": [
+      "purpura",
+      "púrpura",
+      "moretones",
+      "hematomas",
+      "sangrado",
+      "corte"
+    ],
+    "summary": "Red‑violet patch on the skin caused by subcutaneous bleeding, often associated with thrombocytopenia.",
+    "key_points": [
+      "Platelets <150,000/µL increase risk of purpura.",
+      "Idiopathic thrombocytopenic purpura (ITP) is a common autoimmune cause.",
+      "Purpura may be accompanied by epistaxis and mucosal bleeding.",
+      "Diagnosis is confirmed with a complete blood count and blood smear.",
+      "Treatment includes corticosteroids, IVIG and, if necessary, splenectomy."
+    ],
+    "sections": {
+      "pathophysiology": [
+        "IgG antibodies bind to platelets and destroy them in the spleen and liver.",
+        "Reduced platelets prevent platelet plug formation.",
+        "Capillary bleeding produces purpuric spots 0.5‑1 cm in diameter.",
+        "In severe cases, blood loss can cause anemia."
+      ],
+      "risk_factors": [
+        "Idiopathic or secondary thrombocytopenia.",
+        "Use of heparin, aspirin or other antiplatelet agents.",
+        "Viral infections (e.g., HIV, hepatitis C).",
+        "Autoimmune diseases such as systemic lupus erythematosus."
+      ],
+      "signs_symptoms": [
+        "Flat red‑violet spots (purpura) 0.5‑1 cm in diameter.",
+        "Larger ecchymoses >1 cm.",
+        "Mucosal bleeding: gums, nose, gastrointestinal tract.",
+        "Fatigue from secondary anemia."
+      ],
+      "diagnostics": [
+        "Complete blood count: platelets <150,000/µL.",
+        "Blood smear: enlarged or fragmented platelets.",
+        "Coagulation tests (PT, aPTT) normal in ITP.",
+        "Serology for anti‑platelet antibodies if ITP is suspected."
+      ],
+      "treatment": [
+        "Systemic corticosteroids (e.g., prednisone).",
+        "Intravenous immunoglobulin (IVIG) for acute cases.",
+        "Thrombopoietic agents (eltrombopag, romiplostim) in chronic cases.",
+        "Platelet transfusion if active bleeding and platelets <10,000/µL."
+      ],
+      "complications": [
+        "Intracranial or gastrointestinal hemorrhage.",
+        "Anemia from chronic blood loss.",
+        "Secondary infection if skin is broken."
+      ],
+      "nursing_care": [
+        "Monitor platelets and hemoglobin every 24 h during the acute phase.",
+        "Assess purpura sites for signs of infection (erythema, warmth).",
+        "Apply gentle pressure if active bleeding.",
+        "Keep the patient on bed rest if platelets <20,000/µL to prevent falls."
+      ],
+      "patient_teaching": [
+        "Avoid activities that could cause trauma.",
+        "Report nasal bleeding, hematuria, or blood in stool.",
+        "Do not use aspirin, ibuprofen or other NSAIDs without authorization.",
+        "Inform the physician about any infection or fever."
+      ]
+    },
+    "care_plans": [
+      {
+        "diagnosis": "Risk for bleeding",
+        "type": "risk",
+        "related_to": [
+          "thrombocytopenia",
+          "extensive purpura",
+          "use of anticoagulants"
+        ],
+        "evidenced_by": [],
+        "outcomes": [
+          "Hemostasis: no active bleeding within 48 h",
+          "Platelets: increase to >50,000/µL within 7 days"
+        ],
+        "interventions": [
+          {
+            "action": "Assess purpura sites every 4 h to detect active bleeding.",
+            "rationale": "Early detection allows rapid intervention."
+          },
+          {
+            "action": "Keep the patient supine with legs elevated if active bleeding.",
+            "rationale": "Facilitates venous return and reduces capillary pressure."
+          },
+          {
+            "action": "Administer corticosteroids as prescribed and monitor platelet response.",
+            "rationale": "Reduces immune-mediated platelet destruction."
+          },
+          {
+            "action": "Avoid invasive procedures (venipuncture, catheter) when platelets <20,000/µL.",
+            "rationale": "Minimizes hemorrhage risk."
+          },
+          {
+            "action": "Educate the patient on bleeding signs and when to seek help.",
+            "rationale": "Promotes self‑care and early detection."
+          }
+        ]
+      },
+      {
+        "diagnosis": "Risk for infection",
+        "type": "risk",
+        "related_to": [
+          "skin lesions from purpura",
+          "use of corticosteroids",
+          "immunosuppression"
+        ],
+        "evidenced_by": [],
+        "outcomes": [
+          "Skin integrity: no signs of infection within 72 h",
+          "Temperature: <37.5 °C during hospitalization"
+        ],
+        "interventions": [
+          {
+            "action": "Inspect the skin daily for erythema, warmth or drainage.",
+            "rationale": "Identifies early skin infection."
+          },
+          {
+            "action": "Keep the purpura area clean and dry; use sterile dressings if there is a break.",
+            "rationale": "Prevents bacterial colonization."
+          },
+          {
+            "action": "Limit corticosteroid use to the minimum effective dose.",
+            "rationale": "Reduces immune suppression."
+          },
+          {
+            "action": "Promote adequate nutrition (protein ≥1.2 g/kg/day).",
+            "rationale": "Supports immune response and healing."
+          },
+          {
+            "action": "Educate the patient on hand hygiene and avoiding touching lesions.",
+            "rationale": "Reduces microorganism transmission."
+          }
+        ]
+      }
+    ]
+  },
+  "related": [
+    "thrombocytopenia",
+    "immune-thrombocytopenic-purpura",
+    "ecchymosis",
+    "bleeding-disorders"
+  ],
+  "sources": [
+    {
+      "name": "MedlinePlus: Platelet Disorders",
+      "publisher": "National Library of Medicine",
+      "url": "https://medlineplus.gov/plateletdisorders.html",
+      "lang": "en"
+    },
+    {
+      "name": "MedlinePlus en español: Enfermedades de la piel",
+      "publisher": "National Library of Medicine",
+      "url": "https://medlineplus.gov/spanish/skinconditions.html",
+      "lang": "es"
+    },
+    {
+      "name": "Medical-Surgical Nursing: Thrombocytopenia",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/medical-surgical-nursing/pages/16-4-thrombocytopenia",
+      "lang": "en",
+      "license": {
+        "name": "CC BY-NC-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+      }
+    }
+  ],
+  "ai_drafted": true,
+  "verified": false,
+  "updated": "2026-12-13",
+  "factcheck": {
+    "checked": "2026-12-13",
+    "model": "qwen/qwen3.8-27b",
+    "counts": {
+      "supported": 8,
+      "not_found": 28,
+      "contradicted": 1,
+      "total": 37
+    },
+    "claims": {
+      "summary.0": {
+        "status": "not_found"
+      },
+      "key_points.0": {
+        "status": "not_found"
+      },
+      "key_points.1": {
+        "status": "supported",
+        "quote": "Idiopathic Thrombocytopenic Purpura More frequently referred to as immune thrombocytopenia, idiopathic thrombocytopenic purpura (ITP) is an autoimmune condition marked by an abrupt and significant drop in platelet count, leading to increased risks of bleeding and anemia .",
+        "source": 2
+      },
+      "key_points.2": {
+        "status": "not_found"
+      },
+      "key_points.3": {
+        "status": "not_found"
+      },
+      "key_points.4": {
+        "status": "not_found"
+      },
+      "sections.pathophysiology.0": {
+        "status": "not_found"
+      },
+      "sections.pathophysiology.1": {
+        "status": "not_found"
+      },
+      "sections.pathophysiology.2": {
+        "status": "contradicted",
+        "quote": "Clinical manifestations can range from petechiae (pinpoint-sized spots on the skin) and bruising to more serious conditions like gastrointestinal or intracranial bleeding.",
+        "source": 2
+      },
+      "sections.pathophysiology.3": {
+        "status": "not_found"
+      },
+      "sections.risk_factors.0": {
+        "status": "not_found"
+      },
+      "sections.risk_factors.1": {
+        "status": "supported",
+        "quote": "Other causes include various infections, hereditary disorders, and overuse of certain medications, such as aspirin or heparin.",
+        "source": 2
+      },
+      "sections.risk_factors.2": {
+        "status": "not_found"
+      },
+      "sections.risk_factors.3": {
+        "status": "not_found"
+      },
+      "sections.signs_symptoms.0": {
+        "status": "not_found"
+      },
+      "sections.signs_symptoms.1": {
+        "status": "not_found"
+      },
+      "sections.signs_symptoms.2": {
+        "status": "supported",
+        "quote": "Other symptoms include nose bleeds, bleeding gums, or prolonged bleeding times after minor invasive procedures (Silczuk & Habrat, 2020).",
+        "source": 2
+      },
+      "sections.signs_symptoms.3": {
+        "status": "not_found"
+      },
+      "sections.diagnostics.0": {
+        "status": "supported",
+        "quote": "HIT can be identified by an acute drop in platelet count, usually below 150,000 microliters; in severe cases, this can be as low as 50,000 microliters.",
+        "source": 2
+      },
+      "sections.diagnostics.1": {
+        "status": "not_found"
+      },
+      "sections.diagnostics.2": {
+        "status": "not_found"
+      },
+      "sections.diagnostics.3": {
+        "status": "not_found"
+      },
+      "sections.treatment.0": {
+        "status": "supported",
+        "quote": "There are several interventions for ITP, including: corticosteroids, such as prednisone or dexamethasone, which are immunosuppressant medicines used to moderate immune system activity and help protect from immune-mediated thrombocytopenia.",
+        "source": 2
+      },
+      "sections.treatment.1": {
+        "status": "not_found"
+      },
+      "sections.treatment.2": {
+        "status": "not_found"
+      },
+      "sections.treatment.3": {
+        "status": "not_found"
+      },
+      "sections.complications.0": {
+        "status": "supported",
+        "quote": "Clinical manifestations can range from petechiae (pinpoint-sized spots on the skin) and bruising to more serious conditions like gastrointestinal or intracranial bleeding.",
+        "source": 2
+      },
+      "sections.complications.1": {
+        "status": "not_found"
+      },
+      "sections.complications.2": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.0": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.1": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.2": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.3": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.0": {
+        "status": "supported",
+        "quote": "Safety implications include identifying patients at high risk of falling and educating patients to avoid contact sports."
+      },
+      "sections.patient_teaching.1": {
+        "status": "supported",
+        "quote": "These cues include bruising, purpura , petechiae , excessive bleeding from minor cuts or injuries, bleeding from gums, hematomas, hematuria, heavy menstrual bleeding, frequent or spontaneous nosebleeds, and blood blisters in the mouth or on the body.",
+        "source": 2
+      },
+      "sections.patient_teaching.2": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.3": {
+        "status": "not_found"
+      }
+    }
+  }
+}
