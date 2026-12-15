@@ -1,0 +1,481 @@
+{
+  "id": "acute-pain-crisis",
+  "category": "conditions",
+  "areas": [],
+  "es": {
+    "term": "Crisis dolorosa aguda (SCD)",
+    "aliases": [
+      "crisis dolorosa",
+      "dolor agudo",
+      "crisis vasooclusiva",
+      "sickle cell",
+      "anemia falciforme"
+    ],
+    "summary": "Ataque súbito de dolor intenso causado por vaso‑occlusión de células falciformes que impide el flujo sanguíneo y la oxigenación tisular.",
+    "key_points": [
+      "Vaso‑occlusión produce isquemia y dolor intenso en huesos, abdomen y articulaciones.",
+      "Deshidratación y estrés aumentan la frecuencia de crisis.",
+      "El manejo incluye analgesia rápida, hidratación y oxígeno.",
+      "Complicaciones graves: síndrome torácico agudo, accidente cerebrovascular y insuficiencia renal."
+    ],
+    "sections": {
+      "pathophysiology": [
+        "Hemoglobina S polimeriza bajo bajo oxígeno, deformando eritrocitos.",
+        "Los eritrocitos rígidos se adhieren a endotelio y forman microtrombos.",
+        "La obstrucción vascular produce isquemia y liberación de mediadores inflamatorios.",
+        "La isquemia genera dolor agudo y daño tisular."
+      ],
+      "risk_factors": [
+        "Deshidratación por fiebre, sudoración o ingesta insuficiente.",
+        "Estrés físico o emocional.",
+        "Infecciones respiratorias o gastrointestinales.",
+        "Temperaturas extremas y ejercicio intenso."
+      ],
+      "signs_symptoms": [
+        "Dolor súbito, localizado o difuso, de intensidad ≥ 7/10.",
+        "Edema y sensibilidad en huesos, costado, abdomen o articulaciones.",
+        "Taquicardia, hipertensión leve y aumento de la frecuencia respiratoria.",
+        "Fiebre y malestar general."
+      ],
+      "diagnostics": [
+        "Hemograma: Hb < 10 g/dL, Hct bajo, reticulocitos ↑.",
+        "Electrolitos: posible hipocalemia por pérdidas y uso de diuréticos.",
+        "Radiografía de tórax si se sospecha síndrome torácico agudo.",
+        "Oxígeno arterial: PaO2 < 80 mmHg en crisis severa."
+      ],
+      "treatment": [
+        "Analgesia: opioides (morfina, hidromorfona) + NSAIDs (ibuprofeno).",
+        "Hidratación IV 0.9% NaCl 1‑2 L/horas según tolerancia.",
+        "Oxígeno suplementario para mantener SpO2 ≥ 95%.",
+        "Antibióticos si hay infección sospechada.",
+        "Transfusión de glóbulos rojos en crisis grave o síndrome torácico."
+      ],
+      "complications": [
+        "Síndrome torácico agudo.",
+        "Accidente cerebrovascular isquémico.",
+        "Insuficiencia renal aguda.",
+        "Úlceras por presión por inmovilidad prolongada."
+      ],
+      "nursing_care": [
+        "Evaluar dolor con escala numérica cada 15‑30 min hasta control.",
+        "Monitorear signos vitales, SpO2 y nivel de conciencia.",
+        "Administrar analgesia según prescripción y observar efectos adversos.",
+        "Mantener hidratación oral o IV; registrar ingesta y salida de orina.",
+        "Posicionar al paciente en decúbito supino con almohadas para confort."
+      ],
+      "patient_teaching": [
+        "Beber ≥ 2 L de líquidos al día y evitar bebidas alcohólicas.",
+        "Reconocer signos de crisis y buscar atención médica inmediata.",
+        "Tomar analgésicos prescritos al primer signo de dolor.",
+        "Evitar exposición a temperaturas extremas y estrés excesivo.",
+        "Adherir al tratamiento con hidroxiurea y vacunas contra influenza y neumococo."
+      ]
+    },
+    "care_plans": [
+      {
+        "diagnosis": "Dolor agudo",
+        "type": "actual",
+        "related_to": [
+          "vaso‑occlusión",
+          "hipoxia tisular",
+          "inflamación"
+        ],
+        "evidenced_by": [
+          "expresión verbal de dolor",
+          "taquicardia",
+          "presión arterial elevada",
+          "movilidad limitada"
+        ],
+        "outcomes": [
+          "Control del dolor: nivel de dolor ≤ 3/10 en 2 h.",
+          "Movilidad: paciente capaz de cambiar de posición sin aumento del dolor."
+        ],
+        "interventions": [
+          {
+            "action": "Evaluar dolor usando escala numérica cada 15 min y registrar.",
+            "rationale": "Permite ajustar la analgesia y medir la efectividad del tratamiento."
+          },
+          {
+            "action": "Administrar opioides según orden y observar signos de depresión respiratoria.",
+            "rationale": "Alivio rápido del dolor intenso y prevención de complicaciones respiratorias."
+          },
+          {
+            "action": "Proveer hidratación oral o IV y registrar ingesta y diuresis.",
+            "rationale": "Reduce la viscosidad de la sangre y previene nuevas vaso‑oclusiones."
+          },
+          {
+            "action": "Aplicar técnicas de relajación y respiración profunda.",
+            "rationale": "Disminuye la percepción del dolor y mejora la oxigenación."
+          },
+          {
+            "action": "Posicionar al paciente en decúbito supino con almohadas para soporte.",
+            "rationale": "Alivia la presión sobre áreas doloridas y facilita la respiración."
+          }
+        ]
+      },
+      {
+        "diagnosis": "Riesgo de déficit de volumen de líquidos",
+        "type": "risk",
+        "related_to": [
+          "deshidratación",
+          "fiebre",
+          "dolor que limita ingesta",
+          "sudoración excesiva"
+        ],
+        "evidenced_by": [],
+        "outcomes": [
+          "Estado de hidratación: ingesta ≥ 2 L/día mantenida durante 48 h.",
+          "Peso corporal: variación < 0,5 kg en 24 h."
+        ],
+        "interventions": [
+          {
+            "action": "Evaluar signos de deshidratación (turgor, mucosas, diuresis) cada 4 h.",
+            "rationale": "Detecta temprano el déficit de líquidos y permite intervención oportuna."
+          },
+          {
+            "action": "Ofrecer líquidos claros cada 30 min y registrar consumo.",
+            "rationale": "Mantiene la hidratación y disminuye la viscosidad de la sangre."
+          },
+          {
+            "action": "Iniciar hidratación IV con solución salina al 0.9% si ingesta oral < 500 mL/4 h.",
+            "rationale": "Reemplaza rápidamente el volumen intravascular perdido."
+          },
+          {
+            "action": "Monitorear electrolitos y glucosa cada 12 h.",
+            "rationale": "Previene desequilibrios electrolíticos asociados a la rehidratación."
+          },
+          {
+            "action": "Educar al paciente sobre la importancia de la hidratación continua y registrar metas diarias.",
+            "rationale": "Fomenta la autogestión y reduce recurrencia de crisis."
+          }
+        ]
+      }
+    ]
+  },
+  "en": {
+    "term": "Acute painful crisis (SCD)",
+    "aliases": [
+      "painful crisis",
+      "acute pain",
+      "vaso-occlusive crisis",
+      "sickle cell",
+      "sickle cell anemia"
+    ],
+    "summary": "Sudden attack of intense pain caused by vaso-occlusion of sickle cells that impedes blood flow and tissue oxygenation.",
+    "key_points": [
+      "Vaso-occlusion produces ischemia and intense pain in bones, abdomen, and joints.",
+      "Dehydration and stress increase crisis frequency.",
+      "Management includes rapid analgesia, hydration, and oxygen.",
+      "Severe complications: acute chest syndrome, stroke, and renal failure."
+    ],
+    "sections": {
+      "pathophysiology": [
+        "Hemoglobin S polymerizes at low oxygen, deforming erythrocytes.",
+        "Rigid erythrocytes adhere to endothelium and form microthrombi.",
+        "Vascular obstruction causes ischemia and release of inflammatory mediators.",
+        "Ischemia generates acute pain and tissue damage."
+      ],
+      "risk_factors": [
+        "Dehydration from fever, sweating, or inadequate intake.",
+        "Physical or emotional stress.",
+        "Respiratory or gastrointestinal infections.",
+        "Extreme temperatures and intense exercise."
+      ],
+      "signs_symptoms": [
+        "Sudden pain, localized or diffuse, intensity ≥ 7/10.",
+        "Edema and tenderness in bones, flank, abdomen, or joints.",
+        "Tachycardia, mild hypertension, and increased respiratory rate.",
+        "Fever and general malaise."
+      ],
+      "diagnostics": [
+        "CBC: Hb < 10 g/dL, low Hct, ↑ reticulocytes.",
+        "Electrolytes: possible hypokalemia from losses and diuretic use.",
+        "Chest X-ray if acute chest syndrome suspected.",
+        "Arterial blood gas: PaO2 < 80 mmHg in severe crisis."
+      ],
+      "treatment": [
+        "Analgesia: opioids (morphine, hydromorphone) + NSAIDs (ibuprofen).",
+        "IV hydration 0.9% NaCl 1‑2 L/hr as tolerated.",
+        "Supplemental oxygen to maintain SpO2 ≥ 95%.",
+        "Antibiotics if infection suspected.",
+        "Red blood cell transfusion in severe crisis or acute chest syndrome."
+      ],
+      "complications": [
+        "Acute chest syndrome.",
+        "Ischemic stroke.",
+        "Acute renal failure.",
+        "Pressure ulcers from prolonged immobility."
+      ],
+      "nursing_care": [
+        "Assess pain with numeric scale every 15‑30 min until controlled.",
+        "Monitor vital signs, SpO2, and level of consciousness.",
+        "Administer analgesia per prescription and observe adverse effects.",
+        "Maintain oral or IV hydration; record intake and urine output.",
+        "Position patient supine with pillows for comfort."
+      ],
+      "patient_teaching": [
+        "Drink ≥ 2 L of fluids daily and avoid alcoholic beverages.",
+        "Recognize crisis signs and seek immediate medical attention.",
+        "Take prescribed analgesics at first sign of pain.",
+        "Avoid exposure to extreme temperatures and excessive stress.",
+        "Adhere to hydroxyurea therapy and influenza and pneumococcal vaccines."
+      ]
+    },
+    "care_plans": [
+      {
+        "diagnosis": "Acute pain",
+        "type": "actual",
+        "related_to": [
+          "vaso-occlusion",
+          "tissue hypoxia",
+          "inflammation"
+        ],
+        "evidenced_by": [
+          "verbal expression of pain",
+          "tachycardia",
+          "elevated blood pressure",
+          "limited mobility"
+        ],
+        "outcomes": [
+          "Pain control: pain level ≤ 3/10 within 2 h.",
+          "Mobility: patient able to change position without increased pain."
+        ],
+        "interventions": [
+          {
+            "action": "Assess pain using numeric scale every 15 min and record.",
+            "rationale": "Allows adjustment of analgesia and measurement of treatment effectiveness."
+          },
+          {
+            "action": "Administer opioids per order and monitor for respiratory depression.",
+            "rationale": "Rapid relief of intense pain and prevention of respiratory complications."
+          },
+          {
+            "action": "Provide oral or IV hydration and record intake and diuresis.",
+            "rationale": "Reduces blood viscosity and prevents new vaso-occlusions."
+          },
+          {
+            "action": "Apply relaxation and deep breathing techniques.",
+            "rationale": "Reduces pain perception and improves oxygenation."
+          },
+          {
+            "action": "Position patient supine with pillows for support.",
+            "rationale": "Alleviates pressure on painful areas and facilitates breathing."
+          }
+        ]
+      },
+      {
+        "diagnosis": "Risk for deficient fluid volume",
+        "type": "risk",
+        "related_to": [
+          "dehydration",
+          "fever",
+          "pain limiting intake",
+          "excessive sweating"
+        ],
+        "evidenced_by": [],
+        "outcomes": [
+          "Hydration status: intake ≥ 2 L/day maintained for 48 h.",
+          "Body weight: variation < 0.5 kg in 24 h."
+        ],
+        "interventions": [
+          {
+            "action": "Assess dehydration signs (turgor, mucous membranes, diuresis) every 4 h.",
+            "rationale": "Detects early fluid deficit and allows timely intervention."
+          },
+          {
+            "action": "Offer clear fluids every 30 min and record consumption.",
+            "rationale": "Maintains hydration and reduces blood viscosity."
+          },
+          {
+            "action": "Initiate IV hydration with 0.9% saline if oral intake < 500 mL/4 h.",
+            "rationale": "Rapidly replaces lost intravascular volume."
+          },
+          {
+            "action": "Monitor electrolytes and glucose every 12 h.",
+            "rationale": "Prevents electrolyte imbalances associated with rehydration."
+          },
+          {
+            "action": "Educate patient on importance of continuous hydration and record daily goals.",
+            "rationale": "Promotes self-management and reduces crisis recurrence."
+          }
+        ]
+      }
+    ]
+  },
+  "related": [
+    "sickle-cell-disease",
+    "vaso-occlusive-crisis",
+    "acute-chest-syndrome",
+    "hydroxyurea",
+    "pain-management"
+  ],
+  "sources": [
+    {
+      "name": "MedlinePlus: Sickle Cell Disease",
+      "publisher": "National Library of Medicine",
+      "url": "https://medlineplus.gov/sicklecelldisease.html",
+      "lang": "en"
+    },
+    {
+      "name": "Medical-Surgical Nursing: Acute Disorders of the Nervous System",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/medical-surgical-nursing/pages/17-2-acute-disorders-of-the-nervous-system",
+      "lang": "en",
+      "license": {
+        "name": "CC BY-NC-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+      }
+    },
+    {
+      "name": "Fundamentals of Nursing: Effects of Stress on Health and Wellness",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/fundamentals-nursing/pages/34-2-effects-of-stress-on-health-and-wellness",
+      "lang": "en",
+      "license": {
+        "name": "CC BY-NC-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+      }
+    }
+  ],
+  "ai_drafted": true,
+  "verified": false,
+  "updated": "2026-12-15",
+  "factcheck": {
+    "checked": "2026-12-15",
+    "model": "qwen/qwen3.8-27b",
+    "counts": {
+      "supported": 3,
+      "not_found": 37,
+      "contradicted": 0,
+      "total": 40
+    },
+    "claims": {
+      "summary.0": {
+        "status": "supported",
+        "quote": "The sickle-shaped cells can also stick to vessel walls, causing a blockage that slows or stops the flow of blood.",
+        "source": 0
+      },
+      "key_points.0": {
+        "status": "not_found"
+      },
+      "key_points.1": {
+        "status": "not_found"
+      },
+      "key_points.2": {
+        "status": "not_found"
+      },
+      "key_points.3": {
+        "status": "not_found"
+      },
+      "sections.pathophysiology.0": {
+        "status": "not_found"
+      },
+      "sections.pathophysiology.1": {
+        "status": "not_found"
+      },
+      "sections.pathophysiology.2": {
+        "status": "not_found"
+      },
+      "sections.pathophysiology.3": {
+        "status": "not_found"
+      },
+      "sections.risk_factors.0": {
+        "status": "not_found"
+      },
+      "sections.risk_factors.1": {
+        "status": "not_found"
+      },
+      "sections.risk_factors.2": {
+        "status": "supported",
+        "quote": "GBS may follow infection with Campylobacter jejuni or influenza viruses such as H1N1, and on rare occasions, vaccinations for the flu may lead to the development of GBS (Centers for Disease Control and Prevention, 2023).",
+        "source": 1
+      },
+      "sections.risk_factors.3": {
+        "status": "not_found"
+      },
+      "sections.signs_symptoms.0": {
+        "status": "not_found"
+      },
+      "sections.signs_symptoms.1": {
+        "status": "not_found"
+      },
+      "sections.signs_symptoms.2": {
+        "status": "not_found"
+      },
+      "sections.signs_symptoms.3": {
+        "status": "not_found"
+      },
+      "sections.diagnostics.0": {
+        "status": "not_found"
+      },
+      "sections.diagnostics.1": {
+        "status": "not_found"
+      },
+      "sections.diagnostics.2": {
+        "status": "not_found"
+      },
+      "sections.diagnostics.3": {
+        "status": "not_found"
+      },
+      "sections.treatment.0": {
+        "status": "not_found"
+      },
+      "sections.treatment.1": {
+        "status": "not_found"
+      },
+      "sections.treatment.2": {
+        "status": "not_found"
+      },
+      "sections.treatment.3": {
+        "status": "not_found"
+      },
+      "sections.treatment.4": {
+        "status": "not_found"
+      },
+      "sections.complications.0": {
+        "status": "not_found"
+      },
+      "sections.complications.1": {
+        "status": "not_found"
+      },
+      "sections.complications.2": {
+        "status": "not_found"
+      },
+      "sections.complications.3": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.0": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.1": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.2": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.3": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.4": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.0": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.1": {
+        "status": "supported",
+        "quote": "Thus, patients with meningitis need immediate medical attention.",
+        "source": 1
+      },
+      "sections.patient_teaching.2": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.3": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.4": {
+        "status": "not_found"
+      }
+    }
+  }
+}
