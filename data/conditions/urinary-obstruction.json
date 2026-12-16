@@ -1,0 +1,484 @@
+{
+  "id": "urinary-obstruction",
+  "category": "conditions",
+  "areas": [],
+  "es": {
+    "term": "Obstrucción urinaria",
+    "aliases": [
+      "obstrucción urinaria",
+      "obstruccion",
+      "retención urinaria",
+      "obstrucción del tracto urinario",
+      "obstrucción del uréter",
+      "obstrucción vesical"
+    ],
+    "summary": "Bloqueo parcial o total del flujo de orina que impide el vaciado normal de la vejiga o los uréteres.",
+    "key_points": [
+      "Puede ser mecánica (cálculos, tumor) o funcional (espasmo, hipertrofia prostática).",
+      "Produce retención urinaria, distensión vesical y riesgo de infección.",
+      "Diagnóstico se basa en historia, examen físico y estudios de imagen.",
+      "El tratamiento incluye desobstrucción, cateterismo y manejo de la causa subyacente."
+    ],
+    "sections": {
+      "pathophysiology": [
+        "Obstrucción impide el flujo de orina desde los riñones hasta la vejiga.",
+        "Aumento de presión hidrostática en uréteres y pelvis renal.",
+        "Distensión vesical lleva a disminución del vaciamiento y posible daño renal.",
+        "Estasis favorece proliferación bacteriana y riesgo de infección."
+      ],
+      "risk_factors": [
+        "Cálculos renales o ureterales.",
+        "Hiperplasia prostática benigna (hombres >50 años).",
+        "Tumores de vejiga, próstata o cuello uterino.",
+        "Estenosis uretral por trauma o cirugía previa."
+      ],
+      "signs_symptoms": [
+        "Disuria, sensación de vaciado incompleto.",
+        "Dolor suprapúbico o lumbar, a veces colico renal.",
+        "Palpación de vejiga distendida (>400 mL).",
+        "Fiebre y escalofríos si hay infección asociada."
+      ],
+      "diagnostics": [
+        "Ecografía renal y vesical: muestra hidronefrosis y volumen vesical.",
+        "Urografía intravenosa o tomografía para localizar nivel de obstrucción.",
+        "Análisis de orina: leucocitos, nitritos, posible bacteriuria.",
+        "Creatinina y BUN: elevación indica compromiso renal."
+      ],
+      "treatment": [
+        "Cateterismo vesical de alivio inmediato.",
+        "Litotricia o ureteroscopia para eliminar cálculos.",
+        "Resección transuretral de próstata (RTUP) en HBP.",
+        "Antibióticos según cultivo si hay infección."
+      ],
+      "complications": [
+        "Infección del tracto urinario y pielonefritis.",
+        "Hidronefrosis crónica → insuficiencia renal.",
+        "Ruptura vesical por sobredistensión.",
+        "Hipertensión y desequilibrio electrolítico."
+      ],
+      "nursing_care": [
+        "Evaluar patrón de eliminación: frecuencia, volumen, dolor.",
+        "Monitorear ingesta y salida de líquidos (ml/24 h).",
+        "Observar signos de infección: fiebre, leucocitosis.",
+        "Mantener catéter en posición estéril y registrar drenaje.",
+        "Evaluar distensión vesical mediante palpación y ecografía."
+      ],
+      "patient_teaching": [
+        "Explicar la importancia de vaciar la vejiga completamente.",
+        "Instruir sobre signos de retención o infección y cuándo buscar ayuda.",
+        "Fomentar hidratación adecuada (≈30 mL/kg/día).",
+        "Enseñar técnica de cateterismo intermitente si es indicado."
+      ]
+    },
+    "care_plans": [
+      {
+        "diagnosis": "Riesgo de déficit de volumen de líquidos",
+        "type": "risk",
+        "related_to": [
+          "obstrucción urinaria",
+          "retención vesical",
+          "disminución del vaciado",
+          "dolor suprapúbico que limita ingesta"
+        ],
+        "evidenced_by": [],
+        "outcomes": [
+          "Balance hídrico: mantener ingesta y salida de líquidos dentro de ±500 mL/24 h",
+          "Hidratación: peso corporal estable (variación <1 kg en 24 h)",
+          "Función renal: creatinina <1.2 mg/dL"
+        ],
+        "interventions": [
+          {
+            "action": "Registrar ingesta y salida de líquidos cada 8 h",
+            "rationale": "Permite detectar déficit o exceso de volumen rápidamente."
+          },
+          {
+            "action": "Evaluar distensión vesical y vaciado completo antes y después del cateterismo",
+            "rationale": "Asegura que la obstrucción no impida la eliminación adecuada."
+          },
+          {
+            "action": "Fomentar consumo de al menos 30 mL/kg/día de agua, salvo contraindicación",
+            "rationale": "Mantiene la hidratación y reduce la viscosidad de la orina."
+          },
+          {
+            "action": "Notificar al médico si la salida de orina <30 mL/h o si hay aumento de creatinina",
+            "rationale": "Previene daño renal por retención prolongada."
+          },
+          {
+            "action": "Revisar y mantener la permeabilidad del catéter, cambiándolo según protocolo",
+            "rationale": "Evita obstrucción del catéter y reduce riesgo de infección."
+          }
+        ]
+      },
+      {
+        "diagnosis": "Riesgo de infección",
+        "type": "risk",
+        "related_to": [
+          "obstrucción urinaria",
+          "cateterismo vesical",
+          "estasis urinaria",
+          "procedimientos invasivos"
+        ],
+        "evidenced_by": [],
+        "outcomes": [
+          "Ausencia de fiebre (>38 °C) y leucocitosis durante la hospitalización",
+          "Orina clara, sin leucocitos ni bacterias en cultivo",
+          "Pielonefritis: creatinina estable"
+        ],
+        "interventions": [
+          {
+            "action": "Mantener técnica aséptica al insertar o manipular catéteres",
+            "rationale": "Reduce la introducción de microorganismos en el tracto urinario."
+          },
+          {
+            "action": "Realizar higiene perineal antes y después de la micción o cateterismo",
+            "rationale": "Disminuye la colonización bacteriana de la zona genital."
+          },
+          {
+            "action": "Observar cambios en color, turbidez y olor de la orina",
+            "rationale": "Detecta tempranamente signos de infección urinaria."
+          },
+          {
+            "action": "Tomar muestra de orina para cultivo si aparecen síntomas de infección",
+            "rationale": "Permite iniciar antibiótico dirigido según sensibilidad."
+          },
+          {
+            "action": "Educar al paciente sobre la importancia de vaciar la vejiga cada 3‑4 h",
+            "rationale": "Previene estasis y proliferación bacteriana."
+          }
+        ]
+      }
+    ]
+  },
+  "en": {
+    "term": "Urinary obstruction",
+    "aliases": [
+      "urinary obstruction",
+      "obstruction",
+      "urinary retention",
+      "urinary tract obstruction",
+      "ureter obstruction",
+      "bladder obstruction"
+    ],
+    "summary": "Partial or total blockage of urine flow that prevents normal emptying of the bladder or ureters.",
+    "key_points": [
+      "Can be mechanical (stones, tumor) or functional (spasm, prostate hypertrophy).",
+      "Causes urinary retention, bladder distension and risk of infection.",
+      "Diagnosis is based on history, physical exam and imaging studies.",
+      "Treatment includes decompression, catheterization and management of the underlying cause."
+    ],
+    "sections": {
+      "pathophysiology": [
+        "Obstruction prevents urine flow from the kidneys to the bladder.",
+        "Increased hydrostatic pressure in ureters and renal pelvis.",
+        "Bladder distension leads to decreased emptying and possible renal damage.",
+        "Stasis promotes bacterial proliferation and infection risk."
+      ],
+      "risk_factors": [
+        "Renal or ureteral stones.",
+        "Benign prostatic hyperplasia (men >50 years).",
+        "Bladder, prostate or cervical cancers.",
+        "Urethral stenosis from trauma or prior surgery."
+      ],
+      "signs_symptoms": [
+        "Dysuria, sensation of incomplete voiding.",
+        "Suprapubic or lumbar pain, sometimes renal colic.",
+        "Palpation of a distended bladder (>400 mL).",
+        "Fever and chills if infection is present."
+      ],
+      "diagnostics": [
+        "Renal and bladder ultrasound: shows hydronephrosis and bladder volume.",
+        "Intravenous urography or CT to locate level of obstruction.",
+        "Urinalysis: leukocytes, nitrites, possible bacteriuria.",
+        "Creatinine and BUN: elevation indicates renal compromise."
+      ],
+      "treatment": [
+        "Immediate bladder catheterization for relief.",
+        "Lithotripsy or ureteroscopy to remove stones.",
+        "Transurethral resection of the prostate (TURP) for BPH.",
+        "Antibiotics based on culture if infection is present."
+      ],
+      "complications": [
+        "Urinary tract infection and pyelonephritis.",
+        "Chronic hydronephrosis → renal failure.",
+        "Bladder rupture from overdistension.",
+        "Hypertension and electrolyte imbalance."
+      ],
+      "nursing_care": [
+        "Assess elimination pattern: frequency, volume, pain.",
+        "Monitor intake and output (mL/24 h).",
+        "Observe signs of infection: fever, leukocytosis.",
+        "Maintain catheter in sterile position and record drainage.",
+        "Assess bladder distension by palpation and ultrasound."
+      ],
+      "patient_teaching": [
+        "Explain the importance of fully emptying the bladder.",
+        "Instruct on signs of retention or infection and when to seek help.",
+        "Encourage adequate hydration (≈30 mL/kg/day).",
+        "Teach intermittent catheterization technique if indicated."
+      ]
+    },
+    "care_plans": [
+      {
+        "diagnosis": "Risk for deficient fluid volume",
+        "type": "risk",
+        "related_to": [
+          "urinary obstruction",
+          "urinary retention",
+          "reduced voiding",
+          "suprapubic pain limiting intake"
+        ],
+        "evidenced_by": [],
+        "outcomes": [
+          "Fluid balance: maintain intake and output within ±500 mL/24 h",
+          "Hydration: stable body weight (variation <1 kg in 24 h)",
+          "Renal function: creatinine <1.2 mg/dL"
+        ],
+        "interventions": [
+          {
+            "action": "Record intake and output every 8 h",
+            "rationale": "Allows rapid detection of deficit or excess volume."
+          },
+          {
+            "action": "Assess bladder distension and complete voiding before and after catheterization",
+            "rationale": "Ensures obstruction does not impede adequate elimination."
+          },
+          {
+            "action": "Encourage consumption of at least 30 mL/kg/day of water, unless contraindicated",
+            "rationale": "Maintains hydration and reduces urine viscosity."
+          },
+          {
+            "action": "Notify the physician if urine output <30 mL/h or if creatinine rises",
+            "rationale": "Prevents renal damage from prolonged retention."
+          },
+          {
+            "action": "Review and maintain catheter patency, changing per protocol",
+            "rationale": "Prevents catheter obstruction and reduces infection risk."
+          }
+        ]
+      },
+      {
+        "diagnosis": "Risk for infection",
+        "type": "risk",
+        "related_to": [
+          "urinary obstruction",
+          "bladder catheterization",
+          "urinary stasis",
+          "invasive procedures"
+        ],
+        "evidenced_by": [],
+        "outcomes": [
+          "Absence of fever (>38 °C) and leukocytosis during hospitalization",
+          "Clear urine, no leukocytes or bacteria on culture",
+          "Pyelonephritis: stable creatinine"
+        ],
+        "interventions": [
+          {
+            "action": "Maintain aseptic technique when inserting or manipulating catheters",
+            "rationale": "Reduces introduction of microorganisms into the urinary tract."
+          },
+          {
+            "action": "Perform perineal hygiene before and after voiding or catheterization",
+            "rationale": "Decreases bacterial colonization of the genital area."
+          },
+          {
+            "action": "Observe changes in color, turbidity and odor of urine",
+            "rationale": "Detects early signs of urinary infection."
+          },
+          {
+            "action": "Obtain urine sample for culture if infection symptoms appear",
+            "rationale": "Allows initiation of targeted antibiotic therapy based on sensitivity."
+          },
+          {
+            "action": "Educate the patient on the importance of emptying the bladder every 3‑4 h",
+            "rationale": "Prevents stasis and bacterial proliferation."
+          }
+        ]
+      }
+    ]
+  },
+  "related": [
+    "urinary-retention",
+    "hydronephrosis",
+    "acute-kidney-injury",
+    "bladder-outlet-obstruction"
+  ],
+  "sources": [
+    {
+      "name": "MedlinePlus: Bladder Diseases",
+      "publisher": "National Library of Medicine",
+      "url": "https://medlineplus.gov/bladderdiseases.html",
+      "lang": "en"
+    },
+    {
+      "name": "Fundamentals of Nursing: Factors Affecting Urinary Elimination",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/fundamentals-nursing/pages/26-3-factors-affecting-urinary-elimination",
+      "lang": "en",
+      "license": {
+        "name": "CC BY-NC-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+      }
+    },
+    {
+      "name": "Fundamentals of Nursing: The Nurse’s Role in Urinary Elimination",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/fundamentals-nursing/pages/26-4-the-nurses-role-in-urinary-elimination",
+      "lang": "en",
+      "license": {
+        "name": "CC BY-NC-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+      }
+    }
+  ],
+  "ai_drafted": true,
+  "verified": false,
+  "updated": "2026-12-16",
+  "factcheck": {
+    "checked": "2026-12-16",
+    "model": "qwen/qwen3.8-27b",
+    "counts": {
+      "supported": 10,
+      "not_found": 27,
+      "contradicted": 1,
+      "total": 38
+    },
+    "claims": {
+      "summary.0": {
+        "status": "supported",
+        "quote": "In the case of prostate enlargement, urinary retention may occur because of a blockage that partially or fully prevents the flow of urine ( Figure 26.8 ) or because the bladder is unable to create a strong enough force to expel all the urine.",
+        "source": 2
+      },
+      "key_points.0": {
+        "status": "not_found"
+      },
+      "key_points.1": {
+        "status": "supported",
+        "quote": "In addition to causing discomfort, urinary retention increases the patient’s risk for developing a UTI.",
+        "source": 2
+      },
+      "key_points.2": {
+        "status": "supported",
+        "quote": "Healthcare providers employ a multifaceted approach, considering medical history, physical examinations, diagnostic tests, and patient-reported cues to gain insights into the complexities of urinary issues.",
+        "source": 2
+      },
+      "key_points.3": {
+        "status": "supported",
+        "quote": "Prompt recognition allows healthcare professionals to implement appropriate interventions, such as catheterization or medications, and to address the underlying cause, preventing potential complications associated with prolonged urinary retention, such as UTIs or kidney damage.",
+        "source": 2
+      },
+      "sections.pathophysiology.0": {
+        "status": "contradicted",
+        "quote": "Postrenal AKI results from obstruction of the urinary tract, preventing urine from being expelled from the body, causing a buildup of pressure and subsequent kidney damage.",
+        "source": 1
+      },
+      "sections.pathophysiology.1": {
+        "status": "not_found"
+      },
+      "sections.pathophysiology.2": {
+        "status": "not_found"
+      },
+      "sections.pathophysiology.3": {
+        "status": "not_found"
+      },
+      "sections.risk_factors.0": {
+        "status": "supported",
+        "quote": "Causes include ureteral obstruction due to kidney stones, tumors, or strictures; bladder outlet obstruction often caused by BPH in men; and urethral obstruction due to strictures or congenital abnormalities leading to blocked urine flow.",
+        "source": 1
+      },
+      "sections.risk_factors.1": {
+        "status": "not_found"
+      },
+      "sections.risk_factors.2": {
+        "status": "not_found"
+      },
+      "sections.risk_factors.3": {
+        "status": "not_found"
+      },
+      "sections.signs_symptoms.0": {
+        "status": "not_found"
+      },
+      "sections.signs_symptoms.1": {
+        "status": "not_found"
+      },
+      "sections.signs_symptoms.2": {
+        "status": "not_found"
+      },
+      "sections.signs_symptoms.3": {
+        "status": "not_found"
+      },
+      "sections.diagnostics.0": {
+        "status": "not_found"
+      },
+      "sections.diagnostics.1": {
+        "status": "not_found"
+      },
+      "sections.diagnostics.2": {
+        "status": "not_found"
+      },
+      "sections.diagnostics.3": {
+        "status": "not_found"
+      },
+      "sections.treatment.0": {
+        "status": "supported",
+        "quote": "Noninvasive methods like ultrasound are generally preferred when appropriate; however, catheterization may be necessary in certain situations, especially when a more accurate measurement is required or when immediate relief is needed in cases of significant urinary retention .",
+        "source": 2
+      },
+      "sections.treatment.1": {
+        "status": "not_found"
+      },
+      "sections.treatment.2": {
+        "status": "supported",
+        "quote": "A surgery called transurethral resection of the prostate (TURP) may be performed to treat urinary retention caused by an enlarged prostate that is not responsive to medication.",
+        "source": 2
+      },
+      "sections.treatment.3": {
+        "status": "not_found"
+      },
+      "sections.complications.0": {
+        "status": "supported",
+        "quote": "A urinary tract infection (UTI) is a bacterial infection affecting any part of the urinary system; a UTI that affects the kidneys is called pyelonephritis .",
+        "source": 1
+      },
+      "sections.complications.1": {
+        "status": "not_found"
+      },
+      "sections.complications.2": {
+        "status": "not_found"
+      },
+      "sections.complications.3": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.0": {
+        "status": "supported",
+        "quote": "When assessing a patient for urinary retention, healthcare providers may inquire about the frequency and volume of urination , the presence of straining during voiding, and any associated pain or discomfort.",
+        "source": 2
+      },
+      "sections.nursing_care.1": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.2": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.3": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.4": {
+        "status": "supported",
+        "quote": "Physical examination techniques, such as palpation of the lower abdomen for a palpable and distended bladder, and percussion to assess for dullness, can aid in diagnosing urinary retention .",
+        "source": 2
+      },
+      "sections.patient_teaching.0": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.1": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.2": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.3": {
+        "status": "not_found"
+      }
+    }
+  }
+}

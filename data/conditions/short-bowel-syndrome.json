@@ -1,0 +1,486 @@
+{
+  "id": "short-bowel-syndrome",
+  "category": "conditions",
+  "areas": [],
+  "es": {
+    "term": "Síndrome de intestino corto (SIC)",
+    "aliases": [
+      "intestino corto",
+      "síndrome de intestino corto",
+      "sic",
+      "short bowel",
+      "malabsorción"
+    ],
+    "summary": "Pérdida significativa de longitud del intestino delgado que reduce la capacidad de absorción de nutrientes y líquidos.",
+    "key_points": [
+      "Se produce tras resección >50 % del intestino delgado.",
+      "Causa diarrea crónica, pérdida de peso y deshidratación.",
+      "El manejo incluye dieta especializada y, a veces, nutrición parenteral.",
+      "Complicaciones frecuentes: desequilibrio electrolítico y daño hepático por nutrición parenteral."
+    ],
+    "sections": {
+      "pathophysiology": [
+        "Resección extensa disminuye la superficie de absorción.",
+        "Adaptación intestinal limitada cuando la longitud residual <200 cm.",
+        "Malabsorción de macronutrientes, electrolitos y vitaminas.",
+        "Pérdida de líquidos y electrolitos a través de diarrea osmótica."
+      ],
+      "risk_factors": [
+        "Enfermedad de Crohn con resección múltiple.",
+        "Isquemia mesentérica aguda.",
+        "Trauma abdominal con resección intestinal.",
+        "Atresia congénita o malformaciones que requieren resección."
+      ],
+      "signs_symptoms": [
+        "Diarrea acuosa >3 veces/día.",
+        "Pérdida de peso ≥10 % en 6 meses.",
+        "Deshidratación: turgor cutáneo disminuido, presión arterial baja.",
+        "Esteatorrea y gases abdominales."
+      ],
+      "diagnostics": [
+        "Análisis de heces: grasa >5 % (esteatorrea).",
+        "Electrolitos séricos: Na⁺ y K⁺ bajos, bicarbonato ↓.",
+        "Albúmina sérica <3.5 g/dL y prealbúmina ↓.",
+        "Imagenología (TC/MR enterografía) para medir longitud residual."
+      ],
+      "treatment": [
+        "Dieta alta en calorías, proteínas y carbohidratos complejos.",
+        "Suplementos de vitaminas liposolubles (A, D, E, K).",
+        "Triglicéridos de cadena media (TCM) para absorción directa.",
+        "Nutrición parenteral total (NPT) si ingesta oral insuficiente.",
+        "Procedimientos quirúrgicos de alargamiento intestinal cuando sea posible."
+      ],
+      "complications": [
+        "Deshidratación y choque hipovolémico.",
+        "Desequilibrio electrolítico (hiponatremia, hipopotasemia).",
+        "Insuficiencia renal aguda por pérdida de líquidos.",
+        "Esteatosis hepática y colangitis asociada a NPT prolongada.",
+        "Osteopenia por deficiencia de vitamina D y calcio."
+      ],
+      "nursing_care": [
+        "Monitorear ingesta y salida de líquidos cada 8 h.",
+        "Evaluar peso diario y turgor cutáneo.",
+        "Controlar frecuencia y consistencia de deposiciones.",
+        "Revisar resultados de electrolitos y albúmina cada 24 h.",
+        "Mantener acceso venoso central si se administra NPT.",
+        "Posicionar al paciente en decúbito supino parcial para evitar aspiración."
+      ],
+      "patient_teaching": [
+        "Seguir dieta alta en calorías y tomar suplementos según indicación.",
+        "Beber soluciones de rehidratación oral después de cada evacuación.",
+        "Reconocer signos de deshidratación y buscar atención inmediata.",
+        "Importancia de la adherencia a controles de laboratorio.",
+        "Cómo almacenar y administrar suplementos de vitaminas y TCM."
+      ]
+    },
+    "care_plans": [
+      {
+        "diagnosis": "Déficit de volumen de líquidos",
+        "type": "actual",
+        "related_to": [
+          "diarrea crónica",
+          "pérdida de electrolitos",
+          "resección extensa del intestino delgado"
+        ],
+        "evidenced_by": [
+          "diarrea >3 veces/día",
+          "turgor cutáneo disminuido",
+          "peso corporal ↓",
+          "presión arterial baja"
+        ],
+        "outcomes": [
+          "Balance hídrico: mantener ingesta y salida de líquidos equilibrada (I/O ±100 mL) en 48 h",
+          "Peso corporal: mantener peso estable (variación <2 % en 1 semana)"
+        ],
+        "interventions": [
+          {
+            "action": "Registrar ingesta y salida de líquidos cada 4 h",
+            "rationale": "Permite detectar déficit hídrico temprano y ajustar reposición."
+          },
+          {
+            "action": "Evaluar turgor cutáneo y mucosas cada turno",
+            "rationale": "Indicadores rápidos de hidratación."
+          },
+          {
+            "action": "Administrar soluciones de rehidratación oral según orden",
+            "rationale": "Reemplaza pérdidas de agua y electrolitos de forma segura."
+          },
+          {
+            "action": "Colaborar con el médico para iniciar fluidos intravenosos si I/O negativo >500 mL/24 h",
+            "rationale": "Corrige déficit de volumen rápidamente."
+          },
+          {
+            "action": "Educar al paciente sobre signos de deshidratación y cuándo buscar ayuda",
+            "rationale": "Fomenta autocuidado y prevención de complicaciones."
+          }
+        ]
+      },
+      {
+        "diagnosis": "Riesgo de desequilibrio electrolítico",
+        "type": "risk",
+        "related_to": [
+          "diarrea persistente",
+          "malabsorción de sodio y potasio",
+          "uso de diuréticos",
+          "pérdida de bicarbonato por esteatorrea"
+        ],
+        "evidenced_by": [],
+        "outcomes": [
+          "Electrolitos séricos: mantener Na⁺ 135‑145 mEq/L y K⁺ 3.5‑5.0 mEq/L en 72 h",
+          "Signos neuromusculares: ausencia de calambres o debilidad muscular"
+        ],
+        "interventions": [
+          {
+            "action": "Obtener y registrar niveles de Na⁺, K⁺, Cl⁻ y bicarbonato cada 24 h",
+            "rationale": "Detecta alteraciones antes de que se manifiesten clínicamente."
+          },
+          {
+            "action": "Evaluar neuromuscular: fuerza, reflejos y presencia de calambres cada turno",
+            "rationale": "Los cambios pueden indicar desequilibrio electrolítico."
+          },
+          {
+            "action": "Administrar soluciones electrolíticas orales o IV según prescripción",
+            "rationale": "Corrige déficits específicos de sodio, potasio o bicarbonato."
+          },
+          {
+            "action": "Instruir al paciente sobre alimentos ricos en potasio y sodio adecuados a su condición",
+            "rationale": "Apoya la reposición natural de electrolitos."
+          },
+          {
+            "action": "Monitorear signos de sobrecarga hídrica (edema, crepitaciones) al reponer electrolitos",
+            "rationale": "Previene complicaciones de exceso de fluidos."
+          }
+        ]
+      }
+    ]
+  },
+  "en": {
+    "term": "Short Bowel Syndrome (SBS)",
+    "aliases": [
+      "short bowel",
+      "short bowel syndrome",
+      "sbs"
+    ],
+    "summary": "Significant loss of small intestine length that reduces the capacity to absorb nutrients and fluids.",
+    "key_points": [
+      "Occurs after resection of >50% of the small intestine.",
+      "Causes chronic diarrhea, weight loss, and dehydration.",
+      "Management includes specialized diet and, sometimes, parenteral nutrition.",
+      "Common complications: electrolyte imbalance and liver injury from parenteral nutrition."
+    ],
+    "sections": {
+      "pathophysiology": [
+        "Extensive resection decreases absorptive surface.",
+        "Limited intestinal adaptation when residual length <200 cm.",
+        "Malabsorption of macronutrients, electrolytes, and vitamins.",
+        "Loss of fluids and electrolytes through osmotic diarrhea."
+      ],
+      "risk_factors": [
+        "Crohn disease with multiple resections.",
+        "Acute mesenteric ischemia.",
+        "Abdominal trauma with intestinal resection.",
+        "Congenital atresia or malformations requiring resection."
+      ],
+      "signs_symptoms": [
+        "Watery diarrhea >3 times/day.",
+        "Weight loss ≥10% in 6 months.",
+        "Dehydration: decreased skin turgor, low blood pressure.",
+        "Steatorrhea and abdominal gas."
+      ],
+      "diagnostics": [
+        "Stool analysis: fat >5% (steatorrhea).",
+        "Serum electrolytes: low Na⁺ and K⁺, low bicarbonate.",
+        "Serum albumin <3.5 g/dL and prealbumin ↓.",
+        "Imaging (CT/MR enterography) to measure residual length."
+      ],
+      "treatment": [
+        "High-calorie, protein, and complex carbohydrate diet.",
+        "Lipid-soluble vitamin supplements (A, D, E, K).",
+        "Medium-chain triglycerides (MCT) for direct absorption.",
+        "Total parenteral nutrition (TPN) if oral intake insufficient.",
+        "Surgical intestinal lengthening procedures when possible."
+      ],
+      "complications": [
+        "Dehydration and hypovolemic shock.",
+        "Electrolyte imbalance (hyponatremia, hypokalemia).",
+        "Acute renal failure from fluid loss.",
+        "Hepatic steatosis and cholangitis associated with prolonged TPN.",
+        "Osteopenia from vitamin D and calcium deficiency."
+      ],
+      "nursing_care": [
+        "Monitor fluid intake and output every 8 h.",
+        "Assess daily weight and skin turgor.",
+        "Track frequency and consistency of stools.",
+        "Review electrolyte and albumin results every 24 h.",
+        "Maintain central venous access if TPN is administered.",
+        "Position patient in partial supine to prevent aspiration."
+      ],
+      "patient_teaching": [
+        "Follow high-calorie diet and take supplements as prescribed.",
+        "Drink oral rehydration solutions after each bowel movement.",
+        "Recognize dehydration signs and seek immediate care.",
+        "Importance of adherence to lab monitoring.",
+        "How to store and administer vitamin and MCT supplements."
+      ]
+    },
+    "care_plans": [
+      {
+        "diagnosis": "Deficient fluid volume",
+        "type": "actual",
+        "related_to": [
+          "chronic diarrhea",
+          "electrolyte loss",
+          "extensive small intestine resection"
+        ],
+        "evidenced_by": [
+          "diarrhea >3 times/day",
+          "decreased skin turgor",
+          "weight loss",
+          "low blood pressure"
+        ],
+        "outcomes": [
+          "Fluid balance: maintain intake and output within ±100 mL in 48 h",
+          "Weight: maintain stable weight (variation <2% in 1 week)"
+        ],
+        "interventions": [
+          {
+            "action": "Record fluid intake and output every 4 h",
+            "rationale": "Detect early fluid deficit and adjust replacement."
+          },
+          {
+            "action": "Assess skin turgor and mucous membranes each shift",
+            "rationale": "Rapid hydration indicators."
+          },
+          {
+            "action": "Administer oral rehydration solutions as ordered",
+            "rationale": "Safely replace water and electrolytes lost."
+          },
+          {
+            "action": "Collaborate with physician to initiate IV fluids if I/O negative >500 mL/24 h",
+            "rationale": "Rapidly correct volume deficit."
+          },
+          {
+            "action": "Educate patient on dehydration signs and when to seek help",
+            "rationale": "Promotes self-care and complication prevention."
+          }
+        ]
+      },
+      {
+        "diagnosis": "Risk for electrolyte imbalance",
+        "type": "risk",
+        "related_to": [
+          "persistent diarrhea",
+          "sodium and potassium malabsorption",
+          "diuretic use",
+          "bicarbonate loss from steatorrhea"
+        ],
+        "evidenced_by": [],
+        "outcomes": [
+          "Serum electrolytes: maintain Na⁺ 135‑145 mEq/L and K⁺ 3.5‑5.0 mEq/L in 72 h",
+          "Neuromuscular signs: absence of cramps or muscle weakness"
+        ],
+        "interventions": [
+          {
+            "action": "Obtain and record Na⁺, K⁺, Cl⁻, and bicarbonate levels every 24 h",
+            "rationale": "Detect changes before clinical manifestation."
+          },
+          {
+            "action": "Assess neuromuscular status: strength, reflexes, cramps each shift",
+            "rationale": "Changes may indicate electrolyte imbalance."
+          },
+          {
+            "action": "Administer oral or IV electrolyte solutions per prescription",
+            "rationale": "Correct specific sodium, potassium, or bicarbonate deficits."
+          },
+          {
+            "action": "Instruct patient on potassium and sodium-rich foods appropriate to condition",
+            "rationale": "Supports natural electrolyte replenishment."
+          },
+          {
+            "action": "Monitor signs of fluid overload (edema, crackles) when replacing electrolytes",
+            "rationale": "Prevents fluid overload complications."
+          }
+        ]
+      }
+    ]
+  },
+  "related": [
+    "malabsorption",
+    "nutrient-deficiency",
+    "electrolyte-imbalance",
+    "parenteral-nutrition"
+  ],
+  "sources": [
+    {
+      "name": "MedlinePlus: Malabsorption Syndromes",
+      "publisher": "National Library of Medicine",
+      "url": "https://medlineplus.gov/malabsorptionsyndromes.html",
+      "lang": "en"
+    },
+    {
+      "name": "Fundamentals of Nursing: Factors Affecting Bowel Elimination",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/fundamentals-nursing/pages/27-2-factors-affecting-bowel-elimination",
+      "lang": "en",
+      "license": {
+        "name": "CC BY-NC-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+      }
+    },
+    {
+      "name": "Fundamentals of Nursing: Diagnostic Evaluation",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/fundamentals-nursing/pages/27-3-diagnostic-evaluation",
+      "lang": "en",
+      "license": {
+        "name": "CC BY-NC-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+      }
+    }
+  ],
+  "ai_drafted": true,
+  "verified": false,
+  "updated": "2026-12-16",
+  "factcheck": {
+    "checked": "2026-12-16",
+    "model": "qwen/qwen3.8-27b",
+    "counts": {
+      "supported": 2,
+      "not_found": 40,
+      "contradicted": 0,
+      "total": 42
+    },
+    "claims": {
+      "summary.0": {
+        "status": "not_found"
+      },
+      "key_points.0": {
+        "status": "not_found"
+      },
+      "key_points.1": {
+        "status": "not_found"
+      },
+      "key_points.2": {
+        "status": "not_found"
+      },
+      "key_points.3": {
+        "status": "not_found"
+      },
+      "sections.pathophysiology.0": {
+        "status": "not_found"
+      },
+      "sections.pathophysiology.1": {
+        "status": "not_found"
+      },
+      "sections.pathophysiology.2": {
+        "status": "not_found"
+      },
+      "sections.pathophysiology.3": {
+        "status": "not_found"
+      },
+      "sections.risk_factors.0": {
+        "status": "not_found"
+      },
+      "sections.risk_factors.1": {
+        "status": "not_found"
+      },
+      "sections.risk_factors.2": {
+        "status": "not_found"
+      },
+      "sections.risk_factors.3": {
+        "status": "not_found"
+      },
+      "sections.signs_symptoms.0": {
+        "status": "not_found"
+      },
+      "sections.signs_symptoms.1": {
+        "status": "not_found"
+      },
+      "sections.signs_symptoms.2": {
+        "status": "not_found"
+      },
+      "sections.signs_symptoms.3": {
+        "status": "not_found"
+      },
+      "sections.diagnostics.0": {
+        "status": "not_found"
+      },
+      "sections.diagnostics.1": {
+        "status": "not_found"
+      },
+      "sections.diagnostics.2": {
+        "status": "not_found"
+      },
+      "sections.diagnostics.3": {
+        "status": "not_found"
+      },
+      "sections.treatment.0": {
+        "status": "not_found"
+      },
+      "sections.treatment.1": {
+        "status": "not_found"
+      },
+      "sections.treatment.2": {
+        "status": "not_found"
+      },
+      "sections.treatment.3": {
+        "status": "not_found"
+      },
+      "sections.treatment.4": {
+        "status": "not_found"
+      },
+      "sections.complications.0": {
+        "status": "not_found"
+      },
+      "sections.complications.1": {
+        "status": "supported",
+        "quote": "Gastrointestinal bleeding, a complication of conditions like peptic ulcers or colorectal cancer, can lead to iron-deficiency anemia and subsequent electrolyte disturbances, including hypokalemia and hyponatremia, caused by blood loss and fluid shifts.",
+        "source": 2
+      },
+      "sections.complications.2": {
+        "status": "not_found"
+      },
+      "sections.complications.3": {
+        "status": "not_found"
+      },
+      "sections.complications.4": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.0": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.1": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.2": {
+        "status": "supported",
+        "quote": "It is common for infants to experience changes in bowel patterns during this transition period, such as increased frequency or changes in stool color or texture (American Academy of Pediatrics, 2021).",
+        "source": 1
+      },
+      "sections.nursing_care.3": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.4": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.5": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.0": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.1": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.2": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.3": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.4": {
+        "status": "not_found"
+      }
+    }
+  }
+}

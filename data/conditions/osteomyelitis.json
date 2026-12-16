@@ -1,0 +1,519 @@
+{
+  "id": "osteomyelitis",
+  "category": "conditions",
+  "areas": [],
+  "es": {
+    "term": "Osteomielitis",
+    "aliases": [
+      "osteomielitis",
+      "infeccion hueso",
+      "infeccion ósea",
+      "osteomielitis diabética",
+      "osteomielitis crónica"
+    ],
+    "summary": "Infección del tejido óseo, generalmente bacteriana, que puede originarse por vía hematógena o extensión de una herida.",
+    "key_points": [
+      "Frecuente en pacientes diabéticos, con mala circulación o traumatismo óseo.",
+      "Presenta dolor localizado, calor, edema y fiebre.",
+      "Diagnóstico mediante hemograma, PCR/ESR y estudios de imagen (rayos X, MRI).",
+      "Tratamiento combina antibióticos de amplio espectro y desbridamiento quirúrgico.",
+      "Complicaciones graves incluyen sepsis y pérdida de la extremidad."
+    ],
+    "sections": {
+      "pathophysiology": [
+        "Bacteria se introduce en el hueso por sangre o tejido adyacente.",
+        "Se produce inflamación, edema medular y necrosis ósea.",
+        "La respuesta inmune genera pus y aumento de presión intraósea.",
+        "Si no se controla, la infección se extiende a tejido blando y al torrente sanguíneo."
+      ],
+      "risk_factors": [
+        "Diabetes mellitus con neuropatía y úlceras del pie.",
+        "Mala perfusión periférica (arteriopatía).",
+        "Trauma óseo reciente o cirugía ortopédica.",
+        "Hemodiálisis o inmunosupresión.",
+        "Infección cutánea o de tejidos blandos adyacentes."
+      ],
+      "signs_symptoms": [
+        "Dolor óseo localizado que empeora con el movimiento.",
+        "Calor, rubor e hinchazón sobre el sitio afectado.",
+        "Fiebre ≥ 38 °C y escalofríos.",
+        "Pérdida de función del miembro afectado."
+      ],
+      "diagnostics": [
+        "Hemograma: leucocitosis > 10 000 mm³.",
+        "PCR y velocidad de sedimentación (VSG) elevadas.",
+        "Radiografía: erosión ósea y pérdida de la densidad.",
+        "MRI: mayor sensibilidad para detectar infección temprana.",
+        "Cultivo óseo o de exudado para identificar el microorganismo."
+      ],
+      "treatment": [
+        "Antibióticos intravenosos (p. ej., vancomicina, cefazolina) según cultivo.",
+        "Desbridamiento quirúrgico del tejido necrosado.",
+        "Control estricto de glucemia en pacientes diabéticos.",
+        "Terapia de soporte: hidratación y analgesia.",
+        "Inmovilización parcial del miembro para reducir dolor."
+      ],
+      "complications": [
+        "Sepsis sistémica y shock.",
+        "Necrosis ósea extensa y fractura patológica.",
+        "Pérdida de la extremidad (amputación).",
+        "Insuficiencia renal por nefrotoxicidad de antibióticos.",
+        "Formación de absceso crónico."
+      ],
+      "nursing_care": [
+        "Evaluar dolor usando escala numérica 0‑10 y localizar zona afectada.",
+        "Monitorear signos vitales cada 4 h; prestar atención a fiebre y taquicardia.",
+        "Observar y registrar cambios en la herida y edema.",
+        "Administrar antibióticos según prescripción y vigilar reacciones adversas.",
+        "Mantener el miembro elevado 30° para disminuir edema.",
+        "Preparar al paciente para posibles procedimientos quirúrgicos."
+      ],
+      "patient_teaching": [
+        "Importancia de cumplir el esquema completo de antibióticos.",
+        "Control diario de glucosa y cuidados de la úlcera del pie.",
+        "Señales de alarma: aumento de dolor, fiebre, enrojecimiento o supuración.",
+        "Mantener la zona limpia y seca; evitar presión prolongada.",
+        "Programar citas de seguimiento y estudios de imagen."
+      ]
+    },
+    "care_plans": [
+      {
+        "diagnosis": "Riesgo de infección",
+        "type": "risk",
+        "related_to": [
+          "diabetes mellitus",
+          "circulación periférica deficiente",
+          "lesión ósea reciente",
+          "hemodiálisis",
+          "úlcera diabética"
+        ],
+        "evidenced_by": [],
+        "outcomes": [
+          "Control de la infección: temperatura ≤ 37.5 °C durante 48 h.",
+          "Control de la infección: leucocitos ≤ 10,000 mm³ en dos controles."
+        ],
+        "interventions": [
+          {
+            "action": "Mantener técnica aséptica al manipular la herida y al administrar antibióticos.",
+            "rationale": "Previene la introducción de nuevos patógenos."
+          },
+          {
+            "action": "Monitorear temperatura cada 4 h y registrar valores.",
+            "rationale": "Detecta tempranamente signos de infección sistémica."
+          },
+          {
+            "action": "Evaluar y registrar signos de inflamación local (rubor, calor, edema).",
+            "rationale": "Permite identificar progresión de la infección."
+          },
+          {
+            "action": "Educar al paciente sobre la importancia de la higiene del pie y el control glucémico.",
+            "rationale": "Reduce factores de riesgo de nuevas infecciones."
+          },
+          {
+            "action": "Coordinar con el equipo médico la revisión de cultivos y ajuste de antibióticos.",
+            "rationale": "Asegura terapia dirigida y eficaz."
+          }
+        ]
+      },
+      {
+        "diagnosis": "Dolor agudo",
+        "type": "actual",
+        "related_to": [
+          "inflamación ósea",
+          "presión sobre hueso infectado"
+        ],
+        "evidenced_by": [
+          "dolor localizado",
+          "sensibilidad a la palpación",
+          "edema y calor en zona",
+          "fiebre"
+        ],
+        "outcomes": [
+          "Control del dolor: puntuación ≤ 3 en escala numérica de 0‑10 en 24 h.",
+          "Movilidad: paciente puede mover el miembro sin aumento significativo del dolor."
+        ],
+        "interventions": [
+          {
+            "action": "Administrar analgésicos según prescripción (p. ej., paracetamol, opioides leves).",
+            "rationale": "Alivia el dolor y facilita la movilización."
+          },
+          {
+            "action": "Aplicar compresas frías en la zona afectada 15 min, 3 veces al día.",
+            "rationale": "Reduce inflamación y sensación de calor."
+          },
+          {
+            "action": "Elevar el miembro afectado 30° para disminuir edema.",
+            "rationale": "Disminuye la presión sobre el hueso y alivia el dolor."
+          },
+          {
+            "action": "Enseñar técnicas de respiración profunda y relajación para disminuir la percepción del dolor.",
+            "rationale": "Modula la respuesta al dolor mediante control del estrés."
+          },
+          {
+            "action": "Evaluar la eficacia del analgesia cada 2 h y ajustar según necesidad.",
+            "rationale": "Garantiza un control adecuado del dolor."
+          }
+        ]
+      }
+    ]
+  },
+  "en": {
+    "term": "Osteomyelitis",
+    "aliases": [
+      "osteomyelitis",
+      "bone infection",
+      "osseous infection",
+      "diabetic osteomyelitis",
+      "chronic osteomyelitis"
+    ],
+    "summary": "Infection of bone tissue, usually bacterial, that can arise via hematogenous spread or extension from a wound.",
+    "key_points": [
+      "Common in diabetic patients, those with poor circulation or bone trauma.",
+      "Presents with localized pain, warmth, edema, and fever.",
+      "Diagnosis via complete blood count, CRP/ESR, and imaging studies (X‑ray, MRI).",
+      "Treatment combines broad‑spectrum antibiotics and surgical debridement.",
+      "Severe complications include sepsis and limb loss."
+    ],
+    "sections": {
+      "pathophysiology": [
+        "Bacteria enter bone through blood or adjacent tissue.",
+        "Inflammation, medullary edema, and bone necrosis occur.",
+        "The immune response generates pus and increases intra‑osseous pressure.",
+        "If uncontrolled, the infection spreads to soft tissue and bloodstream."
+      ],
+      "risk_factors": [
+        "Diabetes mellitus with neuropathy and foot ulcers.",
+        "Peripheral hypoperfusion (arteriopathy).",
+        "Recent bone trauma or orthopedic surgery.",
+        "Hemodialysis or immunosuppression.",
+        "Adjacent skin or soft‑tissue infection."
+      ],
+      "signs_symptoms": [
+        "Localized bone pain worsened by movement.",
+        "Warmth, redness, and swelling over the affected site.",
+        "Fever ≥ 38 °C and chills.",
+        "Loss of function of the affected limb."
+      ],
+      "diagnostics": [
+        "CBC: leukocytosis > 10,000 mm³.",
+        "Elevated CRP and ESR.",
+        "X‑ray: bone erosion and density loss.",
+        "MRI: higher sensitivity for early infection detection.",
+        "Bone or exudate culture to identify the organism."
+      ],
+      "treatment": [
+        "Intravenous antibiotics (e.g., vancomycin, cefazolin) per culture.",
+        "Surgical debridement of necrotic tissue.",
+        "Strict glucose control in diabetic patients.",
+        "Supportive therapy: hydration and analgesia.",
+        "Partial limb immobilization to reduce pain."
+      ],
+      "complications": [
+        "Systemic sepsis and shock.",
+        "Extensive bone necrosis and pathological fracture.",
+        "Limb loss (amputation).",
+        "Renal failure from antibiotic nephrotoxicity.",
+        "Chronic abscess formation."
+      ],
+      "nursing_care": [
+        "Assess pain using a 0‑10 numeric scale and locate the affected area.",
+        "Monitor vital signs every 4 h; watch for fever and tachycardia.",
+        "Observe and document wound and edema changes.",
+        "Administer antibiotics as prescribed and monitor for adverse reactions.",
+        "Keep the limb elevated 30° to reduce edema.",
+        "Prepare the patient for possible surgical procedures."
+      ],
+      "patient_teaching": [
+        "Importance of completing the full antibiotic regimen.",
+        "Daily glucose monitoring and foot ulcer care.",
+        "Warning signs: increased pain, fever, redness, or drainage.",
+        "Keep the area clean and dry; avoid prolonged pressure.",
+        "Schedule follow‑up appointments and imaging studies."
+      ]
+    },
+    "care_plans": [
+      {
+        "diagnosis": "Risk for infection",
+        "type": "risk",
+        "related_to": [
+          "diabetes mellitus",
+          "poor peripheral circulation",
+          "recent bone injury",
+          "hemodialysis",
+          "diabetic ulcer"
+        ],
+        "evidenced_by": [],
+        "outcomes": [
+          "Infection control: temperature ≤ 37.5 °C for 48 h.",
+          "Infection control: leukocytes ≤ 10,000 mm³ on two checks."
+        ],
+        "interventions": [
+          {
+            "action": "Maintain aseptic technique when handling the wound and administering antibiotics.",
+            "rationale": "Prevents introduction of new pathogens."
+          },
+          {
+            "action": "Monitor temperature every 4 h and record values.",
+            "rationale": "Detects early signs of systemic infection."
+          },
+          {
+            "action": "Assess and document local inflammation signs (redness, warmth, edema).",
+            "rationale": "Identifies progression of infection."
+          },
+          {
+            "action": "Educate the patient on foot hygiene and glucose control importance.",
+            "rationale": "Reduces risk factors for new infections."
+          },
+          {
+            "action": "Coordinate with the medical team for culture review and antibiotic adjustment.",
+            "rationale": "Ensures targeted and effective therapy."
+          }
+        ]
+      },
+      {
+        "diagnosis": "Acute pain",
+        "type": "actual",
+        "related_to": [
+          "bone inflammation",
+          "pressure on infected bone"
+        ],
+        "evidenced_by": [
+          "localized pain",
+          "palpation tenderness",
+          "edema and warmth in area",
+          "fever"
+        ],
+        "outcomes": [
+          "Pain control: score ≤ 3 on 0‑10 numeric scale within 24 h.",
+          "Mobility: patient can move the limb without significant pain increase."
+        ],
+        "interventions": [
+          {
+            "action": "Administer analgesics as prescribed (e.g., acetaminophen, mild opioids).",
+            "rationale": "Relieves pain and facilitates mobilization."
+          },
+          {
+            "action": "Apply cold compresses to the affected area 15 min, 3 times daily.",
+            "rationale": "Reduces inflammation and heat sensation."
+          },
+          {
+            "action": "Elevate the affected limb 30° to reduce edema.",
+            "rationale": "Decreases pressure on bone and eases pain."
+          },
+          {
+            "action": "Teach deep‑breathing and relaxation techniques to reduce pain perception.",
+            "rationale": "Modulates pain response through stress control."
+          },
+          {
+            "action": "Assess analgesia effectiveness every 2 h and adjust as needed.",
+            "rationale": "Ensures adequate pain control."
+          }
+        ]
+      }
+    ]
+  },
+  "related": [
+    "bone-infection",
+    "sepsis",
+    "diabetic-foot-ulcer"
+  ],
+  "sources": [
+    {
+      "name": "MedlinePlus: Bone Infections",
+      "publisher": "National Library of Medicine",
+      "url": "https://medlineplus.gov/boneinfections.html",
+      "lang": "en"
+    },
+    {
+      "name": "Clinical Nursing Skills: Wound Assessment",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/clinical-nursing-skills/pages/8-2-wound-assessment",
+      "lang": "en",
+      "license": {
+        "name": "CC BY-NC-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+      }
+    },
+    {
+      "name": "Fundamentals of Nursing: Collaborative Practice",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/fundamentals-nursing/pages/15-5-collaborative-practice",
+      "lang": "en",
+      "license": {
+        "name": "CC BY-NC-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+      }
+    }
+  ],
+  "ai_drafted": true,
+  "verified": false,
+  "updated": "2026-12-16",
+  "factcheck": {
+    "checked": "2026-12-16",
+    "model": "qwen/qwen3.8-27b",
+    "counts": {
+      "supported": 11,
+      "not_found": 34,
+      "contradicted": 0,
+      "total": 45
+    },
+    "claims": {
+      "summary.0": {
+        "status": "supported",
+        "quote": "The infections are usually bacterial, but can also be fungal. They may spread to the bone from nearby skin or muscles, or from another part of the body through the bloodstream.",
+        "source": 0
+      },
+      "key_points.0": {
+        "status": "supported",
+        "quote": "People who are at risk for bone infections include those with diabetes , poor circulation, or recent injury to the bone.",
+        "source": 0
+      },
+      "key_points.1": {
+        "status": "supported",
+        "quote": "Symptoms of bone infections include: Pain in the infected area Chills and fever Swelling, warmth, and redness",
+        "source": 0
+      },
+      "key_points.2": {
+        "status": "not_found"
+      },
+      "key_points.3": {
+        "status": "not_found"
+      },
+      "key_points.4": {
+        "status": "not_found"
+      },
+      "sections.pathophysiology.0": {
+        "status": "supported",
+        "quote": "They may spread to the bone from nearby skin or muscles, or from another part of the body through the bloodstream.",
+        "source": 0
+      },
+      "sections.pathophysiology.1": {
+        "status": "not_found"
+      },
+      "sections.pathophysiology.2": {
+        "status": "not_found"
+      },
+      "sections.pathophysiology.3": {
+        "status": "not_found"
+      },
+      "sections.risk_factors.0": {
+        "status": "supported",
+        "quote": "In patients with diabetes, foot infections are common, due to peripheral neuropathy (loss of feeling in the extremities that keeps patients from recognizing they have a wound ) and may result in amputations (Bhowmik, 2023).",
+        "source": 1
+      },
+      "sections.risk_factors.1": {
+        "status": "not_found"
+      },
+      "sections.risk_factors.2": {
+        "status": "supported",
+        "quote": "People who are at risk for bone infections include those with diabetes , poor circulation, or recent injury to the bone.",
+        "source": 0
+      },
+      "sections.risk_factors.3": {
+        "status": "not_found"
+      },
+      "sections.risk_factors.4": {
+        "status": "supported",
+        "quote": "They may spread to the bone from nearby skin or muscles, or from another part of the body through the bloodstream."
+      },
+      "sections.signs_symptoms.0": {
+        "status": "not_found"
+      },
+      "sections.signs_symptoms.1": {
+        "status": "supported",
+        "quote": "Symptoms of bone infections include: Pain in the infected area Chills and fever Swelling, warmth, and redness A blood test or imaging test such as an x-ray can tell if you have a bone infection.",
+        "source": 0
+      },
+      "sections.signs_symptoms.2": {
+        "status": "not_found"
+      },
+      "sections.signs_symptoms.3": {
+        "status": "not_found"
+      },
+      "sections.diagnostics.0": {
+        "status": "not_found"
+      },
+      "sections.diagnostics.1": {
+        "status": "not_found"
+      },
+      "sections.diagnostics.2": {
+        "status": "not_found"
+      },
+      "sections.diagnostics.3": {
+        "status": "not_found"
+      },
+      "sections.diagnostics.4": {
+        "status": "not_found"
+      },
+      "sections.treatment.0": {
+        "status": "not_found"
+      },
+      "sections.treatment.1": {
+        "status": "not_found"
+      },
+      "sections.treatment.2": {
+        "status": "not_found"
+      },
+      "sections.treatment.3": {
+        "status": "not_found"
+      },
+      "sections.treatment.4": {
+        "status": "not_found"
+      },
+      "sections.complications.0": {
+        "status": "not_found"
+      },
+      "sections.complications.1": {
+        "status": "not_found"
+      },
+      "sections.complications.2": {
+        "status": "supported",
+        "quote": "In patients with diabetes, foot infections are common, due to peripheral neuropathy (loss of feeling in the extremities that keeps patients from recognizing they have a wound ) and may result in amputations (Bhowmik, 2023).",
+        "source": 1
+      },
+      "sections.complications.3": {
+        "status": "not_found"
+      },
+      "sections.complications.4": {
+        "status": "supported",
+        "quote": "3 Deep abscess, osteomyelitis, or infection of tendon.",
+        "source": 1
+      },
+      "sections.nursing_care.0": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.1": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.2": {
+        "status": "supported",
+        "quote": "Peripheral tissue edema Assess tissue within 1.6 in (4 cm) of wound edges.",
+        "source": 1
+      },
+      "sections.nursing_care.3": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.4": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.5": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.0": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.1": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.2": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.3": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.4": {
+        "status": "not_found"
+      }
+    }
+  }
+}

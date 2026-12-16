@@ -1,0 +1,471 @@
+{
+  "id": "bone-healing",
+  "category": "conditions",
+  "areas": [],
+  "es": {
+    "term": "Curación ósea (CO)",
+    "aliases": [
+      "curacion ossea",
+      "union ossea",
+      "fractura curacion",
+      "healing bone",
+      "osteosintesis"
+    ],
+    "summary": "Proceso fisiológico por el cual un hueso lesionado vuelve a su integridad estructural mediante inflamación, formación de callo y remodelación.",
+    "key_points": [
+      "Se divide en fase inflamatoria, reparativa y de remodelación.",
+      "Factores como edad, nutrición y circulación influyen en la velocidad de curación.",
+      "Complicaciones incluyen no unión, unión mal alineada e infección.",
+      "El control del dolor y la movilización temprana favorecen la recuperación."
+    ],
+    "sections": {
+      "pathophysiology": [
+        "Fase inflamatoria (0‑7 días): hematoma, liberación de citocinas y reclutamiento de células inflamatorias.",
+        "Fase reparativa (7‑21 días): formación de callo blando de fibrocartílago, luego callo duro de hueso woven.",
+        "Fase de remodelación (semanas‑meses): sustitución del hueso woven por hueso laminar y restauración de la forma original."
+      ],
+      "risk_factors": [
+        "Edad avanzada y osteoporosis.",
+        "Desnutrición, deficiencia de vitamina D, calcio o proteínas.",
+        "Tabaquismo y consumo excesivo de alcohol.",
+        "Diabetes, enfermedad vascular periférica y uso prolongado de corticoides."
+      ],
+      "signs_symptoms": [
+        "Dolor localizado que empeora con el movimiento.",
+        "Hinchazón y calor en el sitio de la fractura.",
+        "Limitación de la amplitud de movimiento.",
+        "Crepitación o sensación de inestabilidad al cargar peso."
+      ],
+      "diagnostics": [
+        "Radiografía: visualiza alineación y progresiva formación de callo óseo.",
+        "Tomografía computarizada para evaluar unión en fracturas complejas.",
+        "Alcalinidad fosfatasa sérica elevada indica actividad osteoblástica.",
+        "Niveles de calcio y vitamina D para descartar deficiencias."
+      ],
+      "treatment": [
+        "Inmovilización con yeso, férula o fijación interna según la fractura.",
+        "Cirugía de reducción y osteosíntesis cuando es necesario.",
+        "Analgesia con AINEs o acetaminofén; opioides según prescripción.",
+        "Suplementación de calcio, vitamina D y proteína adecuada."
+      ],
+      "complications": [
+        "No unión (pseudartrosis) por inestabilidad o infección.",
+        "Mala unión (mal alineación) que compromete la función.",
+        "Infección del sitio quirúrgico o del tejido blando.",
+        "Síndrome compartimental por edema excesivo."
+      ],
+      "nursing_care": [
+        "Evaluar dolor antes y después de la movilización; usar escala de 0‑10.",
+        "Monitorear neurovascular: pulso distal, sensibilidad y coloración.",
+        "Inspeccionar el vendaje o la fijación para detectar signos de dehiscencia.",
+        "Fomentar ejercicios de rango de movimiento pasivo según orden médica.",
+        "Registrar temperatura y signos de infección."
+      ],
+      "patient_teaching": [
+        "Mantener el reposo y la inmovilización según indicaciones.",
+        "Reconocer signos de infección: enrojecimiento, calor, supuración, fiebre.",
+        "Importancia de una dieta rica en calcio, vitamina D y proteínas.",
+        "Cumplir con citas de control radiográfico y fisioterapia."
+      ]
+    },
+    "care_plans": [
+      {
+        "diagnosis": "Intolerancia a la actividad",
+        "type": "actual",
+        "related_to": [
+          "fractura",
+          "dolor",
+          "inflamación",
+          "inmovilización"
+        ],
+        "evidenced_by": [
+          "dolor al mover la extremidad",
+          "fatiga al realizar ADL",
+          "limitación de rango de movimiento"
+        ],
+        "outcomes": [
+          "Actividad tolerada: paciente realiza actividades de la vida diaria sin dolor > 3/10 en 5 días",
+          "Movilidad: paciente aumenta gradualmente la carga de peso según plan de fisioterapia en 2 semanas"
+        ],
+        "interventions": [
+          {
+            "action": "Evaluar dolor usando escala numérica antes de cada actividad",
+            "rationale": "Permite ajustar el nivel de actividad y administrar analgesia adecuada"
+          },
+          {
+            "action": "Asistir al paciente en actividades de ADL con técnicas de conservación de energía",
+            "rationale": "Reduce la demanda de oxígeno y previene sobrecarga del sitio de curación"
+          },
+          {
+            "action": "Enseñar al paciente técnicas de pacing y descanso programado",
+            "rationale": "Facilita la tolerancia a la actividad sin exacerbar el dolor"
+          },
+          {
+            "action": "Monitorear signos vitales y respuesta hemodinámica durante la movilización",
+            "rationale": "Detecta intolerancia temprana y previene complicaciones cardiovasculares"
+          },
+          {
+            "action": "Coordinar con fisioterapia para iniciar ejercicios de rango de movimiento pasivo",
+            "rationale": "Promueve la flexibilidad articular y previene rigidez"
+          }
+        ]
+      },
+      {
+        "diagnosis": "Riesgo de infección",
+        "type": "risk",
+        "related_to": [
+          "cirugía ortopédica",
+          "inmovilización prolongada",
+          "diabetes",
+          "herida abierta"
+        ],
+        "evidenced_by": [],
+        "outcomes": [
+          "Sin signos de infección en el sitio quirúrgico durante el periodo de curación",
+          "Temperatura corporal < 38°C en controles diarios"
+        ],
+        "interventions": [
+          {
+            "action": "Inspeccionar diariamente el vendaje y la piel circundante en busca de enrojecimiento, calor o supuración",
+            "rationale": "Detección temprana de infección permite intervención oportuna"
+          },
+          {
+            "action": "Registrar temperatura corporal cada 8 horas",
+            "rationale": "Fiebre es un indicador temprano de proceso infeccioso"
+          },
+          {
+            "action": "Mantener técnica aséptica al cambiar vendajes y al manipular la fijación",
+            "rationale": "Previene la introducción de microorganismos patógenos"
+          },
+          {
+            "action": "Educar al paciente sobre higiene de la herida y la importancia de no tocar el vendaje con manos sucias",
+            "rationale": "Reduce la colonización bacteriana externa"
+          },
+          {
+            "action": "Administrar antibióticos profilácticos según orden médica y observar efectos adversos",
+            "rationale": "Controla la carga bacteriana y previene infección sistémica"
+          }
+        ]
+      }
+    ]
+  },
+  "en": {
+    "term": "Bone Healing (CO)",
+    "aliases": [
+      "bone healing",
+      "bone union",
+      "fracture healing",
+      "osteosynthesis"
+    ],
+    "summary": "Physiologic process by which a damaged bone restores its structural integrity through inflammation, callus formation, and remodeling.",
+    "key_points": [
+      "Divided into inflammatory, reparative, and remodeling phases.",
+      "Factors such as age, nutrition, and circulation influence healing speed.",
+      "Complications include nonunion, malunion, and infection.",
+      "Pain control and early mobilization favor recovery."
+    ],
+    "sections": {
+      "pathophysiology": [
+        "Inflammatory phase (0‑7 days): hematoma, cytokine release, and recruitment of inflammatory cells.",
+        "Reparative phase (7‑21 days): formation of soft fibrocartilaginous callus, then hard woven bone callus.",
+        "Remodeling phase (weeks‑months): replacement of woven bone with laminar bone and restoration of original shape."
+      ],
+      "risk_factors": [
+        "Advanced age and osteoporosis.",
+        "Malnutrition, vitamin D, calcium, or protein deficiency.",
+        "Smoking and excessive alcohol use.",
+        "Diabetes, peripheral vascular disease, and prolonged steroid use."
+      ],
+      "signs_symptoms": [
+        "Localized pain worsening with movement.",
+        "Swelling and warmth at fracture site.",
+        "Limited range of motion.",
+        "Crepitus or sensation of instability when bearing weight."
+      ],
+      "diagnostics": [
+        "X‑ray: visualizes alignment and progressive callus formation.",
+        "CT scan to assess union in complex fractures.",
+        "Elevated serum alkaline phosphatase indicates osteoblastic activity.",
+        "Calcium and vitamin D levels to rule out deficiencies."
+      ],
+      "treatment": [
+        "Immobilization with cast, splint, or internal fixation as appropriate.",
+        "Surgical reduction and osteosynthesis when necessary.",
+        "Analgesia with NSAIDs or acetaminophen; opioids as prescribed.",
+        "Supplementation of calcium, vitamin D, and adequate protein."
+      ],
+      "complications": [
+        "Nonunion (pseudoarthrosis) due to instability or infection.",
+        "Malunion (misalignment) compromising function.",
+        "Surgical site or soft tissue infection.",
+        "Compartment syndrome from excessive edema."
+      ],
+      "nursing_care": [
+        "Assess pain before and after mobilization; use 0‑10 scale.",
+        "Monitor neurovascular status: distal pulse, sensation, color.",
+        "Inspect dressing or fixation for signs of dehiscence.",
+        "Encourage passive range‑of‑motion exercises as ordered.",
+        "Record temperature and signs of infection."
+      ],
+      "patient_teaching": [
+        "Maintain rest and immobilization as directed.",
+        "Recognize signs of infection: redness, warmth, drainage, fever.",
+        "Importance of a diet rich in calcium, vitamin D, and protein.",
+        "Attend scheduled radiographic follow‑ups and physical therapy."
+      ]
+    },
+    "care_plans": [
+      {
+        "diagnosis": "Activity intolerance",
+        "type": "actual",
+        "related_to": [
+          "fracture",
+          "pain",
+          "inflammation",
+          "immobilization"
+        ],
+        "evidenced_by": [
+          "pain when moving limb",
+          "fatigue during ADL",
+          "limited range of motion"
+        ],
+        "outcomes": [
+          "Activity tolerated: patient performs ADLs without pain >3/10 in 5 days",
+          "Mobility: patient gradually increases weight bearing per PT plan in 2 weeks"
+        ],
+        "interventions": [
+          {
+            "action": "Assess pain using numeric scale before each activity",
+            "rationale": "Allows adjustment of activity level and appropriate analgesia"
+          },
+          {
+            "action": "Assist patient with ADLs using energy‑conservation techniques",
+            "rationale": "Reduces oxygen demand and prevents overload of healing site"
+          },
+          {
+            "action": "Teach pacing and scheduled rest techniques",
+            "rationale": "Facilitates activity tolerance without exacerbating pain"
+          },
+          {
+            "action": "Monitor vital signs and hemodynamic response during mobilization",
+            "rationale": "Detects early intolerance and prevents cardiovascular complications"
+          },
+          {
+            "action": "Coordinate with PT to initiate passive range‑of‑motion exercises",
+            "rationale": "Promotes joint flexibility and prevents stiffness"
+          }
+        ]
+      },
+      {
+        "diagnosis": "Risk for infection",
+        "type": "risk",
+        "related_to": [
+          "orthopedic surgery",
+          "prolonged immobilization",
+          "diabetes",
+          "open wound"
+        ],
+        "evidenced_by": [],
+        "outcomes": [
+          "No signs of infection at surgical site during healing period",
+          "Body temperature <38°C on daily checks"
+        ],
+        "interventions": [
+          {
+            "action": "Inspect dressing and surrounding skin daily for redness, warmth, or drainage",
+            "rationale": "Early detection of infection allows timely intervention"
+          },
+          {
+            "action": "Record body temperature every 8 hours",
+            "rationale": "Fever is an early indicator of infection"
+          },
+          {
+            "action": "Maintain aseptic technique when changing dressings and handling fixation",
+            "rationale": "Prevents introduction of pathogenic microorganisms"
+          },
+          {
+            "action": "Educate patient on wound hygiene and importance of not touching dressing with dirty hands",
+            "rationale": "Reduces external bacterial colonization"
+          },
+          {
+            "action": "Administer prophylactic antibiotics as ordered and monitor for adverse effects",
+            "rationale": "Controls bacterial load and prevents systemic infection"
+          }
+        ]
+      }
+    ]
+  },
+  "related": [
+    "fracture",
+    "osteogenesis",
+    "callus-formation",
+    "bone-remodeling",
+    "osteoporosis"
+  ],
+  "sources": [
+    {
+      "name": "MedlinePlus: Foot Injuries and Disorders",
+      "publisher": "National Library of Medicine",
+      "url": "https://medlineplus.gov/footinjuriesanddisorders.html",
+      "lang": "en"
+    },
+    {
+      "name": "Fundamentals of Nursing: Wound Healing",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/fundamentals-nursing/pages/24-4-wound-healing",
+      "lang": "en",
+      "license": {
+        "name": "CC BY-NC-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+      }
+    },
+    {
+      "name": "Clinical Nursing Skills: Wound Management",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/clinical-nursing-skills/pages/8-3-wound-management",
+      "lang": "en",
+      "license": {
+        "name": "CC BY-NC-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+      }
+    }
+  ],
+  "ai_drafted": true,
+  "verified": false,
+  "updated": "2026-12-16",
+  "factcheck": {
+    "checked": "2026-12-16",
+    "model": "qwen/qwen3.8-27b",
+    "counts": {
+      "supported": 4,
+      "not_found": 31,
+      "contradicted": 2,
+      "total": 37
+    },
+    "claims": {
+      "summary.0": {
+        "status": "not_found"
+      },
+      "key_points.0": {
+        "status": "contradicted",
+        "quote": "Wound healing can be broken down into the following phases: hemostasis , inflammatory phase, proliferation phase, and maturation phase ( Figure 24.16 ).",
+        "source": 1
+      },
+      "key_points.1": {
+        "status": "not_found"
+      },
+      "key_points.2": {
+        "status": "not_found"
+      },
+      "key_points.3": {
+        "status": "not_found"
+      },
+      "sections.pathophysiology.0": {
+        "status": "contradicted",
+        "quote": "Following hemostasis, the inflammatory phase begins and lasts about two to three days.",
+        "source": 1
+      },
+      "sections.pathophysiology.1": {
+        "status": "not_found"
+      },
+      "sections.pathophysiology.2": {
+        "status": "not_found"
+      },
+      "sections.risk_factors.0": {
+        "status": "not_found"
+      },
+      "sections.risk_factors.1": {
+        "status": "not_found"
+      },
+      "sections.risk_factors.2": {
+        "status": "supported",
+        "quote": "Systemic Factors Healing factors that are not related to the wound itself, called systemic wound healing factors , take place throughout the body and include age, venous insufficiency, poor oxygenation, obesity, diabetes, medications, and smoking or alcohol use.",
+        "source": 1
+      },
+      "sections.risk_factors.3": {
+        "status": "not_found"
+      },
+      "sections.signs_symptoms.0": {
+        "status": "supported",
+        "quote": "Wound pain may be caused by coughing, moving in bed, dressing changes, ambulating, or other activities that require movement.",
+        "source": 1
+      },
+      "sections.signs_symptoms.1": {
+        "status": "supported",
+        "quote": "This phase may be depicted by pain, redness, heat, and swelling at the injury site.",
+        "source": 1
+      },
+      "sections.signs_symptoms.2": {
+        "status": "supported",
+        "quote": "For example, arthrofibrosis occurs when scar tissue forms around the knee joint after knee surgery, which limits the range of motion.",
+        "source": 1
+      },
+      "sections.signs_symptoms.3": {
+        "status": "not_found"
+      },
+      "sections.diagnostics.0": {
+        "status": "not_found"
+      },
+      "sections.diagnostics.1": {
+        "status": "not_found"
+      },
+      "sections.diagnostics.2": {
+        "status": "not_found"
+      },
+      "sections.diagnostics.3": {
+        "status": "not_found"
+      },
+      "sections.treatment.0": {
+        "status": "not_found"
+      },
+      "sections.treatment.1": {
+        "status": "not_found"
+      },
+      "sections.treatment.2": {
+        "status": "not_found"
+      },
+      "sections.treatment.3": {
+        "status": "not_found"
+      },
+      "sections.complications.0": {
+        "status": "not_found"
+      },
+      "sections.complications.1": {
+        "status": "not_found"
+      },
+      "sections.complications.2": {
+        "status": "not_found"
+      },
+      "sections.complications.3": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.0": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.1": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.2": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.3": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.4": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.0": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.1": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.2": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.3": {
+        "status": "not_found"
+      }
+    }
+  }
+}
