@@ -1,0 +1,469 @@
+{
+  "id": "chronic-lymphocytic-leukemia",
+  "category": "conditions",
+  "areas": [],
+  "es": {
+    "term": "Leucemia linfocítica crónica (LLC)",
+    "aliases": [
+      "leucemia linfocítica crónica",
+      "llc",
+      "leucemia crónica",
+      "linfocitos anormales",
+      "cáncer sangre"
+    ],
+    "summary": "La leucemia linfocítica crónica es una neoplasia de linfocitos B maduros que progresa lentamente y produce acumulación de células malignas en médula ósea y sangre periférica.",
+    "key_points": [
+      "Se presenta mayormente en adultos >60 años",
+      "Causa linfocitosis sostenida y anemia secundaria",
+      "Aumenta el riesgo de infecciones y sangrados fáciles",
+      "Puede evolucionar a transformación de Richter"
+    ],
+    "sections": {
+      "pathophysiology": [
+        "Proliferación clonal de linfocitos B CD5+ en médula ósea",
+        "Infiltración de médula y ganglios linfáticos con células malignas",
+        "Linfocitosis persistente en sangre periférica",
+        "Disfunción inmunitaria por células anómalas"
+      ],
+      "risk_factors": [
+        "Edad avanzada (>60 años)",
+        "Historia familiar de leucemia",
+        "Exposición a pesticidas o radiación ionizante",
+        "Inmunodeficencias previas"
+      ],
+      "signs_symptoms": [
+        "Fatiga y debilidad general",
+        "Linfadenopatía cervical, axilar o inguinal",
+        "Esplenomegalia palpable",
+        "Infecciones recurrentes y fiebre",
+        "Equimosis o sangrado fácil"
+      ],
+      "diagnostics": [
+        "CBC: linfocitos >5 000 µL, anemia (Hb <12 g/dL) y trombocitopenia (<150 ×10³/µL)",
+        "Frotis sanguíneo: células “smudge”",
+        "Inmunofenotipo por citometría de flujo: CD19+, CD20+, CD5+, CD23+",
+        "Biopsia de médula ósea para confirmar infiltración"
+      ],
+      "treatment": [
+        "Vigilancia activa si paciente asintomático",
+        "Quimioterapia: fludarabina, ciclofosfamida, rituximab (R‑F‑C)",
+        "Terapias dirigidas: ibrutinib, venetoclax",
+        "Cuidados de soporte: transfusiones, antibióticos, factores de crecimiento"
+      ],
+      "complications": [
+        "Infecciones graves por neutropenia",
+        "Anemia hemolítica autoinmune",
+        "Transformación de Richter (LLC a linfoma agresivo)",
+        "Síndrome de lisis tumoral tras inicio de terapia"
+      ],
+      "nursing_care": [
+        "Monitorear CBC y recuento diferencial diariamente",
+        "Evaluar signos de infección: fiebre, tos, lesiones cutáneas",
+        "Observar sangrado: petequias, hematuria, sangrado gingival",
+        "Controlar nivel de energía y programar períodos de descanso",
+        "Vigilar electrolitos y ácido úrico por riesgo de lisis tumoral"
+      ],
+      "patient_teaching": [
+        "Lavado de manos frecuente y evitar multitudes durante neutropenia",
+        "Reportar fiebre >38 °C o sangrado inmediato al personal",
+        "Importancia de asistir a controles hematológicos programados",
+        "Mantener hidratación adecuada y dieta rica en hierro y vitaminas",
+        "Adherencia a la terapia y a los medicamentos de soporte"
+      ]
+    },
+    "care_plans": [
+      {
+        "diagnosis": "Riesgo de infección",
+        "type": "risk",
+        "related_to": [
+          "inmunosupresión por linfocitos anómalos",
+          "neutropenia inducida por quimioterapia",
+          "linfocitosis disfuncional"
+        ],
+        "evidenced_by": [],
+        "outcomes": [
+          "Infección: paciente permanece afebril durante 48 h de observación",
+          "Cultivos: ausencia de crecimiento bacteriano en muestras de control"
+        ],
+        "interventions": [
+          {
+            "action": "Evaluar temperatura y signos de infección cada 4 h",
+            "rationale": "Detección temprana permite intervención oportuna"
+          },
+          {
+            "action": "Aplicar técnicas de asepsia al manipular vías venosas",
+            "rationale": "Reduce la exposición a patógenos"
+          },
+          {
+            "action": "Educar al paciente sobre higiene de manos y evitar multitudes",
+            "rationale": "Previene la exposición a agentes infecciosos"
+          },
+          {
+            "action": "Monitorear recuento de neutrófilos y reportar valores críticos",
+            "rationale": "Guía la necesidad de antibióticos profilácticos"
+          }
+        ]
+      },
+      {
+        "diagnosis": "Fatiga",
+        "type": "actual",
+        "related_to": [],
+        "evidenced_by": [
+          "cansancio persistente",
+          "disminución de la capacidad para realizar actividades diarias",
+          "reporte de energía 8/10 en escala de 0‑10"
+        ],
+        "outcomes": [
+          "Nivel de energía: paciente reporta disminución de 8 a 4 en escala de 0‑10 en 48 h",
+          "Actividad diaria: paciente completa ADL con asistencia mínima en 3 días"
+        ],
+        "interventions": [
+          {
+            "action": "Valorar nivel de fatiga usando escala de 0‑10 cada turno",
+            "rationale": "Permite medir progreso y ajustar cuidados"
+          },
+          {
+            "action": "Planificar períodos de descanso programados entre actividades",
+            "rationale": "Previene agotamiento y mejora tolerancia al esfuerzo"
+          },
+          {
+            "action": "Fomentar nutrición adecuada con alimentos ricos en hierro y proteínas",
+            "rationale": "Apoya la producción de hemoglobina y energía"
+          },
+          {
+            "action": "Coordinar con médico para evaluar necesidad de transfusión o eritropoyetina",
+            "rationale": "Corrige anemia que contribuye a la fatiga"
+          },
+          {
+            "action": "Enseñar técnicas de conservación de energía (pacing)",
+            "rationale": "Facilita realización de ADL sin sobrecarga"
+          }
+        ]
+      }
+    ]
+  },
+  "en": {
+    "term": "Chronic lymphocytic leukemia (CLL)",
+    "aliases": [
+      "chronic lymphocytic leukemia",
+      "cll",
+      "chronic leukemia",
+      "abnormal lymphocytes",
+      "blood cancer"
+    ],
+    "summary": "Chronic lymphocytic leukemia is a neoplasm of mature B lymphocytes that progresses slowly and produces accumulation of malignant cells in bone marrow and peripheral blood.",
+    "key_points": [
+      "Occurs mainly in adults >60 years",
+      "Causes sustained lymphocytosis and secondary anemia",
+      "Increases risk of infections and easy bleeding",
+      "May evolve to Richter transformation"
+    ],
+    "sections": {
+      "pathophysiology": [
+        "Clonal proliferation of CD5+ B lymphocytes in bone marrow",
+        "Infiltration of bone marrow and lymph nodes with malignant cells",
+        "Persistent lymphocytosis in peripheral blood",
+        "Immune dysfunction due to abnormal cells"
+      ],
+      "risk_factors": [
+        "Advanced age (>60 years)",
+        "Family history of leukemia",
+        "Exposure to pesticides or ionizing radiation",
+        "Previous immunodeficiencies"
+      ],
+      "signs_symptoms": [
+        "Fatigue and general weakness",
+        "Cervical, axillary or inguinal lymphadenopathy",
+        "Palpable splenomegaly",
+        "Recurrent infections and fever",
+        "Ecchymosis or easy bleeding"
+      ],
+      "diagnostics": [
+        "CBC: lymphocytes >5,000 µL, anemia (Hb <12 g/dL) and thrombocytopenia (<150 ×10³/µL)",
+        "Peripheral smear: smudge cells",
+        "Immunophenotyping by flow cytometry: CD19+, CD20+, CD5+, CD23+",
+        "Bone marrow biopsy to confirm infiltration"
+      ],
+      "treatment": [
+        "Active surveillance if asymptomatic",
+        "Chemotherapy: fludarabine, cyclophosphamide, rituximab (R‑F‑C)",
+        "Targeted therapies: ibrutinib, venetoclax",
+        "Supportive care: transfusions, antibiotics, growth factors"
+      ],
+      "complications": [
+        "Severe infections due to neutropenia",
+        "Autoimmune hemolytic anemia",
+        "Richter transformation (CLL to aggressive lymphoma)",
+        "Tumor lysis syndrome after therapy initiation"
+      ],
+      "nursing_care": [
+        "Monitor CBC and differential count daily",
+        "Assess signs of infection: fever, cough, skin lesions",
+        "Observe bleeding: petechiae, hematuria, gingival bleeding",
+        "Control energy level and schedule rest periods",
+        "Monitor electrolytes and uric acid due to lysis risk"
+      ],
+      "patient_teaching": [
+        "Frequent handwashing and avoid crowds during neutropenia",
+        "Report fever >38 °C or immediate bleeding to staff",
+        "Importance of attending scheduled hematology appointments",
+        "Maintain adequate hydration and a diet rich in iron and vitamins",
+        "Adherence to therapy and supportive medications"
+      ]
+    },
+    "care_plans": [
+      {
+        "diagnosis": "Risk for infection",
+        "type": "risk",
+        "related_to": [
+          "immunosuppression from abnormal lymphocytes",
+          "chemotherapy-induced neutropenia",
+          "dysfunctional lymphocytosis"
+        ],
+        "evidenced_by": [],
+        "outcomes": [
+          "Infection: patient remains afebrile during 48 h observation",
+          "Cultures: no bacterial growth in control samples"
+        ],
+        "interventions": [
+          {
+            "action": "Assess temperature and infection signs every 4 h",
+            "rationale": "Early detection allows timely intervention"
+          },
+          {
+            "action": "Apply aseptic techniques when handling venous access",
+            "rationale": "Reduces exposure to pathogens"
+          },
+          {
+            "action": "Educate patient on hand hygiene and avoiding crowds",
+            "rationale": "Prevents exposure to infectious agents"
+          },
+          {
+            "action": "Monitor neutrophil count and report critical values",
+            "rationale": "Guides need for prophylactic antibiotics"
+          }
+        ]
+      },
+      {
+        "diagnosis": "Fatigue",
+        "type": "actual",
+        "related_to": [],
+        "evidenced_by": [
+          "persistent tiredness",
+          "reduced ability to perform daily activities",
+          "energy rating 8/10 on 0‑10 scale"
+        ],
+        "outcomes": [
+          "Energy level: patient reports decrease from 8 to 4 on 0‑10 scale in 48 h",
+          "Daily activity: patient completes ADL with minimal assistance in 3 days"
+        ],
+        "interventions": [
+          {
+            "action": "Assess fatigue level using 0‑10 scale each shift",
+            "rationale": "Measures progress and adjusts care"
+          },
+          {
+            "action": "Plan scheduled rest periods between activities",
+            "rationale": "Prevents exhaustion and improves tolerance to effort"
+          },
+          {
+            "action": "Encourage adequate nutrition with iron- and protein-rich foods",
+            "rationale": "Supports hemoglobin production and energy"
+          },
+          {
+            "action": "Coordinate with physician to evaluate need for transfusion or erythropoietin",
+            "rationale": "Corrects anemia contributing to fatigue"
+          },
+          {
+            "action": "Teach energy conservation techniques (pacing)",
+            "rationale": "Facilitates ADL without overload"
+          }
+        ]
+      }
+    ]
+  },
+  "related": [
+    "lymphocytosis",
+    "anemia",
+    "immunosuppression"
+  ],
+  "sources": [
+    {
+      "name": "MedlinePlus: Chronic Lymphocytic Leukemia",
+      "publisher": "National Library of Medicine",
+      "url": "https://medlineplus.gov/chroniclymphocyticleukemia.html",
+      "lang": "en"
+    },
+    {
+      "name": "MedlinePlus en español: Leucemia linfocítica crónica",
+      "publisher": "National Library of Medicine",
+      "url": "https://medlineplus.gov/spanish/chroniclymphocyticleukemia.html",
+      "lang": "es"
+    },
+    {
+      "name": "Fundamentals of Nursing: Chronic Disease and Chronic Illness",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/fundamentals-nursing/pages/42-3-chronic-disease-and-chronic-illness",
+      "lang": "en",
+      "license": {
+        "name": "CC BY-NC-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+      }
+    },
+    {
+      "name": "Fundamentals of Nursing: Healthcare Approach to Chronic Conditions",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/fundamentals-nursing/pages/42-4-healthcare-approach-to-chronic-conditions",
+      "lang": "en",
+      "license": {
+        "name": "CC BY-NC-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+      }
+    }
+  ],
+  "ai_drafted": true,
+  "verified": false,
+  "updated": "2026-12-16",
+  "factcheck": {
+    "checked": "2026-12-16",
+    "model": "qwen/qwen3.8-27b",
+    "counts": {
+      "supported": 5,
+      "not_found": 35,
+      "contradicted": 0,
+      "total": 40
+    },
+    "claims": {
+      "summary.0": {
+        "status": "not_found"
+      },
+      "key_points.0": {
+        "status": "not_found"
+      },
+      "key_points.1": {
+        "status": "not_found"
+      },
+      "key_points.2": {
+        "status": "supported",
+        "quote": "When the abnormal cells crowd out the healthy cells, it can lead to infection, anemia , and easy bleeding .",
+        "source": 0
+      },
+      "key_points.3": {
+        "status": "not_found"
+      },
+      "sections.pathophysiology.0": {
+        "status": "not_found"
+      },
+      "sections.pathophysiology.1": {
+        "status": "not_found"
+      },
+      "sections.pathophysiology.2": {
+        "status": "not_found"
+      },
+      "sections.pathophysiology.3": {
+        "status": "not_found"
+      },
+      "sections.risk_factors.0": {
+        "status": "not_found"
+      },
+      "sections.risk_factors.1": {
+        "status": "supported",
+        "quote": "Family history of CLL and other blood and bone marrow diseases",
+        "source": 0
+      },
+      "sections.risk_factors.2": {
+        "status": "not_found"
+      },
+      "sections.risk_factors.3": {
+        "status": "not_found"
+      },
+      "sections.signs_symptoms.0": {
+        "status": "supported",
+        "quote": "Symptoms may include fatigue, weakness, pain, headaches, negative self-image, social withdrawal, inability to work, decreased physical function, stress, mood disorders, anxiety, sleep disturbance, and cognitive changes.",
+        "source": 2
+      },
+      "sections.signs_symptoms.1": {
+        "status": "not_found"
+      },
+      "sections.signs_symptoms.2": {
+        "status": "not_found"
+      },
+      "sections.signs_symptoms.3": {
+        "status": "supported",
+        "quote": "Later, you can have symptoms such as: Swollen lymph nodes - you may notice them as painless lumps in the neck, underarm, stomach, or groin Weakness or feeling tired Pain or a feeling of fullness below the ribs Fever and infection Easy bruising or bleeding Petechiae, which are tiny red dots under the skin.",
+        "source": 0
+      },
+      "sections.signs_symptoms.4": {
+        "status": "supported",
+        "quote": "When the abnormal cells crowd out the healthy cells, it can lead to infection, anemia , and easy bleeding .",
+        "source": 0
+      },
+      "sections.diagnostics.0": {
+        "status": "not_found"
+      },
+      "sections.diagnostics.1": {
+        "status": "not_found"
+      },
+      "sections.diagnostics.2": {
+        "status": "not_found"
+      },
+      "sections.diagnostics.3": {
+        "status": "not_found"
+      },
+      "sections.treatment.0": {
+        "status": "not_found"
+      },
+      "sections.treatment.1": {
+        "status": "not_found"
+      },
+      "sections.treatment.2": {
+        "status": "not_found"
+      },
+      "sections.treatment.3": {
+        "status": "not_found"
+      },
+      "sections.complications.0": {
+        "status": "not_found"
+      },
+      "sections.complications.1": {
+        "status": "not_found"
+      },
+      "sections.complications.2": {
+        "status": "not_found"
+      },
+      "sections.complications.3": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.0": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.1": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.2": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.3": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.4": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.0": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.1": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.2": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.3": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.4": {
+        "status": "not_found"
+      }
+    }
+  }
+}

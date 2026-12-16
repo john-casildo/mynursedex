@@ -1,0 +1,519 @@
+{
+  "id": "bone-collapse",
+  "category": "conditions",
+  "areas": [],
+  "es": {
+    "term": "Colapso óseo (CO)",
+    "aliases": [
+      "colapso óseo",
+      "colapso de hueso",
+      "colapso óseo avascular",
+      "colapso óseo traumático",
+      "colapso óseo infección"
+    ],
+    "summary": "Pérdida estructural del hueso por necrosis o daño que lleva a su colapso bajo carga. Puede ser consecuencia de osteomielitis, uso crónico de corticoides o trauma.",
+    "key_points": [
+      "Interrupción del flujo sanguíneo produce necrosis ósea.",
+      "El colapso ocurre cuando la arquitectura trabecular ya no soporta peso.",
+      "Dolor persistente y limitación de movimiento son signos tempranos.",
+      "Radiografía y resonancia magnética confirman el diagnóstico.",
+      "El tratamiento combina cirugía, antibióticos (si hay infección) y control del dolor."
+    ],
+    "sections": {
+      "pathophysiology": [
+        "Interrupción del suministro sanguíneo al hueso → necrosis del tejido óseo.",
+        "Muerte celular reduce la resistencia estructural del hueso.",
+        "Bajo carga mecánica, el tejido necrosado colapsa.",
+        "Puede ser secundario a osteomielitis, corticoides crónicos o trauma."
+      ],
+      "risk_factors": [
+        "Infección ósea (osteomielitis) por Staphylococcus aureus.",
+        "Uso prolongado de glucocorticoides.",
+        "Consumo excesivo de alcohol y tabaquismo.",
+        "Fractura o traumatismo previo.",
+        "Enfermedades sistémicas como lupus o coagulación anormal."
+      ],
+      "signs_symptoms": [
+        "Dolor localizado que empeora con la carga.",
+        "Limitación del rango de movimiento del segmento afectado.",
+        "Deformidad visible o hundimiento del hueso.",
+        "Edema y sensibilidad al tacto.",
+        "Crepitación o chasquido al mover la articulación."
+      ],
+      "diagnostics": [
+        "Radiografía: pérdida de altura ósea y colapso del contorno.",
+        "Resonancia magnética: edema óseo y necrosis temprana.",
+        "Gammagrafía ósea: captación aumentada en áreas de necrosis.",
+        "Laboratorio: leucocitosis y PCR elevada si hay infección.",
+        "Cultivo de tejido óseo si se sospecha osteomielitis."
+      ],
+      "treatment": [
+        "Desbridamiento quirúrgico y/o resección del hueso necrosado.",
+        "Reemplazo articular o fijación interna según localización.",
+        "Antibióticos de amplio espectro (p. ej., vancomicina) si hay infección.",
+        "Terapia física para mantener movilidad y fuerza muscular.",
+        "Control del dolor con AINES y opioides según necesidad.",
+        "Suplementos de calcio y vitamina D para favorecer la remodelación ósea."
+      ],
+      "complications": [
+        "Fractura patológica del hueso debilitado.",
+        "Artrosis secundaria y pérdida funcional de la articulación.",
+        "Infección persistente o sepsis.",
+        "Limitación crónica de la movilidad y dependencia de ayudas.",
+        "Dolor crónico de origen neuropático."
+      ],
+      "nursing_care": [
+        "Evaluar dolor con escala numérica cada 4 h y registrar cambios.",
+        "Monitorear signos vitales y temperatura para detectar infección.",
+        "Inspeccionar la piel y el sitio quirúrgico por signos de dehiscencia.",
+        "Mantener reposo relativo; evitar carga completa del miembro afectado.",
+        "Administrar analgésicos y antibióticos según prescripción.",
+        "Preparar al paciente para procedimientos quirúrgicos y explicar el plan."
+      ],
+      "patient_teaching": [
+        "Evitar cargar peso sobre el hueso colapsado; usar muletas o andador.",
+        "Técnicas de control del dolor no farmacológicas (aplicación de frío, relajación).",
+        "Reconocer signos de infección: fiebre, aumento del dolor, enrojecimiento.",
+        "Importancia de la adherencia al tratamiento antibiótico si está indicado.",
+        "Alimentación rica en calcio y vitamina D; suplementos según indicación.",
+        "Ejercicios de rango de movimiento pasivo bajo supervisión para prevenir rigidez."
+      ]
+    },
+    "care_plans": [
+      {
+        "diagnosis": "Dolor crónico",
+        "type": "actual",
+        "related_to": [
+          "necrosis ósea",
+          "inflamación",
+          "fractura subyacente"
+        ],
+        "evidenced_by": [
+          "dolor persistente > 3/10",
+          "limitación de movimiento",
+          "sensibilidad al tacto"
+        ],
+        "outcomes": [
+          "Control del dolor: dolor ≤ 3/10 en escala numérica en 48 h",
+          "Movilidad: realizar actividades de la vida diaria sin aumento de dolor"
+        ],
+        "interventions": [
+          {
+            "action": "Evaluar dolor cada 4 h usando escala numérica y registrar valores",
+            "rationale": "Permite ajustar la analgesia y detectar empeoramiento temprano"
+          },
+          {
+            "action": "Administrar analgésicos según orden (AINES, opioides) antes de procedimientos dolorosos",
+            "rationale": "Control proactivo del dolor reduce la respuesta fisiológica al estrés"
+          },
+          {
+            "action": "Aplicar técnicas no farmacológicas (compresas frías, respiración profunda)",
+            "rationale": "Complementan la analgesia y disminuyen la necesidad de dosis altas"
+          },
+          {
+            "action": "Educar al paciente sobre uso correcto de muletas para minimizar carga",
+            "rationale": "Reduce la estimulación del dolor al evitar presión directa sobre el hueso"
+          },
+          {
+            "action": "Revaluar la efectividad de la analgesia después de cada dosis y ajustar",
+            "rationale": "Asegura un control continuo y evita sobredosis"
+          }
+        ]
+      },
+      {
+        "diagnosis": "Riesgo de lesión",
+        "type": "risk",
+        "related_to": [
+          "debilidad ósea",
+          "dolor al movilizarse",
+          "limitación de rango de movimiento"
+        ],
+        "evidenced_by": [],
+        "outcomes": [
+          "Prevención de caídas: sin eventos de caída durante la hospitalización",
+          "Integridad cutánea: piel intacta alrededor del sitio afectado"
+        ],
+        "interventions": [
+          {
+            "action": "Mantener el entorno libre de obstáculos y usar suelos antideslizantes",
+            "rationale": "Disminuye la probabilidad de tropiezos y caídas"
+          },
+          {
+            "action": "Colocar al paciente en posición semisentada con apoyo lumbar",
+            "rationale": "Reduce la presión sobre el hueso colapsado y mejora la estabilidad"
+          },
+          {
+            "action": "Enseñar al paciente el uso adecuado de dispositivos de asistencia (muletas, andador)",
+            "rationale": "Facilita la movilidad segura y previene sobrecarga del miembro"
+          },
+          {
+            "action": "Realizar inspección diaria de la piel y tejidos blandos en la zona afectada",
+            "rationale": "Detecta precozmente lesiones por presión o trauma"
+          },
+          {
+            "action": "Planificar actividades de movilización gradual bajo supervisión de fisioterapia",
+            "rationale": "Fortalece los músculos de soporte sin comprometer la integridad ósea"
+          }
+        ]
+      }
+    ]
+  },
+  "en": {
+    "term": "Bone collapse (BC)",
+    "aliases": [
+      "bone collapse",
+      "bone collapse avascular",
+      "traumatic bone collapse",
+      "bone collapse infection"
+    ],
+    "summary": "Structural loss of bone due to necrosis or damage that leads to collapse under load. It can result from osteomyelitis, chronic steroid use, or trauma.",
+    "key_points": [
+      "Disruption of blood flow causes bone necrosis.",
+      "Collapse occurs when trabecular architecture can no longer support weight.",
+      "Persistent pain and limited movement are early signs.",
+      "X‑ray and MRI confirm the diagnosis.",
+      "Treatment combines surgery, antibiotics (if infection) and pain control."
+    ],
+    "sections": {
+      "pathophysiology": [
+        "Disruption of bone blood supply → bone tissue necrosis.",
+        "Cell death reduces bone’s structural resistance.",
+        "Under mechanical load, necrotic tissue collapses.",
+        "May be secondary to osteomyelitis, chronic steroids or trauma."
+      ],
+      "risk_factors": [
+        "Bone infection (osteomyelitis) by Staphylococcus aureus.",
+        "Prolonged glucocorticoid use.",
+        "Excessive alcohol and smoking.",
+        "Previous fracture or trauma.",
+        "Systemic diseases such as lupus or abnormal coagulation."
+      ],
+      "signs_symptoms": [
+        "Localized pain worsened by load.",
+        "Limited range of motion of the affected segment.",
+        "Visible deformity or bone depression.",
+        "Edema and tenderness to touch.",
+        "Crepitus or clicking when moving the joint."
+      ],
+      "diagnostics": [
+        "X‑ray: loss of bone height and collapse of contour.",
+        "MRI: bone edema and early necrosis.",
+        "Bone scan: increased uptake in necrotic areas.",
+        "Lab: leukocytosis and elevated CRP if infection.",
+        "Bone tissue culture if osteomyelitis suspected."
+      ],
+      "treatment": [
+        "Surgical debridement and/or resection of necrotic bone.",
+        "Joint replacement or internal fixation depending on location.",
+        "Broad‑spectrum antibiotics (e.g., vancomycin) if infection.",
+        "Physical therapy to maintain mobility and muscle strength.",
+        "Pain control with NSAIDs and opioids as needed.",
+        "Calcium and vitamin D supplements to promote bone remodeling."
+      ],
+      "complications": [
+        "Pathologic fracture of weakened bone.",
+        "Secondary osteoarthritis and functional loss of the joint.",
+        "Persistent infection or sepsis.",
+        "Chronic mobility limitation and dependence on aids.",
+        "Chronic neuropathic pain."
+      ],
+      "nursing_care": [
+        "Assess pain with numeric scale every 4 h and record changes.",
+        "Monitor vital signs and temperature to detect infection.",
+        "Inspect skin and surgical site for signs of dehiscence.",
+        "Maintain relative rest; avoid full load on affected limb.",
+        "Administer analgesics and antibiotics per prescription.",
+        "Prepare patient for surgical procedures and explain the plan."
+      ],
+      "patient_teaching": [
+        "Avoid loading weight on collapsed bone; use crutches or walker.",
+        "Non‑pharmacologic pain control techniques (cold packs, relaxation).",
+        "Recognize infection signs: fever, increased pain, redness.",
+        "Importance of adherence to antibiotic therapy if indicated.",
+        "Calcium‑rich diet and vitamin D; supplements as directed.",
+        "Passive range‑of‑motion exercises under supervision to prevent stiffness."
+      ]
+    },
+    "care_plans": [
+      {
+        "diagnosis": "Chronic pain",
+        "type": "actual",
+        "related_to": [
+          "bone necrosis",
+          "inflammation",
+          "underlying fracture"
+        ],
+        "evidenced_by": [
+          "persistent pain > 3/10",
+          "mobility limitation",
+          "tenderness to touch"
+        ],
+        "outcomes": [
+          "Pain control: pain ≤ 3/10 on numeric scale within 48 h",
+          "Mobility: perform activities of daily living without increased pain"
+        ],
+        "interventions": [
+          {
+            "action": "Assess pain every 4 h using numeric scale and record values",
+            "rationale": "Allows adjustment of analgesia and early detection of worsening"
+          },
+          {
+            "action": "Administer analgesics per order (NSAIDs, opioids) before painful procedures",
+            "rationale": "Proactive pain control reduces physiological stress response"
+          },
+          {
+            "action": "Apply non‑pharmacologic techniques (cold compresses, deep breathing)",
+            "rationale": "Complement analgesia and reduce need for high doses"
+          },
+          {
+            "action": "Educate patient on proper use of crutches to minimize load",
+            "rationale": "Reduces pain stimulation by avoiding direct pressure on bone"
+          },
+          {
+            "action": "Reevaluate analgesia effectiveness after each dose and adjust",
+            "rationale": "Ensures continuous control and prevents overdose"
+          }
+        ]
+      },
+      {
+        "diagnosis": "Risk for injury",
+        "type": "risk",
+        "related_to": [
+          "bone weakness",
+          "pain with mobilization",
+          "limited range of motion"
+        ],
+        "evidenced_by": [],
+        "outcomes": [
+          "Fall prevention: no fall events during hospitalization",
+          "Skin integrity: intact skin around affected site"
+        ],
+        "interventions": [
+          {
+            "action": "Keep environment free of obstacles and use non‑slip flooring",
+            "rationale": "Reduces risk of tripping and falls"
+          },
+          {
+            "action": "Position patient semi‑upright with lumbar support",
+            "rationale": "Reduces pressure on collapsed bone and improves stability"
+          },
+          {
+            "action": "Teach patient proper use of assistive devices (crutches, walker)",
+            "rationale": "Facilitates safe mobility and prevents overload of limb"
+          },
+          {
+            "action": "Perform daily skin and soft‑tissue inspection in affected area",
+            "rationale": "Detects early pressure or trauma lesions"
+          },
+          {
+            "action": "Plan gradual mobilization activities under physiotherapy supervision",
+            "rationale": "Strengthens support muscles without compromising bone integrity"
+          }
+        ]
+      }
+    ]
+  },
+  "related": [
+    "avascular-necrosis",
+    "osteomyelitis",
+    "fracture",
+    "bone-remodeling",
+    "pain-management"
+  ],
+  "sources": [
+    {
+      "name": "MedlinePlus: Staphylococcal Infections",
+      "publisher": "National Library of Medicine",
+      "url": "https://medlineplus.gov/staphylococcalinfections.html",
+      "lang": "en"
+    },
+    {
+      "name": "Medical-Surgical Nursing: Disorders of the Lower Respiratory System: Pneumothorax",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/medical-surgical-nursing/pages/11-6-disorders-of-the-lower-respiratory-system-pneumothorax",
+      "lang": "en",
+      "license": {
+        "name": "CC BY-NC-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+      }
+    },
+    {
+      "name": "Clinical Nursing Skills: Respiratory System",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/clinical-nursing-skills/pages/18-1-respiratory-system",
+      "lang": "en",
+      "license": {
+        "name": "CC BY-NC-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+      }
+    }
+  ],
+  "ai_drafted": true,
+  "verified": false,
+  "updated": "2026-12-16",
+  "factcheck": {
+    "checked": "2026-12-16",
+    "model": "qwen/qwen3.8-27b",
+    "counts": {
+      "supported": 3,
+      "not_found": 46,
+      "contradicted": 0,
+      "total": 49
+    },
+    "claims": {
+      "summary.0": {
+        "status": "not_found"
+      },
+      "summary.1": {
+        "status": "not_found"
+      },
+      "key_points.0": {
+        "status": "not_found"
+      },
+      "key_points.1": {
+        "status": "not_found"
+      },
+      "key_points.2": {
+        "status": "not_found"
+      },
+      "key_points.3": {
+        "status": "not_found"
+      },
+      "key_points.4": {
+        "status": "not_found"
+      },
+      "sections.pathophysiology.0": {
+        "status": "not_found"
+      },
+      "sections.pathophysiology.1": {
+        "status": "not_found"
+      },
+      "sections.pathophysiology.2": {
+        "status": "not_found"
+      },
+      "sections.pathophysiology.3": {
+        "status": "not_found"
+      },
+      "sections.risk_factors.0": {
+        "status": "supported",
+        "quote": "A type called Staphylococcus aureus causes most infections.",
+        "source": 0
+      },
+      "sections.risk_factors.1": {
+        "status": "not_found"
+      },
+      "sections.risk_factors.2": {
+        "status": "not_found"
+      },
+      "sections.risk_factors.3": {
+        "status": "not_found"
+      },
+      "sections.risk_factors.4": {
+        "status": "not_found"
+      },
+      "sections.signs_symptoms.0": {
+        "status": "not_found"
+      },
+      "sections.signs_symptoms.1": {
+        "status": "not_found"
+      },
+      "sections.signs_symptoms.2": {
+        "status": "not_found"
+      },
+      "sections.signs_symptoms.3": {
+        "status": "not_found"
+      },
+      "sections.signs_symptoms.4": {
+        "status": "not_found"
+      },
+      "sections.diagnostics.0": {
+        "status": "not_found"
+      },
+      "sections.diagnostics.1": {
+        "status": "not_found"
+      },
+      "sections.diagnostics.2": {
+        "status": "not_found"
+      },
+      "sections.diagnostics.3": {
+        "status": "not_found"
+      },
+      "sections.diagnostics.4": {
+        "status": "not_found"
+      },
+      "sections.treatment.0": {
+        "status": "not_found"
+      },
+      "sections.treatment.1": {
+        "status": "not_found"
+      },
+      "sections.treatment.2": {
+        "status": "not_found"
+      },
+      "sections.treatment.3": {
+        "status": "not_found"
+      },
+      "sections.treatment.4": {
+        "status": "not_found"
+      },
+      "sections.treatment.5": {
+        "status": "not_found"
+      },
+      "sections.complications.0": {
+        "status": "not_found"
+      },
+      "sections.complications.1": {
+        "status": "not_found"
+      },
+      "sections.complications.2": {
+        "status": "supported",
+        "quote": "This can lead to sepsis , a very serious immune response to infection.",
+        "source": 0
+      },
+      "sections.complications.3": {
+        "status": "not_found"
+      },
+      "sections.complications.4": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.0": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.1": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.2": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.3": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.4": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.5": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.0": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.1": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.2": {
+        "status": "supported",
+        "quote": "Bone infections can cause pain, swelling, warmth, and redness in the infected area.",
+        "source": 0
+      },
+      "sections.patient_teaching.3": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.4": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.5": {
+        "status": "not_found"
+      }
+    }
+  }
+}

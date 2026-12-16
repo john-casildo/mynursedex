@@ -1,0 +1,498 @@
+{
+  "id": "myelosuppression",
+  "category": "conditions",
+  "areas": [],
+  "es": {
+    "term": "Mielosupresión",
+    "aliases": [
+      "mielosupresión",
+      "supresión medular",
+      "pancitopenia",
+      "quimioterapia",
+      "neutropenia"
+    ],
+    "summary": "Disminución de la producción de células sanguíneas por daño a las células madre de la médula ósea, frecuente tras quimioterapia.",
+    "key_points": [
+      "Afecta glóbulos blancos, rojos y plaquetas (pancitopenia).",
+      "El nadir suele presentarse 7‑14 días después del ciclo de quimioterapia.",
+      "Monitoreo diario del hemograma completo es esencial.",
+      "Neutropenia < 500 cél/µL aumenta riesgo de sepsis.",
+      "Trombocitopenia < 20 000 cél/µL predispone a sangrado grave."
+    ],
+    "sections": {
+      "pathophysiology": [
+        "Los fármacos quimioterapéuticos dañan las células madre hematopoyéticas.",
+        "Disminuye la proliferación de linajes mieloides y eritroides.",
+        "Se reduce la producción de neutrófilos, eritrocitos y plaquetas.",
+        "El recuento más bajo (nadir) ocurre entre 7‑14 días post‑dosis."
+      ],
+      "risk_factors": [
+        "Quimioterapia de alta dosis o combinación de agentes.",
+        "Radioterapia dirigida a médula ósea.",
+        "Enfermedades hematológicas preexistentes.",
+        "Edad avanzada y estado nutricional pobre."
+      ],
+      "signs_symptoms": [
+        "Fiebre > 38 °C sin foco aparente (neutropenia).",
+        "Fatiga, disnea y palidez (anemia).",
+        "Equimosis, sangrado gingival o epistaxis (trombocitopenia).",
+        "Petequias o hematomas extensos."
+      ],
+      "diagnostics": [
+        "Hemograma completo: neutrófilos < 500 cél/µL, Hb < 10 g/dL, plaquetas < 100 000 cél/µL.",
+        "Fórmula leucocitaria diferencial para confirmar neutropenia.",
+        "Cultivos de sangre si hay fiebre.",
+        "Pruebas de coagulación si se sospecha sangrado."
+      ],
+      "treatment": [
+        "Factor estimulante de colonias de granulocitos (filgrastim, pegfilgrastim).",
+        "Eritropoyetina para anemia severa.",
+        "Transfusión de concentrados de glóbulos rojos o plaquetas según criterios.",
+        "Antibióticos de amplio espectro al primer signo de infección.",
+        "Medidas de aislamiento protector para neutropenia profunda."
+      ],
+      "complications": [
+        "Sepsis y shock séptico.",
+        "Hemorragia intracraneal o gastrointestinal.",
+        "Hipoxia por anemia severa.",
+        "Retraso en la continuación del tratamiento oncológico."
+      ],
+      "nursing_care": [
+        "Monitorear hemograma completo cada 24‑48 h durante el periodo de riesgo.",
+        "Evaluar temperatura cada 4 h; notificar fiebre > 38 °C.",
+        "Observar signos de sangrado: encías, orina, heces, piel.",
+        "Mantener aislamiento neutropénico (lavado de manos, ropa protectora).",
+        "Registrar nivel de energía y disnea para valorar anemia."
+      ],
+      "patient_teaching": [
+        "Reportar fiebre, escalofríos o cualquier sangrado inmediato.",
+        "Practicar higiene bucal cuidadosa y evitar alimentos crudos o no pasteurizados.",
+        "Mantener una dieta rica en proteínas y vitaminas para favorecer la hematopoyesis.",
+        "Evitar multitudes y contacto con personas enfermas durante el nadir.",
+        "Cumplir con citas de laboratorio y transfusiones programadas."
+      ]
+    },
+    "care_plans": [
+      {
+        "diagnosis": "Riesgo de infección",
+        "type": "risk",
+        "related_to": [
+          "neutropenia",
+          "quimioterapia",
+          "mielosupresión",
+          "uso de corticosteroides"
+        ],
+        "evidenced_by": [],
+        "outcomes": [
+          "Infección controlada: ausencia de fiebre > 38 °C durante 48 h.",
+          "Patrón de temperatura estable dentro de rango normal (36.5‑37.5 °C)."
+        ],
+        "interventions": [
+          {
+            "action": "Monitorear temperatura cada 4 h y registrar resultados.",
+            "rationale": "Detección temprana de fiebre permite iniciar antibióticos a tiempo."
+          },
+          {
+            "action": "Implementar aislamiento neutropénico y educación sobre higiene de manos.",
+            "rationale": "Reduce la exposición a patógenos oportunistas."
+          },
+          {
+            "action": "Evaluar sitio de inserción de catéteres y cambiar apósitos según protocolo.",
+            "rationale": "Previene infecciones relacionadas con dispositivos invasivos."
+          },
+          {
+            "action": "Administrar antibióticos profilácticos según orden médica.",
+            "rationale": "Cubre posibles bacterias gram‑negativas durante neutropenia profunda."
+          },
+          {
+            "action": "Enseñar al paciente a reportar cualquier signo de infección inmediatamente.",
+            "rationale": "Fomenta la participación activa y reduce retrasos en el tratamiento."
+          }
+        ]
+      },
+      {
+        "diagnosis": "Riesgo de sangrado",
+        "type": "risk",
+        "related_to": [
+          "trombocitopenia",
+          "mielosupresión",
+          "quimioterapia",
+          "uso de anticoagulantes"
+        ],
+        "evidenced_by": [],
+        "outcomes": [
+          "Sangrado controlado: ausencia de hemorragia visible o hematuria durante la hospitalización.",
+          "Plaquetas mantenidas > 20 000 cél/µL mediante transfusión según indicación."
+        ],
+        "interventions": [
+          {
+            "action": "Evaluar mucosas, piel y sitios de punción cada turno para detectar sangrado.",
+            "rationale": "Identifica hemorragias tempranas y permite intervención rápida."
+          },
+          {
+            "action": "Mantener presión arterial y temperatura ambiente estables para evitar vasoconstricción.",
+            "rationale": "Previene ruptura capilar y empeoramiento del sangrado."
+          },
+          {
+            "action": "Administrar transfusión de plaquetas según criterio médico.",
+            "rationale": "Aumenta el recuento plaquetario y reduce riesgo hemorrágico."
+          },
+          {
+            "action": "Evitar procedimientos invasivos innecesarios y usar dispositivos de seguridad.",
+            "rationale": "Minimiza traumatismos que puedan provocar sangrado."
+          },
+          {
+            "action": "Educar al paciente sobre evitar cepillado dental vigoroso y uso de afeitadoras eléctricas.",
+            "rationale": "Reduce microtraumatismos que pueden desencadenar sangrado."
+          }
+        ]
+      }
+    ]
+  },
+  "en": {
+    "term": "Myelosuppression",
+    "aliases": [
+      "myelosuppression",
+      "bone marrow suppression",
+      "pancytopenia",
+      "chemotherapy",
+      "neutropenia"
+    ],
+    "summary": "Decrease in blood cell production due to damage to bone marrow stem cells, common after chemotherapy.",
+    "key_points": [
+      "Affects white blood cells, red cells, and platelets (pancytopenia).",
+      "The nadir typically occurs 7‑14 days after the chemotherapy cycle.",
+      "Daily complete blood count monitoring is essential.",
+      "Neutropenia < 500 cells/µL increases risk of sepsis.",
+      "Thrombocytopenia < 20 000 cells/µL predisposes to severe bleeding."
+    ],
+    "sections": {
+      "pathophysiology": [
+        "Chemotherapeutic agents damage hematopoietic stem cells.",
+        "Reduces proliferation of myeloid and erythroid lineages.",
+        "Decreases production of neutrophils, erythrocytes, and platelets.",
+        "The lowest count (nadir) occurs 7‑14 days post‑dose."
+      ],
+      "risk_factors": [
+        "High‑dose chemotherapy or combination agents.",
+        "Radiation targeted at bone marrow.",
+        "Preexisting hematologic diseases.",
+        "Advanced age and poor nutritional status."
+      ],
+      "signs_symptoms": [
+        "Fever > 38 °C without an obvious focus (neutropenia).",
+        "Fatigue, dyspnea, and pallor (anemia).",
+        "Bruising, gingival bleeding, or epistaxis (thrombocytopenia).",
+        "Petechiae or extensive hematomas."
+      ],
+      "diagnostics": [
+        "Complete blood count: neutrophils < 500 cells/µL, Hb < 10 g/dL, platelets < 100 000 cells/µL.",
+        "Differential leukocyte count to confirm neutropenia.",
+        "Blood cultures if fever is present.",
+        "Coagulation tests if bleeding is suspected."
+      ],
+      "treatment": [
+        "Granulocyte colony‑stimulating factor (filgrastim, pegfilgrastim).",
+        "Erythropoietin for severe anemia.",
+        "Transfusion of packed red blood cells or platelets as indicated.",
+        "Broad‑spectrum antibiotics at first sign of infection.",
+        "Protective isolation measures for profound neutropenia."
+      ],
+      "complications": [
+        "Sepsis and septic shock.",
+        "Intracranial or gastrointestinal hemorrhage.",
+        "Hypoxia from severe anemia.",
+        "Delay in continuation of oncologic treatment."
+      ],
+      "nursing_care": [
+        "Monitor complete blood count every 24‑48 h during the risk period.",
+        "Check temperature every 4 h; report fever > 38 °C.",
+        "Observe for bleeding signs: gums, urine, stool, skin.",
+        "Maintain neutropenic isolation (hand hygiene, protective clothing).",
+        "Record energy level and dyspnea to assess anemia."
+      ],
+      "patient_teaching": [
+        "Report fever, chills, or any immediate bleeding.",
+        "Practice careful oral hygiene and avoid raw or unpasteurized foods.",
+        "Maintain a protein‑rich, vitamin‑rich diet to support hematopoiesis.",
+        "Avoid crowds and contact with sick individuals during the nadir.",
+        "Attend scheduled lab and transfusion appointments."
+      ]
+    },
+    "care_plans": [
+      {
+        "diagnosis": "Risk for infection",
+        "type": "risk",
+        "related_to": [
+          "neutropenia",
+          "chemotherapy",
+          "myelosuppression",
+          "use of corticosteroids"
+        ],
+        "evidenced_by": [],
+        "outcomes": [
+          "Infection controlled: no fever > 38 °C for 48 h.",
+          "Stable temperature pattern within normal range (36.5‑37.5 °C)."
+        ],
+        "interventions": [
+          {
+            "action": "Monitor temperature every 4 h and record results.",
+            "rationale": "Early detection of fever allows timely initiation of antibiotics."
+          },
+          {
+            "action": "Implement neutropenic isolation and educate on hand hygiene.",
+            "rationale": "Reduces exposure to opportunistic pathogens."
+          },
+          {
+            "action": "Assess catheter insertion sites and change dressings per protocol.",
+            "rationale": "Prevents device‑related infections."
+          },
+          {
+            "action": "Administer prophylactic antibiotics as ordered.",
+            "rationale": "Covers potential gram‑negative bacteria during profound neutropenia."
+          },
+          {
+            "action": "Teach the patient to report any sign of infection immediately.",
+            "rationale": "Encourages active participation and reduces treatment delays."
+          }
+        ]
+      },
+      {
+        "diagnosis": "Risk for bleeding",
+        "type": "risk",
+        "related_to": [
+          "thrombocytopenia",
+          "myelosuppression",
+          "chemotherapy",
+          "use of anticoagulants"
+        ],
+        "evidenced_by": [],
+        "outcomes": [
+          "Bleeding controlled: no visible hemorrhage or hematuria during hospitalization.",
+          "Platelets maintained > 20 000 cells/µL via transfusion as indicated."
+        ],
+        "interventions": [
+          {
+            "action": "Assess mucous membranes, skin, and puncture sites each shift to detect bleeding.",
+            "rationale": "Identifies early hemorrhage and allows rapid intervention."
+          },
+          {
+            "action": "Maintain stable blood pressure and ambient temperature to avoid vasoconstriction.",
+            "rationale": "Prevents capillary rupture and worsening bleeding."
+          },
+          {
+            "action": "Administer platelet transfusion per medical criteria.",
+            "rationale": "Increases platelet count and reduces hemorrhagic risk."
+          },
+          {
+            "action": "Avoid unnecessary invasive procedures and use safety devices.",
+            "rationale": "Minimizes trauma that could cause bleeding."
+          },
+          {
+            "action": "Educate the patient about avoiding vigorous tooth brushing and electric razors.",
+            "rationale": "Reduces microtrauma that may trigger bleeding."
+          }
+        ]
+      }
+    ]
+  },
+  "related": [
+    "pancytopenia",
+    "neutropenia",
+    "chemotherapy",
+    "bone-marrow-suppression",
+    "anemia"
+  ],
+  "sources": [
+    {
+      "name": "Pharmacology for Nurses: Chemotherapeutic Drugs",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/pharmacology/pages/8-2-chemotherapeutic-drugs",
+      "lang": "en",
+      "license": {
+        "name": "CC BY-NC-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+      }
+    },
+    {
+      "name": "Pharmacology for Nurses: Introduction to the Inflammatory Response and Anti-inflammatory Drugs",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/pharmacology/pages/6-4-introduction-to-the-inflammatory-response-and-anti-inflammatory-drugs",
+      "lang": "en",
+      "license": {
+        "name": "CC BY-NC-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+      }
+    }
+  ],
+  "ai_drafted": true,
+  "verified": false,
+  "updated": "2026-12-16",
+  "factcheck": {
+    "checked": "2026-12-16",
+    "model": "qwen/qwen3.8-27b",
+    "counts": {
+      "supported": 13,
+      "not_found": 25,
+      "contradicted": 3,
+      "total": 41
+    },
+    "claims": {
+      "summary.0": {
+        "status": "supported",
+        "quote": "This occurs as chemotherapy affects the stem cells in the bone marrow, resulting in decreased production of white blood cells, red blood cells, and platelets.",
+        "source": 0
+      },
+      "key_points.0": {
+        "status": "supported",
+        "quote": "Myelosuppression affecting red blood cells, white blood cells, and platelets all together is referred to as pancytopenia .",
+        "source": 0
+      },
+      "key_points.1": {
+        "status": "contradicted",
+        "quote": "The nadir period, or lowest point of myelosuppression, differs for each specific chemotherapy.",
+        "source": 0
+      },
+      "key_points.2": {
+        "status": "contradicted",
+        "quote": "Frequent monitoring of the client’s complete blood count is imperative.",
+        "source": 0
+      },
+      "key_points.3": {
+        "status": "contradicted",
+        "quote": "Febrile neutropenia occurs when a client has an absolute neutrophil count that is less than 1.5 per microliter, accompanied by a body temperature above 100.4ºF.",
+        "source": 0
+      },
+      "key_points.4": {
+        "status": "not_found"
+      },
+      "sections.pathophysiology.0": {
+        "status": "supported",
+        "quote": "This includes hair, nails, skin, mucus membranes, the lining of the gastrointestinal system, and, most importantly, the stem cells within the bone marrow.",
+        "source": 0
+      },
+      "sections.pathophysiology.1": {
+        "status": "not_found"
+      },
+      "sections.pathophysiology.2": {
+        "status": "supported",
+        "quote": "This occurs as chemotherapy affects the stem cells in the bone marrow, resulting in decreased production of white blood cells, red blood cells, and platelets.",
+        "source": 0
+      },
+      "sections.pathophysiology.3": {
+        "status": "not_found"
+      },
+      "sections.risk_factors.0": {
+        "status": "not_found"
+      },
+      "sections.risk_factors.1": {
+        "status": "not_found"
+      },
+      "sections.risk_factors.2": {
+        "status": "not_found"
+      },
+      "sections.risk_factors.3": {
+        "status": "not_found"
+      },
+      "sections.signs_symptoms.0": {
+        "status": "not_found"
+      },
+      "sections.signs_symptoms.1": {
+        "status": "supported",
+        "quote": "When red blood cell counts decrease, clients may become hypoxemic when there are not enough red blood cells to transport oxygen. This results in fatigue and shortness of breath.",
+        "source": 0
+      },
+      "sections.signs_symptoms.2": {
+        "status": "supported",
+        "quote": "Thrombocytopenia may cause gastrointestinal hemorrhage, intracerebral bleeding, and other sites of bleeding such as gum and scleral hemorrhages.",
+        "source": 0
+      },
+      "sections.signs_symptoms.3": {
+        "status": "not_found"
+      },
+      "sections.diagnostics.0": {
+        "status": "not_found"
+      },
+      "sections.diagnostics.1": {
+        "status": "supported",
+        "quote": "Complete blood count (CBC) with differential: This test provides information about the number and types of blood cells, including white blood cells (WBCs).",
+        "source": 1
+      },
+      "sections.diagnostics.2": {
+        "status": "supported",
+        "quote": "Typically, blood cultures will be obtained, and the client will begin empiric broad-spectrum antibiotics.",
+        "source": 0
+      },
+      "sections.diagnostics.3": {
+        "status": "not_found"
+      },
+      "sections.treatment.0": {
+        "status": "supported",
+        "quote": "During this time of decreased immunity, clients may also be treated with biologic colony stimulating agents such as filgrastim or pegfilgrastim.",
+        "source": 0
+      },
+      "sections.treatment.1": {
+        "status": "not_found"
+      },
+      "sections.treatment.2": {
+        "status": "supported",
+        "quote": "Clients may require transfusions of packed red blood cells, hydration with isotonic intravenous fluids, and oxygen.",
+        "source": 0
+      },
+      "sections.treatment.3": {
+        "status": "supported",
+        "quote": "Typically, blood cultures will be obtained, and the client will begin empiric broad-spectrum antibiotics.",
+        "source": 0
+      },
+      "sections.treatment.4": {
+        "status": "not_found"
+      },
+      "sections.complications.0": {
+        "status": "not_found"
+      },
+      "sections.complications.1": {
+        "status": "supported",
+        "quote": "Thrombocytopenia may cause gastrointestinal hemorrhage, intracerebral bleeding, and other sites of bleeding such as gum and scleral hemorrhages.",
+        "source": 0
+      },
+      "sections.complications.2": {
+        "status": "not_found"
+      },
+      "sections.complications.3": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.0": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.1": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.2": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.3": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.4": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.0": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.1": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.2": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.3": {
+        "status": "supported",
+        "quote": "The client taking a plant alkaloid agent should not: Be around others who are ill or who have received live vaccines within 3 months.",
+        "source": 0
+      },
+      "sections.patient_teaching.4": {
+        "status": "not_found"
+      }
+    }
+  }
+}

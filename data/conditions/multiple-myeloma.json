@@ -1,0 +1,514 @@
+{
+  "id": "multiple-myeloma",
+  "category": "conditions",
+  "areas": [],
+  "es": {
+    "term": "Mieloma múltiple (MM)",
+    "aliases": [
+      "mieloma",
+      "mm",
+      "cáncer plasmático",
+      "dolor óseo"
+    ],
+    "summary": "Neoplasia maligna de células plasmáticas que se acumulan en médula ósea y hueso, produciendo lesiones óseas y proteína monoclonal. Se presenta con dolor óseo, anemia, insuficiencia renal e infecciones recurrentes.",
+    "key_points": [
+      "Proliferación clonal de células plasmáticas en médula ósea",
+      "Producción de proteína M detectable en suero/orina",
+      "Lesiones líticas óseas → dolor, fracturas e hipercalcemia",
+      "Anemia, insuficiencia renal y mayor riesgo de infecciones",
+      "Tratamiento incluye quimioterapia, trasplante de células madre y bisfosfonatos"
+    ],
+    "sections": {
+      "pathophysiology": [
+        "Células plasmáticas normales se transforman en clones malignos",
+        "Los clones proliferan y desplazan la hematopoyesis normal",
+        "Se produce exceso de inmunoglobulina monoclonal (M‑protein)",
+        "Infiltración ósea genera destrucción lítica y liberación de calcio",
+        "Depósito de proteínas ligeras en riñón causa insuficiencia renal"
+      ],
+      "risk_factors": [
+        "Edad avanzada (≥60 años)",
+        "Antecedentes familiares de cáncer hematológico",
+        "Exposición a radiación o químicos (pesticidas)",
+        "Historia de gammopatía monoclonal de significado incierto",
+        "Población afrodescendiente tiene mayor incidencia"
+      ],
+      "signs_symptoms": [
+        "Dolor óseo, frecuentemente en columna o costillas",
+        "Fracturas patológicas por lesiones líticas",
+        "Fatiga y anemia por disminución de eritropoyesis",
+        "Hipercalcemia: sed, poliuria, náuseas",
+        "Infecciones recurrentes por inmunosupresión"
+      ],
+      "diagnostics": [
+        "Electroforesis de proteínas séricas: banda M única",
+        "Proteína ligera Bence‑Jones en orina (mg/dL)",
+        "Calcio sérico >11 mg/dL y creatinina ↑",
+        "Radiografía ósea o TC: lesiones líticas “punzantes”",
+        "Biopsia de médula ósea: ≥10 % de plasma cells"
+      ],
+      "treatment": [
+        "Quimioterapia: bortezomib, lenalidomida, dexametasona",
+        "Alcalinizantes y bisfosfonatos (zoledronato) para hipercalcemia y dolor óseo",
+        "Trasplante autólogo de células madre en pacientes elegibles",
+        "Radioterapia local para control de dolor óseo",
+        "Cuidados de soporte: hidratación, transfusión de sangre, antibióticos"
+      ],
+      "complications": [
+        "Hipercalcemia severa → arritmias, coma",
+        "Insuficiencia renal aguda o crónica",
+        "Anemia y trombocitopenia por médula aplásica",
+        "Infecciones graves por neutropenia",
+        "Fracturas patológicas y compresión medular"
+      ],
+      "nursing_care": [
+        "Evaluar dolor usando escala numérica y localizar zona ósea",
+        "Monitorear ingesta‑output, peso diario y signos de deshidratación",
+        "Controlar temperatura, leucocitos y neutrófilos en sangre",
+        "Observar cambios en nivel de conciencia por hipercalcemia",
+        "Mantener precauciones de aislamiento neutropénico cuando sea necesario"
+      ],
+      "patient_teaching": [
+        "Beber ≥2 L de agua al día y reportar poliuria",
+        "Informar signos de hipercalcemia: náuseas, confusión, debilidad",
+        "Practicar higiene de manos y evitar multitudes durante quimioterapia",
+        "Tomar bisfosfonatos según indicación y reportar dolor óseo nuevo",
+        "Acudir a controles de laboratorio para seguimiento de calcio y función renal"
+      ]
+    },
+    "care_plans": [
+      {
+        "diagnosis": "Riesgo de déficit de volumen de líquidos",
+        "type": "risk",
+        "related_to": [
+          "hipercalcemia",
+          "náuseas",
+          "vómitos",
+          "diuresis aumentada",
+          "insuficiencia renal"
+        ],
+        "evidenced_by": [],
+        "outcomes": [
+          "Balance hídrico mantenido: ingesta ≥2 L/día y peso estable",
+          "Calcio sérico <11 mg/dL en 48 h"
+        ],
+        "interventions": [
+          {
+            "action": "Registrar ingesta y salida de líquidos cada 8 h",
+            "rationale": "Detectar déficit temprano y guiar reposición de fluidos"
+          },
+          {
+            "action": "Pesar al paciente diariamente a la misma hora",
+            "rationale": "Cambios de peso reflejan alteraciones de volumen"
+          },
+          {
+            "action": "Administrar hidratación IV según orden médica",
+            "rationale": "Corrige hipovolemia y facilita excreción de calcio"
+          },
+          {
+            "action": "Evaluar mucosas, turgor y signos de deshidratación",
+            "rationale": "Identifica déficit antes de que se agrave"
+          },
+          {
+            "action": "Educar al paciente sobre la importancia de ingerir líquidos adecuados",
+            "rationale": "Promueve autocuidado y prevención de complicaciones"
+          }
+        ]
+      },
+      {
+        "diagnosis": "Riesgo de infección",
+        "type": "risk",
+        "related_to": [
+          "inmunosupresión por enfermedad",
+          "quimioterapia",
+          "neutropenia"
+        ],
+        "evidenced_by": [],
+        "outcomes": [
+          "Sin signos de infección durante la hospitalización",
+          "Neutrófilos >1500/µL en controles de laboratorio"
+        ],
+        "interventions": [
+          {
+            "action": "Tomar temperatura cada 4 h y registrar",
+            "rationale": "Detección precoz de fiebre, indicio de infección"
+          },
+          {
+            "action": "Aplicar precauciones de aislamiento neutropénico cuando neutrófilos <1500/µL",
+            "rationale": "Reduce exposición a patógenos"
+          },
+          {
+            "action": "Inspeccionar piel, mucosas y catéteres diariamente",
+            "rationale": "Identifica fuentes potenciales de infección"
+          },
+          {
+            "action": "Enseñar higiene de manos adecuada y uso de mascarilla en áreas concurridas",
+            "rationale": "Previene transmisión de microorganismos"
+          },
+          {
+            "action": "Reportar cualquier fiebre, escalofríos o secreción purulenta al personal de salud",
+            "rationale": "Facilita intervención temprana"
+          }
+        ]
+      }
+    ]
+  },
+  "en": {
+    "term": "Multiple myeloma (MM)",
+    "aliases": [
+      "myeloma",
+      "mm",
+      "plasma cell cancer",
+      "bone pain"
+    ],
+    "summary": "Malignant neoplasm of plasma cells that accumulate in bone marrow and bone, producing bone lesions and monoclonal protein. It presents with bone pain, anemia, renal failure, and recurrent infections.",
+    "key_points": [
+      "Clonal proliferation of plasma cells in bone marrow",
+      "Production of detectable M protein in serum/urine",
+      "Lytic bone lesions → pain, fractures, hypercalcemia",
+      "Anemia, renal failure, and increased infection risk",
+      "Treatment includes chemotherapy, stem cell transplant, and bisphosphonates"
+    ],
+    "sections": {
+      "pathophysiology": [
+        "Normal plasma cells transform into malignant clones",
+        "Clones proliferate and displace normal hematopoiesis",
+        "Excess monoclonal immunoglobulin (M‑protein) is produced",
+        "Bone infiltration causes lytic destruction and calcium release",
+        "Light chain deposition in kidney causes renal failure"
+      ],
+      "risk_factors": [
+        "Advanced age (≥60 years)",
+        "Family history of hematologic cancer",
+        "Exposure to radiation or chemicals (pesticides)",
+        "History of monoclonal gammopathy of undetermined significance",
+        "Higher incidence in African‑descendant populations"
+      ],
+      "signs_symptoms": [
+        "Bone pain, often in spine or ribs",
+        "Pathologic fractures from lytic lesions",
+        "Fatigue and anemia from decreased erythropoiesis",
+        "Hypercalcemia: thirst, polyuria, nausea",
+        "Recurrent infections due to immunosuppression"
+      ],
+      "diagnostics": [
+        "Serum protein electrophoresis: single M band",
+        "Bence‑Jones light chain in urine (mg/dL)",
+        "Serum calcium >11 mg/dL and increased creatinine",
+        "Bone X‑ray or CT: punctate lytic lesions",
+        "Bone marrow biopsy: ≥10 % plasma cells"
+      ],
+      "treatment": [
+        "Chemotherapy: bortezomib, lenalidomide, dexamethasone",
+        "Alkalinizers and bisphosphonates (zoledronic acid) for hypercalcemia and bone pain",
+        "Autologous stem cell transplant in eligible patients",
+        "Local radiotherapy for bone pain control",
+        "Supportive care: hydration, blood transfusion, antibiotics"
+      ],
+      "complications": [
+        "Severe hypercalcemia → arrhythmias, coma",
+        "Acute or chronic renal failure",
+        "Anemia and thrombocytopenia from aplastic marrow",
+        "Severe infections from neutropenia",
+        "Pathologic fractures and spinal cord compression"
+      ],
+      "nursing_care": [
+        "Assess pain using numeric scale and locate bone area",
+        "Monitor intake‑output, daily weight, and dehydration signs",
+        "Check temperature, leukocytes, and neutrophils in blood",
+        "Observe changes in level of consciousness from hypercalcemia",
+        "Maintain neutropenic isolation precautions when needed"
+      ],
+      "patient_teaching": [
+        "Drink ≥2 L of water daily and report polyuria",
+        "Inform signs of hypercalcemia: nausea, confusion, weakness",
+        "Practice hand hygiene and avoid crowds during chemotherapy",
+        "Take bisphosphonates as prescribed and report new bone pain",
+        "Attend lab appointments to monitor calcium and renal function"
+      ]
+    },
+    "care_plans": [
+      {
+        "diagnosis": "Risk for deficient fluid volume",
+        "type": "risk",
+        "related_to": [
+          "hypercalcemia",
+          "nausea",
+          "vomiting",
+          "increased diuresis",
+          "renal failure"
+        ],
+        "evidenced_by": [],
+        "outcomes": [
+          "Maintained fluid balance: intake ≥2 L/day and stable weight",
+          "Serum calcium <11 mg/dL within 48 h"
+        ],
+        "interventions": [
+          {
+            "action": "Record fluid intake and output every 8 h",
+            "rationale": "Detect early deficit and guide fluid replacement"
+          },
+          {
+            "action": "Weigh patient daily at the same time",
+            "rationale": "Weight changes reflect volume alterations"
+          },
+          {
+            "action": "Administer IV hydration per physician order",
+            "rationale": "Corrects hypovolemia and facilitates calcium excretion"
+          },
+          {
+            "action": "Assess mucous membranes, turgor, and dehydration signs",
+            "rationale": "Identifies deficit before it worsens"
+          },
+          {
+            "action": "Educate patient on importance of adequate fluid intake",
+            "rationale": "Promotes self‑care and complication prevention"
+          }
+        ]
+      },
+      {
+        "diagnosis": "Risk for infection",
+        "type": "risk",
+        "related_to": [
+          "immunosuppression from disease",
+          "chemotherapy",
+          "neutropenia"
+        ],
+        "evidenced_by": [],
+        "outcomes": [
+          "No signs of infection during hospitalization",
+          "Neutrophils >1500/µL on lab checks"
+        ],
+        "interventions": [
+          {
+            "action": "Take temperature every 4 h and record",
+            "rationale": "Early detection of fever, infection indicator"
+          },
+          {
+            "action": "Apply neutropenic isolation precautions when neutrophils <1500/µL",
+            "rationale": "Reduces exposure to pathogens"
+          },
+          {
+            "action": "Inspect skin, mucous membranes, and catheters daily",
+            "rationale": "Identifies potential infection sources"
+          },
+          {
+            "action": "Teach proper hand hygiene and mask use in crowded areas",
+            "rationale": "Prevents microorganism transmission"
+          },
+          {
+            "action": "Report any fever, chills, or purulent drainage to health staff",
+            "rationale": "Facilitates early intervention"
+          }
+        ]
+      }
+    ]
+  },
+  "related": [
+    "hypercalcemia",
+    "bone-pain",
+    "renal-failure",
+    "monoclonal-gammopathy",
+    "anemia"
+  ],
+  "sources": [
+    {
+      "name": "MedlinePlus: Multiple Myeloma",
+      "publisher": "National Library of Medicine",
+      "url": "https://medlineplus.gov/multiplemyeloma.html",
+      "lang": "en"
+    },
+    {
+      "name": "MedlinePlus en español: Mieloma múltiple",
+      "publisher": "National Library of Medicine",
+      "url": "https://medlineplus.gov/spanish/multiplemyeloma.html",
+      "lang": "es"
+    },
+    {
+      "name": "Pharmacology for Nurses: Introduction to Multiple Sclerosis",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/pharmacology/pages/11-3-introduction-to-multiple-sclerosis",
+      "lang": "en",
+      "license": {
+        "name": "CC BY-NC-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+      }
+    },
+    {
+      "name": "Pharmacology for Nurses: Drugs Used in the Treatment of Multiple Sclerosis",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/pharmacology/pages/11-4-drugs-used-in-the-treatment-of-multiple-sclerosis",
+      "lang": "en",
+      "license": {
+        "name": "CC BY-NC-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+      }
+    }
+  ],
+  "ai_drafted": true,
+  "verified": false,
+  "updated": "2026-12-16",
+  "factcheck": {
+    "checked": "2026-12-16",
+    "model": "qwen/qwen3.8-27b",
+    "counts": {
+      "supported": 4,
+      "not_found": 42,
+      "contradicted": 1,
+      "total": 47
+    },
+    "claims": {
+      "summary.0": {
+        "status": "not_found"
+      },
+      "summary.1": {
+        "status": "not_found"
+      },
+      "key_points.0": {
+        "status": "not_found"
+      },
+      "key_points.1": {
+        "status": "not_found"
+      },
+      "key_points.2": {
+        "status": "not_found"
+      },
+      "key_points.3": {
+        "status": "not_found"
+      },
+      "key_points.4": {
+        "status": "not_found"
+      },
+      "sections.pathophysiology.0": {
+        "status": "not_found"
+      },
+      "sections.pathophysiology.1": {
+        "status": "not_found"
+      },
+      "sections.pathophysiology.2": {
+        "status": "not_found"
+      },
+      "sections.pathophysiology.3": {
+        "status": "not_found"
+      },
+      "sections.pathophysiology.4": {
+        "status": "not_found"
+      },
+      "sections.risk_factors.0": {
+        "status": "supported",
+        "quote": "Risk factors include being older than 60 years of age, concurrent neurotoxic medications, and diabetes.",
+        "source": 3
+      },
+      "sections.risk_factors.1": {
+        "status": "not_found"
+      },
+      "sections.risk_factors.2": {
+        "status": "not_found"
+      },
+      "sections.risk_factors.3": {
+        "status": "not_found"
+      },
+      "sections.risk_factors.4": {
+        "status": "supported",
+        "quote": "No one knows the exact causes of multiple myeloma, but it is more common in older people and African Americans.",
+        "source": 0
+      },
+      "sections.signs_symptoms.0": {
+        "status": "supported",
+        "quote": "Common symptoms may include: Bone pain, often in the back or ribs Fractures (broken bones) Weakness or fatigue Weight loss Frequent infections and fevers Feeling very thirsty Frequent urination Doctors diagnose multiple myeloma using lab tests, imaging tests, and a bone marrow biopsy.",
+        "source": 0
+      },
+      "sections.signs_symptoms.1": {
+        "status": "not_found"
+      },
+      "sections.signs_symptoms.2": {
+        "status": "not_found"
+      },
+      "sections.signs_symptoms.3": {
+        "status": "not_found"
+      },
+      "sections.signs_symptoms.4": {
+        "status": "supported",
+        "quote": "Many of these are opportunistic and are produced by microbes that do not normally cause infections unless the host is immunocompromised.",
+        "source": 3
+      },
+      "sections.diagnostics.0": {
+        "status": "not_found"
+      },
+      "sections.diagnostics.1": {
+        "status": "not_found"
+      },
+      "sections.diagnostics.2": {
+        "status": "not_found"
+      },
+      "sections.diagnostics.3": {
+        "status": "not_found"
+      },
+      "sections.diagnostics.4": {
+        "status": "not_found"
+      },
+      "sections.treatment.0": {
+        "status": "not_found"
+      },
+      "sections.treatment.1": {
+        "status": "not_found"
+      },
+      "sections.treatment.2": {
+        "status": "not_found"
+      },
+      "sections.treatment.3": {
+        "status": "not_found"
+      },
+      "sections.treatment.4": {
+        "status": "not_found"
+      },
+      "sections.complications.0": {
+        "status": "not_found"
+      },
+      "sections.complications.1": {
+        "status": "not_found"
+      },
+      "sections.complications.2": {
+        "status": "not_found"
+      },
+      "sections.complications.3": {
+        "status": "not_found"
+      },
+      "sections.complications.4": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.0": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.1": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.2": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.3": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.4": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.0": {
+        "status": "contradicted",
+        "quote": "Drink at least 6–8 8-oz of water daily to promote regular bowel movements.",
+        "source": 3
+      },
+      "sections.patient_teaching.1": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.2": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.3": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.4": {
+        "status": "not_found"
+      }
+    }
+  }
+}

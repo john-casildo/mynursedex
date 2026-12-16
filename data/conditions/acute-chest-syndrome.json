@@ -1,0 +1,463 @@
+{
+  "id": "acute-chest-syndrome",
+  "category": "conditions",
+  "areas": [],
+  "es": {
+    "term": "Síndrome torácico agudo (STA)",
+    "aliases": [
+      "sintoma toracico agudo",
+      "sintoma toracico",
+      "sintoma toracico sickle",
+      "sintoma toracico enfermedad falciforme"
+    ],
+    "summary": "Complicación grave de la enfermedad falciforme que combina dolor torácico, fiebre y nueva infiltración pulmonar, con riesgo de insuficiencia respiratoria.",
+    "key_points": [
+      "Se define por dolor torácico + infiltrado pulmonar + fiebre o hipoxemia.",
+      "Principal causa: vaso‑oclusión pulmonar en enfermedad falciforme.",
+      "Requiere oxígeno, antibióticos y, a veces, transfusión eritrocitaria.",
+      "Complicación que puede progresar a insuficiencia respiratoria aguda."
+    ],
+    "sections": {
+      "pathophysiology": [
+        "Células falciformes obstruyen capilares pulmonares.",
+        "Hipoxia tisular desencadena inflamación y edema alveolar.",
+        "Se forma infiltrado pulmonar visible en radiografía.",
+        "El dolor torácico proviene de pleuritis e isquemia pulmonar."
+      ],
+      "risk_factors": [
+        "Enfermedad falciforme homozygota (HbSS).",
+        "Infección respiratoria previa.",
+        "Deshidratación y exposición a cambios bruscos de temperatura.",
+        "Uso de analgésicos opioides sin hidratación adecuada."
+      ],
+      "signs_symptoms": [
+        "Dolor torácico agudo, pleurítico.",
+        "Fiebre ≥ 38 °C.",
+        "Taquipnea > 20 rpm, disnea.",
+        "Saturación de oxígeno < 92 % en aire ambiente."
+      ],
+      "diagnostics": [
+        "Radiografía de tórax: infiltrado nuevo en ≥ 1 lóbulo.",
+        "Gasometría arterial: PaO2 < 60 mmHg, PaCO2 normal o bajo.",
+        "Hemograma: leucocitosis, anemia hemolítica.",
+        "Cultivo de esputo o sangre si se sospecha infección."
+      ],
+      "treatment": [
+        "Oxígeno suplementario para mantener SpO2 ≥ 95 %.",
+        "Antibióticos de amplio espectro (p. ej., ceftriaxona, azitromicina).",
+        "Analgesia con opioides (morfina) y antiinflamatorios.",
+        "Hidratación IV (solución salina 0.9 % o lactato de Ringer).",
+        "Transfusión de concentrado eritrocitario si hipoxia persistente."
+      ],
+      "complications": [
+        "Insuficiencia respiratoria aguda.",
+        "Shock hipovolémico por deshidratación.",
+        "Trombosis pulmonar.",
+        "Muerte si no se trata a tiempo."
+      ],
+      "nursing_care": [
+        "Monitorear SpO2, frecuencia respiratoria y signos de dificultad.",
+        "Evaluar dolor cada 2 h con escala numérica y administrar analgésicos según orden.",
+        "Mantener posición semi‑sentada para facilitar la expansión pulmonar.",
+        "Registrar ingesta y salida; vigilar signos de sobrecarga o déficit de volumen."
+      ],
+      "patient_teaching": [
+        "Importancia de la hidratación constante (≥ 2 L/día).",
+        "Reconocer signos de empeoramiento: aumento del dolor, fiebre, dificultad para respirar.",
+        "Adherir al esquema antibiótico y a la terapia de oxígeno en casa si se indica.",
+        "Evitar exposición a cambios bruscos de temperatura y fumar."
+      ]
+    },
+    "care_plans": [
+      {
+        "diagnosis": "Deterioro del intercambio de gases",
+        "type": "actual",
+        "related_to": [
+          "infección pulmonar",
+          "dolor torácico",
+          "hipoxemia"
+        ],
+        "evidenced_by": [
+          "SpO2 < 92 %",
+          "taquipnea > 20 rpm",
+          "crepitantes bilaterales"
+        ],
+        "outcomes": [
+          "Intercambio gaseoso: SpO2 ≥ 95 % en 48 h",
+          "Patrón respiratorio: frecuencia respiratoria ≤ 20 rpm en 24 h"
+        ],
+        "interventions": [
+          {
+            "action": "Aplicar oxígeno por máscara facial a 4‑6 L/min y ajustar para SpO2 ≥ 95 %",
+            "rationale": "Mejora la oxigenación tisular y reduce la hipoxia."
+          },
+          {
+            "action": "Monitorizar SpO2 y frecuencia respiratoria cada 30 min durante la fase aguda",
+            "rationale": "Detecta rápidamente deterioro respiratorio."
+          },
+          {
+            "action": "Administrar analgésicos opioides según prescripción y evaluar alivio del dolor cada 1 h",
+            "rationale": "El control del dolor facilita la expansión pulmonar y la ventilación."
+          },
+          {
+            "action": "Realizar fisioterapia respiratoria (ejercicios de respiración profunda y percusión) 3‑4 veces al día",
+            "rationale": "Promueve la movilización de secreciones y mejora la ventilación."
+          },
+          {
+            "action": "Mantener al paciente en posición semi‑sentada (30‑45°)",
+            "rationale": "Optimiza la capacidad pulmonar y reduce el trabajo respiratorio."
+          }
+        ]
+      },
+      {
+        "diagnosis": "Riesgo de déficit de volumen de líquidos",
+        "type": "risk",
+        "related_to": [
+          "fiebre",
+          "sudoración excesiva",
+          "dolor torácico",
+          "náuseas/vómitos"
+        ],
+        "evidenced_by": [],
+        "outcomes": [
+          "Peso corporal estable (variación ≤ 0,5 kg en 24 h)",
+          "Ingesta de líquidos ≥ 2 L/día en 48 h"
+        ],
+        "interventions": [
+          {
+            "action": "Registrar ingesta y salida cada 4 h; notificar si déficit > 500 mL/24 h",
+            "rationale": "Permite detectar temprano el desequilibrio hídrico."
+          },
+          {
+            "action": "Administrar solución salina 0.9 % IV a 1 L/8 h según orden médica",
+            "rationale": "Reemplaza pérdidas y previene hipovolemia."
+          },
+          {
+            "action": "Ofrecer líquidos orales cada 2 h, preferiblemente agua o solución de rehidratación",
+            "rationale": "Facilita la hidratación y reduce la viscosidad de la sangre falciforme."
+          },
+          {
+            "action": "Evaluar signos de deshidratación (turgencia cutánea, mucosas secas, turgencia venosa) cada turno",
+            "rationale": "Identifica rápidamente la necesidad de intervención adicional."
+          },
+          {
+            "action": "Educar al paciente y familia sobre la importancia de la hidratación continua y registrar consumo diario",
+            "rationale": "Promueve la adherencia y previene recurrencias."
+          }
+        ]
+      }
+    ]
+  },
+  "en": {
+    "term": "Acute Chest Syndrome (ACS)",
+    "aliases": [
+      "acute chest syndrome",
+      "acute chest",
+      "acute chest sickle",
+      "acute chest sickle cell disease"
+    ],
+    "summary": "A severe complication of sickle cell disease that combines chest pain, fever, and new pulmonary infiltrate, with risk of respiratory failure.",
+    "key_points": [
+      "Defined by chest pain + pulmonary infiltrate + fever or hypoxemia.",
+      "Primary cause: pulmonary vaso‑occlusion in sickle cell disease.",
+      "Requires oxygen, antibiotics, and sometimes red blood cell transfusion.",
+      "Complication that can progress to acute respiratory failure."
+    ],
+    "sections": {
+      "pathophysiology": [
+        "Sickle cells obstruct pulmonary capillaries.",
+        "Tissue hypoxia triggers inflammation and alveolar edema.",
+        "A pulmonary infiltrate forms visible on chest X‑ray.",
+        "Chest pain originates from pleuritis and pulmonary ischemia."
+      ],
+      "risk_factors": [
+        "Homozygous sickle cell disease (HbSS).",
+        "Prior respiratory infection.",
+        "Dehydration and exposure to abrupt temperature changes.",
+        "Use of opioid analgesics without adequate hydration."
+      ],
+      "signs_symptoms": [
+        "Acute pleuritic chest pain.",
+        "Fever ≥ 38 °C.",
+        "Tachypnea > 20 breaths/min, dyspnea.",
+        "Oxygen saturation < 92 % on room air."
+      ],
+      "diagnostics": [
+        "Chest X‑ray: new infiltrate in ≥ 1 lobe.",
+        "Arterial blood gas: PaO2 < 60 mmHg, PaCO2 normal or low.",
+        "CBC: leukocytosis, hemolytic anemia.",
+        "Sputum or blood culture if infection suspected."
+      ],
+      "treatment": [
+        "Supplemental oxygen to maintain SpO2 ≥ 95 %.",
+        "Broad‑spectrum antibiotics (e.g., ceftriaxone, azithromycin).",
+        "Analgesia with opioids (morphine) and anti‑inflammatories.",
+        "IV hydration (0.9 % saline or lactated Ringer's).",
+        "Red blood cell transfusion if persistent hypoxia."
+      ],
+      "complications": [
+        "Acute respiratory failure.",
+        "Hypovolemic shock from dehydration.",
+        "Pulmonary thrombosis.",
+        "Death if not treated promptly."
+      ],
+      "nursing_care": [
+        "Monitor SpO2, respiratory rate, and signs of distress.",
+        "Assess pain every 2 h with numeric scale and administer analgesics per order.",
+        "Maintain semi‑upright position to facilitate lung expansion.",
+        "Record intake and output; monitor for signs of fluid overload or deficit."
+      ],
+      "patient_teaching": [
+        "Importance of constant hydration (≥ 2 L/day).",
+        "Recognize worsening signs: increased pain, fever, breathing difficulty.",
+        "Adhere to antibiotic regimen and home oxygen therapy if indicated.",
+        "Avoid abrupt temperature changes and smoking."
+      ]
+    },
+    "care_plans": [
+      {
+        "diagnosis": "Impaired gas exchange",
+        "type": "actual",
+        "related_to": [
+          "pulmonary infection",
+          "chest pain",
+          "hypoxemia"
+        ],
+        "evidenced_by": [
+          "SpO2 < 92 %",
+          "tachypnea > 20 breaths/min",
+          "bilateral crackles"
+        ],
+        "outcomes": [
+          "Gas exchange: SpO2 ≥ 95 % within 48 h",
+          "Respiratory pattern: respiratory rate ≤ 20 breaths/min within 24 h"
+        ],
+        "interventions": [
+          {
+            "action": "Apply oxygen via face mask at 4‑6 L/min and titrate to SpO2 ≥ 95 %",
+            "rationale": "Improves tissue oxygenation and reduces hypoxia."
+          },
+          {
+            "action": "Monitor SpO2 and respiratory rate every 30 min during the acute phase",
+            "rationale": "Detects rapid respiratory deterioration."
+          },
+          {
+            "action": "Administer opioid analgesics per prescription and assess pain relief hourly",
+            "rationale": "Pain control facilitates lung expansion and ventilation."
+          },
+          {
+            "action": "Perform respiratory physiotherapy (deep breathing exercises and percussion) 3‑4 times daily",
+            "rationale": "Promotes secretion mobilization and improves ventilation."
+          },
+          {
+            "action": "Maintain patient in semi‑upright position (30‑45°)",
+            "rationale": "Optimizes lung capacity and reduces work of breathing."
+          }
+        ]
+      },
+      {
+        "diagnosis": "Risk for deficient fluid volume",
+        "type": "risk",
+        "related_to": [
+          "fever",
+          "excessive sweating",
+          "chest pain",
+          "nausea/vomiting"
+        ],
+        "evidenced_by": [],
+        "outcomes": [
+          "Stable body weight (variation ≤ 0.5 kg in 24 h)",
+          "Fluid intake ≥ 2 L/day within 48 h"
+        ],
+        "interventions": [
+          {
+            "action": "Record intake and output every 4 h; notify if deficit > 500 mL/24 h",
+            "rationale": "Allows early detection of fluid imbalance."
+          },
+          {
+            "action": "Administer 0.9 % saline IV at 1 L/8 h per medical order",
+            "rationale": "Replaces losses and prevents hypovolemia."
+          },
+          {
+            "action": "Offer oral fluids every 2 h, preferably water or rehydration solution",
+            "rationale": "Facilitates hydration and reduces viscosity of sickle cell blood."
+          },
+          {
+            "action": "Assess dehydration signs (skin turgor, dry mucous membranes, venous turgor) each shift",
+            "rationale": "Identifies need for additional intervention."
+          },
+          {
+            "action": "Educate patient and family on importance of continuous hydration and record daily intake",
+            "rationale": "Promotes adherence and prevents recurrences."
+          }
+        ]
+      }
+    ]
+  },
+  "related": [
+    "sickle-cell-disease",
+    "pneumonia",
+    "pulmonary-embolism"
+  ],
+  "sources": [
+    {
+      "name": "MedlinePlus: Angina",
+      "publisher": "National Library of Medicine",
+      "url": "https://medlineplus.gov/angina.html",
+      "lang": "en"
+    },
+    {
+      "name": "Clinical Nursing Skills: Management of Impaired Cardiopulmonary Functioning",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/clinical-nursing-skills/pages/18-4-management-of-impaired-cardiopulmonary-functioning",
+      "lang": "en",
+      "license": {
+        "name": "CC BY-NC-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+      }
+    },
+    {
+      "name": "Fundamentals of Nursing: Management of Impaired Cardiopulmonary Functioning",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/fundamentals-nursing/pages/19-4-management-of-impaired-cardiopulmonary-functioning",
+      "lang": "en",
+      "license": {
+        "name": "CC BY-NC-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+      }
+    }
+  ],
+  "ai_drafted": true,
+  "verified": false,
+  "updated": "2026-12-16",
+  "factcheck": {
+    "checked": "2026-12-16",
+    "model": "qwen/qwen3.8-27b",
+    "counts": {
+      "supported": 1,
+      "not_found": 36,
+      "contradicted": 1,
+      "total": 38
+    },
+    "claims": {
+      "summary.0": {
+        "status": "not_found"
+      },
+      "key_points.0": {
+        "status": "not_found"
+      },
+      "key_points.1": {
+        "status": "not_found"
+      },
+      "key_points.2": {
+        "status": "not_found"
+      },
+      "key_points.3": {
+        "status": "not_found"
+      },
+      "sections.pathophysiology.0": {
+        "status": "not_found"
+      },
+      "sections.pathophysiology.1": {
+        "status": "not_found"
+      },
+      "sections.pathophysiology.2": {
+        "status": "not_found"
+      },
+      "sections.pathophysiology.3": {
+        "status": "not_found"
+      },
+      "sections.risk_factors.0": {
+        "status": "not_found"
+      },
+      "sections.risk_factors.1": {
+        "status": "not_found"
+      },
+      "sections.risk_factors.2": {
+        "status": "not_found"
+      },
+      "sections.risk_factors.3": {
+        "status": "not_found"
+      },
+      "sections.signs_symptoms.0": {
+        "status": "not_found"
+      },
+      "sections.signs_symptoms.1": {
+        "status": "not_found"
+      },
+      "sections.signs_symptoms.2": {
+        "status": "not_found"
+      },
+      "sections.signs_symptoms.3": {
+        "status": "not_found"
+      },
+      "sections.diagnostics.0": {
+        "status": "not_found"
+      },
+      "sections.diagnostics.1": {
+        "status": "not_found"
+      },
+      "sections.diagnostics.2": {
+        "status": "not_found"
+      },
+      "sections.diagnostics.3": {
+        "status": "not_found"
+      },
+      "sections.treatment.0": {
+        "status": "contradicted",
+        "quote": "Provider’s Orders 1940: Supplemental oxygen to maintain oxygen saturation greater than 92 percent Insert peripheral IV Furosemide 20 mg IV × one dose Monitor and document accurate intake and output 3 .",
+        "source": 1
+      },
+      "sections.treatment.1": {
+        "status": "not_found"
+      },
+      "sections.treatment.2": {
+        "status": "not_found"
+      },
+      "sections.treatment.3": {
+        "status": "not_found"
+      },
+      "sections.treatment.4": {
+        "status": "not_found"
+      },
+      "sections.complications.0": {
+        "status": "not_found"
+      },
+      "sections.complications.1": {
+        "status": "not_found"
+      },
+      "sections.complications.2": {
+        "status": "not_found"
+      },
+      "sections.complications.3": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.0": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.1": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.2": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.3": {
+        "status": "supported",
+        "quote": "Monitor and document accurate intake and output 3",
+        "source": 1
+      },
+      "sections.patient_teaching.0": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.1": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.2": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.3": {
+        "status": "not_found"
+      }
+    }
+  }
+}
