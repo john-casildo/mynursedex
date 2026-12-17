@@ -1,0 +1,435 @@
+{
+  "id": "leukocytosis",
+  "category": "conditions",
+  "areas": [],
+  "es": {
+    "term": "Leucocitosis",
+    "aliases": [
+      "leucocitosis",
+      "leucocitos",
+      "cuenta de leucocitos alta",
+      "elevación de glóbulos blancos",
+      "leucocitos elevados",
+      "leucocitosis sangre"
+    ],
+    "summary": "Aumento del recuento de leucocitos en sangre por encima del rango normal (>10,000/µL). Indica infección, inflamación o respuesta al estrés.",
+    "key_points": [
+      "Valor normal de leucocitos: 4,000‑10,000/µL.",
+      "Leucocitosis >10,000/µL; puede ser reactiva o patológica.",
+      "Causas comunes: infección bacteriana, inflamación, estrés, fármacos.",
+      "El diagnóstico se confirma con hemograma completo.",
+      "El tratamiento se dirige a la causa subyacente.",
+      "Complicaciones graves incluyen sepsis y shock."
+    ],
+    "sections": {
+      "pathophysiology": [
+        "Estímulo (infección, inflamación, estrés) activa la médula ósea.",
+        "Aumento de la producción y liberación de neutrófilos y otros leucocitos.",
+        "Liberación de citocinas (IL‑1, IL‑6, TNF‑α) que amplifica la respuesta inmune."
+      ],
+      "risk_factors": [
+        "Infecciones bacterianas o virales.",
+        "Enfermedades inflamatorias crónicas (artritis reumatoide, colitis).",
+        "Uso de corticosteroides o fármacos estimulantes de la médula ósea.",
+        "Estrés fisiológico (postoperatorio, quemaduras)."
+      ],
+      "signs_symptoms": [
+        "Fiebre, escalofríos.",
+        "Taquicardia y aumento de la frecuencia respiratoria.",
+        "Dolor localizado si hay foco infeccioso.",
+        "Malestar general o fatiga."
+      ],
+      "diagnostics": [
+        "Hemograma completo: leucocitos >10,000/µL.",
+        "Diferencial: predominio de neutrófilos en infecciones bacterianas.",
+        "Cultivos de sangre, orina o exudado según sospecha clínica.",
+        "Marcadores inflamatorios (PCR, VSG) pueden estar elevados."
+      ],
+      "treatment": [
+        "Identificar y tratar la causa subyacente (antibióticos, antiinflamatorios).",
+        "Control de la fiebre con paracetamol u otro antipirético.",
+        "Reposo y adecuada hidratación oral o intravenosa.",
+        "Monitorizar respuesta al tratamiento mediante CBC diario."
+      ],
+      "complications": [
+        "Sepsis y shock séptico.",
+        "Daño tisular por inflamación prolongada.",
+        "Desequilibrio electrolítico por fiebre y pérdida de líquidos."
+      ],
+      "nursing_care": [
+        "Monitorizar temperatura, frecuencia cardíaca y respiratoria cada 4 h.",
+        "Observar signos de infección en piel, vías urinarias, respiratorias.",
+        "Registrar resultados de hemograma y comparar tendencias.",
+        "Mantener vía intravenosa estéril si está indicada.",
+        "Promover reposo y confort, controlar dolor si está presente."
+      ],
+      "patient_teaching": [
+        "Explicar la importancia de informar fiebre o cambios en el estado general.",
+        "Enseñar técnicas de higiene de manos y cuidado de heridas.",
+        "Indicar la necesidad de completar el tratamiento antibiótico.",
+        "Fomentar hidratación adecuada y nutrición balanceada."
+      ]
+    },
+    "care_plans": [
+      {
+        "diagnosis": "Riesgo de infección",
+        "type": "risk",
+        "related_to": [
+          "leucocitosis",
+          "infección subyacente",
+          "lesiones cutáneas",
+          "inmunosupresión"
+        ],
+        "evidenced_by": [],
+        "outcomes": [
+          "NOC: Reducción del riesgo de infección: No presentar signos de infección en 48 h.",
+          "NOC: Mantenimiento de temperatura corporal: Temperatura <38 °C durante la hospitalización."
+        ],
+        "interventions": [
+          {
+            "action": "Monitorizar temperatura cada 4 h y registrar valores.",
+            "rationale": "Detectar fiebre temprana que indique infección."
+          },
+          {
+            "action": "Inspeccionar piel, catéteres y sitios de inserción de dispositivos.",
+            "rationale": "Identificar signos locales de infección."
+          },
+          {
+            "action": "Aplicar técnica aséptica al manipular vías intravenosas.",
+            "rationale": "Prevenir la introducción de microorganismos."
+          },
+          {
+            "action": "Administrar antibióticos según prescripción y observar reacciones.",
+            "rationale": "Tratar la causa infecciosa y evitar progresión."
+          },
+          {
+            "action": "Educar al paciente sobre higiene de manos y cuidado de heridas.",
+            "rationale": "Reducir la exposición a patógenos."
+          }
+        ]
+      },
+      {
+        "diagnosis": "Riesgo de desequilibrio electrolítico",
+        "type": "risk",
+        "related_to": [
+          "leucocitosis",
+          "inflamación",
+          "fiebre",
+          "pérdida de líquidos"
+        ],
+        "evidenced_by": [],
+        "outcomes": [
+          "NOC: Equilibrio electrolítico mantenido: Na⁺ 135‑145 mEq/L y K⁺ 3.5‑5.0 mEq/L.",
+          "NOC: Hidratación adecuada: Ingesta y salida de líquidos equilibradas."
+        ],
+        "interventions": [
+          {
+            "action": "Obtener panel metabólico básico cada 24 h.",
+            "rationale": "Detectar alteraciones tempranas de Na⁺, K⁺ y otros electrolitos."
+          },
+          {
+            "action": "Registrar ingesta y salida de líquidos cada turno.",
+            "rationale": "Evaluar balance hídrico y prevenir deshidratación."
+          },
+          {
+            "action": "Administrar soluciones intravenosas según indicación médica.",
+            "rationale": "Corregir déficit o exceso de electrolitos y mantener perfusión."
+          },
+          {
+            "action": "Observar signos de hiponatremia o hiperkalemia (confusión, debilidad muscular).",
+            "rationale": "Identificar complicaciones electrolíticas rápidamente."
+          },
+          {
+            "action": "Educar al paciente sobre la importancia de la hidratación y alimentos ricos en electrolitos.",
+            "rationale": "Promover autocuidado y prevención de desequilibrios."
+          }
+        ]
+      }
+    ]
+  },
+  "en": {
+    "term": "Leukocytosis",
+    "aliases": [
+      "leukocytosis",
+      "leukocytes",
+      "high white blood cell count",
+      "elevated white blood cells",
+      "elevated leukocytes",
+      "leukocytosis blood"
+    ],
+    "summary": "Increase in white blood cell count in blood above the normal range (>10,000/µL). Indicates infection, inflammation, or stress response.",
+    "key_points": [
+      "Normal leukocyte value: 4,000‑10,000/µL.",
+      "Leukocytosis >10,000/µL; can be reactive or pathological.",
+      "Common causes: bacterial infection, inflammation, stress, medications.",
+      "Diagnosis is confirmed with complete blood count.",
+      "Treatment targets the underlying cause.",
+      "Severe complications include sepsis and shock."
+    ],
+    "sections": {
+      "pathophysiology": [
+        "Stimulus (infection, inflammation, stress) activates the bone marrow.",
+        "Increased production and release of neutrophils and other leukocytes.",
+        "Release of cytokines (IL‑1, IL‑6, TNF‑α) that amplify the immune response."
+      ],
+      "risk_factors": [
+        "Bacterial or viral infections.",
+        "Chronic inflammatory diseases (rheumatoid arthritis, colitis).",
+        "Use of corticosteroids or bone marrow‑stimulating drugs.",
+        "Physiologic stress (post‑operative, burns)."
+      ],
+      "signs_symptoms": [
+        "Fever, chills.",
+        "Tachycardia and increased respiratory rate.",
+        "Localized pain if there is an infectious focus.",
+        "General malaise or fatigue."
+      ],
+      "diagnostics": [
+        "Complete blood count: leukocytes >10,000/µL.",
+        "Differential: predominance of neutrophils in bacterial infections.",
+        "Blood, urine, or exudate cultures as clinically indicated.",
+        "Inflammatory markers (CRP, ESR) may be elevated."
+      ],
+      "treatment": [
+        "Identify and treat the underlying cause (antibiotics, anti‑inflammatories).",
+        "Control fever with acetaminophen or other antipyretic.",
+        "Rest and adequate oral or intravenous hydration.",
+        "Monitor response to treatment with daily CBC."
+      ],
+      "complications": [
+        "Sepsis and septic shock.",
+        "Tissue damage from prolonged inflammation.",
+        "Electrolyte imbalance from fever and fluid loss."
+      ],
+      "nursing_care": [
+        "Monitor temperature, heart rate, and respiratory rate every 4 h.",
+        "Observe for signs of infection in skin, urinary, and respiratory tracts.",
+        "Record CBC results and compare trends.",
+        "Maintain sterile IV line if indicated.",
+        "Promote rest and comfort, manage pain if present."
+      ],
+      "patient_teaching": [
+        "Explain the importance of reporting fever or changes in general condition.",
+        "Teach hand hygiene and wound care techniques.",
+        "Indicate the need to complete the antibiotic course.",
+        "Encourage adequate hydration and balanced nutrition."
+      ]
+    },
+    "care_plans": [
+      {
+        "diagnosis": "Risk for infection",
+        "type": "risk",
+        "related_to": [
+          "leukocytosis",
+          "underlying infection",
+          "skin lesions",
+          "immunosuppression"
+        ],
+        "evidenced_by": [],
+        "outcomes": [
+          "NOC: Reduction of infection risk: No signs of infection within 48 h.",
+          "NOC: Maintenance of body temperature: Temperature <38 °C during hospitalization."
+        ],
+        "interventions": [
+          {
+            "action": "Monitor temperature every 4 h and record values.",
+            "rationale": "Detect early fever indicating infection."
+          },
+          {
+            "action": "Inspect skin, catheters, and device insertion sites.",
+            "rationale": "Identify local signs of infection."
+          },
+          {
+            "action": "Apply aseptic technique when handling intravenous lines.",
+            "rationale": "Prevent introduction of microorganisms."
+          },
+          {
+            "action": "Administer antibiotics as prescribed and observe reactions.",
+            "rationale": "Treat the infectious cause and prevent progression."
+          },
+          {
+            "action": "Educate the patient on hand hygiene and wound care.",
+            "rationale": "Reduce exposure to pathogens."
+          }
+        ]
+      },
+      {
+        "diagnosis": "Risk for electrolyte imbalance",
+        "type": "risk",
+        "related_to": [
+          "leukocytosis",
+          "inflammation",
+          "fever",
+          "fluid loss"
+        ],
+        "evidenced_by": [],
+        "outcomes": [
+          "NOC: Maintained electrolyte balance: Na⁺ 135‑145 mEq/L and K⁺ 3.5‑5.0 mEq/L.",
+          "NOC: Adequate hydration: Intake and output balanced."
+        ],
+        "interventions": [
+          {
+            "action": "Obtain basic metabolic panel every 24 h.",
+            "rationale": "Detect early changes in Na⁺, K⁺, and other electrolytes."
+          },
+          {
+            "action": "Record intake and output each shift.",
+            "rationale": "Assess fluid balance and prevent dehydration."
+          },
+          {
+            "action": "Administer intravenous solutions as ordered.",
+            "rationale": "Correct deficits or excesses and maintain perfusion."
+          },
+          {
+            "action": "Observe for signs of hyponatremia or hyperkalemia (confusion, muscle weakness).",
+            "rationale": "Identify electrolyte complications promptly."
+          },
+          {
+            "action": "Educate the patient on the importance of hydration and electrolyte‑rich foods.",
+            "rationale": "Promote self‑care and prevention of imbalances."
+          }
+        ]
+      }
+    ]
+  },
+  "related": [
+    "infection",
+    "sepsis",
+    "inflammation",
+    "white-blood-cell-count",
+    "immune-response"
+  ],
+  "sources": [],
+  "ai_drafted": true,
+  "verified": false,
+  "updated": "2026-12-17",
+  "factcheck": {
+    "checked": "2026-12-17",
+    "model": "qwen/qwen3.8-27b",
+    "counts": {
+      "supported": 0,
+      "not_found": 39,
+      "contradicted": 0,
+      "total": 39
+    },
+    "claims": {
+      "summary.0": {
+        "status": "not_found"
+      },
+      "summary.1": {
+        "status": "not_found"
+      },
+      "key_points.0": {
+        "status": "not_found"
+      },
+      "key_points.1": {
+        "status": "not_found"
+      },
+      "key_points.2": {
+        "status": "not_found"
+      },
+      "key_points.3": {
+        "status": "not_found"
+      },
+      "key_points.4": {
+        "status": "not_found"
+      },
+      "key_points.5": {
+        "status": "not_found"
+      },
+      "sections.pathophysiology.0": {
+        "status": "not_found"
+      },
+      "sections.pathophysiology.1": {
+        "status": "not_found"
+      },
+      "sections.pathophysiology.2": {
+        "status": "not_found"
+      },
+      "sections.risk_factors.0": {
+        "status": "not_found"
+      },
+      "sections.risk_factors.1": {
+        "status": "not_found"
+      },
+      "sections.risk_factors.2": {
+        "status": "not_found"
+      },
+      "sections.risk_factors.3": {
+        "status": "not_found"
+      },
+      "sections.signs_symptoms.0": {
+        "status": "not_found"
+      },
+      "sections.signs_symptoms.1": {
+        "status": "not_found"
+      },
+      "sections.signs_symptoms.2": {
+        "status": "not_found"
+      },
+      "sections.signs_symptoms.3": {
+        "status": "not_found"
+      },
+      "sections.diagnostics.0": {
+        "status": "not_found"
+      },
+      "sections.diagnostics.1": {
+        "status": "not_found"
+      },
+      "sections.diagnostics.2": {
+        "status": "not_found"
+      },
+      "sections.diagnostics.3": {
+        "status": "not_found"
+      },
+      "sections.treatment.0": {
+        "status": "not_found"
+      },
+      "sections.treatment.1": {
+        "status": "not_found"
+      },
+      "sections.treatment.2": {
+        "status": "not_found"
+      },
+      "sections.treatment.3": {
+        "status": "not_found"
+      },
+      "sections.complications.0": {
+        "status": "not_found"
+      },
+      "sections.complications.1": {
+        "status": "not_found"
+      },
+      "sections.complications.2": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.0": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.1": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.2": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.3": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.4": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.0": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.1": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.2": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.3": {
+        "status": "not_found"
+      }
+    }
+  }
+}

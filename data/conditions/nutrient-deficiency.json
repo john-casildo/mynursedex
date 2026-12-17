@@ -1,0 +1,345 @@
+{
+  "id": "nutrient-deficiency",
+  "category": "conditions",
+  "areas": [],
+  "es": {
+    "term": "Malnutrición (deficiencia de nutrientes)",
+    "aliases": [
+      "malnutrición",
+      "deficiencia nutricional",
+      "desnutrición",
+      "bajo peso",
+      "deficiencia de vitaminas"
+    ],
+    "summary": "Estado en el que la ingesta de calorías, proteínas o micronutrientes es insuficiente para mantener la salud.",
+    "key_points": [
+      "Negativo balance energético lleva a pérdida de peso y masa muscular.",
+      "Deficiencias de vitaminas/minerales comprometen inmunidad y función ósea.",
+      "Se clasifica en desnutrición proteico-energética (kwashiorkor, marasmo) y deficiencias específicas.",
+      "El diagnóstico combina evaluación clínica, antropométrica y pruebas de laboratorio."
+    ],
+    "sections": {
+      "pathophysiology": [
+        "Ingesta insuficiente de calorías y/o proteínas → déficit de energía.",
+        "Depleción de reservas de glucógeno y proteínas → catabolismo muscular.",
+        "Disminución de síntesis de albúmina y factores inmunológicos.",
+        "Alteración del metabolismo de vitaminas y minerales críticos."
+      ],
+      "risk_factors": [
+        "Pobreza y falta de acceso a alimentos nutritivos.",
+        "Enfermedades crónicas (cáncer, EPOC, insuficiencia renal).",
+        "Edad avanzada o infancia temprana.",
+        "Trastornos de absorción (celiaquía, enfermedad inflamatoria intestinal).",
+        "Abuso de alcohol o drogas."
+      ],
+      "signs_symptoms": [
+        "Pérdida de peso >5% en 6 meses o IMC <18.5 kg/m².",
+        "Edema periférico (especialmente en kwashiorkor).",
+        "Fatiga, debilidad y disminución de la actividad.",
+        "Piel y cabello secos, uñas quebradizas.",
+        "Alteraciones del crecimiento en niños."
+      ],
+      "diagnostics": [
+        "Peso y talla, cálculo de IMC y % de peso ideal.",
+        "Albúmina sérica <3.5 g/dL, prealbúmina <18 mg/dL.",
+        "Hemoglobina y hematocrito bajos (anemia).",
+        "Niveles de vitaminas: Vit D <20 ng/mL, Vit B12 <200 pg/mL, hierro sérico bajo.",
+        "Perfil de electrolitos y glucosa para descartar otras causas."
+      ],
+      "treatment": [
+        "Dieta alta en calorías (≥25 kcal/kg/día) y proteínas (≥1.2 g/kg/día).",
+        "Suplementos de vitaminas y minerales según deficiencia (Vit D, hierro, B12).",
+        "Alimentación en pequeñas comidas frecuentes y enriquecida.",
+        "Monitoreo de peso, ingesta y laboratorios cada 1‑2 semanas.",
+        "Educación al paciente y familia sobre alimentos locales ricos en nutrientes."
+      ],
+      "complications": [
+        "Infecciones recurrentes por inmunosupresión.",
+        "Retraso del crecimiento y desarrollo en niños.",
+        "Fallo orgánico (hepático, renal) por desnutrición severa.",
+        "Edema anasarca y ascitis en kwashiorkor.",
+        "Anemia y osteomalacia por deficiencias de hierro y Vit D."
+      ],
+      "nursing_care": [
+        "Valoración diaria de peso, ingesta y signos de deshidratación.",
+        "Monitoreo de signos vitales y temperatura para detectar infección.",
+        "Posicionar al paciente en decúbito supino con almohadas para prevenir úlceras si hay edema.",
+        "Registrar y reportar cambios en laboratorio (albúmina, hemoglobina).",
+        "Colaborar con el equipo de nutrición para ajustar el plan alimentario."
+      ],
+      "patient_teaching": [
+        "Importancia de una dieta balanceada con proteínas, carbohidratos y grasas saludables.",
+        "Fuentes locales de hierro (carne roja, legumbres) y vitamina D (pescado, exposición solar segura).",
+        "Cómo leer etiquetas de alimentos para identificar contenido calórico y de micronutrientes.",
+        "Señales de alarma: pérdida de peso rápida, fiebre, diarrea persistente.",
+        "Planificar comidas pequeñas y frecuentes y uso de suplementos cuando se indique."
+      ]
+    },
+    "care_plans": [
+      {
+        "diagnosis": "Desequilibrio nutricional: inferior a las necesidades corporales",
+        "type": "actual",
+        "related_to": [
+          "ingesta insuficiente de calorías",
+          "pérdida de apetito",
+          "enfermedad crónica"
+        ],
+        "evidenced_by": [
+          "pérdida de peso >5% en 6 meses",
+          "IMC <18.5 kg/m²",
+          "albúmina <3.5 g/dL",
+          "fatiga"
+        ],
+        "outcomes": [
+          "Ganar 2 kg en 4 semanas",
+          "Mantener ingesta calórica ≥25 kcal/kg/día durante la hospitalización"
+        ],
+        "interventions": [
+          {
+            "action": "Registrar peso y consumo de alimentos cada 24 h",
+            "rationale": "Permite evaluar respuesta al plan nutricional."
+          },
+          {
+            "action": "Ofrecer alimentos ricos en proteínas y calorías en porciones pequeñas y frecuentes",
+            "rationale": "Facilita la tolerancia y aumenta la ingesta total."
+          },
+          {
+            "action": "Administrar suplementos de vitaminas y minerales según prescripción",
+            "rationale": "Corrige deficiencias específicas y apoya la recuperación."
+          },
+          {
+            "action": "Educar al paciente y familia sobre preparación de comidas nutritivas con recursos locales",
+            "rationale": "Promueve la adherencia a largo plazo."
+          },
+          {
+            "action": "Monitorear laboratorio de albúmina y hemoglobina cada 7 días",
+            "rationale": "Detecta mejoría o necesidad de ajustar la intervención."
+          }
+        ]
+      },
+      {
+        "diagnosis": "Riesgo de infección",
+        "type": "risk",
+        "related_to": [
+          "malnutrición",
+          "deficiencia de vitaminas A y D",
+          "disminución de la inmunidad"
+        ],
+        "evidenced_by": [],
+        "outcomes": [
+          "Mantener temperatura <38°C durante la estancia hospitalaria",
+          "Sin signos de infección (fiebre, leucocitosis) en 30 días"
+        ],
+        "interventions": [
+          {
+            "action": "Realizar higiene de manos antes y después de cada contacto con el paciente",
+            "rationale": "Previene la transmisión de patógenos."
+          },
+          {
+            "action": "Evaluar la piel y mucosas diariamente en busca de lesiones o enrojecimiento",
+            "rationale": "Detecta infecciones cutáneas tempranas."
+          },
+          {
+            "action": "Fomentar una ingesta adecuada de vitaminas A y D mediante dieta o suplementos",
+            "rationale": "Mejora la función inmunológica."
+          },
+          {
+            "action": "Mantener el entorno del paciente limpio y bien ventilado",
+            "rationale": "Reduce la carga microbiana ambiental."
+          },
+          {
+            "action": "Educar al paciente sobre signos de infección y cuándo buscar atención",
+            "rationale": "Facilita la detección precoz y el tratamiento oportuno."
+          }
+        ]
+      }
+    ]
+  },
+  "en": {
+    "term": "Malnutrition (nutrient deficiency)",
+    "aliases": [
+      "malnutrition",
+      "nutritional deficiency",
+      "undernutrition",
+      "low weight",
+      "vitamin deficiency"
+    ],
+    "summary": "A state in which intake of calories, protein, or micronutrients is insufficient to maintain health.",
+    "key_points": [
+      "Negative energy balance leads to weight loss and muscle mass loss.",
+      "Vitamin/mineral deficiencies compromise immunity and bone function.",
+      "It is classified into protein-energy malnutrition (kwashiorkor, marasmus) and specific deficiencies.",
+      "Diagnosis combines clinical, anthropometric, and laboratory assessment."
+    ],
+    "sections": {
+      "pathophysiology": [
+        "Insufficient calorie and/or protein intake → energy deficit.",
+        "Depletion of glycogen and protein stores → muscle catabolism.",
+        "Reduced synthesis of albumin and immunologic factors.",
+        "Altered metabolism of critical vitamins and minerals."
+      ],
+      "risk_factors": [
+        "Poverty and lack of access to nutritious foods.",
+        "Chronic diseases (cancer, COPD, renal failure).",
+        "Advanced age or early childhood.",
+        "Absorption disorders (celiac disease, inflammatory bowel disease).",
+        "Alcohol or drug abuse."
+      ],
+      "signs_symptoms": [
+        "Weight loss >5% in 6 months or BMI <18.5 kg/m².",
+        "Peripheral edema (especially in kwashiorkor).",
+        "Fatigue, weakness, decreased activity.",
+        "Dry skin and hair, brittle nails.",
+        "Growth abnormalities in children."
+      ],
+      "diagnostics": [
+        "Weight and height, BMI calculation and % ideal body weight.",
+        "Serum albumin <3.5 g/dL, prealbumin <18 mg/dL.",
+        "Low hemoglobin and hematocrit (anemia).",
+        "Vitamin levels: Vit D <20 ng/mL, Vit B12 <200 pg/mL, low serum iron.",
+        "Electrolyte and glucose profile to rule out other causes."
+      ],
+      "treatment": [
+        "High-calorie diet (≥25 kcal/kg/day) and protein (≥1.2 g/kg/day).",
+        "Vitamin and mineral supplements per deficiency (Vit D, iron, B12).",
+        "Frequent small meals enriched with nutrients.",
+        "Monitor weight, intake, and labs every 1‑2 weeks.",
+        "Educate patient and family on locally available nutrient-rich foods."
+      ],
+      "complications": [
+        "Recurrent infections due to immunosuppression.",
+        "Growth and developmental delay in children.",
+        "Organ failure (hepatic, renal) from severe malnutrition.",
+        "Anasarca and ascites in kwashiorkor.",
+        "Anemia and osteomalacia from iron and Vit D deficiencies."
+      ],
+      "nursing_care": [
+        "Daily assessment of weight, intake, and dehydration signs.",
+        "Monitor vital signs and temperature to detect infection.",
+        "Position patient supine with pillows to prevent ulcers if edema present.",
+        "Record and report laboratory changes (albumin, hemoglobin).",
+        "Collaborate with nutrition team to adjust dietary plan."
+      ],
+      "patient_teaching": [
+        "Importance of a balanced diet with protein, carbohydrates, and healthy fats.",
+        "Local sources of iron (red meat, legumes) and vitamin D (fish, safe sun exposure).",
+        "How to read food labels to identify caloric and micronutrient content.",
+        "Warning signs: rapid weight loss, fever, persistent diarrhea.",
+        "Plan small frequent meals and use supplements when indicated."
+      ]
+    },
+    "care_plans": [
+      {
+        "diagnosis": "Imbalanced nutrition: less than body requirements",
+        "type": "actual",
+        "related_to": [
+          "insufficient calorie intake",
+          "loss of appetite",
+          "chronic disease"
+        ],
+        "evidenced_by": [
+          "Weight loss >5% in 6 months",
+          "BMI <18.5 kg/m²",
+          "albumin <3.5 g/dL",
+          "fatigue"
+        ],
+        "outcomes": [
+          "Gain 2 kg in 4 weeks",
+          "Maintain caloric intake ≥25 kcal/kg/day during hospitalization"
+        ],
+        "interventions": [
+          {
+            "action": "Record weight and food consumption every 24 h",
+            "rationale": "Allows assessment of response to nutritional plan."
+          },
+          {
+            "action": "Offer protein- and calorie-rich foods in small, frequent portions",
+            "rationale": "Facilitates tolerance and increases total intake."
+          },
+          {
+            "action": "Administer vitamin and mineral supplements as prescribed",
+            "rationale": "Corrects specific deficiencies and supports recovery."
+          },
+          {
+            "action": "Educate patient and family on preparing nutritious meals with local resources",
+            "rationale": "Promotes long-term adherence."
+          },
+          {
+            "action": "Monitor albumin and hemoglobin labs every 7 days",
+            "rationale": "Detects improvement or need to adjust intervention."
+          }
+        ]
+      },
+      {
+        "diagnosis": "Risk for infection",
+        "type": "risk",
+        "related_to": [
+          "malnutrition",
+          "vitamin A and D deficiency",
+          "decreased immunity"
+        ],
+        "evidenced_by": [],
+        "outcomes": [
+          "Maintain temperature <38°C during hospital stay",
+          "No signs of infection (fever, leukocytosis) in 30 days"
+        ],
+        "interventions": [
+          {
+            "action": "Perform hand hygiene before and after each patient contact",
+            "rationale": "Prevents pathogen transmission."
+          },
+          {
+            "action": "Evaluate skin and mucous membranes daily for lesions or redness",
+            "rationale": "Detects early skin infections."
+          },
+          {
+            "action": "Encourage adequate intake of vitamins A and D through diet or supplements",
+            "rationale": "Improves immune function."
+          },
+          {
+            "action": "Keep patient environment clean and well-ventilated",
+            "rationale": "Reduces environmental microbial load."
+          },
+          {
+            "action": "Educate patient on infection signs and when to seek care",
+            "rationale": "Facilitates early detection and timely treatment."
+          }
+        ]
+      }
+    ]
+  },
+  "related": [
+    "protein-energy-malnutrition",
+    "vitamin-d-deficiency",
+    "iron-deficiency-anemia",
+    "kwashiorkor",
+    "marasmus"
+  ],
+  "sources": [
+    {
+      "name": "MedlinePlus: Malnutrition",
+      "publisher": "National Library of Medicine",
+      "url": "https://medlineplus.gov/malnutrition.html",
+      "lang": "en"
+    },
+    {
+      "name": "MedlinePlus en español: Deficiencia de vitamina D",
+      "publisher": "National Library of Medicine",
+      "url": "https://medlineplus.gov/spanish/vitaminddeficiency.html",
+      "lang": "es"
+    },
+    {
+      "name": "Medical-Surgical Nursing: Anemias",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/medical-surgical-nursing/pages/16-1-anemias",
+      "lang": "en",
+      "license": {
+        "name": "CC BY-NC-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+      }
+    }
+  ],
+  "ai_drafted": true,
+  "verified": false,
+  "updated": "2026-12-17"
+}

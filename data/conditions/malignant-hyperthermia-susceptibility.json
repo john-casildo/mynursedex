@@ -1,0 +1,412 @@
+{
+  "id": "malignant-hyperthermia-susceptibility",
+  "category": "conditions",
+  "areas": [],
+  "es": {
+    "term": "Susceptibilidad a hipertermia maligna (SHM)",
+    "aliases": [
+      "hipertermia maligna",
+      "susceptibilidad a hipertermia maligna",
+      "mh",
+      "hipertermia intraoperatoria",
+      "riesgo mh"
+    ],
+    "summary": "Trastorno genético que causa una respuesta hipermetabólica del músculo esquelético ante anestésicos desencadenantes, con riesgo de aumento rápido de temperatura y crisis cardiovascular.",
+    "key_points": [
+      "Es hereditaria, mayormente autosómica dominante (mutaciones en RYR1 o CACNA1S).",
+      "Se desencadena por anestésicos inhalatorios y succinilcolina.",
+      "Signos tempranos: aumento de CO2 end‑tidal, taquicardia, rigidez muscular.",
+      "Tratamiento de urgencia con dantroleno sódico y enfriamiento activo.",
+      "Prevención: historia familiar y pruebas de sensibilidad preoperatorias."
+    ],
+    "sections": {
+      "pathophysiology": [
+        "Mutación en el receptor de rianodina (RYR1) produce liberación masiva de Ca2+ del retículo sarcoplásmico.",
+        "El exceso de Ca2+ genera hipercontracción muscular y aumento del consumo de O2.",
+        "Se produce una hipermetabolismo que eleva la producción de CO2 y calor corporal.",
+        "El aumento de temperatura desencadena acidosis metabólica y descompensación cardiovascular."
+      ],
+      "risk_factors": [
+        "Historia familiar de hipertermia maligna o pruebas positivas de sensibilidad.",
+        "Mutaciones genéticas conocidas (RYR1, CACNA1S).",
+        "Exposición a anestésicos volátiles (sevoflurano, desflurano) o succinilcolina.",
+        "Procedimientos quirúrgicos que requieren anestesia general."
+      ],
+      "signs_symptoms": [
+        "Aumento rápido de la temperatura corporal >38 °C (puede superar 41 °C).",
+        "Rigidez muscular, especialmente de la mandíbula (trismo).",
+        "Taquicardia >120 lpm, hipertensión o hipotensión.",
+        "Elevación del CO2 end‑tidal (ETCO2 >45 mmHg) y acidosis respiratoria.",
+        "Hipercalemia, aumento de CK (>1000 U/L) y mioglobina en sangre."
+      ],
+      "diagnostics": [
+        "Historia familiar y pruebas de sensibilidad (test de contractura muscular in vitro).",
+        "Monitoreo intraoperatorio: ETCO2, temperatura rectal, frecuencia cardíaca.",
+        "Laboratorio: CK >1000 U/L, K+ >5.5 mEq/L, pH arterial <7.35.",
+        "Electrocardiograma: arritmias por hipercalemia."
+      ],
+      "treatment": [
+        "Administrar dantroleno sódico 2.5 mg/kg IV, repetir cada 5‑10 min hasta control.",
+        "Enfriamiento activo: bolsas de hielo, ventilación con gases fríos, lavado de piel.",
+        "Manejo de la acidosis: bicarbonato de sodio IV según ABG.",
+        "Control de arritmias: lidocaína o amiodarona según protocolo.",
+        "Reposición de volumen y electrolitos; diuresis para evitar mioglobinuria."
+      ],
+      "complications": [
+        "Rabdomiolisis con insuficiencia renal aguda.",
+        "Arritmias ventriculares por hipercalemia.",
+        "Coagulopatía por consumo de factores de coagulación.",
+        "Daño cerebral por hipoxia secundaria a insuficiencia cardiovascular."
+      ],
+      "nursing_care": [
+        "Monitorear temperatura rectal cada 2‑5 min y registrar cambios.",
+        "Vigilar ETCO2, frecuencia cardíaca, presión arterial y saturación O2.",
+        "Preparar y administrar dantroleno según orden; observar respuesta.",
+        "Implementar enfriamiento activo y registrar temperatura ambiente y del paciente.",
+        "Controlar salida de orina y aspecto de la orina (presencia de mioglobina)."
+      ],
+      "patient_teaching": [
+        "Informar al paciente y familia sobre la condición y la necesidad de informar a futuros anestesiólogos.",
+        "Entregar tarjeta de alerta médica indicando SHM y evitar anestésicos desencadenantes.",
+        "Explicar signos de alerta postoperatorios: fiebre, rigidez muscular, dolor torácico.",
+        "Recomendar evitar exposición a agentes que puedan desencadenar una crisis en procedimientos futuros."
+      ]
+    },
+    "care_plans": [
+      {
+        "diagnosis": "Riesgo de desequilibrio de la temperatura corporal",
+        "type": "risk",
+        "related_to": [
+          "exposición a anestésicos volátiles",
+          "succinilcolina",
+          "mutación RYR1",
+          "historia familiar de SHM"
+        ],
+        "evidenced_by": [],
+        "outcomes": [
+          "Temperatura corporal mantenida entre 36.5‑37.5 °C durante el perioperatorio.",
+          "Sin evidencia de hipertermia (>38 °C) en el postoperatorio inmediato."
+        ],
+        "interventions": [
+          {
+            "action": "Monitorear temperatura rectal cada 2‑5 min durante la anestesia.",
+            "rationale": "Detección temprana permite iniciar tratamiento antes de daño tisular."
+          },
+          {
+            "action": "Mantener equipo de dantroleno disponible en la sala de operaciones.",
+            "rationale": "Facilita la administración inmediata al primer signo de crisis."
+          },
+          {
+            "action": "Aplicar enfriamiento activo (bolsas de hielo, ventilación con gases fríos) al detectar aumento de temperatura.",
+            "rationale": "Reduce la temperatura corporal y previene lesión celular."
+          },
+          {
+            "action": "Documentar y comunicar cualquier aumento de ETCO2 o rigidez muscular al anestesiólogo.",
+            "rationale": "Estos signos preceden a la hipertermia y requieren intervención rápida."
+          },
+          {
+            "action": "Educar al paciente y familia sobre la necesidad de una tarjeta de alerta médica.",
+            "rationale": "Garantiza que futuros proveedores conozcan la susceptibilidad y eviten desencadenantes."
+          }
+        ]
+      }
+    ]
+  },
+  "en": {
+    "term": "Malignant hyperthermia susceptibility (MHS)",
+    "aliases": [
+      "malignant hyperthermia",
+      "susceptibility to malignant hyperthermia",
+      "mh",
+      "intraoperative hyperthermia",
+      "mh risk"
+    ],
+    "summary": "Genetic disorder causing a hypermetabolic response of skeletal muscle to triggering anesthetics, with risk of rapid temperature rise and cardiovascular crisis.",
+    "key_points": [
+      "It is hereditary, mostly autosomal dominant (mutations in RYR1 or CACNA1S).",
+      "It is triggered by inhalational anesthetics and succinylcholine.",
+      "Early signs: rise in end-tidal CO2, tachycardia, muscle rigidity.",
+      "Emergency treatment with dantrolene sodium and active cooling.",
+      "Prevention: family history and preoperative sensitivity testing."
+    ],
+    "sections": {
+      "pathophysiology": [
+        "Mutation in the ryanodine receptor (RYR1) causes massive release of Ca2+ from the sarcoplasmic reticulum.",
+        "Excess Ca2+ leads to hypercontraction of muscle and increased O2 consumption.",
+        "A hypermetabolism ensues, raising CO2 production and body heat.",
+        "The temperature rise triggers metabolic acidosis and cardiovascular decompensation."
+      ],
+      "risk_factors": [
+        "Family history of malignant hyperthermia or positive sensitivity tests.",
+        "Known genetic mutations (RYR1, CACNA1S).",
+        "Exposure to volatile anesthetics (sevoflurane, desflurane) or succinylcholine.",
+        "Surgical procedures requiring general anesthesia."
+      ],
+      "signs_symptoms": [
+        "Rapid rise in core temperature >38 °C (may exceed 41 °C).",
+        "Muscle rigidity, especially of the jaw (trismus).",
+        "Tachycardia >120 bpm, hypertension or hypotension.",
+        "Elevated end-tidal CO2 (ETCO2 >45 mmHg) and respiratory acidosis.",
+        "Hyperkalemia, increased CK (>1000 U/L) and serum myoglobin."
+      ],
+      "diagnostics": [
+        "Family history and sensitivity testing (in vitro muscle contraction test).",
+        "Intraoperative monitoring: ETCO2, rectal temperature, heart rate.",
+        "Laboratory: CK >1000 U/L, K+ >5.5 mEq/L, arterial pH <7.35.",
+        "Electrocardiogram: arrhythmias due to hyperkalemia."
+      ],
+      "treatment": [
+        "Administer dantrolene sodium 2.5 mg/kg IV, repeat every 5‑10 min until controlled.",
+        "Active cooling: ice packs, ventilation with cold gases, skin lavage.",
+        "Manage acidosis: IV sodium bicarbonate per ABG.",
+        "Control arrhythmias: lidocaine or amiodarone per protocol.",
+        "Volume and electrolyte replacement; diuresis to prevent myoglobinuria."
+      ],
+      "complications": [
+        "Rhabdomyolysis with acute kidney injury.",
+        "Ventricular arrhythmias due to hyperkalemia.",
+        "Coagulopathy from consumption of clotting factors.",
+        "Cerebral damage from hypoxia secondary to cardiovascular failure."
+      ],
+      "nursing_care": [
+        "Monitor rectal temperature every 2‑5 min and record changes.",
+        "Observe ETCO2, heart rate, blood pressure, and oxygen saturation.",
+        "Prepare and administer dantrolene as ordered; observe response.",
+        "Implement active cooling and record ambient and patient temperature.",
+        "Monitor urine output and appearance (presence of myoglobin)."
+      ],
+      "patient_teaching": [
+        "Inform the patient and family about the condition and the need to notify future anesthesiologists.",
+        "Provide a medical alert card indicating MHS and avoiding triggering anesthetics.",
+        "Explain postoperative warning signs: fever, muscle rigidity, chest pain.",
+        "Recommend avoiding exposure to agents that may trigger a crisis in future procedures."
+      ]
+    },
+    "care_plans": [
+      {
+        "diagnosis": "Risk for imbalanced body temperature",
+        "type": "risk",
+        "related_to": [
+          "exposure to volatile anesthetics",
+          "succinylcholine",
+          "RYR1 mutation",
+          "family history of MHS"
+        ],
+        "evidenced_by": [],
+        "outcomes": [
+          "Core temperature maintained between 36.5‑37.5 °C during the perioperative period.",
+          "No evidence of hyperthermia (>38 °C) in the immediate postoperative period."
+        ],
+        "interventions": [
+          {
+            "action": "Monitor rectal temperature every 2‑5 min during anesthesia.",
+            "rationale": "Early detection allows initiation of treatment before tissue damage."
+          },
+          {
+            "action": "Keep dantrolene equipment available in the operating room.",
+            "rationale": "Facilitates immediate administration at first sign of crisis."
+          },
+          {
+            "action": "Apply active cooling (ice packs, ventilation with cold gases) when temperature rises.",
+            "rationale": "Reduces core temperature and prevents cellular injury."
+          },
+          {
+            "action": "Document and communicate any rise in ETCO2 or muscle rigidity to the anesthesiologist.",
+            "rationale": "These signs precede hyperthermia and require rapid intervention."
+          },
+          {
+            "action": "Educate the patient and family about the need for a medical alert card.",
+            "rationale": "Ensures future providers are aware of susceptibility and avoid triggers."
+          }
+        ]
+      }
+    ]
+  },
+  "related": [
+    "malignant-hyperthermia",
+    "ryr1-mutation",
+    "anesthetic-complications",
+    "hypermetabolism",
+    "muscle-rigidity"
+  ],
+  "sources": [
+    {
+      "name": "Maternal-Newborn Nursing: Malignant Neoplasms",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/maternal-newborn-nursing/pages/6-4-malignant-neoplasms",
+      "lang": "en",
+      "license": {
+        "name": "CC BY-NC-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+      }
+    },
+    {
+      "name": "Fundamentals of Nursing: Intraoperative Phase",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/fundamentals-nursing/pages/31-3-intraoperative-phase",
+      "lang": "en",
+      "license": {
+        "name": "CC BY-NC-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+      }
+    }
+  ],
+  "ai_drafted": true,
+  "verified": false,
+  "updated": "2026-12-17",
+  "factcheck": {
+    "checked": "2026-12-17",
+    "model": "qwen/qwen3.8-27b",
+    "counts": {
+      "supported": 10,
+      "not_found": 31,
+      "contradicted": 0,
+      "total": 41
+    },
+    "claims": {
+      "summary.0": {
+        "status": "supported",
+        "quote": "Malignant hyperthermia is a rare, potentially life-threatening genetic predisposition to uncontrolled muscle breakdown (hypermetabolism) typically triggered by certain anesthetic medications, most commonly inhalant medications and muscle relaxants.",
+        "source": 1
+      },
+      "key_points.0": {
+        "status": "not_found"
+      },
+      "key_points.1": {
+        "status": "supported",
+        "quote": "It is triggered by certain anesthetic medications, most commonly inhalant medications and muscle relaxants.",
+        "source": 1
+      },
+      "key_points.2": {
+        "status": "not_found"
+      },
+      "key_points.3": {
+        "status": "supported",
+        "quote": "Other team members institute prompt cooling measures: administer cold IV fluids; pack the patient’s neck and head, groin, axilla, and any open cavities with ice; change the forced-air blanket to cool air; and provide supportive care, which is crucial for successful MH management.",
+        "source": 1
+      },
+      "key_points.4": {
+        "status": "not_found"
+      },
+      "sections.pathophysiology.0": {
+        "status": "not_found"
+      },
+      "sections.pathophysiology.1": {
+        "status": "not_found"
+      },
+      "sections.pathophysiology.2": {
+        "status": "not_found"
+      },
+      "sections.pathophysiology.3": {
+        "status": "not_found"
+      },
+      "sections.risk_factors.0": {
+        "status": "not_found"
+      },
+      "sections.risk_factors.1": {
+        "status": "not_found"
+      },
+      "sections.risk_factors.2": {
+        "status": "not_found"
+      },
+      "sections.risk_factors.3": {
+        "status": "supported",
+        "quote": "Surgical allergies encompass a range of reactions, triggered by various substances encountered during surgery.",
+        "source": 1
+      },
+      "sections.signs_symptoms.0": {
+        "status": "not_found"
+      },
+      "sections.signs_symptoms.1": {
+        "status": "supported",
+        "quote": "The MH reaction presents with a cascade of symptoms, including masseter muscle rigidity, hyperkalemia, and muscle breakdown (rhabdomyolysis).",
+        "source": 1
+      },
+      "sections.signs_symptoms.2": {
+        "status": "not_found"
+      },
+      "sections.signs_symptoms.3": {
+        "status": "not_found"
+      },
+      "sections.signs_symptoms.4": {
+        "status": "not_found"
+      },
+      "sections.diagnostics.0": {
+        "status": "not_found"
+      },
+      "sections.diagnostics.1": {
+        "status": "not_found"
+      },
+      "sections.diagnostics.2": {
+        "status": "not_found"
+      },
+      "sections.diagnostics.3": {
+        "status": "not_found"
+      },
+      "sections.treatment.0": {
+        "status": "not_found"
+      },
+      "sections.treatment.1": {
+        "status": "supported",
+        "quote": "Other team members institute prompt cooling measures: administer cold IV fluids; pack the patient’s neck and head, groin, axilla, and any open cavities with ice; change the forced-air blanket to cool air; and provide supportive care, which is crucial for successful MH management.",
+        "source": 1
+      },
+      "sections.treatment.2": {
+        "status": "not_found"
+      },
+      "sections.treatment.3": {
+        "status": "not_found"
+      },
+      "sections.treatment.4": {
+        "status": "not_found"
+      },
+      "sections.complications.0": {
+        "status": "supported",
+        "quote": "The MH reaction presents with a cascade of symptoms, including masseter muscle rigidity, hyperkalemia, and muscle breakdown (rhabdomyolysis).",
+        "source": 1
+      },
+      "sections.complications.1": {
+        "status": "not_found"
+      },
+      "sections.complications.2": {
+        "status": "not_found"
+      },
+      "sections.complications.3": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.0": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.1": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.2": {
+        "status": "supported",
+        "quote": "the RN circulator assigns another nurse to reconstitute and administer dantrolene sodium according to the anesthesia provider’s orders, and other tea",
+        "source": 1
+      },
+      "sections.nursing_care.3": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.4": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.0": {
+        "status": "supported",
+        "quote": "The surgeon and anesthesia provider notify the patient’s family members about the event and counsel them regarding genetic testing for MH susceptibility.",
+        "source": 1
+      },
+      "sections.patient_teaching.1": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.2": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.3": {
+        "status": "supported",
+        "quote": "The first action if MH is suspected is for the anesthesia provider to discontinue the triggering agent.",
+        "source": 1
+      }
+    }
+  }
+}
