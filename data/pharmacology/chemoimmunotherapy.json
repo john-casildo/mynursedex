@@ -1,0 +1,323 @@
+{
+  "id": "chemoimmunotherapy",
+  "category": "pharmacology",
+  "areas": [],
+  "es": {
+    "term": "Rituximab",
+    "aliases": [
+      "rituximab",
+      "rituxan",
+      "anticuerpo monoclonal",
+      "linfoma",
+      "cd20"
+    ],
+    "summary": "Rituximab es un anticuerpo monoclonal que se une al antígeno CD20 de linfocitos B, usado en quimioterapia inmunológica.",
+    "key_points": [
+      "Se administra por infusión intravenosa lenta.",
+      "Causa reacciones de infusión en la primera dosis.",
+      "Aumenta el riesgo de infecciones, especialmente por virus respiratorios y hepatitis B.",
+      "Monitorea recuento de neutrófilos y pruebas hepáticas.",
+      "No usar en pacientes con alergia conocida al rituximab o a murina."
+    ],
+    "sections": {
+      "mechanism": [
+        "Se une al CD20 en linfocitos B y provoca lisis celular por citotoxicidad dependiente de complemento.",
+        "Induce apoptosis de células B malignas.",
+        "Reduce la carga tumoral y modula la respuesta inmune."
+      ],
+      "indications": [
+        "Linfoma no Hodgkin de células B.",
+        "Leucemia linfocítica crónica.",
+        "Artritis reumatoide grave (en combinación).",
+        "Enfermedad de células B crónicas."
+      ],
+      "contraindications": [
+        "Hipersensibilidad al rituximab o a proteínas de origen murino.",
+        "Infección activa grave sin tratamiento.",
+        "Hepatitis B activa sin terapia antiviral."
+      ],
+      "adverse_effects": [
+        "Reacción de infusión: fiebre, escalofríos, hipotensión (serio).",
+        "Síndrome de lisis tumoral (serio).",
+        "Neutropenia y trombocitopenia.",
+        "Infecciones respiratorias y del tracto urinario.",
+        "Reactivación de hepatitis B (serio)."
+      ],
+      "interactions": [
+        "Antibióticos que prolongan QT pueden aumentar riesgo de arritmia.",
+        "Vacunas vivas deben evitarse durante y 6 meses después del tratamiento.",
+        "Ciclosporina puede aumentar toxicidad hepática."
+      ],
+      "nursing_care": [
+        "Verificar pruebas de hepatitis B antes de iniciar; si positivo, iniciar profilaxis antiviral.",
+        "Pre‑medicar con acetaminofén y antihistamínico 30‑60 min antes de la infusión.",
+        "Monitorear signos vitales cada 15 min durante la primera hora de infusión.",
+        "Retener la infusión y notificar al médico si aparecen fiebre >38 °C, hipotensión o dificultad respiratoria.",
+        "Controlar recuento de neutrófilos y función hepática cada ciclo."
+      ],
+      "patient_teaching": [
+        "Informar que la infusión puede durar 4‑6 h y que es normal sentir escalofríos leves.",
+        "Enseñar a reportar fiebre, tos, dolor de garganta o ictericia inmediatamente.",
+        "Recomendar evitar vacunas vivas y consultar al médico antes de recibir cualquier vacuna.",
+        "Explicar la importancia de la profilaxis antiviral si tiene hepatitis B."
+      ]
+    },
+    "care_plans": [
+      {
+        "diagnosis": "Riesgo de infección",
+        "type": "risk",
+        "related_to": [
+          "inmunosupresión por rituximab",
+          "neutropenia",
+          "mucositis"
+        ],
+        "evidenced_by": [],
+        "outcomes": [
+          "NOC: Ausencia de signos de infección en 48 h",
+          "NOC: Mantener recuento de neutrófilos >1500 /µL"
+        ],
+        "interventions": [
+          {
+            "action": "Evaluar temperatura, pulso y respiración cada 4 h.",
+            "rationale": "Detectar tempranamente fiebre o taquicardia que indiquen infección."
+          },
+          {
+            "action": "Realizar cultivo de sangre y orina si se sospecha infección.",
+            "rationale": "Identificar el agente patógeno para iniciar terapia adecuada."
+          },
+          {
+            "action": "Mantener higiene estricta de manos y uso de guantes.",
+            "rationale": "Reducir la transmisión de microorganismos al paciente inmunocomprometido."
+          },
+          {
+            "action": "Educar al paciente sobre signos de infección y cuándo buscar ayuda.",
+            "rationale": "Promover la detección precoz y el autocuidado."
+          },
+          {
+            "action": "Coordinar con el médico la administración de profilaxis antibiótica si está indicada.",
+            "rationale": "Prevenir infecciones oportunistas en pacientes de alto riesgo."
+          }
+        ]
+      }
+    ]
+  },
+  "en": {
+    "term": "Rituximab",
+    "aliases": [
+      "rituximab",
+      "rituxan",
+      "monoclonal antibody",
+      "lymphoma",
+      "cd20"
+    ],
+    "summary": "Rituximab is a monoclonal antibody that binds the CD20 antigen on B lymphocytes, used in immunochemotherapy.",
+    "key_points": [
+      "Administered by slow intravenous infusion.",
+      "Causes infusion reactions on the first dose.",
+      "Increases risk of infections, especially respiratory viruses and hepatitis B.",
+      "Monitor neutrophil count and liver tests.",
+      "Do not use in patients with known allergy to rituximab or murine proteins."
+    ],
+    "sections": {
+      "mechanism": [
+        "Binds CD20 on B cells and induces cell lysis via complement-dependent cytotoxicity.",
+        "Induces apoptosis of malignant B cells.",
+        "Reduces tumor burden and modulates immune response."
+      ],
+      "indications": [
+        "Non-Hodgkin B-cell lymphoma.",
+        "Chronic lymphocytic leukemia.",
+        "Severe rheumatoid arthritis (in combination).",
+        "Chronic B-cell disease."
+      ],
+      "contraindications": [
+        "Hypersensitivity to rituximab or murine-derived proteins.",
+        "Severe active infection without treatment.",
+        "Active hepatitis B without antiviral therapy."
+      ],
+      "adverse_effects": [
+        "Infusion reaction: fever, chills, hypotension (serious).",
+        "Tumor lysis syndrome (serious).",
+        "Neutropenia and thrombocytopenia.",
+        "Respiratory and urinary tract infections.",
+        "Hepatitis B reactivation (serious)."
+      ],
+      "interactions": [
+        "Antibiotics that prolong QT can increase arrhythmia risk.",
+        "Live vaccines should be avoided during and 6 months after treatment.",
+        "Cyclosporine can increase hepatic toxicity."
+      ],
+      "nursing_care": [
+        "Check hepatitis B tests before starting; if positive, start antiviral prophylaxis.",
+        "Premedicate with acetaminophen and antihistamine 30‑60 min before infusion.",
+        "Monitor vital signs every 15 min during the first hour of infusion.",
+        "Hold infusion and notify physician if fever >38 °C, hypotension, or respiratory distress occurs.",
+        "Check neutrophil count and liver function each cycle."
+      ],
+      "patient_teaching": [
+        "Inform that infusion may last 4‑6 h and mild chills are normal.",
+        "Teach to report fever, cough, sore throat, or jaundice immediately.",
+        "Recommend avoiding live vaccines and consulting physician before any vaccination.",
+        "Explain importance of antiviral prophylaxis if hepatitis B is present."
+      ]
+    },
+    "care_plans": [
+      {
+        "diagnosis": "Risk for infection",
+        "type": "risk",
+        "related_to": [
+          "immunosuppression from rituximab",
+          "neutropenia",
+          "mucositis"
+        ],
+        "evidenced_by": [],
+        "outcomes": [
+          "NOC: Absence of signs of infection within 48 h",
+          "NOC: Maintain neutrophil count >1500 /µL"
+        ],
+        "interventions": [
+          {
+            "action": "Assess temperature, pulse, and respiration every 4 h.",
+            "rationale": "Detect early fever or tachycardia indicating infection."
+          },
+          {
+            "action": "Obtain blood and urine cultures if infection is suspected.",
+            "rationale": "Identify the pathogen to initiate appropriate therapy."
+          },
+          {
+            "action": "Maintain strict hand hygiene and glove use.",
+            "rationale": "Reduce transmission of microorganisms to the immunocompromised patient."
+          },
+          {
+            "action": "Educate the patient on infection signs and when to seek help.",
+            "rationale": "Promote early detection and self-care."
+          },
+          {
+            "action": "Coordinate with physician for antibiotic prophylaxis if indicated.",
+            "rationale": "Prevent opportunistic infections in high-risk patients."
+          }
+        ]
+      }
+    ]
+  },
+  "related": [
+    "b-cell-lymphoma",
+    "hepatitis-b-reactivation",
+    "neutropenia"
+  ],
+  "sources": [],
+  "ai_drafted": true,
+  "verified": false,
+  "updated": "2026-12-18",
+  "factcheck": {
+    "checked": "2026-12-18",
+    "model": "qwen/qwen3.8-27b",
+    "counts": {
+      "supported": 0,
+      "not_found": 33,
+      "contradicted": 0,
+      "total": 33
+    },
+    "claims": {
+      "summary.0": {
+        "status": "not_found"
+      },
+      "key_points.0": {
+        "status": "not_found"
+      },
+      "key_points.1": {
+        "status": "not_found"
+      },
+      "key_points.2": {
+        "status": "not_found"
+      },
+      "key_points.3": {
+        "status": "not_found"
+      },
+      "key_points.4": {
+        "status": "not_found"
+      },
+      "sections.mechanism.0": {
+        "status": "not_found"
+      },
+      "sections.mechanism.1": {
+        "status": "not_found"
+      },
+      "sections.mechanism.2": {
+        "status": "not_found"
+      },
+      "sections.indications.0": {
+        "status": "not_found"
+      },
+      "sections.indications.1": {
+        "status": "not_found"
+      },
+      "sections.indications.2": {
+        "status": "not_found"
+      },
+      "sections.indications.3": {
+        "status": "not_found"
+      },
+      "sections.contraindications.0": {
+        "status": "not_found"
+      },
+      "sections.contraindications.1": {
+        "status": "not_found"
+      },
+      "sections.contraindications.2": {
+        "status": "not_found"
+      },
+      "sections.adverse_effects.0": {
+        "status": "not_found"
+      },
+      "sections.adverse_effects.1": {
+        "status": "not_found"
+      },
+      "sections.adverse_effects.2": {
+        "status": "not_found"
+      },
+      "sections.adverse_effects.3": {
+        "status": "not_found"
+      },
+      "sections.adverse_effects.4": {
+        "status": "not_found"
+      },
+      "sections.interactions.0": {
+        "status": "not_found"
+      },
+      "sections.interactions.1": {
+        "status": "not_found"
+      },
+      "sections.interactions.2": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.0": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.1": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.2": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.3": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.4": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.0": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.1": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.2": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.3": {
+        "status": "not_found"
+      }
+    }
+  }
+}

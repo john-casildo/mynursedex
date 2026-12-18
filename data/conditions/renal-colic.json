@@ -1,0 +1,472 @@
+{
+  "id": "renal-colic",
+  "category": "conditions",
+  "areas": [],
+  "es": {
+    "term": "Cólico renal",
+    "aliases": [
+      "cólico renal",
+      "cólico",
+      "cálculos renales",
+      "dolor lumbar",
+      "hematuria",
+      "piedra renal"
+    ],
+    "summary": "Dolor súbito y severo causado por la obstrucción del tracto urinario por un cálculo. Se acompaña frecuentemente de hematuria y náuseas.",
+    "key_points": [
+      "Dolor tipo cólico, de inicio súbito, localizado en flanco y a veces irradiado a la ingle.",
+      "Hematuria microscópica o macroscópica es un hallazgo típico.",
+      "Hidratación adecuada y analgesia temprana reducen complicaciones.",
+      "Tamaño del cálculo determina manejo: <5 mm suele expulsarse, >5 mm requiere intervención.",
+      "Complicaciones incluyen infección urinaria, hidronefrosis y daño renal."
+    ],
+    "sections": {
+      "pathophysiology": [
+        "Cálculo renal migra y obstruye la luz ureteral.",
+        "Obstrucción produce aumento de presión hidrostática proximal.",
+        "Distensión de la pelvis renal estimula receptores de dolor visceral.",
+        "Espasmos ureterales y liberación de prostaglandinas intensifican el dolor."
+      ],
+      "risk_factors": [
+        "Hipercalciuria, hiperoxaluria o hiperuricosuria.",
+        "Deshidratación crónica o ingesta insuficiente de líquidos.",
+        "Historia familiar de nefrolitiasis.",
+        "Obesidad, dieta rica en proteínas y sodio."
+      ],
+      "signs_symptoms": [
+        "Dolor intenso en flanco, a menudo en oleada.",
+        "Hematuria visible o microscópica.",
+        "Náuseas y vómitos.",
+        "Sudoración profusa y taquicardia."
+      ],
+      "diagnostics": [
+        "Ecografía renal: detecta cálculos >3 mm y dilatación del sistema colector.",
+        "Tomografía axial computarizada sin contraste: gold standard, muestra cálculo y localización.",
+        "Análisis de orina: hematuria, cristales, pH.",
+        "Perfil metabólico: creatinina, BUN, electrolitos (mEq/L)."
+      ],
+      "treatment": [
+        "Analgesia con AINEs (ibuprofeno) o opioides (morfina) según intensidad.",
+        "Hidratación intravenosa con solución salina 0.9% (500‑1000 mL) para facilitar expulsión.",
+        "Alfa‑bloqueador oral (tamsulosina) para relajar el ureter.",
+        "Procedimientos: litotricia extracorpórea por ondas de choque o ureteroscopia si >5 mm."
+      ],
+      "complications": [
+        "Infección urinaria ascendente (pielonefritis).",
+        "Hidronefrosis y daño renal irreversible.",
+        "Obstrucción persistente → insuficiencia renal aguda."
+      ],
+      "nursing_care": [
+        "Evaluar intensidad del dolor cada 15‑30 min usando escala numérica (0‑10).",
+        "Monitorear signos vitales: TA, FC, temperatura y saturación.",
+        "Registrar ingesta y salida; vigilar balance hídrico.",
+        "Administrar analgésicos y líquidos según prescripción; observar efectos adversos.",
+        "Preparar al paciente para estudios de imagen; explicar procedimiento."
+      ],
+      "patient_teaching": [
+        "Beber al menos 2 L de agua al día para prevenir nuevos cálculos.",
+        "Identificar alimentos que aumentan riesgo (sal, proteínas animales, oxalatos).",
+        "Seguir indicaciones de medicación (p. ej., tamsulosina) y completar el curso.",
+        "Buscar atención inmediata si el dolor empeora o aparecen fiebre y escalofríos."
+      ]
+    },
+    "care_plans": [
+      {
+        "diagnosis": "Dolor agudo",
+        "type": "actual",
+        "related_to": [
+          "Obstrucción ureteral por cálculo renal"
+        ],
+        "evidenced_by": [
+          "Dolor intenso en flanco",
+          "Hematuria",
+          "Náuseas",
+          "Taquicardia"
+        ],
+        "outcomes": [
+          "Alivio del dolor: puntuación ≤3 en escala de dolor (0‑10) en 2 horas",
+          "Reducción de signos de estrés: frecuencia cardíaca <100 lpm en 4 horas"
+        ],
+        "interventions": [
+          {
+            "action": "Administrar analgésico según orden (AINE u opioide) y evaluar respuesta.",
+            "rationale": "Controlar el dolor permite disminuir la respuesta simpática y mejora la perfusión."
+          },
+          {
+            "action": "Colocar al paciente en posición semisentado con apoyo lumbar.",
+            "rationale": "Reduce la presión sobre el ureter y alivia el dolor."
+          },
+          {
+            "action": "Monitorear escala de dolor cada 15 min hasta lograr control.",
+            "rationale": "Permite ajustar la terapia analgésica de forma oportuna."
+          },
+          {
+            "action": "Registrar signos vitales y observar signos de hipovolemia.",
+            "rationale": "El dolor intenso puede producir respuesta fisiológica de estrés."
+          },
+          {
+            "action": "Educar al paciente sobre técnicas de respiración profunda para disminuir la percepción del dolor.",
+            "rationale": "La respiración controlada ayuda a relajar el músculo liso ureteral."
+          }
+        ]
+      },
+      {
+        "diagnosis": "Riesgo de déficit de volumen de líquidos",
+        "type": "risk",
+        "related_to": [
+          "Vómitos",
+          "Náuseas",
+          "Sudoración profusa",
+          "Obstrucción ureteral con posible pérdida de líquidos"
+        ],
+        "evidenced_by": [],
+        "outcomes": [
+          "Presión arterial mantenida ≥90/60 mmHg durante la estancia hospitalaria",
+          "Balance hídrico neto ≥0 mL en 24 horas"
+        ],
+        "interventions": [
+          {
+            "action": "Iniciar hidratación intravenosa con solución salina 0.9% según orden.",
+            "rationale": "Reemplaza pérdidas y favorece la expulsión del cálculo."
+          },
+          {
+            "action": "Evaluar ingesta y salida cada 2 horas; registrar en hoja de balance hídrico.",
+            "rationale": "Detectar rápidamente cualquier déficit de volumen."
+          },
+          {
+            "action": "Monitorear peso diario y signos de deshidratación (turgencia cutánea, mucosas secas).",
+            "rationale": "Indicadores clínicos de estado de hidratación."
+          },
+          {
+            "action": "Ofrecer líquidos por vía oral tan pronto como sea tolerado, preferiblemente agua o soluciones isotónicas.",
+            "rationale": "Mantiene hidratación y reduce la concentración de solutos urinarios."
+          },
+          {
+            "action": "Alertar al médico si la presión arterial desciende <90/60 mmHg o el diuresis <0.5 mL/kg/h.",
+            "rationale": "Previene complicaciones de hipovolemia y daño renal."
+          }
+        ]
+      }
+    ]
+  },
+  "en": {
+    "term": "Renal colic",
+    "aliases": [
+      "renal colic",
+      "colic",
+      "kidney stones",
+      "back pain",
+      "hematuria",
+      "kidney stone"
+    ],
+    "summary": "Sudden, severe pain caused by obstruction of the urinary tract by a stone. It is frequently accompanied by hematuria and nausea.",
+    "key_points": [
+      "Colicky pain, sudden onset, localized in the flank and sometimes radiating to the groin.",
+      "Microscopic or gross hematuria is a typical finding.",
+      "Adequate hydration and early analgesia reduce complications.",
+      "Stone size determines management: <5 mm usually passes, >5 mm requires intervention.",
+      "Complications include urinary tract infection, hydronephrosis, and renal damage."
+    ],
+    "sections": {
+      "pathophysiology": [
+        "Renal stone migrates and obstructs the ureteral lumen.",
+        "Obstruction causes increased proximal hydrostatic pressure.",
+        "Distension of the renal pelvis stimulates visceral pain receptors.",
+        "Ureteral spasms and prostaglandin release intensify pain."
+      ],
+      "risk_factors": [
+        "Hypercalciuria, hyperoxaluria, or hyperuricosuria.",
+        "Chronic dehydration or insufficient fluid intake.",
+        "Family history of nephrolithiasis.",
+        "Obesity, high-protein and sodium diet."
+      ],
+      "signs_symptoms": [
+        "Severe flank pain, often in waves.",
+        "Visible or microscopic hematuria.",
+        "Nausea and vomiting.",
+        "Profuse sweating and tachycardia."
+      ],
+      "diagnostics": [
+        "Renal ultrasound: detects stones >3 mm and dilation of the collecting system.",
+        "Non-contrast CT scan: gold standard, shows stone and location.",
+        "Urinalysis: hematuria, crystals, pH.",
+        "Metabolic panel: creatinine, BUN, electrolytes (mEq/L)."
+      ],
+      "treatment": [
+        "Analgesia with NSAIDs (ibuprofen) or opioids (morphine) depending on intensity.",
+        "Intravenous hydration with 0.9% saline (500‑1000 mL) to facilitate expulsion.",
+        "Oral alpha‑blocker (tamsulosin) to relax the ureter.",
+        "Procedures: extracorporeal shock wave lithotripsy or ureteroscopy if >5 mm."
+      ],
+      "complications": [
+        "Ascending urinary tract infection (pyelonephritis).",
+        "Hydronephrosis and irreversible renal damage.",
+        "Persistent obstruction → acute renal failure."
+      ],
+      "nursing_care": [
+        "Assess pain intensity every 15‑30 min using a numeric scale (0‑10).",
+        "Monitor vital signs: BP, HR, temperature, and saturation.",
+        "Record intake and output; monitor fluid balance.",
+        "Administer analgesics and fluids per prescription; observe for adverse effects.",
+        "Prepare the patient for imaging studies; explain the procedure."
+      ],
+      "patient_teaching": [
+        "Drink at least 2 L of water per day to prevent new stones.",
+        "Identify foods that increase risk (salt, animal proteins, oxalates).",
+        "Follow medication instructions (e.g., tamsulosin) and complete the course.",
+        "Seek immediate care if pain worsens or fever and chills develop."
+      ]
+    },
+    "care_plans": [
+      {
+        "diagnosis": "Acute pain",
+        "type": "actual",
+        "related_to": [
+          "Ureteral obstruction by renal stone"
+        ],
+        "evidenced_by": [
+          "Severe flank pain",
+          "Hematuria",
+          "Nausea",
+          "Tachycardia"
+        ],
+        "outcomes": [
+          "Pain relief: score ≤3 on pain scale (0‑10) within 2 hours",
+          "Reduction of stress signs: heart rate <100 bpm within 4 hours"
+        ],
+        "interventions": [
+          {
+            "action": "Administer analgesic as ordered (NSAID or opioid) and assess response.",
+            "rationale": "Controlling pain reduces sympathetic response and improves perfusion."
+          },
+          {
+            "action": "Place patient in semi‑upright position with lumbar support.",
+            "rationale": "Reduces pressure on the ureter and alleviates pain."
+          },
+          {
+            "action": "Monitor pain scale every 15 min until control is achieved.",
+            "rationale": "Allows timely adjustment of analgesic therapy."
+          },
+          {
+            "action": "Record vital signs and watch for signs of hypovolemia.",
+            "rationale": "Intense pain can trigger a stress physiological response."
+          },
+          {
+            "action": "Educate patient on deep breathing techniques to reduce pain perception.",
+            "rationale": "Controlled breathing helps relax ureteral smooth muscle."
+          }
+        ]
+      },
+      {
+        "diagnosis": "Risk for deficient fluid volume",
+        "type": "risk",
+        "related_to": [
+          "Vomiting",
+          "Nausea",
+          "Profuse sweating",
+          "Ureteral obstruction with possible fluid loss"
+        ],
+        "evidenced_by": [],
+        "outcomes": [
+          "Blood pressure maintained ≥90/60 mmHg during hospital stay",
+          "Net fluid balance ≥0 mL in 24 hours"
+        ],
+        "interventions": [
+          {
+            "action": "Initiate intravenous hydration with 0.9% saline as ordered.",
+            "rationale": "Replaces losses and facilitates stone expulsion."
+          },
+          {
+            "action": "Assess intake and output every 2 hours; record on fluid balance sheet.",
+            "rationale": "Rapidly detect any volume deficit."
+          },
+          {
+            "action": "Monitor daily weight and signs of dehydration (skin turgor, dry mucous membranes).",
+            "rationale": "Clinical indicators of hydration status."
+          },
+          {
+            "action": "Offer oral fluids as soon as tolerated, preferably water or isotonic solutions.",
+            "rationale": "Maintains hydration and reduces urinary solute concentration."
+          },
+          {
+            "action": "Alert the physician if blood pressure drops <90/60 mmHg or urine output <0.5 mL/kg/h.",
+            "rationale": "Prevents complications of hypovolemia and renal damage."
+          }
+        ]
+      }
+    ]
+  },
+  "related": [
+    "nephrolithiasis",
+    "hydronephrosis",
+    "hematuria",
+    "urinary-obstruction"
+  ],
+  "sources": [
+    {
+      "name": "Pharmacology for Nurses: Introduction to the Renal System",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/pharmacology/pages/33-1-introduction-to-the-renal-system",
+      "lang": "en",
+      "license": {
+        "name": "CC BY-NC-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+      }
+    },
+    {
+      "name": "Medical-Surgical Nursing: Renal Concerns",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/medical-surgical-nursing/pages/35-6-renal-concerns",
+      "lang": "en",
+      "license": {
+        "name": "CC BY-NC-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+      }
+    }
+  ],
+  "ai_drafted": true,
+  "verified": false,
+  "updated": "2026-12-18",
+  "factcheck": {
+    "checked": "2026-12-18",
+    "model": "qwen/qwen3.8-27b",
+    "counts": {
+      "supported": 7,
+      "not_found": 32,
+      "contradicted": 0,
+      "total": 39
+    },
+    "claims": {
+      "summary.0": {
+        "status": "supported",
+        "quote": "large stones can move from the kidney pelvis to the ureteral junction or further in the ureter, causing obstruction and pain ( renal colic ).",
+        "source": 0
+      },
+      "summary.1": {
+        "status": "not_found"
+      },
+      "key_points.0": {
+        "status": "not_found"
+      },
+      "key_points.1": {
+        "status": "not_found"
+      },
+      "key_points.2": {
+        "status": "not_found"
+      },
+      "key_points.3": {
+        "status": "not_found"
+      },
+      "key_points.4": {
+        "status": "not_found"
+      },
+      "sections.pathophysiology.0": {
+        "status": "supported",
+        "quote": "Stones may be asymptomatic and excreted without further intervention; however, large stones can move from the kidney pelvis to the ureteral junction or further in the ureter, causing obstruction and pain ( renal colic ).",
+        "source": 0
+      },
+      "sections.pathophysiology.1": {
+        "status": "not_found"
+      },
+      "sections.pathophysiology.2": {
+        "status": "not_found"
+      },
+      "sections.pathophysiology.3": {
+        "status": "not_found"
+      },
+      "sections.risk_factors.0": {
+        "status": "not_found"
+      },
+      "sections.risk_factors.1": {
+        "status": "not_found"
+      },
+      "sections.risk_factors.2": {
+        "status": "supported",
+        "quote": "Risk factors for stone formation include hypertension, red meat ingestion, obesity, family history of nephrolithiasis, prolonged immobility, vesicoureteral reflux, and hyperparathyroidism.",
+        "source": 0
+      },
+      "sections.risk_factors.3": {
+        "status": "supported",
+        "quote": "Risk factors for stone formation include hypertension, red meat ingestion, obesity, family history of nephrolithiasis, prolonged immobility, vesicoureteral reflux, and hyperparathyroidism."
+      },
+      "sections.signs_symptoms.0": {
+        "status": "not_found"
+      },
+      "sections.signs_symptoms.1": {
+        "status": "not_found"
+      },
+      "sections.signs_symptoms.2": {
+        "status": "not_found"
+      },
+      "sections.signs_symptoms.3": {
+        "status": "not_found"
+      },
+      "sections.diagnostics.0": {
+        "status": "not_found"
+      },
+      "sections.diagnostics.1": {
+        "status": "not_found"
+      },
+      "sections.diagnostics.2": {
+        "status": "not_found"
+      },
+      "sections.diagnostics.3": {
+        "status": "not_found"
+      },
+      "sections.treatment.0": {
+        "status": "not_found"
+      },
+      "sections.treatment.1": {
+        "status": "not_found"
+      },
+      "sections.treatment.2": {
+        "status": "not_found"
+      },
+      "sections.treatment.3": {
+        "status": "not_found"
+      },
+      "sections.complications.0": {
+        "status": "supported",
+        "quote": "The renal system has multiple protective mechanisms against infection; however, the most common infections ascend from the ureters, bladder, and urethra.",
+        "source": 0
+      },
+      "sections.complications.1": {
+        "status": "not_found"
+      },
+      "sections.complications.2": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.0": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.1": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.2": {
+        "status": "supported",
+        "quote": "Because of the kidney’s role in the maintenance of fluid balance, a priority aspect of nursing care for patients with AKI is measuring and recording strict intake and output data.",
+        "source": 1
+      },
+      "sections.nursing_care.3": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.4": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.0": {
+        "status": "supported",
+        "quote": "Preventive measures include maintaining oral fluid intake at 64–96 fluid ounces per day (or approximately 2–3 liters), avoiding additional calcium intake, and limiting dietary sodium and protein (National Kidney Foundation, 2019).",
+        "source": 0
+      },
+      "sections.patient_teaching.1": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.2": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.3": {
+        "status": "not_found"
+      }
+    }
+  }
+}

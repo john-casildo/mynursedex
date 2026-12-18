@@ -1,0 +1,506 @@
+{
+  "id": "b-cell-lymphoma",
+  "category": "conditions",
+  "areas": [],
+  "es": {
+    "term": "Linfoma de células B",
+    "aliases": [
+      "linfoma",
+      "linfoma b",
+      "linfoma de células b",
+      "linfoma no hodgkin",
+      "linfoma no hodgkin b"
+    ],
+    "summary": "Neoplasia maligna de linfocitos B que se multiplica sin control y compromete el sistema linfático.",
+    "key_points": [
+      "Se clasifica como linfoma no Hodgkin de origen B.",
+      "Presenta linfadenopatía indolora y síntomas B (fiebre, sudor nocturno, pérdida de peso).",
+      "Diagnóstico definitivo por biopsia con inmunofenotipo CD20+.",
+      "El tratamiento incluye quimioterapia y terapia dirigida (rituximab).",
+      "Neutropenia y riesgo de infección son complicaciones frecuentes."
+    ],
+    "sections": {
+      "pathophysiology": [
+        "Mutación genética produce clonación de linfocitos B anormales.",
+        "Las células B proliferan y forman masas en ganglios y órganos.",
+        "Interfieren con la respuesta inmune y pueden diseminarse sistémicamente."
+      ],
+      "risk_factors": [
+        "Inmunosupresión (VIH, trasplante, terapia inmunosupresora).",
+        "Infecciones crónicas: EBV, hepatitis C, Helicobacter pylori.",
+        "Exposición a pesticidas, solventes y radiación.",
+        "Edad avanzada y antecedentes familiares de cáncer hematológico."
+      ],
+      "signs_symptoms": [
+        "Linfadenopatía indolora en cuello, axila o ingle.",
+        "Fiebre inexplicada, sudores nocturnos profusos.",
+        "Pérdida de peso >5% en 6 meses, anorexia.",
+        "Dolor o sensación de plenitud abdominal por linfadenopatía mesentérica."
+      ],
+      "diagnostics": [
+        "Hemograma: leucocitosis o leucopenia, anemia, plaquetas bajas.",
+        "LDH y ácido úrico elevados, indican alta carga tumoral.",
+        "Biopsia de ganglio con inmunofenotipo CD20+, CD19+.",
+        "PET/CT para estadificación y detección de metástasis."
+      ],
+      "treatment": [
+        "Quimioterapia CHOP (ciclofosfamida, doxorrubicina, vincristina, prednisona).",
+        "Terapia dirigida: rituximab (anti‑CD20).",
+        "Inmunoterapia: pembrolizumab (PD‑1) en casos refractarios.",
+        "Radioterapia local para masas sintomáticas.",
+        "Trasplante autólogo de médula ósea en recaídas."
+      ],
+      "complications": [
+        "Neutropenia y riesgo de infecciones oportunistas.",
+        "Anemia y fatiga crónica.",
+        "Síndrome de lisis tumoral: hiperuricemia, insuficiencia renal.",
+        "Hemorragias por trombocitopenia.",
+        "Recurrencia o progresión de la enfermedad."
+      ],
+      "nursing_care": [
+        "Monitorear temperatura, frecuencia respiratoria y signos de infección.",
+        "Evaluar nivel de energía y capacidad funcional diariamente.",
+        "Manejo de neutropenia: aislamiento, higiene estricta, vigilancia de lesiones cutáneas.",
+        "Administrar quimioterapia y anticuerpos biológicos según protocolo.",
+        "Control del dolor y náuseas con analgésicos y antieméticos.",
+        "Apoyo emocional y coordinación con equipo oncológico."
+      ],
+      "patient_teaching": [
+        "Lavado de manos frecuente y evitar multitudes durante neutropenia.",
+        "Reconocer fiebre >38 °C y reportarla inmediatamente.",
+        "Importancia de la adherencia al esquema de quimioterapia y rituximab.",
+        "Alimentación rica en proteínas y calorías para combatir la pérdida de peso.",
+        "Reportar sangrado, moretones o fatiga excesiva al enfermero.",
+        "Uso de protectores solares y evitar exposición prolongada al sol durante terapia."
+      ]
+    },
+    "care_plans": [
+      {
+        "diagnosis": "Riesgo de infección",
+        "type": "risk",
+        "related_to": [
+          "inmunosupresión",
+          "quimioterapia",
+          "neutropenia",
+          "linfoma de células B"
+        ],
+        "evidenced_by": [],
+        "outcomes": [
+          "Sin signos de infección: temperatura < 37.5 °C durante 48 h.",
+          "Cultivos negativos y ausencia de eritrocitos en orina."
+        ],
+        "interventions": [
+          {
+            "action": "Mantener aislamiento de neutrófilos y aplicar precauciones de contacto.",
+            "rationale": "Reduce exposición a patógenos oportunistas."
+          },
+          {
+            "action": "Evaluar temperatura y signos de infección cada 4 h.",
+            "rationale": "Detección temprana permite intervención rápida."
+          },
+          {
+            "action": "Enseñar higiene de manos y uso de mascarilla al paciente y visitantes.",
+            "rationale": "Previene transmisión de microorganismos."
+          },
+          {
+            "action": "Monitorear recuento de neutrófilos (neutropenia < 500 cél/µL).",
+            "rationale": "Guía la necesidad de terapia antibiótica profiláctica."
+          },
+          {
+            "action": "Administrar profilaxis antibiótica según orden médica.",
+            "rationale": "Previene infecciones bacterianas en neutropenia profunda."
+          }
+        ]
+      },
+      {
+        "diagnosis": "Fatiga",
+        "type": "actual",
+        "related_to": [
+          "cáncer",
+          "quimioterapia",
+          "anemia"
+        ],
+        "evidenced_by": [
+          "cansancio persistente",
+          "disminución de la actividad diaria",
+          "dificultad para concentrarse"
+        ],
+        "outcomes": [
+          "Nivel de energía aumentado a ≥3/10 en escala de 0‑10 en 7 días.",
+          "Participación en actividades de autocuidado sin ayuda en 5 días."
+        ],
+        "interventions": [
+          {
+            "action": "Evaluar nivel de energía y patrones de sueño cada turno.",
+            "rationale": "Identifica fluctuaciones y permite ajustes de cuidados."
+          },
+          {
+            "action": "Planificar actividades en bloques de 20‑30 min con descansos.",
+            "rationale": "Conserva energía y evita sobrecarga."
+          },
+          {
+            "action": "Fomentar ingesta calórica adecuada (≥25 kcal/kg/día) y proteínas (1.2 g/kg/día).",
+            "rationale": "Mejora reservas energéticas y reparación tisular."
+          },
+          {
+            "action": "Coordinar con nutricionista para suplementos si Hb < 10 g/dL.",
+            "rationale": "Trata anemia que contribuye a la fatiga."
+          },
+          {
+            "action": "Enseñar técnicas de relajación y respiración profunda.",
+            "rationale": "Reduce percepción de cansancio y mejora bienestar."
+          }
+        ]
+      }
+    ]
+  },
+  "en": {
+    "term": "B-cell lymphoma",
+    "aliases": [
+      "lymphoma",
+      "b lymphoma",
+      "b-cell lymphoma",
+      "non-hodgkin lymphoma",
+      "non-hodgkin b lymphoma"
+    ],
+    "summary": "Malignant neoplasm of B lymphocytes that multiplies uncontrollably and compromises the lymphatic system.",
+    "key_points": [
+      "It is classified as a non-Hodgkin lymphoma of B-cell origin.",
+      "It presents painless lymphadenopathy and B symptoms (fever, night sweats, weight loss).",
+      "Definitive diagnosis is by biopsy with CD20+ immunophenotype.",
+      "Treatment includes chemotherapy and targeted therapy (rituximab).",
+      "Neutropenia and infection risk are common complications."
+    ],
+    "sections": {
+      "pathophysiology": [
+        "Genetic mutation leads to clonal proliferation of abnormal B lymphocytes.",
+        "B cells proliferate and form masses in lymph nodes and organs.",
+        "They interfere with immune response and can disseminate systemically."
+      ],
+      "risk_factors": [
+        "Immunosuppression (HIV, transplant, immunosuppressive therapy).",
+        "Chronic infections: EBV, hepatitis C, Helicobacter pylori.",
+        "Exposure to pesticides, solvents, and radiation.",
+        "Advanced age and family history of hematologic cancer."
+      ],
+      "signs_symptoms": [
+        "Painless lymphadenopathy in the neck, axilla, or groin.",
+        "Unexplained fever, profuse night sweats.",
+        "Weight loss >5% in 6 months, anorexia.",
+        "Abdominal fullness or pain due to mesenteric lymphadenopathy."
+      ],
+      "diagnostics": [
+        "CBC: leukocytosis or leukopenia, anemia, low platelets.",
+        "Elevated LDH and uric acid indicate high tumor burden.",
+        "Lymph node biopsy with CD20+, CD19+ immunophenotype.",
+        "PET/CT for staging and metastasis detection."
+      ],
+      "treatment": [
+        "CHOP chemotherapy (cyclophosphamide, doxorubicin, vincristine, prednisone).",
+        "Targeted therapy: rituximab (anti‑CD20).",
+        "Immunotherapy: pembrolizumab (PD‑1) in refractory cases.",
+        "Local radiotherapy for symptomatic masses.",
+        "Autologous bone marrow transplant in relapses."
+      ],
+      "complications": [
+        "Neutropenia and risk of opportunistic infections.",
+        "Anemia and chronic fatigue.",
+        "Tumor lysis syndrome: hyperuricemia, renal failure.",
+        "Bleeding due to thrombocytopenia.",
+        "Recurrence or disease progression."
+      ],
+      "nursing_care": [
+        "Monitor temperature, respiratory rate, and signs of infection.",
+        "Assess energy level and functional capacity daily.",
+        "Manage neutropenia: isolation, strict hygiene, monitoring for skin lesions.",
+        "Administer chemotherapy and biologic antibodies per protocol.",
+        "Control pain and nausea with analgesics and antiemetics.",
+        "Provide emotional support and coordinate with oncology team."
+      ],
+      "patient_teaching": [
+        "Frequent handwashing and avoid crowds during neutropenia.",
+        "Recognize fever >38 °C and report immediately.",
+        "Importance of adherence to chemotherapy and rituximab schedule.",
+        "Protein- and calorie-rich diet to counter weight loss.",
+        "Report bleeding, bruising, or excessive fatigue to the nurse.",
+        "Use sunscreen and avoid prolonged sun exposure during therapy."
+      ]
+    },
+    "care_plans": [
+      {
+        "diagnosis": "Risk for infection",
+        "type": "risk",
+        "related_to": [
+          "immunosuppression",
+          "chemotherapy",
+          "neutropenia",
+          "B-cell lymphoma"
+        ],
+        "evidenced_by": [],
+        "outcomes": [
+          "No signs of infection: temperature < 37.5 °C for 48 h.",
+          "Negative cultures and no red cells in urine."
+        ],
+        "interventions": [
+          {
+            "action": "Maintain neutrophil isolation and apply contact precautions.",
+            "rationale": "Reduces exposure to opportunistic pathogens."
+          },
+          {
+            "action": "Check temperature and infection signs every 4 h.",
+            "rationale": "Early detection allows prompt intervention."
+          },
+          {
+            "action": "Teach hand hygiene and mask use to patient and visitors.",
+            "rationale": "Prevents microorganism transmission."
+          },
+          {
+            "action": "Monitor neutrophil count (neutropenia < 500 cells/µL).",
+            "rationale": "Guides need for prophylactic antibiotics."
+          },
+          {
+            "action": "Administer prophylactic antibiotics as ordered.",
+            "rationale": "Prevents bacterial infections in profound neutropenia."
+          }
+        ]
+      },
+      {
+        "diagnosis": "Fatigue",
+        "type": "actual",
+        "related_to": [
+          "cancer",
+          "chemotherapy",
+          "anemia"
+        ],
+        "evidenced_by": [
+          "persistent tiredness",
+          "reduced daily activity",
+          "difficulty concentrating"
+        ],
+        "outcomes": [
+          "Energy level increased to ≥3/10 on 0‑10 scale within 7 days.",
+          "Participation in self-care activities without assistance within 5 days."
+        ],
+        "interventions": [
+          {
+            "action": "Assess energy level and sleep patterns each shift.",
+            "rationale": "Identifies fluctuations and allows care adjustments."
+          },
+          {
+            "action": "Plan activities in 20‑30 min blocks with breaks.",
+            "rationale": "Conserves energy and prevents overload."
+          },
+          {
+            "action": "Encourage adequate caloric intake (≥25 kcal/kg/day) and protein (1.2 g/kg/day).",
+            "rationale": "Improves energy reserves and tissue repair."
+          },
+          {
+            "action": "Coordinate with dietitian for supplements if Hb < 10 g/dL.",
+            "rationale": "Treats anemia contributing to fatigue."
+          },
+          {
+            "action": "Teach relaxation and deep breathing techniques.",
+            "rationale": "Reduces perceived tiredness and improves well-being."
+          }
+        ]
+      }
+    ]
+  },
+  "related": [
+    "non-hodgkin-lymphoma",
+    "immunodeficiency",
+    "chemotherapy",
+    "targeted-therapy",
+    "b-cells"
+  ],
+  "sources": [
+    {
+      "name": "MedlinePlus: Lymphoma",
+      "publisher": "National Library of Medicine",
+      "url": "https://medlineplus.gov/lymphoma.html",
+      "lang": "en"
+    },
+    {
+      "name": "Medical-Surgical Nursing: Oncological Disorders",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/medical-surgical-nursing/pages/31-1-oncological-disorders",
+      "lang": "en",
+      "license": {
+        "name": "CC BY-NC-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+      }
+    },
+    {
+      "name": "Pharmacology for Nurses: Biologic Response Modifiers",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/pharmacology/pages/8-4-biologic-response-modifiers",
+      "lang": "en",
+      "license": {
+        "name": "CC BY-NC-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+      }
+    }
+  ],
+  "ai_drafted": true,
+  "verified": false,
+  "updated": "2026-12-18",
+  "factcheck": {
+    "checked": "2026-12-18",
+    "model": "qwen/qwen3.8-27b",
+    "counts": {
+      "supported": 8,
+      "not_found": 34,
+      "contradicted": 1,
+      "total": 43
+    },
+    "claims": {
+      "summary.0": {
+        "status": "not_found"
+      },
+      "key_points.0": {
+        "status": "supported",
+        "quote": "Non-Hodgkin lymphoma (NHL) is classified by subtypes of B-cell or T-cell, though there are more than forty major subtypes.",
+        "source": 1
+      },
+      "key_points.1": {
+        "status": "supported",
+        "quote": "Non-Hodgkin lymphoma can cause many symptoms, such as : Swollen, painless lymph nodes in the neck, armpits or groin Unexplained weight loss Fever Soaking night sweats Coughing, trouble breathing or chest pain Weakness and tiredness that don't go away Pain, swelling or a feeling of fullness in the abdomen Your doctor will diagnose lymphoma with a physical exam, blood tests, a chest x-ray, and a biopsy.",
+        "source": 0
+      },
+      "key_points.2": {
+        "status": "not_found"
+      },
+      "key_points.3": {
+        "status": "not_found"
+      },
+      "key_points.4": {
+        "status": "not_found"
+      },
+      "sections.pathophysiology.0": {
+        "status": "not_found"
+      },
+      "sections.pathophysiology.1": {
+        "status": "not_found"
+      },
+      "sections.pathophysiology.2": {
+        "status": "not_found"
+      },
+      "sections.risk_factors.0": {
+        "status": "not_found"
+      },
+      "sections.risk_factors.1": {
+        "status": "not_found"
+      },
+      "sections.risk_factors.2": {
+        "status": "not_found"
+      },
+      "sections.risk_factors.3": {
+        "status": "not_found"
+      },
+      "sections.signs_symptoms.0": {
+        "status": "supported",
+        "quote": "Non-Hodgkin lymphoma can cause many symptoms, such as : Swollen, painless lymph nodes in the neck, armpits or groin Unexplained weight loss Fever Soaking night sweats Coughing, trouble breathing or chest pain Weakness and tiredness that don't go away Pain, swelling or a feeling of fullness in the abdomen Your doctor will diagnose lymphoma with a physical exam, blood tests, a chest x-ray, and a biopsy.",
+        "source": 0
+      },
+      "sections.signs_symptoms.1": {
+        "status": "supported",
+        "quote": "Non-Hodgkin lymphoma can cause many symptoms, such as : Swollen, painless lymph nodes in the neck, armpits or groin Unexplained weight loss Fever Soaking night sweats Coughing, trouble breathing or chest pain Weakness and tiredness that don't go away Pain, swelling or a feeling of fullness in the abdomen Your doctor will diagnose lymphoma with a physical exam, blood tests, a chest x-ray, and a biopsy.",
+        "source": 0
+      },
+      "sections.signs_symptoms.2": {
+        "status": "contradicted",
+        "quote": "An example would be a 5 percent weight loss over the past three months.",
+        "source": 1
+      },
+      "sections.signs_symptoms.3": {
+        "status": "not_found"
+      },
+      "sections.diagnostics.0": {
+        "status": "not_found"
+      },
+      "sections.diagnostics.1": {
+        "status": "not_found"
+      },
+      "sections.diagnostics.2": {
+        "status": "not_found"
+      },
+      "sections.diagnostics.3": {
+        "status": "not_found"
+      },
+      "sections.treatment.0": {
+        "status": "not_found"
+      },
+      "sections.treatment.1": {
+        "status": "not_found"
+      },
+      "sections.treatment.2": {
+        "status": "not_found"
+      },
+      "sections.treatment.3": {
+        "status": "not_found"
+      },
+      "sections.treatment.4": {
+        "status": "not_found"
+      },
+      "sections.complications.0": {
+        "status": "supported",
+        "quote": "During this time, the risk increases for side effects such as bleeding due to thrombocytopenia and infection related to neutropenia .",
+        "source": 1
+      },
+      "sections.complications.1": {
+        "status": "supported",
+        "quote": "Initial symptoms of hematological cancers include fatigue and paleness due to reduced numbers of red blood cells (anemia), bruising or other abnormal bleeding due to low platelets (thrombocytopenia), and infections due to immature white blood cells (neutropenia).",
+        "source": 1
+      },
+      "sections.complications.2": {
+        "status": "not_found"
+      },
+      "sections.complications.3": {
+        "status": "supported",
+        "quote": "During this time, the risk increases for side effects such as bleeding due to thrombocytopenia and infection related to neutropenia .",
+        "source": 1
+      },
+      "sections.complications.4": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.0": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.1": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.2": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.3": {
+        "status": "supported",
+        "quote": "Biologic Response Modifiers Rituximab ( Rituxan ) 375–500 mg/m 2 IV; frequency varies by cancer type (premedicate per protocol).",
+        "source": 2
+      },
+      "sections.nursing_care.4": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.5": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.0": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.1": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.2": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.3": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.4": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.5": {
+        "status": "not_found"
+      }
+    }
+  }
+}
