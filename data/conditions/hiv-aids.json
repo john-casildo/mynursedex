@@ -1,0 +1,377 @@
+{
+  "id": "hiv-aids",
+  "category": "conditions",
+  "areas": [],
+  "es": {
+    "term": "VIH/SIDA",
+    "aliases": [
+      "vih",
+      "sida",
+      "virus inmunodeficiencia humana",
+      "infección por vih",
+      "infección por sida"
+    ],
+    "summary": "El VIH ataca y destruye los linfocitos CD4+, provocando inmunodepresión progresiva que culmina en el SIDA y predisposición a infecciones oportunistas.",
+    "key_points": [
+      "Destrucción de CD4+ lleva a inmunodepresión grave.",
+      "Diagnóstico mediante ELISA, Western blot y carga viral.",
+      "Terapia antirretroviral (TAR) es esencial para controlar la enfermedad.",
+      "Profilaxis de infecciones oportunistas según CD4.",
+      "Adherencia al tratamiento evita resistencia y progresión.",
+      "Educación sobre prevención de transmisión es fundamental."
+    ],
+    "sections": {
+      "pathophysiology": [
+        "El VIH infecta linfocitos CD4+ y macrófagos mediante el receptor CD4 y correceptores CCR5/CXCR4.",
+        "La replicación viral causa muerte celular y disminución progresiva del recuento de CD4.",
+        "Cuando CD4 <200 células/µL, la respuesta inmune es insuficiente y aparecen infecciones oportunistas."
+      ],
+      "risk_factors": [
+        "Relaciones sexuales sin protección con pareja infectada.",
+        "Uso de drogas intravenosas y compartir agujas.",
+        "Transmisión de madre a hijo durante el embarazo, parto o lactancia.",
+        "Exposición a sangre o productos sanguíneos no testeados."
+      ],
+      "signs_symptoms": [
+        "Fiebre persistente, sudoración nocturna y pérdida de peso.",
+        "Linfadenopatía generalizada y mucosas con candidiasis oral.",
+        "Diarrea crónica, náuseas y vómitos.",
+        "Dermatitis papular, sarcoma de Kaposi y linfoma no Hodgkin."
+      ],
+      "diagnostics": [
+        "ELISA: detección de anticuerpos anti‑VIH (positivo).",
+        "Western blot o PCR: confirmación de infección.",
+        "Carga viral: copias/mL; valores >100,000 indican alta replicación.",
+        "Recuento de CD4: <200 células/µL define SIDA."
+      ],
+      "treatment": [
+        "TAR de por vida: inhibidores de la transcriptasa reversa nucleósidos (zidovudina, lamivudina).",
+        "Inhibidores de la proteasa (lopinavir/ritonavir) o integrasa (raltegravir).",
+        "Profilaxis de OI: trimetoprim‑sulfametoxazol (PCP), azitromicina (Mycobacterium avium), fluconazol (candidiasis).",
+        "Manejo de efectos adversos: antieméticos, hidratación y control de anemia."
+      ],
+      "complications": [
+        "Infecciones oportunistas: PCP, tuberculosis, CMV, MAC.",
+        "Neoplasias asociadas: sarcoma de Kaposi, linfoma.",
+        "Enfermedad neurocognitiva por VIH.",
+        "Insuficiencia renal y hepática por medicamentos o OI."
+      ],
+      "nursing_care": [
+        "Monitorear CD4 y carga viral cada 3‑6 meses.",
+        "Evaluar signos de OI: fiebre, tos, lesiones cutáneas, diarrea.",
+        "Promover adherencia al TAR: registro de tomas y manejo de efectos secundarios.",
+        "Controlar hidratación y balance electrolítico.",
+        "Educación sobre higiene oral y cuidados de la piel."
+      ],
+      "patient_teaching": [
+        "Importancia de tomar el TAR a la misma hora todos los días.",
+        "Reconocer y reportar síntomas de infecciones oportunistas.",
+        "Uso correcto de profilaxis según recuento de CD4.",
+        "Métodos de prevención de transmisión: preservativo, no compartir agujas.",
+        "Alimentación balanceada y evitar el consumo de alcohol y tabaco."
+      ]
+    },
+    "care_plans": [
+      {
+        "diagnosis": "Riesgo de infección",
+        "type": "risk",
+        "related_to": [
+          "CD4 <200 células/µL",
+          "uso de catéteres",
+          "diarrea crónica",
+          "malnutrición"
+        ],
+        "evidenced_by": [],
+        "outcomes": [
+          "Riesgo de infección: ausencia de signos de infección",
+          "Estado inmunológico: CD4 >200 células/µL"
+        ],
+        "interventions": [
+          {
+            "action": "Evaluar diariamente signos de infección (fiebre, tos, lesiones)",
+            "rationale": "Detectar OI tempranamente permite tratamiento oportuno."
+          },
+          {
+            "action": "Mantener higiene de manos y uso de guantes al manipular dispositivos invasivos",
+            "rationale": "Reduce la transmisión de patógenos."
+          },
+          {
+            "action": "Administrar profilaxis según indicación (p. ej., trimetoprim‑sulfametoxazol)",
+            "rationale": "Previene infecciones oportunistas comunes en pacientes con CD4 bajo."
+          },
+          {
+            "action": "Educar al paciente sobre signos de alerta y cuándo buscar atención",
+            "rationale": "Facilita la detección precoz y reduce complicaciones."
+          },
+          {
+            "action": "Revisar y reforzar adherencia al TAR",
+            "rationale": "Mantener carga viral suprimida disminuye riesgo de infección."
+          }
+        ]
+      }
+    ]
+  },
+  "en": {
+    "term": "HIV/AIDS",
+    "aliases": [
+      "hiv",
+      "aids",
+      "human immunodeficiency virus",
+      "human immunodeficiency infection",
+      "aids infection"
+    ],
+    "summary": "HIV attacks and destroys CD4+ lymphocytes, causing progressive immunodepression that culminates in AIDS and predisposition to opportunistic infections.",
+    "key_points": [
+      "Destruction of CD4+ leads to severe immunodepression.",
+      "Diagnosis via ELISA, Western blot and viral load.",
+      "Antiretroviral therapy (ART) is essential to control the disease.",
+      "Prophylaxis of opportunistic infections based on CD4 count.",
+      "Adherence to treatment prevents resistance and progression.",
+      "Education on prevention of transmission is fundamental."
+    ],
+    "sections": {
+      "pathophysiology": [
+        "HIV infects CD4+ lymphocytes and macrophages via the CD4 receptor and co-receptors CCR5/CXCR4.",
+        "Viral replication causes cell death and progressive decline in CD4 count.",
+        "When CD4 <200 cells/µL, the immune response is insufficient and opportunistic infections appear."
+      ],
+      "risk_factors": [
+        "Unprotected sexual relations with an infected partner.",
+        "Intravenous drug use and sharing needles.",
+        "Mother-to-child transmission during pregnancy, delivery or breastfeeding.",
+        "Exposure to untested blood or blood products."
+      ],
+      "signs_symptoms": [
+        "Persistent fever, night sweats and weight loss.",
+        "Generalized lymphadenopathy and oral candidiasis on mucous membranes.",
+        "Chronic diarrhea, nausea and vomiting.",
+        "Papular dermatitis, Kaposi sarcoma and non-Hodgkin lymphoma."
+      ],
+      "diagnostics": [
+        "ELISA: detection of anti-HIV antibodies (positive).",
+        "Western blot or PCR: confirmation of infection.",
+        "Viral load: copies/mL; values >100,000 indicate high replication.",
+        "CD4 count: <200 cells/µL defines AIDS."
+      ],
+      "treatment": [
+        "Life‑long ART: nucleoside reverse transcriptase inhibitors (zidovudine, lamivudine).",
+        "Protease inhibitors (lopinavir/ritonavir) or integrase inhibitors (raltegravir).",
+        "Prophylaxis of OIs: trimethoprim‑sulfamethoxazole (PCP), azithromycin (Mycobacterium avium), fluconazole (candidiasis).",
+        "Management of adverse effects: antiemetics, hydration and anemia control."
+      ],
+      "complications": [
+        "Opportunistic infections: PCP, tuberculosis, CMV, MAC.",
+        "Associated neoplasms: Kaposi sarcoma, lymphoma.",
+        "Neurocognitive disease due to HIV.",
+        "Renal and hepatic failure from medications or OIs."
+      ],
+      "nursing_care": [
+        "Monitor CD4 and viral load every 3‑6 months.",
+        "Assess for signs of OIs: fever, cough, skin lesions, diarrhea.",
+        "Promote adherence to ART: record doses and manage side effects.",
+        "Monitor hydration and electrolyte balance.",
+        "Educate on oral hygiene and skin care."
+      ],
+      "patient_teaching": [
+        "Importance of taking ART at the same time every day.",
+        "Recognize and report symptoms of opportunistic infections.",
+        "Proper use of prophylaxis according to CD4 count.",
+        "Methods of transmission prevention: condom use, no needle sharing.",
+        "Balanced diet and avoid alcohol and tobacco consumption."
+      ]
+    },
+    "care_plans": [
+      {
+        "diagnosis": "Risk for infection",
+        "type": "risk",
+        "related_to": [
+          "CD4 <200 cells/µL",
+          "use of catheters",
+          "chronic diarrhea",
+          "malnutrition"
+        ],
+        "evidenced_by": [],
+        "outcomes": [
+          "Risk of infection: absence of signs of infection",
+          "Immune status: CD4 >200 cells/µL"
+        ],
+        "interventions": [
+          {
+            "action": "Evaluate daily for signs of infection (fever, cough, lesions)",
+            "rationale": "Early detection of OIs allows timely treatment."
+          },
+          {
+            "action": "Maintain hand hygiene and use gloves when handling invasive devices",
+            "rationale": "Reduces transmission of pathogens."
+          },
+          {
+            "action": "Administer prophylaxis as indicated (e.g., trimethoprim‑sulfamethoxazole)",
+            "rationale": "Prevents common opportunistic infections in patients with low CD4."
+          },
+          {
+            "action": "Educate the patient on warning signs and when to seek care",
+            "rationale": "Facilitates early detection and reduces complications."
+          },
+          {
+            "action": "Review and reinforce adherence to ART",
+            "rationale": "Maintaining suppressed viral load decreases infection risk."
+          }
+        ]
+      }
+    ]
+  },
+  "related": [
+    "opportunistic-infections",
+    "antiretroviral-therapy",
+    "cd4-count",
+    "viral-load",
+    "immune-deficiency"
+  ],
+  "sources": [
+    {
+      "name": "MedlinePlus: HIV and Infections",
+      "publisher": "National Library of Medicine",
+      "url": "https://medlineplus.gov/hivandinfections.html",
+      "lang": "en"
+    }
+  ],
+  "ai_drafted": true,
+  "verified": false,
+  "updated": "2026-12-19",
+  "factcheck": {
+    "checked": "2026-12-19",
+    "model": "qwen/qwen3.8-27b",
+    "counts": {
+      "supported": 2,
+      "not_found": 38,
+      "contradicted": 0,
+      "total": 40
+    },
+    "claims": {
+      "summary.0": {
+        "status": "not_found"
+      },
+      "key_points.0": {
+        "status": "not_found"
+      },
+      "key_points.1": {
+        "status": "not_found"
+      },
+      "key_points.2": {
+        "status": "supported",
+        "quote": "The best way to prevent OIs infections is by taking your HIV medicines.",
+        "source": 0
+      },
+      "key_points.3": {
+        "status": "not_found"
+      },
+      "key_points.4": {
+        "status": "not_found"
+      },
+      "key_points.5": {
+        "status": "not_found"
+      },
+      "sections.pathophysiology.0": {
+        "status": "not_found"
+      },
+      "sections.pathophysiology.1": {
+        "status": "not_found"
+      },
+      "sections.pathophysiology.2": {
+        "status": "not_found"
+      },
+      "sections.risk_factors.0": {
+        "status": "not_found"
+      },
+      "sections.risk_factors.1": {
+        "status": "not_found"
+      },
+      "sections.risk_factors.2": {
+        "status": "not_found"
+      },
+      "sections.risk_factors.3": {
+        "status": "not_found"
+      },
+      "sections.signs_symptoms.0": {
+        "status": "not_found"
+      },
+      "sections.signs_symptoms.1": {
+        "status": "not_found"
+      },
+      "sections.signs_symptoms.2": {
+        "status": "not_found"
+      },
+      "sections.signs_symptoms.3": {
+        "status": "not_found"
+      },
+      "sections.diagnostics.0": {
+        "status": "not_found"
+      },
+      "sections.diagnostics.1": {
+        "status": "not_found"
+      },
+      "sections.diagnostics.2": {
+        "status": "not_found"
+      },
+      "sections.diagnostics.3": {
+        "status": "not_found"
+      },
+      "sections.treatment.0": {
+        "status": "not_found"
+      },
+      "sections.treatment.1": {
+        "status": "not_found"
+      },
+      "sections.treatment.2": {
+        "status": "not_found"
+      },
+      "sections.treatment.3": {
+        "status": "not_found"
+      },
+      "sections.complications.0": {
+        "status": "supported",
+        "quote": "There are many types of OIs: Bacterial infections , including tuberculosis , Salmonella infection , and Mycobacterium avium complex (MAC) Viral infections , such as cytomegalovirus (CMV) and herpes simplex virus 1 (HSV-1) Fungal infections , like yeast infections , Pneumocystis carinii pneumonia (PCP), and histoplasmosis Parasitic infections , such as cryptosporidiosis and toxoplasmosis Having HIV can make infections harder to treat. People with",
+        "source": 0
+      },
+      "sections.complications.1": {
+        "status": "not_found"
+      },
+      "sections.complications.2": {
+        "status": "not_found"
+      },
+      "sections.complications.3": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.0": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.1": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.2": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.3": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.4": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.0": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.1": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.2": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.3": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.4": {
+        "status": "not_found"
+      }
+    }
+  }
+}

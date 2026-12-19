@@ -1,0 +1,467 @@
+{
+  "id": "hypermetabolism",
+  "category": "conditions",
+  "areas": [],
+  "es": {
+    "term": "Hipermetabolismo",
+    "aliases": [
+      "hipermetabolismo",
+      "hiper metabolismo",
+      "metabolismo alto",
+      "aumento basal del metabolismo"
+    ],
+    "summary": "Estado de incremento sostenido del gasto energético basal que supera la ingesta calórica.",
+    "key_points": [
+      "Aumenta la demanda de oxígeno y calorías.",
+      "Frecuente en fiebre, quemaduras, sepsis y hipertiroidismo.",
+      "Puede producir déficit de volumen y pérdida de peso.",
+      "El soporte nutricional y la hidratación son esenciales."
+    ],
+    "sections": {
+      "pathophysiology": [
+        "Elevación de catecolaminas y hormonas tiroideas incrementa la tasa metabólica basal.",
+        "Se acelera la glicogenólisis, lipólisis y proteólisis para obtener energía.",
+        "Aumento del consumo de O₂ y producción de CO₂ genera calor y taquicardia.",
+        "El catabolismo prolongado lleva a pérdida de masa muscular y albúmina."
+      ],
+      "risk_factors": [
+        "Fiebre >38 °C prolongada.",
+        "Quemaduras >20 % de superficie corporal total.",
+        "Hipertiroidismo no controlado.",
+        "Sepsis o infección sistémica grave.",
+        "Trauma mayor o cirugía extensa."
+      ],
+      "signs_symptoms": [
+        "Taquicardia y aumento de la frecuencia respiratoria.",
+        "Temperatura corporal elevada.",
+        "Pérdida de peso y masa muscular.",
+        "Fatiga y debilidad al realizar actividades cotidianas.",
+        "Aumento del apetito o anorexia según la causa."
+      ],
+      "diagnostics": [
+        "Temperatura basal >38 °C.",
+        "Pruebas de tiroides: TSH baja, T4 libre alta (en hipertiroidismo).",
+        "Glucosa >100 mg/dL, electrólitos alterados (p. ej., hipocalemia).",
+        "Albúmina <3.5 g/dL indica catabolismo proteico.",
+        "Medición indirecta del gasto energético (VO₂) elevado."
+      ],
+      "treatment": [
+        "Tratar la causa subyacente (antitérmicos, antibióticos, antitiroideos).",
+        "Soporte nutricional hipercalórico y alto en proteínas.",
+        "Hidratación intravenosa con solución balanceada.",
+        "Monitorizar electrolitos y glucosa cada 4‑6 h.",
+        "Oxígeno suplementario si hay hipoxemia."
+      ],
+      "complications": [
+        "Desnutrición y pérdida de masa magra.",
+        "Déficit de volumen de líquidos y shock hipovolémico.",
+        "Insuficiencia renal por hipermetabolismo y deshidratación.",
+        "Fallo cardíaco por aumento de la demanda de oxígeno.",
+        "Infecciones secundarias por inmunosupresión."
+      ],
+      "nursing_care": [
+        "Evaluar signos vitales (TA, FC, FR, T) cada 4 h.",
+        "Registrar balance hídrico: ingesta y salida de líquidos.",
+        "Controlar peso diario; notificar pérdida >5 % en 48 h.",
+        "Posicionar al paciente en decúbito semisentado para facilitar la respiración.",
+        "Prevenir úlceras por presión con cambios de posición cada 2 h.",
+        "Administrar suplementos calóricos según indicación médica."
+      ],
+      "patient_teaching": [
+        "Importancia de ingerir comidas pequeñas y frecuentes, ricas en proteínas y calorías.",
+        "Mantener una hidratación adecuada: al menos 2 L de líquidos al día, salvo indicación contraria.",
+        "Reconocer signos de deshidratación y déficit calórico (sed intensa, debilidad).",
+        "Seguir el plan de medicación para controlar la causa (p. ej., antitiroideos).",
+        "Cuidar la piel: higiene suave y uso de cremas hidratantes para evitar lesiones."
+      ]
+    },
+    "care_plans": [
+      {
+        "diagnosis": "Riesgo de déficit de volumen de líquidos",
+        "type": "risk",
+        "related_to": [
+          "hipermetabolismo",
+          "fiebre prolongada",
+          "quemaduras extensas",
+          "sepsis"
+        ],
+        "evidenced_by": [],
+        "outcomes": [
+          "Balance de líquidos: mantener ingesta y salida equilibradas en 24 h",
+          "Peso corporal: sin pérdida >5 % en 48 h"
+        ],
+        "interventions": [
+          {
+            "action": "Monitorizar balance hídrico cada 4 h registrando ingesta y salida.",
+            "rationale": "Detectar rápidamente déficit de líquidos y prevenir deshidratación."
+          },
+          {
+            "action": "Administrar soluciones intravenosas isotónicas según prescripción.",
+            "rationale": "Reemplazar pérdidas y mantener perfusión tisular adecuada."
+          },
+          {
+            "action": "Evaluar signos de deshidratación (turgencia cutánea, mucosas secas, taquicardia).",
+            "rationale": "Identificar precozmente la necesidad de intervención adicional."
+          },
+          {
+            "action": "Fomentar ingesta oral de líquidos ricos en electrolitos cada 2 h.",
+            "rationale": "Apoyar la reposición de líquidos y electrolitos de forma natural."
+          },
+          {
+            "action": "Educar al paciente y familia sobre la importancia de la hidratación continua.",
+            "rationale": "Promover la adherencia al plan de hidratación fuera del entorno hospitalario."
+          }
+        ]
+      },
+      {
+        "diagnosis": "Intolerancia a la actividad",
+        "type": "actual",
+        "related_to": [
+          "hipermetabolismo",
+          "fatiga"
+        ],
+        "evidenced_by": [
+          "cansancio al realizar actividades de la vida diaria",
+          "taquicardia con el esfuerzo",
+          "disnea leve al caminar"
+        ],
+        "outcomes": [
+          "Nivel de energía: aumentar energía para realizar ADL sin fatiga excesiva en 72 h",
+          "Capacidad de realizar actividades: completar actividades básicas de autocuidado con mínima ayuda"
+        ],
+        "interventions": [
+          {
+            "action": "Evaluar nivel de energía y tolerancia a la actividad usando escala de 0‑10 cada turno.",
+            "rationale": "Establecer línea base y medir progreso del paciente."
+          },
+          {
+            "action": "Planificar períodos de descanso cada 30‑45 min durante actividades.",
+            "rationale": "Prevenir agotamiento y permitir recuperación de energía."
+          },
+          {
+            "action": "Implementar programa de ejercicios leves (estiramientos, movilización pasiva) bajo supervisión.",
+            "rationale": "Mantener masa muscular y mejorar la tolerancia gradual."
+          },
+          {
+            "action": "Proveer suplementos nutricionales hipercalóricos según indicación.",
+            "rationale": "Satisfacer la alta demanda energética y reducir fatiga."
+          },
+          {
+            "action": "Enseñar técnicas de respiración diafragmática para reducir disnea durante la actividad.",
+            "rationale": "Optimizar la oxigenación y disminuir la sensación de cansancio."
+          }
+        ]
+      }
+    ]
+  },
+  "en": {
+    "term": "Hypermetabolism",
+    "aliases": [
+      "hypermetabolism",
+      "hyper metabolism",
+      "high metabolism",
+      "increased basal metabolic rate"
+    ],
+    "summary": "A sustained increase in basal energy expenditure that exceeds caloric intake.",
+    "key_points": [
+      "Increases oxygen and calorie demand.",
+      "Common in fever, burns, sepsis, and hyperthyroidism.",
+      "Can cause volume deficit and weight loss.",
+      "Nutritional support and hydration are essential."
+    ],
+    "sections": {
+      "pathophysiology": [
+        "Elevated catecholamines and thyroid hormones raise basal metabolic rate.",
+        "Glycogenolysis, lipolysis, and proteolysis accelerate to provide energy.",
+        "Increased O₂ consumption and CO₂ production generate heat and tachycardia.",
+        "Prolonged catabolism leads to loss of muscle mass and albumin."
+      ],
+      "risk_factors": [
+        "Fever >38 °C prolonged.",
+        "Burns >20 % total body surface area.",
+        "Uncontrolled hyperthyroidism.",
+        "Sepsis or severe systemic infection.",
+        "Major trauma or extensive surgery."
+      ],
+      "signs_symptoms": [
+        "Tachycardia and increased respiratory rate.",
+        "Elevated body temperature.",
+        "Weight loss and muscle mass loss.",
+        "Fatigue and weakness with daily activities.",
+        "Increased appetite or anorexia depending on cause."
+      ],
+      "diagnostics": [
+        "Baseline temperature >38 °C.",
+        "Thyroid tests: low TSH, high free T4 (in hyperthyroidism).",
+        "Glucose >100 mg/dL, altered electrolytes (e.g., hypokalemia).",
+        "Albumin <3.5 g/dL indicates protein catabolism.",
+        "Indirect measurement of energy expenditure (VO₂) elevated."
+      ],
+      "treatment": [
+        "Treat underlying cause (antipyretics, antibiotics, antithyroid drugs).",
+        "Hypercaloric, high‑protein nutritional support.",
+        "Intravenous hydration with balanced solutions.",
+        "Monitor electrolytes and glucose every 4‑6 h.",
+        "Supplemental oxygen if hypoxemia."
+      ],
+      "complications": [
+        "Malnutrition and loss of lean body mass.",
+        "Fluid volume deficit and hypovolemic shock.",
+        "Renal failure from hypermetabolism and dehydration.",
+        "Heart failure from increased oxygen demand.",
+        "Secondary infections from immunosuppression."
+      ],
+      "nursing_care": [
+        "Assess vital signs (BP, HR, RR, T) every 4 h.",
+        "Record fluid balance: intake and output.",
+        "Weigh daily; report >5 % weight loss in 48 h.",
+        "Position patient in semi‑recumbent to aid breathing.",
+        "Prevent pressure ulcers with repositioning every 2 h.",
+        "Administer caloric supplements as ordered."
+      ],
+      "patient_teaching": [
+        "Importance of eating small, frequent meals rich in protein and calories.",
+        "Maintain adequate hydration: at least 2 L of fluids per day unless contraindicated.",
+        "Recognize signs of dehydration and caloric deficit (intense thirst, weakness).",
+        "Follow medication plan to control the cause (e.g., antithyroid drugs).",
+        "Care for skin: gentle hygiene and use of moisturizers to prevent lesions."
+      ]
+    },
+    "care_plans": [
+      {
+        "diagnosis": "Risk for deficient fluid volume",
+        "type": "risk",
+        "related_to": [
+          "hypermetabolism",
+          "prolonged fever",
+          "extensive burns",
+          "sepsis"
+        ],
+        "evidenced_by": [],
+        "outcomes": [
+          "Fluid balance: maintain intake and output balanced in 24 h",
+          "Body weight: no >5 % loss in 48 h"
+        ],
+        "interventions": [
+          {
+            "action": "Monitor fluid balance every 4 h recording intake and output.",
+            "rationale": "Detect fluid deficit early and prevent dehydration."
+          },
+          {
+            "action": "Administer isotonic IV solutions as prescribed.",
+            "rationale": "Replace losses and maintain adequate tissue perfusion."
+          },
+          {
+            "action": "Assess for dehydration signs (skin turgor, dry mucous membranes, tachycardia).",
+            "rationale": "Identify early need for additional intervention."
+          },
+          {
+            "action": "Encourage oral intake of electrolyte‑rich fluids every 2 h.",
+            "rationale": "Support natural fluid and electrolyte replenishment."
+          },
+          {
+            "action": "Educate patient and family on importance of continuous hydration.",
+            "rationale": "Promote adherence to hydration plan outside the hospital."
+          }
+        ]
+      },
+      {
+        "diagnosis": "Activity intolerance",
+        "type": "actual",
+        "related_to": [
+          "hypermetabolism",
+          "fatigue"
+        ],
+        "evidenced_by": [
+          "fatigue with daily activities",
+          "tachycardia with exertion",
+          "mild dyspnea when walking"
+        ],
+        "outcomes": [
+          "Energy level: increase energy to perform ADL without excessive fatigue in 72 h",
+          "Ability to perform activities: complete basic self‑care tasks with minimal assistance"
+        ],
+        "interventions": [
+          {
+            "action": "Assess energy level and activity tolerance using a 0‑10 scale each shift.",
+            "rationale": "Establish baseline and measure patient progress."
+          },
+          {
+            "action": "Plan rest periods every 30‑45 min during activities.",
+            "rationale": "Prevent exhaustion and allow energy recovery."
+          },
+          {
+            "action": "Implement light exercise program (stretching, passive mobilization) under supervision.",
+            "rationale": "Maintain muscle mass and improve gradual tolerance."
+          },
+          {
+            "action": "Provide hypercaloric nutritional supplements as ordered.",
+            "rationale": "Meet high energy demand and reduce fatigue."
+          },
+          {
+            "action": "Teach diaphragmatic breathing techniques to reduce dyspnea during activity.",
+            "rationale": "Optimize oxygenation and decrease sensation of tiredness."
+          }
+        ]
+      }
+    ]
+  },
+  "related": [
+    "hyperthyroidism",
+    "sepsis",
+    "burns",
+    "catabolism",
+    "nutritional-support"
+  ],
+  "sources": [],
+  "ai_drafted": true,
+  "verified": false,
+  "updated": "2026-12-19",
+  "factcheck": {
+    "checked": "2026-12-19",
+    "model": "qwen/qwen3.8-27b",
+    "counts": {
+      "supported": 0,
+      "not_found": 45,
+      "contradicted": 0,
+      "total": 45
+    },
+    "claims": {
+      "summary.0": {
+        "status": "not_found"
+      },
+      "key_points.0": {
+        "status": "not_found"
+      },
+      "key_points.1": {
+        "status": "not_found"
+      },
+      "key_points.2": {
+        "status": "not_found"
+      },
+      "key_points.3": {
+        "status": "not_found"
+      },
+      "sections.pathophysiology.0": {
+        "status": "not_found"
+      },
+      "sections.pathophysiology.1": {
+        "status": "not_found"
+      },
+      "sections.pathophysiology.2": {
+        "status": "not_found"
+      },
+      "sections.pathophysiology.3": {
+        "status": "not_found"
+      },
+      "sections.risk_factors.0": {
+        "status": "not_found"
+      },
+      "sections.risk_factors.1": {
+        "status": "not_found"
+      },
+      "sections.risk_factors.2": {
+        "status": "not_found"
+      },
+      "sections.risk_factors.3": {
+        "status": "not_found"
+      },
+      "sections.risk_factors.4": {
+        "status": "not_found"
+      },
+      "sections.signs_symptoms.0": {
+        "status": "not_found"
+      },
+      "sections.signs_symptoms.1": {
+        "status": "not_found"
+      },
+      "sections.signs_symptoms.2": {
+        "status": "not_found"
+      },
+      "sections.signs_symptoms.3": {
+        "status": "not_found"
+      },
+      "sections.signs_symptoms.4": {
+        "status": "not_found"
+      },
+      "sections.diagnostics.0": {
+        "status": "not_found"
+      },
+      "sections.diagnostics.1": {
+        "status": "not_found"
+      },
+      "sections.diagnostics.2": {
+        "status": "not_found"
+      },
+      "sections.diagnostics.3": {
+        "status": "not_found"
+      },
+      "sections.diagnostics.4": {
+        "status": "not_found"
+      },
+      "sections.treatment.0": {
+        "status": "not_found"
+      },
+      "sections.treatment.1": {
+        "status": "not_found"
+      },
+      "sections.treatment.2": {
+        "status": "not_found"
+      },
+      "sections.treatment.3": {
+        "status": "not_found"
+      },
+      "sections.treatment.4": {
+        "status": "not_found"
+      },
+      "sections.complications.0": {
+        "status": "not_found"
+      },
+      "sections.complications.1": {
+        "status": "not_found"
+      },
+      "sections.complications.2": {
+        "status": "not_found"
+      },
+      "sections.complications.3": {
+        "status": "not_found"
+      },
+      "sections.complications.4": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.0": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.1": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.2": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.3": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.4": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.5": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.0": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.1": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.2": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.3": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.4": {
+        "status": "not_found"
+      }
+    }
+  }
+}

@@ -1,0 +1,556 @@
+{
+  "id": "neonatal-sepsis",
+  "category": "conditions",
+  "areas": [
+    "obstetrics"
+  ],
+  "es": {
+    "term": "Sepsis neonatal",
+    "aliases": [
+      "sepsis neonatal",
+      "sepsis del neonato",
+      "sepsis neonata",
+      "neonatal sepsis",
+      "sepsis neonat",
+      "sepsis del recién nacido"
+    ],
+    "summary": "Respuesta inflamatoria sistémica del neonato a una infección bacteriana, fúngica o viral que puede provocar shock y falla orgánica.",
+    "key_points": [
+      "Prematuridad y bajo peso son los mayores factores de riesgo.",
+      "Temperatura anormal, letargo o irritabilidad son signos tempranos.",
+      "Hemocultivo y marcadores inflamatorios confirman el diagnóstico.",
+      "Antibiótico de amplio espectro y reposición de líquidos son esenciales.",
+      "El monitoreo continuo de signos vitales y perfusión es crítico."
+    ],
+    "sections": {
+      "pathophysiology": [
+        "Patógeno invade la sangre y libera endotoxinas.",
+        "Activación masiva de mediadores inflamatorios (TNF‑α, IL‑6).",
+        "Vasodilatación y aumento de permeabilidad capilar.",
+        "Disfunción de la coagulación y microtrombosis.",
+        "Hipoperfusión tisular → falla orgánica múltiple."
+      ],
+      "risk_factors": [
+        "Prematuridad (<37 sem) y bajo peso al nacer (<2500 g).",
+        "Ruptura prematura de membranas >18 h.",
+        "Colonización materna por GBS o E. coli.",
+        "Uso de catéter umbilical o venoso.",
+        "Estancia prolongada en la unidad de cuidados intensivos neonatales."
+      ],
+      "signs_symptoms": [
+        "Temperatura >38 °C o <36 °C.",
+        "Letargo, irritabilidad o apnea.",
+        "Taquipnea >60 rpm, dificultad para alimentarse.",
+        "Hipotensión arterial sistólica <60 mmHg.",
+        "Leucocitosis >20 ×10³/µL o leucopenia <5 ×10³/µL."
+      ],
+      "diagnostics": [
+        "Hemocultivo antes de iniciar antibióticos.",
+        "Hemograma completo, PCR >10 mg/L, lactato >2 mmol/L.",
+        "Gasometría arterial: pH <7.35, PaO₂ <60 mmHg.",
+        "Cultivo de orina y líquido cefalorraquídeo si se sospecha meningitis.",
+        "Ecografía craneal para descartar hemorragia intracraneal."
+      ],
+      "treatment": [
+        "Antibiótico de amplio espectro (p. ej. ampicilina + gentamicina o cefotaxima).",
+        "Reposición de líquidos con solución salina 0.9 % 20 mL/kg en 1 h.",
+        "Oxígeno suplementario; CPAP o ventilación mecánica según necesidad.",
+        "Vasopresores (dopamina) si persiste hipotensión tras fluidos.",
+        "Control glucémico y monitorización de electrolitos (Na⁺, K⁺, Ca²⁺)."
+      ],
+      "complications": [
+        "Shock séptico con falla multiorgánica.",
+        "Insuficiencia respiratoria aguda.",
+        "Coagulopatía por consumo (DIC).",
+        "Daño cerebral por hipoperfusión.",
+        "Muerte neonatal."
+      ],
+      "nursing_care": [
+        "Monitorear signos vitales cada hora y registrar cambios.",
+        "Evaluar perfusión periférica (tiempo de relleno capilar <2 s).",
+        "Mantener vía aérea abierta; aspirar secreciones si es necesario.",
+        "Administrar antibióticos según orden y registrar hora de inicio.",
+        "Controlar balance hídrico y observar edema o hipotensión.",
+        "Vigilar glucosa capilar; tratar hipoglucemia <45 mg/dL."
+      ],
+      "patient_teaching": [
+        "Lavado de manos frecuente para todo el personal y familiares.",
+        "Reconocer fiebre, letargo o dificultad para alimentarse y acudir al centro de salud.",
+        "Importancia de completar el curso completo de antibióticos.",
+        "Cuidado del catéter umbilical: mantener seco y observar secreción.",
+        "Programar visitas de seguimiento pediátrico."
+      ]
+    },
+    "care_plans": [
+      {
+        "diagnosis": "Riesgo de infección",
+        "type": "risk",
+        "related_to": [
+          "prematuridad",
+          "ruptura prematura de membranas",
+          "catéter umbilical",
+          "inmunidad inmadura",
+          "estancia en NICU"
+        ],
+        "evidenced_by": [],
+        "outcomes": [
+          "Control de la infección: El neonato permanecerá sin fiebre (>38 °C) durante la hospitalización.",
+          "Control de la infección: No presentará signos locales de infección en el sitio del catéter."
+        ],
+        "interventions": [
+          {
+            "action": "Lavado de manos con solución alcohólica antes y después de cada contacto.",
+            "rationale": "Reduce la transmisión de microorganismos al neonato."
+          },
+          {
+            "action": "Mantener el catéter umbilical con apósito estéril y cambiarlo según protocolo.",
+            "rationale": "Previene colonización bacteriana del sitio de inserción."
+          },
+          {
+            "action": "Administrar antibiótico profiláctico según orden médica y registrar hora de administración.",
+            "rationale": "Asegura cobertura temprana contra patógenos comunes."
+          },
+          {
+            "action": "Monitorear temperatura cada 4 h y reportar cualquier elevación.",
+            "rationale": "Detección precoz de infección sistémica."
+          },
+          {
+            "action": "Educar a los padres sobre signos de infección y la importancia del lavado de manos.",
+            "rationale": "Fomenta la participación familiar en la prevención."
+          }
+        ]
+      },
+      {
+        "diagnosis": "Riesgo de perfusión tisular cerebral ineficaz",
+        "type": "risk",
+        "related_to": [
+          "sepsis sistémica",
+          "hipotensión",
+          "hipoxia",
+          "coagulopatía",
+          "prematuridad"
+        ],
+        "evidenced_by": [],
+        "outcomes": [
+          "Perfusión cerebral: El neonato mantendrá nivel de conciencia adecuado (lloro vigoroso, respuesta a estímulos).",
+          "Perfusión cerebral: Presión arterial media se mantendrá >45 mmHg."
+        ],
+        "interventions": [
+          {
+            "action": "Monitorear presión arterial invasiva o no invasiva cada hora.",
+            "rationale": "Detecta hipotensión que compromete la perfusión cerebral."
+          },
+          {
+            "action": "Administrar fluidos isotónicos según orden y observar respuesta hemodinámica.",
+            "rationale": "Restablece volumen intravascular y mejora la perfusión."
+          },
+          {
+            "action": "Evaluar nivel de conciencia y respuesta al estímulo cada 2 h.",
+            "rationale": "Identifica deterioro neurológico temprano."
+          },
+          {
+            "action": "Mantener saturación de oxígeno >92 % con oxígeno suplementario o ventilación según necesidad.",
+            "rationale": "Previene hipoxia cerebral."
+          },
+          {
+            "action": "Reportar signos de irritabilidad, apnea o cambios en el patrón de llanto al médico.",
+            "rationale": "Facilita intervención rápida ante deterioro cerebral."
+          }
+        ]
+      }
+    ]
+  },
+  "en": {
+    "term": "Neonatal sepsis",
+    "aliases": [
+      "neonatal sepsis",
+      "sepsis neonatal",
+      "sepsis del neonato",
+      "sepsis neonata",
+      "sepsis neonat",
+      "sepsis del recién nacido"
+    ],
+    "summary": "Systemic inflammatory response of the neonate to a bacterial, fungal, or viral infection that can cause shock and organ failure.",
+    "key_points": [
+      "Prematurity and low birth weight are the greatest risk factors.",
+      "Abnormal temperature, lethargy, or irritability are early signs.",
+      "Blood culture and inflammatory markers confirm the diagnosis.",
+      "Broad‑spectrum antibiotic and fluid resuscitation are essential.",
+      "Continuous monitoring of vital signs and perfusion is critical."
+    ],
+    "sections": {
+      "pathophysiology": [
+        "Pathogen invades the bloodstream and releases endotoxins.",
+        "Massive activation of inflammatory mediators (TNF‑α, IL‑6).",
+        "Vasodilation and increased capillary permeability.",
+        "Coagulation dysfunction and microthrombosis.",
+        "Tissue hypoperfusion → multiple organ failure."
+      ],
+      "risk_factors": [
+        "Prematurity (<37 weeks) and low birth weight (<2500 g).",
+        "Premature rupture of membranes >18 h.",
+        "Maternal colonization with GBS or E. coli.",
+        "Use of umbilical or venous catheter.",
+        "Prolonged stay in the neonatal intensive care unit."
+      ],
+      "signs_symptoms": [
+        "Temperature >38 °C or <36 °C.",
+        "Lethargy, irritability, or apnea.",
+        "Tachypnea >60 rpm, feeding difficulty.",
+        "Systolic arterial hypotension <60 mmHg.",
+        "Leukocytosis >20 ×10³/µL or leukopenia <5 ×10³/µL."
+      ],
+      "diagnostics": [
+        "Blood culture before starting antibiotics.",
+        "Complete blood count, CRP >10 mg/L, lactate >2 mmol/L.",
+        "Arterial blood gas: pH <7.35, PaO₂ <60 mmHg.",
+        "Urine and cerebrospinal fluid culture if meningitis suspected.",
+        "Head ultrasound to rule out intracranial hemorrhage."
+      ],
+      "treatment": [
+        "Broad‑spectrum antibiotic (e.g., ampicillin + gentamicin or cefotaxime).",
+        "Fluid resuscitation with 0.9 % saline 20 mL/kg over 1 h.",
+        "Supplemental oxygen; CPAP or mechanical ventilation as needed.",
+        "Vasopressors (dopamine) if hypotension persists after fluids.",
+        "Glucose control and electrolyte monitoring (Na⁺, K⁺, Ca²⁺)."
+      ],
+      "complications": [
+        "Septic shock with multiorgan failure.",
+        "Acute respiratory failure.",
+        "Consumptive coagulopathy (DIC).",
+        "Brain injury from hypoperfusion.",
+        "Neonatal death."
+      ],
+      "nursing_care": [
+        "Monitor vital signs hourly and record changes.",
+        "Assess peripheral perfusion (capillary refill <2 s).",
+        "Maintain airway patency; suction secretions if needed.",
+        "Administer antibiotics per order and record start time.",
+        "Monitor fluid balance and watch for edema or hypotension.",
+        "Check capillary glucose; treat hypoglycemia <45 mg/dL."
+      ],
+      "patient_teaching": [
+        "Frequent handwashing for all staff and family.",
+        "Recognize fever, lethargy, or feeding difficulty and seek care.",
+        "Importance of completing the full antibiotic course.",
+        "Care of the umbilical catheter: keep dry and watch for discharge.",
+        "Schedule follow‑up pediatric visits."
+      ]
+    },
+    "care_plans": [
+      {
+        "diagnosis": "Risk for infection",
+        "type": "risk",
+        "related_to": [
+          "prematurity",
+          "premature rupture of membranes",
+          "umbilical catheter",
+          "immature immunity",
+          "NICU stay"
+        ],
+        "evidenced_by": [],
+        "outcomes": [
+          "Infection control: The neonate will remain afebrile (>38 °C) during hospitalization.",
+          "Infection control: No local signs of infection at the catheter site."
+        ],
+        "interventions": [
+          {
+            "action": "Wash hands with alcohol solution before and after each contact.",
+            "rationale": "Reduces transmission of microorganisms to the neonate."
+          },
+          {
+            "action": "Maintain the umbilical catheter with sterile dressing and change per protocol.",
+            "rationale": "Prevents bacterial colonization at the insertion site."
+          },
+          {
+            "action": "Administer prophylactic antibiotic per medical order and record administration time.",
+            "rationale": "Ensures early coverage against common pathogens."
+          },
+          {
+            "action": "Monitor temperature every 4 h and report any elevation.",
+            "rationale": "Early detection of systemic infection."
+          },
+          {
+            "action": "Educate parents on infection signs and handwashing importance.",
+            "rationale": "Encourages family participation in prevention."
+          }
+        ]
+      },
+      {
+        "diagnosis": "Risk for ineffective cerebral tissue perfusion",
+        "type": "risk",
+        "related_to": [
+          "systemic sepsis",
+          "hypotension",
+          "hypoxia",
+          "coagulopathy",
+          "prematurity"
+        ],
+        "evidenced_by": [],
+        "outcomes": [
+          "Cerebral perfusion: The neonate will maintain adequate level of consciousness (vigorous cry, response to stimuli).",
+          "Cerebral perfusion: Mean arterial pressure will remain >45 mmHg."
+        ],
+        "interventions": [
+          {
+            "action": "Monitor arterial pressure invasive or non‑invasive hourly.",
+            "rationale": "Detects hypotension compromising cerebral perfusion."
+          },
+          {
+            "action": "Administer isotonic fluids per order and observe hemodynamic response.",
+            "rationale": "Restores intravascular volume and improves perfusion."
+          },
+          {
+            "action": "Assess level of consciousness and response to stimuli every 2 h.",
+            "rationale": "Identifies early neurological deterioration."
+          },
+          {
+            "action": "Maintain oxygen saturation >92 % with supplemental oxygen or ventilation as needed.",
+            "rationale": "Prevents cerebral hypoxia."
+          },
+          {
+            "action": "Report irritability, apnea, or changes in crying pattern to the physician.",
+            "rationale": "Facilitates rapid intervention for cerebral deterioration."
+          }
+        ]
+      }
+    ]
+  },
+  "related": [
+    "septic-shock",
+    "premature-infant",
+    "antibiotic-therapy"
+  ],
+  "sources": [
+    {
+      "name": "MedlinePlus: Sepsis",
+      "publisher": "National Library of Medicine",
+      "url": "https://medlineplus.gov/sepsis.html",
+      "lang": "en"
+    },
+    {
+      "name": "MedlinePlus en español: Sepsis",
+      "publisher": "National Library of Medicine",
+      "url": "https://medlineplus.gov/spanish/sepsis.html",
+      "lang": "es"
+    },
+    {
+      "name": "Medical-Surgical Nursing: Septic Shock",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/medical-surgical-nursing/pages/23-3-septic-shock",
+      "lang": "en",
+      "license": {
+        "name": "CC BY-NC-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+      }
+    },
+    {
+      "name": "Maternal-Newborn Nursing: Preterm Newborn",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/maternal-newborn-nursing/pages/25-4-preterm-newborn",
+      "lang": "en",
+      "license": {
+        "name": "CC BY-NC-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+      }
+    }
+  ],
+  "ai_drafted": true,
+  "verified": false,
+  "updated": "2026-12-19",
+  "factcheck": {
+    "checked": "2026-12-19",
+    "model": "qwen/qwen3.8-27b",
+    "counts": {
+      "supported": 18,
+      "not_found": 26,
+      "contradicted": 3,
+      "total": 47
+    },
+    "claims": {
+      "summary.0": {
+        "status": "supported",
+        "quote": "Neonatal sepsis results from a bacterial, fungal, or viral infection that affects the whole body rather than one area or system.",
+        "source": 3
+      },
+      "key_points.0": {
+        "status": "not_found"
+      },
+      "key_points.1": {
+        "status": "supported",
+        "quote": "The most common symptoms of infection in infants are apnea, respiratory failure, and temperature instability.",
+        "source": 3
+      },
+      "key_points.2": {
+        "status": "supported",
+        "quote": "A positive culture, whether blood, urine, or cerebrospinal, pleural, peritoneal, or synovial fluid, is the gold standard for diagnosing neonatal sepsis.",
+        "source": 3
+      },
+      "key_points.3": {
+        "status": "supported",
+        "quote": "Immediate and timely administration of a first dose of broad-spectrum antibiotics is critical to the patient’s prognosis.",
+        "source": 2
+      },
+      "key_points.4": {
+        "status": "supported",
+        "quote": "Nurses are relied on to collect and support collection of culture fluids and to administer the antibiotic regimen while monitoring vital signs and intravenous access for safe administration and tolerance of treatment.",
+        "source": 3
+      },
+      "sections.pathophysiology.0": {
+        "status": "supported",
+        "quote": "If gram-negative bacteria are present in the bloodstream, then endotoxins are released when the cell disintegrates.",
+        "source": 2
+      },
+      "sections.pathophysiology.1": {
+        "status": "not_found"
+      },
+      "sections.pathophysiology.2": {
+        "status": "supported",
+        "quote": "These substances increase vasodilation and capillary permeability , causing vascular fluid to migrate to the interstitial space in efforts to deliver the formed elements of blood to the infected area and promote the restoration of homeostasis.",
+        "source": 2
+      },
+      "sections.pathophysiology.3": {
+        "status": "supported",
+        "quote": "Patients with septic shock are at high risk for the development of disseminated intravascular coagulation (DIC), in which microclots develop inside blood vessels, using up the clotting factors.",
+        "source": 2
+      },
+      "sections.pathophysiology.4": {
+        "status": "supported",
+        "quote": "Without quick treatment, it can lead to tissue damage, organ failure, and even death.",
+        "source": 0
+      },
+      "sections.risk_factors.0": {
+        "status": "not_found"
+      },
+      "sections.risk_factors.1": {
+        "status": "not_found"
+      },
+      "sections.risk_factors.2": {
+        "status": "not_found"
+      },
+      "sections.risk_factors.3": {
+        "status": "not_found"
+      },
+      "sections.risk_factors.4": {
+        "status": "not_found"
+      },
+      "sections.signs_symptoms.0": {
+        "status": "not_found"
+      },
+      "sections.signs_symptoms.1": {
+        "status": "supported",
+        "quote": "Symptoms that may be present are apnea, decreased muscle tone and reflexes, excessive sleep, lethargy, and a weak suck.",
+        "source": 3
+      },
+      "sections.signs_symptoms.2": {
+        "status": "not_found"
+      },
+      "sections.signs_symptoms.3": {
+        "status": "contradicted",
+        "quote": "As shown in Figure 23.7 , three criteria are assessed: systolic blood pressure < 100 mmHg altered mental status respiratory rate > 22 breaths/minute Each criterion has a rating of one point.",
+        "source": 2
+      },
+      "sections.signs_symptoms.4": {
+        "status": "not_found"
+      },
+      "sections.diagnostics.0": {
+        "status": "supported",
+        "quote": "For blood cultures to determine sepsis, blood is collected prior to antibiotic administration, and two samples from two different sites are sent for laboratory evaluation.",
+        "source": 3
+      },
+      "sections.diagnostics.1": {
+        "status": "not_found"
+      },
+      "sections.diagnostics.2": {
+        "status": "not_found"
+      },
+      "sections.diagnostics.3": {
+        "status": "contradicted",
+        "quote": "Urine culture is not necessary, but neonates who require intubation should have a tracheal aspirate sent to culture.",
+        "source": 3
+      },
+      "sections.diagnostics.4": {
+        "status": "not_found"
+      },
+      "sections.treatment.0": {
+        "status": "supported",
+        "quote": "Most patients are treated with a broad-spectrum antibiotic if sepsis is suspected.",
+        "source": 2
+      },
+      "sections.treatment.1": {
+        "status": "not_found"
+      },
+      "sections.treatment.2": {
+        "status": "not_found"
+      },
+      "sections.treatment.3": {
+        "status": "contradicted",
+        "quote": "After fluids are administered, the first-line vasopressor recommended for use is norepinephrine.",
+        "source": 2
+      },
+      "sections.treatment.4": {
+        "status": "not_found"
+      },
+      "sections.complications.0": {
+        "status": "supported",
+        "quote": "It causes decreased blood flow to cells, formation of blood clots in vessels, organ damage, organ failure, and, ultimately, death.",
+        "source": 2
+      },
+      "sections.complications.1": {
+        "status": "supported",
+        "quote": "The ensuing respiratory failure may require the use of endotracheal intubation and mechanical ventilation to support the respiratory system.",
+        "source": 2
+      },
+      "sections.complications.2": {
+        "status": "supported",
+        "quote": "Patients with septic shock are at high risk for the development of disseminated intravascular coagulation (DIC), in which microclots develop inside blood vessels, using up the clotting factors.",
+        "source": 2
+      },
+      "sections.complications.3": {
+        "status": "supported",
+        "quote": "As sepsis progresses and brain cells experience decreased perfusion, the patient’s mental status may progress from confusion and agitation all the way to coma.",
+        "source": 2
+      },
+      "sections.complications.4": {
+        "status": "supported",
+        "quote": "HIBD is one of the primary causes of neonatal death.",
+        "source": 3
+      },
+      "sections.nursing_care.0": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.1": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.2": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.3": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.4": {
+        "status": "supported",
+        "quote": "The nurse must assess for complications of volume resuscitation such as pulmonary edema.",
+        "source": 2
+      },
+      "sections.nursing_care.5": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.0": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.1": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.2": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.3": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.4": {
+        "status": "not_found"
+      }
+    }
+  }
+}

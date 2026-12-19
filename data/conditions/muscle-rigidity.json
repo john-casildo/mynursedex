@@ -1,0 +1,483 @@
+{
+  "id": "muscle-rigidity",
+  "category": "conditions",
+  "areas": [],
+  "es": {
+    "term": "Rigidez muscular",
+    "aliases": [
+      "rigidez",
+      "muscular",
+      "espasticidad",
+      "hipertonía",
+      "rigidez muscular"
+    ],
+    "summary": "Aumento del tono muscular que produce resistencia al movimiento pasivo y limita la amplitud articular.",
+    "key_points": [
+      "Provoca limitación funcional y dolor.",
+      "Frecuente en enfermedades neurodegenerativas y lesiones del SNC.",
+      "Se evalúa mediante examen del tono y EMG.",
+      "El tratamiento combina fármacos y fisioterapia.",
+      "El desequilibrio electrolítico puede empeorar la rigidez."
+    ],
+    "sections": {
+      "pathophysiology": [
+        "Daño a neuronas del SNC que reduce la inhibición motora.",
+        "Aumento del tono muscular por contracción sostenida de fibras.",
+        "Alteración del equilibrio excitatorio/inhibitorio en la médula espinal.",
+        "Disminución de neurotransmisores inhibidores (GABA, dopamina)."
+      ],
+      "risk_factors": [
+        "Enfermedades neurodegenerativas (Parkinson, esclerosis múltiple).",
+        "Lesiones medulares o cerebrales.",
+        "Uso prolongado de relajantes musculares con tolerancia.",
+        "Desequilibrios electrolíticos, especialmente hipocalemia."
+      ],
+      "signs_symptoms": [
+        "Aumento del tono muscular palpable y resistencia al movimiento pasivo.",
+        "Limitación de la amplitud articular.",
+        "Dolor o sensación de pesadez muscular.",
+        "Dificultad para iniciar o completar movimientos."
+      ],
+      "diagnostics": [
+        "Evaluación clínica del tono y rango de movimiento.",
+        "Electromiografía (EMG) muestra actividad de reposo aumentada.",
+        "Niveles de CK pueden estar elevados.",
+        "Imagen (RMN) para descartar lesiones estructurales."
+      ],
+      "treatment": [
+        "Relajantes musculares (baclofeno, tizanidina, dantroleno).",
+        "Fisioterapia: estiramientos y técnicas de relajación.",
+        "Terapia ocupacional para mejorar la función diaria.",
+        "Control de electrolitos y nutrición adecuada."
+      ],
+      "complications": [
+        "Contracturas permanentes.",
+        "Caídas por pérdida de equilibrio.",
+        "Dolor crónico.",
+        "Deterioro de la movilidad y dependencia."
+      ],
+      "nursing_care": [
+        "Evaluar tono muscular y rango de movimiento cada turno.",
+        "Monitorizar signos vitales y dolor antes y después de intervenciones.",
+        "Aplicar estiramientos suaves y posicionamiento antigravitatorio.",
+        "Administrar relajantes según orden y observar efectos adversos.",
+        "Registrar respuesta a fisioterapia y cambios en la movilidad."
+      ],
+      "patient_teaching": [
+        "Importancia de estiramientos diarios y ejercicios de rango de movimiento.",
+        "Señales de desequilibrio electrolítico: calambres, fatiga, arritmias.",
+        "Uso de dispositivos de asistencia si es necesario.",
+        "Hidratación y dieta rica en potasio para prevenir hipocalemia."
+      ]
+    },
+    "care_plans": [
+      {
+        "diagnosis": "Intolerancia a la actividad",
+        "type": "actual",
+        "related_to": [
+          "rigidez muscular",
+          "espasticidad",
+          "dolor",
+          "fatiga"
+        ],
+        "evidenced_by": [
+          "disminución de la tolerancia al ejercicio",
+          "fatiga precoz",
+          "dolor muscular al realizar actividades"
+        ],
+        "outcomes": [
+          "Capacidad de actividad: realizar actividades de la vida diaria con <30 minutos de fatiga",
+          "Nivel de dolor: reportar dolor ≤3 en escala de 0-10 durante actividades"
+        ],
+        "interventions": [
+          {
+            "action": "Evaluar nivel de tolerancia al esfuerzo mediante escala de Borg antes y después de la actividad",
+            "rationale": "Permite identificar el punto de fatiga y ajustar el plan de ejercicio"
+          },
+          {
+            "action": "Programar sesiones de fisioterapia con estiramientos pasivos y activos de 10-15 minutos, 2 veces al día",
+            "rationale": "Reduce el tono muscular y mejora la amplitud articular"
+          },
+          {
+            "action": "Administrar relajantes musculares según prescripción y monitorizar efectos adversos",
+            "rationale": "Disminuye la hipertonía y facilita la realización de actividades"
+          },
+          {
+            "action": "Enseñar al paciente técnicas de pacing y dividir actividades en intervalos con descansos",
+            "rationale": "Previene la fatiga excesiva y mejora la adherencia"
+          },
+          {
+            "action": "Registrar dolor y fatiga en hoja de evolución después de cada actividad",
+            "rationale": "Facilita la evaluación de la efectividad de intervenciones"
+          }
+        ]
+      },
+      {
+        "diagnosis": "Riesgo de desequilibrio electrolítico",
+        "type": "risk",
+        "related_to": [
+          "rigidez muscular",
+          "uso de relajantes musculares",
+          "deshidratación",
+          "pérdida de potasio por sudoración"
+        ],
+        "evidenced_by": [],
+        "outcomes": [
+          "Equilibrio electrolítico: Na+ 135-145 mEq/L y K+ 3.5-5.0 mEq/L en 48 horas",
+          "Ausencia de síntomas de desequilibrio electrolítico (calambres, arritmias)"
+        ],
+        "interventions": [
+          {
+            "action": "Monitorear niveles séricos de Na+, K+, Ca2+ cada 24 h",
+            "rationale": "Detecta alteraciones tempranas y permite intervención oportuna"
+          },
+          {
+            "action": "Evaluar ingesta y pérdidas de líquidos; registrar balance hídrico",
+            "rationale": "Previene deshidratación que puede alterar electrolitos"
+          },
+          {
+            "action": "Administrar suplementos de potasio según indicación y observar signos de hiperkalemia",
+            "rationale": "Corrige hipocalemia asociada a rigidez muscular"
+          },
+          {
+            "action": "Educar al paciente sobre alimentos ricos en potasio y la importancia de hidratación",
+            "rationale": "Promueve autocuidado y prevención de desequilibrios"
+          },
+          {
+            "action": "Observar signos de arritmia cardíaca (palpitaciones, cambios en ECG) durante terapia",
+            "rationale": "Los desequilibrios electrolíticos pueden afectar el ritmo cardíaco"
+          }
+        ]
+      }
+    ]
+  },
+  "en": {
+    "term": "Muscle rigidity",
+    "aliases": [
+      "rigidity",
+      "muscular",
+      "spasticity",
+      "hypertonia",
+      "muscle rigidity"
+    ],
+    "summary": "Increased muscle tone that produces resistance to passive movement and limits joint range of motion.",
+    "key_points": [
+      "Causes functional limitation and pain.",
+      "Common in neurodegenerative diseases and CNS injuries.",
+      "Assessed by tone examination and EMG.",
+      "Treatment combines medications and physiotherapy.",
+      "Electrolyte imbalance can worsen rigidity."
+    ],
+    "sections": {
+      "pathophysiology": [
+        "Damage to CNS neurons that reduces motor inhibition.",
+        "Increased muscle tone from sustained contraction of fibers.",
+        "Alteration of excitatory/inhibitory balance in the spinal cord.",
+        "Decreased inhibitory neurotransmitters (GABA, dopamine)."
+      ],
+      "risk_factors": [
+        "Neurodegenerative diseases (Parkinson, multiple sclerosis).",
+        "Spinal or cerebral injuries.",
+        "Prolonged use of muscle relaxants with tolerance.",
+        "Electrolyte imbalances, especially hypokalemia."
+      ],
+      "signs_symptoms": [
+        "Palpable increase in muscle tone and resistance to passive movement.",
+        "Limited joint range of motion.",
+        "Pain or sensation of muscle heaviness.",
+        "Difficulty initiating or completing movements."
+      ],
+      "diagnostics": [
+        "Clinical assessment of tone and range of motion.",
+        "EMG shows increased resting activity.",
+        "CK levels may be elevated.",
+        "MRI to rule out structural lesions."
+      ],
+      "treatment": [
+        "Muscle relaxants (baclofen, tizanidine, dantrolene).",
+        "Physiotherapy: stretching and relaxation techniques.",
+        "Occupational therapy to improve daily function.",
+        "Electrolyte control and adequate nutrition."
+      ],
+      "complications": [
+        "Permanent contractures.",
+        "Falls due to loss of balance.",
+        "Chronic pain.",
+        "Decline in mobility and dependence."
+      ],
+      "nursing_care": [
+        "Assess muscle tone and range of motion each shift.",
+        "Monitor vital signs and pain before and after interventions.",
+        "Apply gentle stretches and anti‑gravity positioning.",
+        "Administer muscle relaxants per order and observe adverse effects.",
+        "Document response to physiotherapy and changes in mobility."
+      ],
+      "patient_teaching": [
+        "Importance of daily stretching and range‑of‑motion exercises.",
+        "Signs of electrolyte imbalance: cramps, fatigue, arrhythmias.",
+        "Use of assistive devices if needed.",
+        "Hydration and potassium‑rich diet to prevent hypokalemia."
+      ]
+    },
+    "care_plans": [
+      {
+        "diagnosis": "Activity intolerance",
+        "type": "actual",
+        "related_to": [
+          "muscle rigidity",
+          "spasticity",
+          "pain",
+          "fatigue"
+        ],
+        "evidenced_by": [
+          "decreased exercise tolerance",
+          "early fatigue",
+          "muscle pain during activities"
+        ],
+        "outcomes": [
+          "Activity capacity: perform activities of daily living with <30 minutes of fatigue",
+          "Pain level: report pain ≤3 on 0‑10 scale during activities"
+        ],
+        "interventions": [
+          {
+            "action": "Assess effort tolerance using Borg scale before and after activity",
+            "rationale": "Identifies fatigue point and adjusts exercise plan"
+          },
+          {
+            "action": "Schedule physiotherapy sessions with passive and active stretches 10‑15 minutes, twice daily",
+            "rationale": "Reduces muscle tone and improves joint range"
+          },
+          {
+            "action": "Administer muscle relaxants per prescription and monitor adverse effects",
+            "rationale": "Decreases hypertonia and facilitates activity"
+          },
+          {
+            "action": "Teach pacing techniques and break activities into intervals with rest",
+            "rationale": "Prevents excessive fatigue and improves adherence"
+          },
+          {
+            "action": "Record pain and fatigue on progress sheet after each activity",
+            "rationale": "Facilitates evaluation of intervention effectiveness"
+          }
+        ]
+      },
+      {
+        "diagnosis": "Risk for electrolyte imbalance",
+        "type": "risk",
+        "related_to": [
+          "muscle rigidity",
+          "use of muscle relaxants",
+          "dehydration",
+          "potassium loss from sweating"
+        ],
+        "evidenced_by": [],
+        "outcomes": [
+          "Electrolyte balance: Na+ 135‑145 mEq/L and K+ 3.5‑5.0 mEq/L within 48 hours",
+          "Absence of electrolyte imbalance symptoms (cramps, arrhythmias)"
+        ],
+        "interventions": [
+          {
+            "action": "Monitor serum Na+, K+, Ca2+ every 24 h",
+            "rationale": "Detects early changes and allows timely intervention"
+          },
+          {
+            "action": "Assess fluid intake and losses; record fluid balance",
+            "rationale": "Prevents dehydration that can alter electrolytes"
+          },
+          {
+            "action": "Administer potassium supplements as indicated and watch for hyperkalemia signs",
+            "rationale": "Corrects hypokalemia associated with muscle rigidity"
+          },
+          {
+            "action": "Educate patient on potassium‑rich foods and importance of hydration",
+            "rationale": "Promotes self‑care and prevention of imbalances"
+          },
+          {
+            "action": "Observe cardiac arrhythmia signs (palpitations, ECG changes) during therapy",
+            "rationale": "Electrolyte imbalances can affect heart rhythm"
+          }
+        ]
+      }
+    ]
+  },
+  "related": [
+    "spasticity",
+    "hypertonia",
+    "muscle-stiffness",
+    "neuromuscular-disorder",
+    "parkinson-disease"
+  ],
+  "sources": [
+    {
+      "name": "Fundamentals of Nursing: Factors Affecting Neuromuscular Functioning",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/fundamentals-nursing/pages/23-2-factors-affecting-neuromuscular-functioning",
+      "lang": "en",
+      "license": {
+        "name": "CC BY-NC-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+      }
+    },
+    {
+      "name": "Pharmacology for Nurses: Drugs Used in the Treatment of Multiple Sclerosis",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/pharmacology/pages/11-4-drugs-used-in-the-treatment-of-multiple-sclerosis",
+      "lang": "en",
+      "license": {
+        "name": "CC BY-NC-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+      }
+    }
+  ],
+  "ai_drafted": true,
+  "verified": false,
+  "updated": "2026-12-19",
+  "factcheck": {
+    "checked": "2026-12-19",
+    "model": "qwen/qwen3.8-27b",
+    "counts": {
+      "supported": 10,
+      "not_found": 29,
+      "contradicted": 0,
+      "total": 39
+    },
+    "claims": {
+      "summary.0": {
+        "status": "not_found"
+      },
+      "key_points.0": {
+        "status": "not_found"
+      },
+      "key_points.1": {
+        "status": "not_found"
+      },
+      "key_points.2": {
+        "status": "not_found"
+      },
+      "key_points.3": {
+        "status": "not_found"
+      },
+      "key_points.4": {
+        "status": "not_found"
+      },
+      "sections.pathophysiology.0": {
+        "status": "supported",
+        "quote": "Muscle spasticity is the result of damage to neurons within the CNS rather than injury to the peripheral structures.",
+        "source": 1
+      },
+      "sections.pathophysiology.1": {
+        "status": "not_found"
+      },
+      "sections.pathophysiology.2": {
+        "status": "supported",
+        "quote": "Inhibits GABA receptors located on the spinal cord Restricts calcium influx, reducing presynaptic neurotransmitter release in the excitatory spinal pathways Reduces nerve impulse transmission from the spinal cord to the skeletal muscle.",
+        "source": 1
+      },
+      "sections.pathophysiology.3": {
+        "status": "not_found"
+      },
+      "sections.risk_factors.0": {
+        "status": "not_found"
+      },
+      "sections.risk_factors.1": {
+        "status": "supported",
+        "quote": "Spinal Cord Injuries When there is damage to the spinal cord , a spinal cord injury occurs, often as a result of trauma (e.g., a motor vehicle accident, a fall) or cancer.",
+        "source": 0
+      },
+      "sections.risk_factors.2": {
+        "status": "not_found"
+      },
+      "sections.risk_factors.3": {
+        "status": "not_found"
+      },
+      "sections.signs_symptoms.0": {
+        "status": "not_found"
+      },
+      "sections.signs_symptoms.1": {
+        "status": "not_found"
+      },
+      "sections.signs_symptoms.2": {
+        "status": "supported",
+        "quote": "Clients often report stiffness and/or heavy muscles, difficulty with movement, and pain."
+      },
+      "sections.signs_symptoms.3": {
+        "status": "supported",
+        "quote": "Clients often report stiffness and/or heavy muscles, difficulty with movement, and pain.",
+        "source": 1
+      },
+      "sections.diagnostics.0": {
+        "status": "not_found"
+      },
+      "sections.diagnostics.1": {
+        "status": "not_found"
+      },
+      "sections.diagnostics.2": {
+        "status": "not_found"
+      },
+      "sections.diagnostics.3": {
+        "status": "not_found"
+      },
+      "sections.treatment.0": {
+        "status": "not_found"
+      },
+      "sections.treatment.1": {
+        "status": "not_found"
+      },
+      "sections.treatment.2": {
+        "status": "supported",
+        "quote": "This may involve physical therapy to maintain muscle strength and mobility, occupational therapy to assist with daily activities, and respiratory therapy to address breathing difficulties.",
+        "source": 0
+      },
+      "sections.treatment.3": {
+        "status": "not_found"
+      },
+      "sections.complications.0": {
+        "status": "not_found"
+      },
+      "sections.complications.1": {
+        "status": "supported",
+        "quote": "Loss of balance can be dangerous, especially in older adults, who are already more prone to falls.",
+        "source": 0
+      },
+      "sections.complications.2": {
+        "status": "supported",
+        "quote": "Pain Chronic pain is a common clinical manifestation of many neuromuscular conditions.",
+        "source": 0
+      },
+      "sections.complications.3": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.0": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.1": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.2": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.3": {
+        "status": "supported",
+        "quote": "The most common adverse effects for baclofen are related to CNS depression.",
+        "source": 1
+      },
+      "sections.nursing_care.4": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.0": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.1": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.2": {
+        "status": "supported",
+        "quote": "Assistive devices such as braces, walkers, or wheelchairs might also be used to aid mobility.",
+        "source": 0
+      },
+      "sections.patient_teaching.3": {
+        "status": "not_found"
+      }
+    }
+  }
+}
