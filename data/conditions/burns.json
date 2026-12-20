@@ -1,0 +1,504 @@
+{
+  "id": "burns",
+  "category": "conditions",
+  "areas": [],
+  "es": {
+    "term": "Quemaduras",
+    "aliases": [
+      "quemadura",
+      "quemaduras",
+      "burn",
+      "lesion termica",
+      "lesion por calor"
+    ],
+    "summary": "Lesión de la piel y tejidos subyacentes causada por calor, químicos, electricidad o radiación. La gravedad depende de la profundidad y del porcentaje de superficie corporal afectada.",
+    "key_points": [
+      "Clasificación por grado: 1° (epidermis), 2° (epidermis y dermis) y 3° (todo el espesor).",
+      "Regla de Wallace: cada 1% de superficie corporal quemada equivale a 1 mL/kg de pérdida de líquidos en 24 h.",
+      "El shock hipovolémico es la complicación más frecuente en quemaduras extensas.",
+      "El manejo incluye resucitación con cristaloides, analgesia y cuidado de la herida.",
+      "Prevención de infección y control del dolor son prioridades de enfermería."
+    ],
+    "sections": {
+      "pathophysiology": [
+        "El calor o agente químico destruye la membrana cutánea, provocando pérdida de la barrera protectora.",
+        "Se libera mediadores inflamatorios (histamina, prostaglandinas) que aumentan la permeabilidad capilar.",
+        "El aumento de la permeabilidad produce edema, pérdida de plasma y desequilibrio electrolítico.",
+        "En quemaduras extensas, la respuesta sistémica genera shock hipovolémico y falla multiorgánica."
+      ],
+      "risk_factors": [
+        "Exposición a fuego, líquidos calientes, productos químicos o electricidad.",
+        "Superficie corporal quemada >10% en adultos o >5% en niños.",
+        "Edad extrema (niños y ancianos) y comorbilidades (diabetes, desnutrición).",
+        "Retraso en la atención inicial y manejo inadecuado de la herida."
+      ],
+      "signs_symptoms": [
+        "Enrojecimiento y dolor (1°), ampollas con exudado seroso (2°), piel carbonizada o blanca (3°).",
+        "Hinchazón y pérdida de elasticidad alrededor de la zona lesionada.",
+        "Taquicardia, hipotensión y piel pálida en caso de shock.",
+        "Fiebre y aumento de leucocitos si se desarrolla infección."
+      ],
+      "diagnostics": [
+        "Evaluación del % de superficie corporal quemada (Regla de Wallace o Lund-Browder).",
+        "Hemograma completo: leucocitosis >12 000 mm³ sugiere infección.",
+        "Electrolitos: hipopotasemia y hipernatremia por pérdidas cutáneas.",
+        "Cultivo de exudado si hay signos de infección."
+      ],
+      "treatment": [
+        "Reposición de líquidos: solución cristaloide (Ringer lactato) 2 mL/kg/% superficie quemada en primeras 24 h.",
+        "Analgesia: opioides (morfina) y AINEs según nivel de dolor.",
+        "Cremas antibióticas tópicas (mupirocina) para prevenir infección.",
+        "Desbridamiento y apósitos estériles; injertos cutáneos en quemaduras de 3° extensas.",
+        "Nutrición hipercalórica y alta en proteínas para favorecer la cicatrización."
+      ],
+      "complications": [
+        "Shock hipovolémico y falla renal aguda.",
+        "Desequilibrio electrolítico (hipopotasemia, hipernatremia).",
+        "Infección de la herida y sepsis.",
+        "Contracturas y cicatrices hipertróficas o queloides.",
+        "Insuficiencia respiratoria por inhalación de humo."
+      ],
+      "nursing_care": [
+        "Evaluar profundidad, extensión y ubicación de la quemadura; registrar % superficie.",
+        "Monitorear signos vitales cada hora y balance hídrico estricto (+/- 500 mL/24 h).",
+        "Control del dolor con escalas validadas y administración oportuna de analgésicos.",
+        "Realizar curaciones estériles, observar exudado y cambios en la piel.",
+        "Posicionar al paciente para evitar contracturas y favorecer la ventilación."
+      ],
+      "patient_teaching": [
+        "Importancia de la ingesta adecuada de líquidos y alimentos ricos en proteínas.",
+        "Cómo cuidar el apósito en casa y cuándo buscar atención médica (fiebre, aumento del dolor, enrojecimiento).",
+        "Señales de infección: calor, dolor creciente, secreción purulenta.",
+        "Ejercicios de movilidad y estiramiento para prevenir contracturas.",
+        "Evitar exposición al sol y usar protector solar en áreas cicatrizadas."
+      ]
+    },
+    "care_plans": [
+      {
+        "diagnosis": "Riesgo de déficit de volumen de líquidos",
+        "type": "risk",
+        "related_to": [
+          "pérdida de líquidos por quemadura",
+          "área de quemadura >10% superficie corporal",
+          "hipertermia"
+        ],
+        "evidenced_by": [],
+        "outcomes": [
+          "Balance hídrico: mantener ingesta y salida de líquidos dentro de ±500 mL/24 h",
+          "Peso corporal: mantener peso estable (variación ≤0.5 kg en 48 h)",
+          "Presión arterial: mantener MAP ≥65 mmHg"
+        ],
+        "interventions": [
+          {
+            "action": "Iniciar reposición de líquidos con solución Ringer lactato según la regla de 2 mL/kg/% superficie quemada.",
+            "rationale": "Compensa la pérdida de plasma y previene el shock hipovolémico."
+          },
+          {
+            "action": "Registrar balance hídrico cada 4 h, comparando entrada y salida.",
+            "rationale": "Permite detectar rápidamente déficits o excesos de líquidos."
+          },
+          {
+            "action": "Monitorear signos vitales, especialmente presión arterial y frecuencia cardíaca, cada hora.",
+            "rationale": "Indicadores tempranos de hipovolemia o deterioro hemodinámico."
+          },
+          {
+            "action": "Evaluar piel y mucosas en busca de sequedad o turgencia disminuida.",
+            "rationale": "La turgencia cutánea refleja el estado de hidratación."
+          },
+          {
+            "action": "Educar al paciente y familia sobre la importancia de la ingesta oral de líquidos una vez tolerada.",
+            "rationale": "Facilita la reposición continua y reduce la dependencia intravenosa."
+          }
+        ]
+      },
+      {
+        "diagnosis": "Riesgo de infección",
+        "type": "risk",
+        "related_to": [
+          "daño a la barrera cutánea",
+          "exposición a agentes contaminantes",
+          "uso de dispositivos invasivos"
+        ],
+        "evidenced_by": [],
+        "outcomes": [
+          "Integridad de la piel: ausencia de signos de infección en la zona quemada en 48 h",
+          "Temperatura corporal: mantener <37.5 °C durante la hospitalización"
+        ],
+        "interventions": [
+          {
+            "action": "Realizar curaciones estériles con técnica aséptica y aplicar crema antibiótica tópica.",
+            "rationale": "Previene colonización bacteriana y reduce riesgo de infección."
+          },
+          {
+            "action": "Observar y registrar diariamente signos de infección: enrojecimiento, calor, dolor, exudado purulento.",
+            "rationale": "Detección temprana permite intervención oportuna."
+          },
+          {
+            "action": "Mantener la zona quemada cubierta con apósitos que controlen la humedad.",
+            "rationale": "Un ambiente húmedo favorece la cicatrización y limita el crecimiento bacteriano."
+          },
+          {
+            "action": "Administrar antibióticos sistémicos según prescripción si aparecen signos de infección.",
+            "rationale": "Trata la infección sistémica y previene sepsis."
+          },
+          {
+            "action": "Educar al paciente sobre higiene de manos y cuidados del apósito en casa.",
+            "rationale": "Reduce la recontaminación y promueve la autocuidado."
+          }
+        ]
+      }
+    ]
+  },
+  "en": {
+    "term": "Burns",
+    "aliases": [
+      "burn",
+      "burns",
+      "thermal injury",
+      "heat injury"
+    ],
+    "summary": "Skin and underlying tissue injury caused by heat, chemicals, electricity, or radiation. Severity depends on depth and percentage of body surface area affected.",
+    "key_points": [
+      "Classification by degree: 1° (epidermis), 2° (epidermis and dermis), and 3° (full thickness).",
+      "Wallace Rule: each 1% of body surface burned equals 1 mL/kg of fluid loss in 24 h.",
+      "Hypovolemic shock is the most common complication in extensive burns.",
+      "Management includes resuscitation with crystalloids, analgesia, and wound care.",
+      "Infection prevention and pain control are nursing priorities."
+    ],
+    "sections": {
+      "pathophysiology": [
+        "Heat or chemical agent destroys the skin membrane, causing loss of the protective barrier.",
+        "Inflammatory mediators (histamine, prostaglandins) are released, increasing capillary permeability.",
+        "Increased permeability leads to edema, plasma loss, and electrolyte imbalance.",
+        "In extensive burns, the systemic response generates hypovolemic shock and multiorgan failure."
+      ],
+      "risk_factors": [
+        "Exposure to fire, hot liquids, chemicals, or electricity.",
+        "Burned body surface >10% in adults or >5% in children.",
+        "Extreme age (children and elderly) and comorbidities (diabetes, malnutrition).",
+        "Delay in initial care and inadequate wound management."
+      ],
+      "signs_symptoms": [
+        "Redness and pain (1°), blistering with serous exudate (2°), charred or white skin (3°).",
+        "Swelling and loss of elasticity around the injured area.",
+        "Tachycardia, hypotension, and pale skin in shock.",
+        "Fever and leukocytosis if infection develops."
+      ],
+      "diagnostics": [
+        "Assessment of % body surface area burned (Wallace Rule or Lund-Browder).",
+        "Complete blood count: leukocytosis >12 000 mm³ suggests infection.",
+        "Electrolytes: hypokalemia and hypernatremia from cutaneous losses.",
+        "Culture of exudate if signs of infection present."
+      ],
+      "treatment": [
+        "Fluid replacement: crystalloid solution (Ringer lactate) 2 mL/kg/% burned surface in the first 24 h.",
+        "Analgesia: opioids (morphine) and NSAIDs as needed for pain level.",
+        "Topical antibiotic creams (mupirocin) to prevent infection.",
+        "Debridement and sterile dressings; skin grafts for extensive 3° burns.",
+        "Hypercaloric and high-protein nutrition to promote healing."
+      ],
+      "complications": [
+        "Hypovolemic shock and acute renal failure.",
+        "Electrolyte imbalance (hypokalemia, hypernatremia).",
+        "Wound infection and sepsis.",
+        "Contractures and hypertrophic or keloid scars.",
+        "Respiratory failure from smoke inhalation."
+      ],
+      "nursing_care": [
+        "Assess depth, extent, and location of the burn; record % surface area.",
+        "Monitor vital signs hourly and maintain strict fluid balance (+/- 500 mL/24 h).",
+        "Control pain with validated scales and timely administration of analgesics.",
+        "Perform sterile wound care, observe exudate and skin changes.",
+        "Position patient to prevent contractures and promote ventilation."
+      ],
+      "patient_teaching": [
+        "Importance of adequate fluid and protein-rich food intake.",
+        "How to care for the dressing at home and when to seek medical attention (fever, increased pain, redness).",
+        "Signs of infection: warmth, increasing pain, purulent drainage.",
+        "Mobility and stretching exercises to prevent contractures.",
+        "Avoid sun exposure and use sunscreen on scarred areas."
+      ]
+    },
+    "care_plans": [
+      {
+        "diagnosis": "Risk for deficient fluid volume",
+        "type": "risk",
+        "related_to": [
+          "fluid loss from burn",
+          "burn area >10% body surface",
+          "hyperthermia"
+        ],
+        "evidenced_by": [],
+        "outcomes": [
+          "Fluid balance: maintain intake and output within ±500 mL/24 h",
+          "Body weight: maintain stable weight (variation ≤0.5 kg in 48 h)",
+          "Blood pressure: maintain MAP ≥65 mmHg"
+        ],
+        "interventions": [
+          {
+            "action": "Initiate fluid replacement with Ringer lactate solution according to the 2 mL/kg/% burned surface rule.",
+            "rationale": "Compensates for plasma loss and prevents hypovolemic shock."
+          },
+          {
+            "action": "Record fluid balance every 4 h, comparing input and output.",
+            "rationale": "Allows rapid detection of deficits or excesses."
+          },
+          {
+            "action": "Monitor vital signs, especially blood pressure and heart rate, hourly.",
+            "rationale": "Early indicators of hypovolemia or hemodynamic deterioration."
+          },
+          {
+            "action": "Assess skin and mucous membranes for dryness or decreased turgor.",
+            "rationale": "Skin turgor reflects hydration status."
+          },
+          {
+            "action": "Educate patient and family on the importance of oral fluid intake once tolerated.",
+            "rationale": "Facilitates continuous replacement and reduces IV dependence."
+          }
+        ]
+      },
+      {
+        "diagnosis": "Risk for infection",
+        "type": "risk",
+        "related_to": [
+          "damage to skin barrier",
+          "exposure to contaminants",
+          "use of invasive devices"
+        ],
+        "evidenced_by": [],
+        "outcomes": [
+          "Skin integrity: absence of infection signs in the burned area within 48 h",
+          "Body temperature: maintain <37.5 °C during hospitalization"
+        ],
+        "interventions": [
+          {
+            "action": "Perform sterile wound care with aseptic technique and apply topical antibiotic cream.",
+            "rationale": "Prevents bacterial colonization and reduces infection risk."
+          },
+          {
+            "action": "Observe and record daily infection signs: redness, warmth, pain, purulent exudate.",
+            "rationale": "Early detection allows timely intervention."
+          },
+          {
+            "action": "Keep the burned area covered with dressings that control moisture.",
+            "rationale": "A moist environment promotes healing and limits bacterial growth."
+          },
+          {
+            "action": "Administer systemic antibiotics per prescription if infection signs appear.",
+            "rationale": "Treats systemic infection and prevents sepsis."
+          },
+          {
+            "action": "Educate patient on hand hygiene and dressing care at home.",
+            "rationale": "Reduces recontamination and promotes self-care."
+          }
+        ]
+      }
+    ]
+  },
+  "related": [
+    "thermal-injury",
+    "fluid-resuscitation",
+    "wound-infection"
+  ],
+  "sources": [
+    {
+      "name": "MedlinePlus: Burns",
+      "publisher": "National Library of Medicine",
+      "url": "https://medlineplus.gov/burns.html",
+      "lang": "en"
+    },
+    {
+      "name": "MedlinePlus en español: Quemaduras",
+      "publisher": "National Library of Medicine",
+      "url": "https://medlineplus.gov/spanish/burns.html",
+      "lang": "es"
+    },
+    {
+      "name": "Medical-Surgical Nursing: Burns",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/medical-surgical-nursing/pages/14-2-burns",
+      "lang": "en",
+      "license": {
+        "name": "CC BY-NC-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+      }
+    },
+    {
+      "name": "Clinical Nursing Skills: Burn Injuries and Management",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/clinical-nursing-skills/pages/8-4-burn-injuries-and-management",
+      "lang": "en",
+      "license": {
+        "name": "CC BY-NC-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+      }
+    }
+  ],
+  "ai_drafted": true,
+  "verified": false,
+  "updated": "2026-12-20",
+  "factcheck": {
+    "checked": "2026-12-20",
+    "model": "qwen/qwen3.8-27b",
+    "counts": {
+      "supported": 11,
+      "not_found": 31,
+      "contradicted": 1,
+      "total": 43
+    },
+    "claims": {
+      "summary.0": {
+        "status": "supported",
+        "quote": "A burn is damage to your body's tissues caused by heat, chemicals, electricity , sunlight , or radiation .",
+        "source": 0
+      },
+      "summary.1": {
+        "status": "not_found"
+      },
+      "key_points.0": {
+        "status": "not_found"
+      },
+      "key_points.1": {
+        "status": "not_found"
+      },
+      "key_points.2": {
+        "status": "not_found"
+      },
+      "key_points.3": {
+        "status": "not_found"
+      },
+      "key_points.4": {
+        "status": "supported",
+        "quote": "Some solutions are wound care, pain control, and infection prevention.",
+        "source": 2
+      },
+      "sections.pathophysiology.0": {
+        "status": "not_found"
+      },
+      "sections.pathophysiology.1": {
+        "status": "not_found"
+      },
+      "sections.pathophysiology.2": {
+        "status": "not_found"
+      },
+      "sections.pathophysiology.3": {
+        "status": "not_found"
+      },
+      "sections.risk_factors.0": {
+        "status": "supported",
+        "quote": "A burn is damage to your body's tissues caused by heat, chemicals, electricity , sunlight , or radiation .",
+        "source": 0
+      },
+      "sections.risk_factors.1": {
+        "status": "contradicted",
+        "quote": "For adults, severe burns are usually those that cover more than 20% of the body or total body surface area (TBSA).",
+        "source": 2
+      },
+      "sections.risk_factors.2": {
+        "status": "not_found"
+      },
+      "sections.risk_factors.3": {
+        "status": "not_found"
+      },
+      "sections.signs_symptoms.0": {
+        "status": "not_found"
+      },
+      "sections.signs_symptoms.1": {
+        "status": "not_found"
+      },
+      "sections.signs_symptoms.2": {
+        "status": "not_found"
+      },
+      "sections.signs_symptoms.3": {
+        "status": "not_found"
+      },
+      "sections.diagnostics.0": {
+        "status": "not_found"
+      },
+      "sections.diagnostics.1": {
+        "status": "not_found"
+      },
+      "sections.diagnostics.2": {
+        "status": "not_found"
+      },
+      "sections.diagnostics.3": {
+        "status": "supported",
+        "quote": "The nurse should also assess for signs and symptoms of infection and collect wound cultures every 2 days of the skin lesions.",
+        "source": 2
+      },
+      "sections.treatment.0": {
+        "status": "not_found"
+      },
+      "sections.treatment.1": {
+        "status": "not_found"
+      },
+      "sections.treatment.2": {
+        "status": "supported",
+        "quote": "Antibiotic creams can prevent or treat infections.",
+        "source": 0
+      },
+      "sections.treatment.3": {
+        "status": "not_found"
+      },
+      "sections.treatment.4": {
+        "status": "not_found"
+      },
+      "sections.complications.0": {
+        "status": "not_found"
+      },
+      "sections.complications.1": {
+        "status": "not_found"
+      },
+      "sections.complications.2": {
+        "status": "supported",
+        "quote": "Infection Infections, particularly sepsis (multiorgan, systemic infection), are common among patients with burns due to large areas of exposed tissue and the dysregulation of the immune system as discussed previously (Jeschke et al., 2020).",
+        "source": 3
+      },
+      "sections.complications.3": {
+        "status": "not_found"
+      },
+      "sections.complications.4": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.0": {
+        "status": "supported",
+        "quote": "The percentage of the body’s surface that is burned is the third important issue to assess.",
+        "source": 3
+      },
+      "sections.nursing_care.1": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.2": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.3": {
+        "status": "supported",
+        "quote": "Inspect the burn wound for signs of infection, such as increased redness, swelling, warmth, or purulent discharge."
+      },
+      "sections.nursing_care.4": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.0": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.1": {
+        "status": "supported",
+        "quote": "Ensure they understand the importance of keeping the wound clean and dry and when to seek medical attention.",
+        "source": 2
+      },
+      "sections.patient_teaching.2": {
+        "status": "supported",
+        "quote": "Inspect the burn wound for signs of infection, such as increased redness, swelling, warmth, or purulent discharge.",
+        "source": 2
+      },
+      "sections.patient_teaching.3": {
+        "status": "supported",
+        "quote": "Physical therapist: promotes mobility, prevents contractures, and enhances functional recovery",
+        "source": 2
+      },
+      "sections.patient_teaching.4": {
+        "status": "not_found"
+      }
+    }
+  }
+}

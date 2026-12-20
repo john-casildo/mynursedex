@@ -1,0 +1,511 @@
+{
+  "id": "cardiovascular-risk",
+  "category": "conditions",
+  "areas": [],
+  "es": {
+    "term": "Riesgo cardiovascular",
+    "aliases": [
+      "riesgo cardiovascular",
+      "factores de riesgo cardiovascular",
+      "enfermedad cardiovascular",
+      "riesgo cardiaco",
+      "cardiovascular"
+    ],
+    "summary": "Conjunto de condiciones y hábitos que aumentan la probabilidad de desarrollar enfermedad coronaria, infarto o accidente cerebrovascular.",
+    "key_points": [
+      "La aterosclerosis se inicia con lesión endotelial y acumulación de placa.",
+      "Hipertensión, dislipidemia, tabaquismo y diabetes son los principales factores modificables.",
+      "La enfermedad suele ser silenciosa; la detección temprana se basa en exámenes de laboratorio y presión arterial.",
+      "El control del estilo de vida y la farmacoterapia reducen significativamente el riesgo de eventos cardíacos."
+    ],
+    "sections": {
+      "pathophysiology": [
+        "Daño endotelial por presión alta, tabaquismo o glucosa alta.",
+        "Acumulación de LDL oxidado y formación de placa ateromatosa.",
+        "Estrechamiento arterial reduce el flujo coronario y cerebral.",
+        "Ruptura de placa → trombosis → infarto o accidente cerebrovascular."
+      ],
+      "risk_factors": [
+        "Hipertensión arterial sostenida.",
+        "Dislipidemia (LDL > 130 mg/dL, HDL < 40 mg/dL).",
+        "Tabaquismo activo o exposición pasiva.",
+        "Diabetes mellitus tipo 2.",
+        "Obesidad (IMC ≥ 30 kg/m²) y sedentarismo.",
+        "Historia familiar de enfermedad coronaria prematura."
+      ],
+      "signs_symptoms": [
+        "Frecuentemente asintomático (riesgo silencioso).",
+        "Angina de pecho: dolor opresivo retroesternal > 3 min.",
+        "Disnea de esfuerzo y fatiga.",
+        "Palpitaciones o arritmias.",
+        "Síntomas de insuficiencia cardíaca: edema, ortopnea."
+      ],
+      "diagnostics": [
+        "Presión arterial: ≥140/90 mmHg indica hipertensión.",
+        "Perfil lipídico: LDL >130 mg/dL, triglicéridos >150 mg/dL.",
+        "Glucosa en ayunas: ≥126 mg/dL sugiere diabetes.",
+        "ECG: cambios de isquemia o arritmias.",
+        "Prueba de esfuerzo o angiografía coronaria para confirmar enfermedad."
+      ],
+      "treatment": [
+        "Modificación del estilo de vida: dieta DASH, ejercicio ≥150 min/semana.",
+        "Antihipertensivos (IECA, ARA II, bloqueadores β).",
+        "Estatinas para reducir LDL.",
+        "Aspirina baja dosis para prevención primaria en alto riesgo.",
+        "Control glucémico con metformina u otros antidiabéticos."
+      ],
+      "complications": [
+        "Infarto agudo de miocardio.",
+        "Accidente cerebrovascular isquémico.",
+        "Insuficiencia cardíaca congestiva.",
+        "Arritmias ventriculares y fibrilación auricular.",
+        "Enfermedad arterial periférica."
+      ],
+      "nursing_care": [
+        "Monitorear presión arterial cada 4‑6 h y registrar tendencias.",
+        "Evaluar signos de edema, peso diario y nivel de actividad.",
+        "Revisar resultados de laboratorio (lipidograma, glucosa, creatinina).",
+        "Promover posición semisentada para aliviar disnea.",
+        "Coordinar educación sobre adherencia a medicación y estilo de vida."
+      ],
+      "patient_teaching": [
+        "Explicar la importancia de una dieta baja en grasas saturadas y sodio.",
+        "Enseñar técnicas de autocontrol de presión arterial en casa.",
+        "Fomentar actividad física progresiva y evitar el sedentarismo.",
+        "Informar los riesgos del tabaquismo y ofrecer recursos para dejarlo.",
+        "Reforzar la necesidad de tomar los medicamentos según prescripción."
+      ]
+    },
+    "care_plans": [
+      {
+        "diagnosis": "Riesgo de perfusión tisular cerebral ineficaz",
+        "type": "risk",
+        "related_to": [
+          "hipertensión",
+          "hipercolesterolemia",
+          "tabaquismo",
+          "sedentarismo",
+          "diabetes mellitus"
+        ],
+        "evidenced_by": [],
+        "outcomes": [
+          "Presión arterial mantenida dentro de 110-130/70-85 mmHg en 48 h.",
+          "Estado neurológico sin déficits focales durante la hospitalización."
+        ],
+        "interventions": [
+          {
+            "action": "Medir presión arterial cada 4 h y registrar valores.",
+            "rationale": "Detectar hipertensión que compromete la perfusión cerebral."
+          },
+          {
+            "action": "Evaluar nivel de conciencia y respuesta neurológica cada turno.",
+            "rationale": "Identificar cambios tempranos de perfusión cerebral."
+          },
+          {
+            "action": "Educar al paciente sobre reducción de sal y grasas en la dieta.",
+            "rationale": "Disminuir factores que aumentan la presión arterial y la aterosclerosis."
+          },
+          {
+            "action": "Fomentar actividad física ligera (caminar 10‑15 min) según tolerancia.",
+            "rationale": "Mejorar circulación y control de factores de riesgo."
+          },
+          {
+            "action": "Coordinar con el médico la revisión de terapia antihipertensiva.",
+            "rationale": "Ajustar medicación para lograr metas de presión arterial."
+          }
+        ]
+      },
+      {
+        "diagnosis": "Riesgo de desequilibrio de volumen de líquidos",
+        "type": "risk",
+        "related_to": [
+          "retención de sodio",
+          "hipertensión",
+          "insuficiencia cardíaca",
+          "obesidad"
+        ],
+        "evidenced_by": [],
+        "outcomes": [
+          "Peso corporal estable ±0.5 kg en 48 h.",
+          "Ausencia de edema periférico al final de la estancia."
+        ],
+        "interventions": [
+          {
+            "action": "Registrar peso diario y balance hídrico cada 24 h.",
+            "rationale": "Detectar retención o pérdida de líquidos tempranamente."
+          },
+          {
+            "action": "Inspeccionar extremidades y tobillos en busca de edema.",
+            "rationale": "Identificar signos de sobrecarga de volumen."
+          },
+          {
+            "action": "Limitar ingesta de sodio a <2 g/día y ofrecer opciones bajas en sal.",
+            "rationale": "Reducir la retención de agua y la presión arterial."
+          },
+          {
+            "action": "Enseñar al paciente a reconocer signos de edema y disnea.",
+            "rationale": "Promover autocuidado y búsqueda de ayuda oportuna."
+          },
+          {
+            "action": "Colaborar con el equipo para ajustar diuréticos si están prescritos.",
+            "rationale": "Mantener el equilibrio de líquidos según necesidad clínica."
+          }
+        ]
+      }
+    ]
+  },
+  "en": {
+    "term": "Cardiovascular risk",
+    "aliases": [
+      "cardiovascular risk",
+      "cardiovascular risk factors",
+      "cardiovascular disease",
+      "cardiac risk",
+      "cardiovascular"
+    ],
+    "summary": "Set of conditions and habits that increase the probability of developing coronary disease, heart attack or stroke.",
+    "key_points": [
+      "Atherosclerosis begins with endothelial injury and plaque accumulation.",
+      "Hypertension, dyslipidemia, smoking and diabetes are the main modifiable factors.",
+      "The disease is usually silent; early detection relies on laboratory tests and blood pressure.",
+      "Lifestyle control and pharmacotherapy significantly reduce the risk of cardiac events."
+    ],
+    "sections": {
+      "pathophysiology": [
+        "Endothelial damage from high blood pressure, smoking or high glucose.",
+        "Accumulation of oxidized LDL and formation of atherosclerotic plaque.",
+        "Arterial narrowing reduces coronary and cerebral blood flow.",
+        "Plaque rupture → thrombosis → heart attack or stroke."
+      ],
+      "risk_factors": [
+        "Sustained arterial hypertension.",
+        "Dyslipidemia (LDL > 130 mg/dL, HDL < 40 mg/dL).",
+        "Active smoking or passive exposure.",
+        "Type 2 diabetes mellitus.",
+        "Obesity (BMI ≥ 30 kg/m²) and sedentary lifestyle.",
+        "Family history of premature coronary disease."
+      ],
+      "signs_symptoms": [
+        "Often asymptomatic (silent risk).",
+        "Angina pectoris: retrosternal pressure pain > 3 min.",
+        "Exercise dyspnea and fatigue.",
+        "Palpitations or arrhythmias.",
+        "Signs of heart failure: edema, orthopnea."
+      ],
+      "diagnostics": [
+        "Blood pressure: ≥140/90 mmHg indicates hypertension.",
+        "Lipid profile: LDL >130 mg/dL, triglycerides >150 mg/dL.",
+        "Fasting glucose: ≥126 mg/dL suggests diabetes.",
+        "ECG: ischemic changes or arrhythmias.",
+        "Exercise test or coronary angiography to confirm disease."
+      ],
+      "treatment": [
+        "Lifestyle modification: DASH diet, exercise ≥150 min/week.",
+        "Antihypertensives (ACE inhibitors, ARBs, beta‑blockers).",
+        "Statins to lower LDL.",
+        "Low‑dose aspirin for primary prevention in high risk.",
+        "Glucose control with metformin or other antidiabetics."
+      ],
+      "complications": [
+        "Acute myocardial infarction.",
+        "Ischemic stroke.",
+        "Congestive heart failure.",
+        "Ventricular arrhythmias and atrial fibrillation.",
+        "Peripheral arterial disease."
+      ],
+      "nursing_care": [
+        "Monitor blood pressure every 4‑6 h and record trends.",
+        "Assess for edema, daily weight and activity level.",
+        "Review laboratory results (lipid panel, glucose, creatinine).",
+        "Promote semi‑recumbent position to relieve dyspnea.",
+        "Coordinate education on medication adherence and lifestyle."
+      ],
+      "patient_teaching": [
+        "Explain the importance of a low‑fat and low‑sodium diet.",
+        "Teach home blood pressure self‑monitoring techniques.",
+        "Encourage progressive physical activity and avoid sedentary behavior.",
+        "Inform about smoking risks and provide resources to quit.",
+        "Reinforce the need to take medications as prescribed."
+      ]
+    },
+    "care_plans": [
+      {
+        "diagnosis": "Risk for ineffective cerebral tissue perfusion",
+        "type": "risk",
+        "related_to": [
+          "hypertension",
+          "hypercholesterolemia",
+          "smoking",
+          "sedentary lifestyle",
+          "type 2 diabetes"
+        ],
+        "evidenced_by": [],
+        "outcomes": [
+          "Blood pressure maintained within 110‑130/70‑85 mmHg in 48 h.",
+          "Neurologic status without focal deficits during hospitalization."
+        ],
+        "interventions": [
+          {
+            "action": "Measure blood pressure every 4 h and record values.",
+            "rationale": "Detect hypertension that compromises cerebral perfusion."
+          },
+          {
+            "action": "Assess level of consciousness and neurological response each shift.",
+            "rationale": "Identify early changes in cerebral perfusion."
+          },
+          {
+            "action": "Educate the patient on reducing salt and fat in the diet.",
+            "rationale": "Decrease factors that raise blood pressure and atherosclerosis."
+          },
+          {
+            "action": "Encourage light physical activity (walk 10‑15 min) as tolerated.",
+            "rationale": "Improve circulation and control risk factors."
+          },
+          {
+            "action": "Coordinate with the physician for review of antihypertensive therapy.",
+            "rationale": "Adjust medication to achieve blood pressure goals."
+          }
+        ]
+      },
+      {
+        "diagnosis": "Risk for imbalanced fluid volume",
+        "type": "risk",
+        "related_to": [
+          "sodium retention",
+          "hypertension",
+          "heart failure",
+          "obesity"
+        ],
+        "evidenced_by": [],
+        "outcomes": [
+          "Body weight stable ±0.5 kg in 48 h.",
+          "No peripheral edema at discharge."
+        ],
+        "interventions": [
+          {
+            "action": "Record daily weight and fluid balance every 24 h.",
+            "rationale": "Detect early fluid retention or loss."
+          },
+          {
+            "action": "Inspect extremities and ankles for edema.",
+            "rationale": "Identify signs of volume overload."
+          },
+          {
+            "action": "Limit sodium intake to <2 g/day and offer low‑salt options.",
+            "rationale": "Reduce water retention and blood pressure."
+          },
+          {
+            "action": "Teach the patient to recognize signs of edema and dyspnea.",
+            "rationale": "Promote self‑care and timely help-seeking."
+          },
+          {
+            "action": "Collaborate with the team to adjust diuretics if prescribed.",
+            "rationale": "Maintain fluid balance as clinically needed."
+          }
+        ]
+      }
+    ]
+  },
+  "related": [
+    "atherosclerosis",
+    "myocardial-infarction",
+    "stroke",
+    "hypertension",
+    "hyperlipidemia"
+  ],
+  "sources": [
+    {
+      "name": "MedlinePlus: Heart Disease in Women",
+      "publisher": "National Library of Medicine",
+      "url": "https://medlineplus.gov/heartdiseaseinwomen.html",
+      "lang": "en"
+    },
+    {
+      "name": "Clinical Nursing Skills: Cardiovascular System",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/clinical-nursing-skills/pages/24-1-cardiovascular-system",
+      "lang": "en",
+      "license": {
+        "name": "CC BY-NC-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+      }
+    },
+    {
+      "name": "Clinical Nursing Skills: Cardiovascular System",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/clinical-nursing-skills/pages/18-2-cardiovascular-system",
+      "lang": "en",
+      "license": {
+        "name": "CC BY-NC-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+      }
+    }
+  ],
+  "ai_drafted": true,
+  "verified": false,
+  "updated": "2026-12-20",
+  "factcheck": {
+    "checked": "2026-12-20",
+    "model": "qwen/qwen3.8-27b",
+    "counts": {
+      "supported": 9,
+      "not_found": 36,
+      "contradicted": 0,
+      "total": 45
+    },
+    "claims": {
+      "summary.0": {
+        "status": "not_found"
+      },
+      "key_points.0": {
+        "status": "not_found"
+      },
+      "key_points.1": {
+        "status": "supported",
+        "quote": "Other risk factors include dyslipidemia, diabetes mellitus (DM), and cigarette smoking.",
+        "source": 2
+      },
+      "key_points.2": {
+        "status": "not_found"
+      },
+      "key_points.3": {
+        "status": "not_found"
+      },
+      "sections.pathophysiology.0": {
+        "status": "not_found"
+      },
+      "sections.pathophysiology.1": {
+        "status": "not_found"
+      },
+      "sections.pathophysiology.2": {
+        "status": "not_found"
+      },
+      "sections.pathophysiology.3": {
+        "status": "not_found"
+      },
+      "sections.risk_factors.0": {
+        "status": "not_found"
+      },
+      "sections.risk_factors.1": {
+        "status": "not_found"
+      },
+      "sections.risk_factors.2": {
+        "status": "not_found"
+      },
+      "sections.risk_factors.3": {
+        "status": "not_found"
+      },
+      "sections.risk_factors.4": {
+        "status": "not_found"
+      },
+      "sections.risk_factors.5": {
+        "status": "supported",
+        "quote": "Father or brother had heart disease before age 55."
+      },
+      "sections.signs_symptoms.0": {
+        "status": "supported",
+        "quote": "Women are more likely than men to have \"silent\" heart disease, meaning that they don't have symptoms.",
+        "source": 0
+      },
+      "sections.signs_symptoms.1": {
+        "status": "not_found"
+      },
+      "sections.signs_symptoms.2": {
+        "status": "supported",
+        "quote": "When women have symptoms of heart disease , they may include: Pain or discomfort in the chest that may be dull and heavy or sharp Pain in the neck, jaw, throat, upper belly, or back Nausea or vomiting Unusual fatigue Shortness of breath (feeling like you can't get enough air) during physical activity",
+        "source": 0
+      },
+      "sections.signs_symptoms.3": {
+        "status": "supported",
+        "quote": "Depending on a patient’s medical history, level of well-being, mental state, and potentially other factors including the specific abnormal rhythm, there may be compensatory changes supporting little or no symptoms, or the patient may feel any combination of symptoms, including dizziness, weakness, syncope, palpitations, chest pain, or cardiac arrest.",
+        "source": 2
+      },
+      "sections.signs_symptoms.4": {
+        "status": "not_found"
+      },
+      "sections.diagnostics.0": {
+        "status": "not_found"
+      },
+      "sections.diagnostics.1": {
+        "status": "not_found"
+      },
+      "sections.diagnostics.2": {
+        "status": "not_found"
+      },
+      "sections.diagnostics.3": {
+        "status": "not_found"
+      },
+      "sections.diagnostics.4": {
+        "status": "not_found"
+      },
+      "sections.treatment.0": {
+        "status": "not_found"
+      },
+      "sections.treatment.1": {
+        "status": "not_found"
+      },
+      "sections.treatment.2": {
+        "status": "not_found"
+      },
+      "sections.treatment.3": {
+        "status": "not_found"
+      },
+      "sections.treatment.4": {
+        "status": "not_found"
+      },
+      "sections.complications.0": {
+        "status": "supported",
+        "quote": "An enlarged Q wave May indicate a myocardial infarction (MI)",
+        "source": 1
+      },
+      "sections.complications.1": {
+        "status": "not_found"
+      },
+      "sections.complications.2": {
+        "status": "supported",
+        "quote": "Heart failure - when your heart can't pump enough blood to meet your body's needs",
+        "source": 0
+      },
+      "sections.complications.3": {
+        "status": "supported",
+        "quote": "Common abnormalities that may be detected by the ECGs include second-degree block, atrial fibrillation, ventricular tachycardia, ventricular fibrillation, and third-degree block ( Figure 24.10 ).",
+        "source": 1
+      },
+      "sections.complications.4": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.0": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.1": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.2": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.3": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.4": {
+        "status": "supported",
+        "quote": "Nurses must be adept at monitoring blood pressure, educating patients on lifestyle modifications, and administering medications to manage hypertension and other cardiovascular diseases effectively.",
+        "source": 1
+      },
+      "sections.patient_teaching.0": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.1": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.2": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.3": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.4": {
+        "status": "not_found"
+      }
+    }
+  }
+}
