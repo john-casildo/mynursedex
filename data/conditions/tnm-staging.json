@@ -1,0 +1,409 @@
+{
+  "id": "tnm-staging",
+  "category": "conditions",
+  "areas": [],
+  "es": {
+    "term": "Estadificación TNM",
+    "aliases": [
+      "tnm",
+      "estadificacion",
+      "cancer",
+      "estadio tnm",
+      "tumor"
+    ],
+    "summary": "Sistema internacional que describe el tamaño del tumor (T), la afectación de ganglios linfáticos (N) y la presencia de metástasis (M). Es esencial para determinar pronóstico y plan de tratamiento.",
+    "key_points": [
+      "T describe el tamaño y extensión local del tumor primario.",
+      "N indica la cantidad y ubicación de ganglios linfáticos comprometidos.",
+      "M señala la presencia (M1) o ausencia (M0) de metástasis a distancia.",
+      "Cada categoría tiene subgrupos (p. ej., T1‑T4, N0‑N3) que se combinan para definir el estadio global (I‑IV).",
+      "El estadio guía decisiones terapéuticas y predice la supervivencia."
+    ],
+    "sections": {
+      "pathophysiology": [
+        "El cáncer progresa desde crecimiento local (T) a diseminación linfática (N) y luego a metástasis distante (M).",
+        "La invasión depende de la agresividad celular y del microambiente tumoral."
+      ],
+      "diagnostics": [
+        "Biopsia con estudio histopatológico para confirmar tipo histológico.",
+        "Imagenología: TC, RMN y PET‑CT para evaluar T, N y M.",
+        "Marcadores tumorales (p. ej., CA‑125, PSA) pueden apoyar la detección de metástasis."
+      ],
+      "treatment": [
+        "Cirugía local para tumores en estadio temprano (T1‑T2, N0).",
+        "Quimioterapia y/o radioterapia según estadio avanzado (N+, M+).",
+        "Terapias dirigidas o inmunológicas cuando el tumor presenta mutaciones específicas."
+      ],
+      "complications": [
+        "Complicaciones post‑quirúrgicas: infección, sangrado.",
+        "Efectos adversos de quimioterapia: mielosupresión, náuseas.",
+        "Impacto psicológico por diagnóstico y pronóstico."
+      ],
+      "nursing_care": [
+        "Evaluar comprensión del paciente sobre su estadio TNM.",
+        "Monitorear signos vitales y síntomas de complicaciones del tratamiento.",
+        "Coordinar estudios de imagen y resultados de laboratorio.",
+        "Apoyar al paciente y familia en la toma de decisiones terapéuticas."
+      ],
+      "patient_teaching": [
+        "Explicar qué significan T, N y M y cómo se combinan para definir el estadio.",
+        "Describir implicaciones del estadio en opciones de tratamiento y pronóstico.",
+        "Enseñar la importancia de asistir a citas de seguimiento y pruebas de imagen.",
+        "Proveer recursos de apoyo psicológico y grupos de pacientes."
+      ]
+    },
+    "care_plans": [
+      {
+        "diagnosis": "Ansiedad",
+        "type": "actual",
+        "related_to": [
+          "diagnóstico de cáncer",
+          "incertidumbre sobre pronóstico",
+          "procedimientos invasivos"
+        ],
+        "evidenced_by": [
+          "inquietud verbal",
+          "tensión muscular",
+          "taquicardia",
+          "dificultad para dormir"
+        ],
+        "outcomes": [
+          "Reducción de la ansiedad: nivel ≤3 en escala de 0‑10 dentro de 48 h.",
+          "Paciente reporta uso de técnicas de relajación en al menos 2 ocasiones diarias."
+        ],
+        "interventions": [
+          {
+            "action": "Evaluar nivel de ansiedad con escala de 0‑10 al ingreso y cada 8 h.",
+            "rationale": "Permite medir la efectividad de las intervenciones y ajustar el plan."
+          },
+          {
+            "action": "Proveer información clara y estructurada sobre el estadio TNM y el plan de tratamiento.",
+            "rationale": "Reduce la incertidumbre, principal desencadenante de la ansiedad."
+          },
+          {
+            "action": "Enseñar técnicas de respiración diafragmática y relajación muscular progresiva.",
+            "rationale": "Métodos no farmacológicos disminuyen la respuesta fisiológica al estrés."
+          },
+          {
+            "action": "Facilitar la presencia de un familiar de apoyo durante la educación y procedimientos.",
+            "rationale": "El apoyo social disminuye la percepción de amenaza."
+          },
+          {
+            "action": "Coordinar con el equipo de salud mental para evaluación psicológica si la ansiedad persiste >7 días.",
+            "rationale": "Intervención temprana previene complicaciones psicológicas mayores."
+          }
+        ]
+      },
+      {
+        "diagnosis": "Conocimientos deficientes",
+        "type": "actual",
+        "related_to": [
+          "nuevo diagnóstico de cáncer",
+          "información compleja del estadio TNM"
+        ],
+        "evidenced_by": [
+          "preguntas frecuentes sobre el tratamiento",
+          "incapacidad para explicar su estadio"
+        ],
+        "outcomes": [
+          "Paciente demuestra comprensión del estadio TNM con 90 % de respuestas correctas en entrevista educativa.",
+          "Paciente identifica al menos tres opciones de tratamiento relacionadas con su estadio."
+        ],
+        "interventions": [
+          {
+            "action": "Realizar entrevista educativa individual usando material visual del esquema TNM.",
+            "rationale": "El aprendizaje visual mejora la retención de conceptos complejos."
+          },
+          {
+            "action": "Entregar folleto impreso con definiciones de T, N y M y ejemplos de cada subcategoría.",
+            "rationale": "Material de referencia permite repaso posterior al alta."
+          },
+          {
+            "action": "Evaluar comprensión mediante preguntas abiertas y retroalimentación inmediata.",
+            "rationale": "Confirma que el paciente ha internalizado la información."
+          },
+          {
+            "action": "Programar sesión de refuerzo educativo antes del alta hospitalaria.",
+            "rationale": "Refuerza el aprendizaje y prepara al paciente para el autocuidado en casa."
+          },
+          {
+            "action": "Derivar a grupo de apoyo oncológico para compartir experiencias y aclarar dudas.",
+            "rationale": "El aprendizaje grupal complementa la educación individual."
+          }
+        ]
+      }
+    ]
+  },
+  "en": {
+    "term": "TNM Staging",
+    "aliases": [
+      "tnm",
+      "staging",
+      "cancer",
+      "tnm stage",
+      "tumor"
+    ],
+    "summary": "International system describing tumor size (T), lymph node involvement (N), and presence of metastasis (M). Essential for determining prognosis and treatment plan.",
+    "key_points": [
+      "T describes the size and local extent of the primary tumor.",
+      "N indicates the number and location of affected lymph nodes.",
+      "M indicates the presence (M1) or absence (M0) of distant metastasis.",
+      "Each category has subgroups (e.g., T1‑T4, N0‑N3) that combine to define the overall stage (I‑IV).",
+      "The stage guides therapeutic decisions and predicts survival."
+    ],
+    "sections": {
+      "pathophysiology": [
+        "Cancer progresses from local growth (T) to lymphatic spread (N) and then to distant metastasis (M).",
+        "Invasion depends on cellular aggressiveness and the tumor microenvironment."
+      ],
+      "diagnostics": [
+        "Biopsy with histopathologic study to confirm histologic type.",
+        "Imaging: CT, MRI, and PET‑CT to evaluate T, N, and M.",
+        "Tumor markers (e.g., CA‑125, PSA) may aid in detecting metastasis."
+      ],
+      "treatment": [
+        "Local surgery for early-stage tumors (T1‑T2, N0).",
+        "Chemotherapy and/or radiotherapy for advanced stages (N+, M+).",
+        "Targeted or immunotherapies when the tumor has specific mutations."
+      ],
+      "complications": [
+        "Post‑operative complications: infection, bleeding.",
+        "Chemotherapy adverse effects: myelosuppression, nausea.",
+        "Psychological impact from diagnosis and prognosis."
+      ],
+      "nursing_care": [
+        "Assess patient understanding of their TNM stage.",
+        "Monitor vital signs and symptoms of treatment complications.",
+        "Coordinate imaging studies and laboratory results.",
+        "Support patient and family in therapeutic decision‑making."
+      ],
+      "patient_teaching": [
+        "Explain what T, N, and M mean and how they combine to define stage.",
+        "Describe stage implications for treatment options and prognosis.",
+        "Teach importance of attending follow‑up appointments and imaging tests.",
+        "Provide resources for psychological support and patient groups."
+      ]
+    },
+    "care_plans": [
+      {
+        "diagnosis": "Anxiety",
+        "type": "actual",
+        "related_to": [
+          "cancer diagnosis",
+          "uncertainty about prognosis",
+          "invasive procedures"
+        ],
+        "evidenced_by": [
+          "verbal restlessness",
+          "muscle tension",
+          "tachycardia",
+          "difficulty sleeping"
+        ],
+        "outcomes": [
+          "Reduction of anxiety: score ≤3 on 0‑10 scale within 48 h.",
+          "Patient reports use of relaxation techniques at least twice daily."
+        ],
+        "interventions": [
+          {
+            "action": "Assess anxiety level with 0‑10 scale on admission and every 8 h.",
+            "rationale": "Allows measurement of intervention effectiveness and plan adjustment."
+          },
+          {
+            "action": "Provide clear, structured information about TNM stage and treatment plan.",
+            "rationale": "Reduces uncertainty, the main trigger of anxiety."
+          },
+          {
+            "action": "Teach diaphragmatic breathing and progressive muscle relaxation.",
+            "rationale": "Non‑pharmacologic methods reduce physiological stress response."
+          },
+          {
+            "action": "Facilitate presence of a supportive family member during education and procedures.",
+            "rationale": "Social support decreases perceived threat."
+          },
+          {
+            "action": "Coordinate with mental health team for psychological evaluation if anxiety persists >7 days.",
+            "rationale": "Early intervention prevents major psychological complications."
+          }
+        ]
+      },
+      {
+        "diagnosis": "Deficient knowledge",
+        "type": "actual",
+        "related_to": [
+          "new cancer diagnosis",
+          "complex TNM stage information"
+        ],
+        "evidenced_by": [
+          "frequent questions about treatment",
+          "inability to explain their stage"
+        ],
+        "outcomes": [
+          "Patient demonstrates understanding of TNM stage with 90 % correct responses in educational interview.",
+          "Patient identifies at least three treatment options related to their stage."
+        ],
+        "interventions": [
+          {
+            "action": "Conduct individual educational interview using visual TNM diagram.",
+            "rationale": "Visual learning improves retention of complex concepts."
+          },
+          {
+            "action": "Provide printed brochure with definitions of T, N, and M and examples of each subcategory.",
+            "rationale": "Reference material allows review after discharge."
+          },
+          {
+            "action": "Assess understanding with open questions and immediate feedback.",
+            "rationale": "Confirms patient has internalized information."
+          },
+          {
+            "action": "Schedule reinforcement educational session before hospital discharge.",
+            "rationale": "Reinforces learning and prepares patient for home self‑care."
+          },
+          {
+            "action": "Refer to oncology support group to share experiences and clarify doubts.",
+            "rationale": "Group learning complements individual education."
+          }
+        ]
+      }
+    ]
+  },
+  "related": [
+    "cancer-staging",
+    "tumor-grading",
+    "oncology-nursing"
+  ],
+  "sources": [
+    {
+      "name": "Medical-Surgical Nursing: Detection and Prevention of Cancer",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/medical-surgical-nursing/pages/31-2-detection-and-prevention-of-cancer",
+      "lang": "en",
+      "license": {
+        "name": "CC BY-NC-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+      }
+    },
+    {
+      "name": "Maternal-Newborn Nursing: Malignant Neoplasms",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/maternal-newborn-nursing/pages/6-4-malignant-neoplasms",
+      "lang": "en",
+      "license": {
+        "name": "CC BY-NC-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+      }
+    }
+  ],
+  "ai_drafted": true,
+  "verified": false,
+  "updated": "2026-12-21",
+  "factcheck": {
+    "checked": "2026-12-21",
+    "model": "qwen/qwen3.8-27b",
+    "counts": {
+      "supported": 10,
+      "not_found": 16,
+      "contradicted": 0,
+      "total": 26
+    },
+    "claims": {
+      "summary.0": {
+        "status": "supported",
+        "quote": "The basic TNM system (tumor, node, and metastasis ) represents the anatomic extent of solid tumors, and it gauges the size and extent of tumor (T), lymph node involvement (N), and systemic involvement or metastasis (M) for prognostic implications.",
+        "source": 0
+      },
+      "summary.1": {
+        "status": "supported",
+        "quote": "Grading and staging systems standardize diagnosis, the likely prognosis, and the treatments to consider.",
+        "source": 0
+      },
+      "key_points.0": {
+        "status": "supported",
+        "quote": "The basic TNM system (tumor, node, and metastasis ) represents the anatomic extent of solid tumors, and it gauges the size and extent of tumor (T), lymph node involvement (N), and systemic involvement or metastasis (M) for prognostic implications.",
+        "source": 0
+      },
+      "key_points.1": {
+        "status": "not_found"
+      },
+      "key_points.2": {
+        "status": "not_found"
+      },
+      "key_points.3": {
+        "status": "not_found"
+      },
+      "key_points.4": {
+        "status": "supported",
+        "quote": "These assignments assist the provider in guiding treatment, predicting the outcome, understanding how quickly or aggressively the cancerous cells may grow and spread, and the likelihood of complications due to these factors.",
+        "source": 0
+      },
+      "sections.pathophysiology.0": {
+        "status": "not_found"
+      },
+      "sections.pathophysiology.1": {
+        "status": "not_found"
+      },
+      "sections.diagnostics.0": {
+        "status": "supported",
+        "quote": "A biopsy is the most reliable method to confirm a cancer diagnosis.",
+        "source": 0
+      },
+      "sections.diagnostics.1": {
+        "status": "supported",
+        "quote": "Diagnostic procedures for ovarian cancer include ultrasound , computed tomography (CT) , and magnetic resonance imaging ( MRI ).",
+        "source": 1
+      },
+      "sections.diagnostics.2": {
+        "status": "not_found"
+      },
+      "sections.treatment.0": {
+        "status": "not_found"
+      },
+      "sections.treatment.1": {
+        "status": "supported",
+        "quote": "advanced ovarian cancer might necessitate chemotherapy and radiation that is contraindicated in pregnancy (Bohlin et al., 2024).",
+        "source": 1
+      },
+      "sections.treatment.2": {
+        "status": "not_found"
+      },
+      "sections.complications.0": {
+        "status": "supported",
+        "quote": "Risks specific to hysterectomy include: infection hemorrhage injury to the bladder injury to other nearby organs blood clots anesthesia complications (ACOG, 2021)",
+        "source": 1
+      },
+      "sections.complications.1": {
+        "status": "not_found"
+      },
+      "sections.complications.2": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.0": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.1": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.2": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.3": {
+        "status": "supported",
+        "quote": "Nurses assist patients in making behavior changes to improve their condition, planning their care to support their desired quality of life, and reinforcing or elaborating on decisions surrounding their care.",
+        "source": 0
+      },
+      "sections.patient_teaching.0": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.1": {
+        "status": "supported",
+        "quote": "Grading and staging systems standardize diagnosis, the likely prognosis, and the treatments to consider.",
+        "source": 0
+      },
+      "sections.patient_teaching.2": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.3": {
+        "status": "not_found"
+      }
+    }
+  }
+}

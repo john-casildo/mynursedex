@@ -1,0 +1,463 @@
+{
+  "id": "local-anesthetic-systemic-toxicity",
+  "category": "conditions",
+  "areas": [],
+  "es": {
+    "term": "Toxicidad sistémica por anestésicos locales (TSAL)",
+    "aliases": [
+      "toxicidad anestésico local",
+      "last",
+      "tox local",
+      "anestésico sistémico",
+      "síndrome toxicidad anestésico"
+    ],
+    "summary": "Reacción adversa grave que ocurre cuando un anestésico local entra en la circulación sistémica en exceso, produciendo neuro‑toxicidad y cardiotoxicidad.",
+    "key_points": [
+      "Bloqueo de canales de sodio en el SNC y miocardio.",
+      "Síntomas iniciales: tinnitus, parestesia, agitación; progresan a convulsiones y arritmias.",
+      "Factores de riesgo: dosis alta, inyección rápida, vía intravascular, uso de vasoconstrictores.",
+      "Tratamiento de primera línea: soporte de la vía aérea, benzodiacepinas y emulsión lipídica intravenosa.",
+      "Monitoreo continuo de ECG, presión arterial y estado neurológico es esencial."
+    ],
+    "sections": {
+      "pathophysiology": [
+        "El anestésico local bloquea los canales de sodio, impidiendo la despolarización neuronal y miocárdica.",
+        "En exceso, se difunde al SNC provocando hiperexcitabilidad seguida de depresión.",
+        "En el corazón, el bloqueo de sodio reduce la contractilidad y puede generar arritmias graves."
+      ],
+      "risk_factors": [
+        "Dosis total > 2,5 mg/kg para lidocaína sin epinefrina.",
+        "Inyección rápida o inadvertida intravascular.",
+        "Uso concomitante de vasoconstrictores que aumentan absorción.",
+        "Paciente pediátrico o con bajo peso corporal."
+      ],
+      "signs_symptoms": [
+        "Tinnitus, visión borrosa, parestesia facial.",
+        "Agitación, confusión, convulsiones tonico‑clónicas.",
+        "Hipotensión, bradicardia, arritmias ventriculares.",
+        "Depresión respiratoria y posible paro cardiorrespiratorio."
+      ],
+      "diagnostics": [
+        "ECG: cambios de QRS ancho, ondas T invertidas.",
+        "Gasometría arterial: acidosis metabólica o respiratoria.",
+        "Niveles séricos de anestésico local > 5 µg/mL (varía por laboratorio).",
+        "Evaluación neurológica frecuente (Escala de Glasgow)."
+      ],
+      "treatment": [
+        "Asegurar vía aérea y administrar oxígeno 100%.",
+        "Control de convulsiones con benzodiacepinas (midazolam).",
+        "Emulsión lipídica intravenosa 20% como terapia de rescate.",
+        "Soporte hemodinámico: líquidos, vasopresores si persiste hipotensión.",
+        "Descontinuar exposición al anestésico y notificar al anestesiólogo."
+      ],
+      "complications": [
+        "Paro cardiorrespiratorio.",
+        "Daño neurológico permanente por hipoxia cerebral.",
+        "Fibrilación ventricular o taquicardia ventricular sostenida.",
+        "Insuficiencia respiratoria aguda."
+      ],
+      "nursing_care": [
+        "Monitorizar presión arterial, frecuencia cardíaca y SpO2 cada 5 min.",
+        "Evaluar nivel de conciencia y registrar escala de Glasgow.",
+        "Mantener acceso IV de calibre 18‑20 para emulsión lipídica.",
+        "Preparar y administrar emulsión lipídica según protocolo.",
+        "Documentar signos de toxicidad y notificar inmediatamente al médico."
+      ],
+      "patient_teaching": [
+        "Informar al paciente sobre signos tempranos de toxicidad (zumbido, hormigueo).",
+        "Explicar la importancia de reportar cualquier sensación anormal durante el procedimiento.",
+        "Reforzar que la inyección será lenta y bajo vigilancia continua.",
+        "Indicar que, en caso de convulsiones, se administrará medicación para proteger el cerebro."
+      ]
+    },
+    "care_plans": [
+      {
+        "diagnosis": "Riesgo de disminución de la perfusión tisular cardíaca",
+        "type": "risk",
+        "related_to": [
+          "dosis alta de anestésico local",
+          "inyección intravascular",
+          "hipotensión",
+          "arritmias",
+          "uso de vasoconstrictores"
+        ],
+        "evidenced_by": [],
+        "outcomes": [
+          "Presión arterial mantenida > 90 mmHg sin hipotensión durante 24 h.",
+          "Frecuencia cardíaca estable entre 60‑100 latidos/min."
+        ],
+        "interventions": [
+          {
+            "action": "Monitorizar presión arterial cada 5 minutos y registrar valores.",
+            "rationale": "Detectar precozmente hipotensión que indique deterioro cardíaco."
+          },
+          {
+            "action": "Administrar oxígeno 2‑4 L/min por cánula nasal.",
+            "rationale": "Mejorar la oxigenación tisular y reducir la carga de trabajo cardíaco."
+          },
+          {
+            "action": "Preparar y administrar emulsión lipídica intravenosa según protocolo si se sospecha toxicidad.",
+            "rationale": "La emulsión lipídica captura anestésico local y reduce su efecto cardiotóxico."
+          },
+          {
+            "action": "Evaluar nivel de conciencia usando la escala de Glasgow cada 15 minutos.",
+            "rationale": "Cambios neurológicos pueden preceder a deterioro hemodinámico."
+          },
+          {
+            "action": "Mantener vía intravenosa de calibre adecuado (18‑20) para rápida administración de medicamentos.",
+            "rationale": "Facilita la entrega de terapias de rescate como la emulsión lipídica."
+          }
+        ]
+      },
+      {
+        "diagnosis": "Riesgo de perfusión tisular cerebral ineficaz",
+        "type": "risk",
+        "related_to": [
+          "dosis alta de anestésico local",
+          "inyección intravascular",
+          "hipotensión",
+          "convulsiones",
+          "hipoxia"
+        ],
+        "evidenced_by": [],
+        "outcomes": [
+          "Escala de Glasgow ≥ 13 mantenida durante 24 h.",
+          "SpO2 ≥ 95% en reposo."
+        ],
+        "interventions": [
+          {
+            "action": "Monitorizar nivel de conciencia cada 15 minutos y registrar cambios.",
+            "rationale": "Identificar rápidamente deterioro neurológico por hipoperfusión cerebral."
+          },
+          {
+            "action": "Controlar saturación de oxígeno y ajustar flujo de oxígeno para mantener SpO2 ≥ 95%.",
+            "rationale": "Garantizar suficiente oxígeno cerebral y prevenir hipoxia."
+          },
+          {
+            "action": "Mantener posición semisentado (30‑45°) para optimizar drenaje venoso cerebral.",
+            "rationale": "Reduce la presión intracraneal y favorece la perfusión cerebral."
+          },
+          {
+            "action": "Evitar hipoxia e hipercapnia mediante ventilación adecuada.",
+            "rationale": "Ambas alteraciones comprometen la vasodilatación cerebral y la perfusión."
+          },
+          {
+            "action": "Notificar inmediatamente al anestesiólogo cualquier cambio neurológico o hemodinámico.",
+            "rationale": "Permite intervención temprana y ajuste del tratamiento."
+          }
+        ]
+      }
+    ]
+  },
+  "en": {
+    "term": "Systemic toxicity from local anesthetics (STLA)",
+    "aliases": [
+      "local anesthetic toxicity",
+      "last",
+      "tox local",
+      "systemic anesthetic",
+      "anesthetic toxicity syndrome"
+    ],
+    "summary": "A severe adverse reaction that occurs when a local anesthetic enters the systemic circulation in excess, producing neuro‑toxicity and cardiotoxicity.",
+    "key_points": [
+      "Blockade of sodium channels in the CNS and myocardium.",
+      "Initial symptoms: tinnitus, paresthesia, agitation; progress to seizures and arrhythmias.",
+      "Risk factors: high dose, rapid injection, intravascular route, use of vasoconstrictors.",
+      "First‑line treatment: airway support, benzodiazepines, and intravenous lipid emulsion.",
+      "Continuous monitoring of ECG, blood pressure, and neurological status is essential."
+    ],
+    "sections": {
+      "pathophysiology": [
+        "The local anesthetic blocks sodium channels, preventing neuronal and myocardial depolarization.",
+        "In excess, it diffuses into the CNS causing hyperexcitability followed by depression.",
+        "In the heart, sodium blockade reduces contractility and can generate serious arrhythmias."
+      ],
+      "risk_factors": [
+        "Total dose > 2.5 mg/kg for lidocaine without epinephrine.",
+        "Rapid or inadvertent intravascular injection.",
+        "Concurrent use of vasoconstrictors that increase absorption.",
+        "Pediatric patients or those with low body weight."
+      ],
+      "signs_symptoms": [
+        "Tinnitus, blurred vision, facial paresthesia.",
+        "Agitation, confusion, tonic‑clonic seizures.",
+        "Hypotension, bradycardia, ventricular arrhythmias.",
+        "Respiratory depression and possible cardiorespiratory arrest."
+      ],
+      "diagnostics": [
+        "ECG: wide QRS, inverted T waves.",
+        "Arterial blood gas: metabolic or respiratory acidosis.",
+        "Serum local anesthetic levels > 5 µg/mL (varies by lab).",
+        "Frequent neurological assessment (Glasgow Scale)."
+      ],
+      "treatment": [
+        "Secure airway and administer 100% oxygen.",
+        "Control seizures with benzodiazepines (midazolam).",
+        "Intravenous 20% lipid emulsion as rescue therapy.",
+        "Hemodynamic support: fluids, vasopressors if hypotension persists.",
+        "Discontinue exposure to the anesthetic and notify the anesthesiologist."
+      ],
+      "complications": [
+        "Cardiorespiratory arrest.",
+        "Permanent neurological damage from cerebral hypoxia.",
+        "Ventricular fibrillation or sustained ventricular tachycardia.",
+        "Acute respiratory failure."
+      ],
+      "nursing_care": [
+        "Monitor blood pressure, heart rate, and SpO2 every 5 minutes.",
+        "Assess level of consciousness and record Glasgow Scale.",
+        "Maintain an 18‑20 gauge IV access for lipid emulsion.",
+        "Prepare and administer lipid emulsion per protocol.",
+        "Document signs of toxicity and notify the physician immediately."
+      ],
+      "patient_teaching": [
+        "Inform the patient about early signs of toxicity (tinnitus, tingling).",
+        "Explain the importance of reporting any abnormal sensation during the procedure.",
+        "Reinforce that the injection will be slow and under continuous monitoring.",
+        "Explain that if seizures occur, medication will be given to protect the brain."
+      ]
+    },
+    "care_plans": [
+      {
+        "diagnosis": "Risk for decreased cardiac tissue perfusion",
+        "type": "risk",
+        "related_to": [
+          "high dose of local anesthetic",
+          "intravascular injection",
+          "hypotension",
+          "arrhythmias",
+          "use of vasoconstrictors"
+        ],
+        "evidenced_by": [],
+        "outcomes": [
+          "Blood pressure maintained > 90 mmHg without hypotension for 24 h.",
+          "Heart rate stable between 60‑100 beats/min."
+        ],
+        "interventions": [
+          {
+            "action": "Monitor blood pressure every 5 minutes and record values.",
+            "rationale": "Detect early hypotension indicating cardiac deterioration."
+          },
+          {
+            "action": "Administer oxygen 2‑4 L/min via nasal cannula.",
+            "rationale": "Improve tissue oxygenation and reduce cardiac workload."
+          },
+          {
+            "action": "Prepare and administer intravenous lipid emulsion per protocol if toxicity is suspected.",
+            "rationale": "Lipid emulsion captures local anesthetic and reduces its cardiotoxic effect."
+          },
+          {
+            "action": "Assess level of consciousness using the Glasgow Scale every 15 minutes.",
+            "rationale": "Neurological changes may precede hemodynamic deterioration."
+          },
+          {
+            "action": "Maintain an appropriately sized IV line (18‑20 gauge) for rapid drug administration.",
+            "rationale": "Facilitates delivery of rescue therapies such as lipid emulsion."
+          }
+        ]
+      },
+      {
+        "diagnosis": "Risk for ineffective cerebral tissue perfusion",
+        "type": "risk",
+        "related_to": [
+          "high dose of local anesthetic",
+          "intravascular injection",
+          "hypotension",
+          "seizures",
+          "hypoxia"
+        ],
+        "evidenced_by": [],
+        "outcomes": [
+          "Glasgow Scale ≥ 13 maintained for 24 h.",
+          "SpO2 ≥ 95% at rest."
+        ],
+        "interventions": [
+          {
+            "action": "Monitor level of consciousness every 15 minutes and record changes.",
+            "rationale": "Rapidly identify neurological deterioration due to cerebral hypoperfusion."
+          },
+          {
+            "action": "Control oxygen saturation and adjust oxygen flow to maintain SpO2 ≥ 95%.",
+            "rationale": "Ensure adequate cerebral oxygen and prevent hypoxia."
+          },
+          {
+            "action": "Maintain semi‑recumbent position (30‑45°) to optimize cerebral venous drainage.",
+            "rationale": "Reduces intracranial pressure and favors cerebral perfusion."
+          },
+          {
+            "action": "Avoid hypoxia and hypercapnia with adequate ventilation.",
+            "rationale": "Both alterations compromise cerebral vasodilation and perfusion."
+          },
+          {
+            "action": "Immediately notify the anesthesiologist of any neurological or hemodynamic changes.",
+            "rationale": "Allows early intervention and treatment adjustment."
+          }
+        ]
+      }
+    ]
+  },
+  "related": [
+    "seizure",
+    "cardiac-arrhythmia",
+    "lipid-emulsion-therapy",
+    "central-nervous-system-toxicity"
+  ],
+  "sources": [
+    {
+      "name": "Pharmacology for Nurses: Ocular Anesthetics and Lubricants",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/pharmacology/pages/38-3-ocular-anesthetics-and-lubricants",
+      "lang": "en",
+      "license": {
+        "name": "CC BY-NC-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+      }
+    },
+    {
+      "name": "Fundamentals of Nursing: Surgical Concepts",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/fundamentals-nursing/pages/31-1-surgical-concepts",
+      "lang": "en",
+      "license": {
+        "name": "CC BY-NC-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+      }
+    }
+  ],
+  "ai_drafted": true,
+  "verified": false,
+  "updated": "2026-12-21",
+  "factcheck": {
+    "checked": "2026-12-21",
+    "model": "qwen/qwen3.8-27b",
+    "counts": {
+      "supported": 2,
+      "not_found": 37,
+      "contradicted": 0,
+      "total": 39
+    },
+    "claims": {
+      "summary.0": {
+        "status": "not_found"
+      },
+      "key_points.0": {
+        "status": "not_found"
+      },
+      "key_points.1": {
+        "status": "not_found"
+      },
+      "key_points.2": {
+        "status": "not_found"
+      },
+      "key_points.3": {
+        "status": "not_found"
+      },
+      "key_points.4": {
+        "status": "not_found"
+      },
+      "sections.pathophysiology.0": {
+        "status": "supported",
+        "quote": "Sodium channels are blocked to inhibit increases in permeability of the nerve membrane required for an action potential.",
+        "source": 0
+      },
+      "sections.pathophysiology.1": {
+        "status": "not_found"
+      },
+      "sections.pathophysiology.2": {
+        "status": "not_found"
+      },
+      "sections.risk_factors.0": {
+        "status": "not_found"
+      },
+      "sections.risk_factors.1": {
+        "status": "not_found"
+      },
+      "sections.risk_factors.2": {
+        "status": "not_found"
+      },
+      "sections.risk_factors.3": {
+        "status": "not_found"
+      },
+      "sections.signs_symptoms.0": {
+        "status": "not_found"
+      },
+      "sections.signs_symptoms.1": {
+        "status": "not_found"
+      },
+      "sections.signs_symptoms.2": {
+        "status": "not_found"
+      },
+      "sections.signs_symptoms.3": {
+        "status": "not_found"
+      },
+      "sections.diagnostics.0": {
+        "status": "not_found"
+      },
+      "sections.diagnostics.1": {
+        "status": "not_found"
+      },
+      "sections.diagnostics.2": {
+        "status": "not_found"
+      },
+      "sections.diagnostics.3": {
+        "status": "not_found"
+      },
+      "sections.treatment.0": {
+        "status": "not_found"
+      },
+      "sections.treatment.1": {
+        "status": "not_found"
+      },
+      "sections.treatment.2": {
+        "status": "not_found"
+      },
+      "sections.treatment.3": {
+        "status": "supported",
+        "quote": "Hypotension: Decreased blood pressure may require fluid administration or vasoactive medications.",
+        "source": 1
+      },
+      "sections.treatment.4": {
+        "status": "not_found"
+      },
+      "sections.complications.0": {
+        "status": "not_found"
+      },
+      "sections.complications.1": {
+        "status": "not_found"
+      },
+      "sections.complications.2": {
+        "status": "not_found"
+      },
+      "sections.complications.3": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.0": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.1": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.2": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.3": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.4": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.0": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.1": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.2": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.3": {
+        "status": "not_found"
+      }
+    }
+  }
+}

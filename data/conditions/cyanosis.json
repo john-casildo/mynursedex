@@ -1,0 +1,482 @@
+{
+  "id": "cyanosis",
+  "category": "conditions",
+  "areas": [],
+  "es": {
+    "term": "Cianosis",
+    "aliases": [
+      "cianosis",
+      "color azul",
+      "hipoxia",
+      "desaturación",
+      "cianosis periférica",
+      "cianosis central"
+    ],
+    "summary": "Coloración azulada de la piel, mucosas y lechos ungueales que indica disminución de la oxigenación tisular. Puede ser central o periférica según la causa subyacente.",
+    "key_points": [
+      "Indica hipoxemia significativa (<90% SatO2).",
+      "Se clasifica en cianosis central (arterial) y periférica (venosa).",
+      "Causas comunes: defectos cardíacos congénitos, enfermedad pulmonar, exposición al frío.",
+      "El diagnóstico se confirma con pulsioximetría y gases arteriales.",
+      "El tratamiento se dirige a la causa y a la oxigenación inmediata."
+    ],
+    "sections": {
+      "pathophysiology": [
+        "Disminución de la presión parcial de oxígeno (PaO2) en sangre arterial.",
+        "Aumento de la concentración de hemoglobina desoxigenada (deoxy‑Hb) >5 g/dL.",
+        "La deoxy‑Hb absorbe luz azul, produciendo la coloración característica."
+      ],
+      "risk_factors": [
+        "Defectos cardíacos congénitos con shunt derecha‑izquierda.",
+        "Enfermedades pulmonares crónicas (EPOC, fibrosis).",
+        "Exposición prolongada a bajas temperaturas.",
+        "Anemia severa que reduce la capacidad de transporte de O2."
+      ],
+      "signs_symptoms": [
+        "Lábios, lengua y lechos ungueales azulados.",
+        "Piel fría y húmeda en cianosis periférica.",
+        "Disnea, taquipnea y fatiga.",
+        "Alteración del nivel de conciencia en casos graves."
+      ],
+      "diagnostics": [
+        "Pulsioximetría: SatO2 < 90% (central) o < 92% (periférica).",
+        "Gases arteriales: PaO2 < 60 mmHg, aumento de PaCO2 si hay hipoventilación.",
+        "Hemoglobina desoxigenada > 5 g/dL (cianosis central).",
+        "Radiografía de tórax para descartar causas pulmonares."
+      ],
+      "treatment": [
+        "Oxígeno suplementario por máscara o cánula nasal.",
+        "Ventilación mecánica si la saturación no mejora.",
+        "Corrección de la causa subyacente (p. ej., cierre quirúrgico de PDA).",
+        "Calor local y ropa adecuada para cianosis periférica."
+      ],
+      "complications": [
+        "Hipoxemia prolongada → daño cerebral y miocárdico.",
+        "Insuficiencia respiratoria aguda.",
+        "Arritmias por hipoxia miocárdica.",
+        "Muerte si no se corrige rápidamente."
+      ],
+      "nursing_care": [
+        "Evaluar coloración de labios, uñas y piel cada 15‑30 min al inicio.",
+        "Monitorear SatO2 y frecuencia respiratoria continuamente.",
+        "Posicionar al paciente en semi‑Fowler para optimizar la expansión pulmonar.",
+        "Mantener la temperatura ambiente cálida y evitar ropa húmeda.",
+        "Documentar cambios en la coloración y respuesta al oxígeno."
+      ],
+      "patient_teaching": [
+        "Explicar la importancia de buscar ayuda ante labios o uñas azulados.",
+        "Enseñar a usar correctamente dispositivos de oxígeno domiciliario.",
+        "Evitar exposición prolongada al frío y usar ropa adecuada.",
+        "Informar sobre signos de alarma: dificultad para respirar, confusión."
+      ]
+    },
+    "care_plans": [
+      {
+        "diagnosis": "Perfusión tisular periférica ineficaz",
+        "type": "actual",
+        "related_to": [
+          "hipoxia",
+          "defecto cardíaco congénito",
+          "exposición al frío"
+        ],
+        "evidenced_by": [
+          "coloración azulada de labios y uñas",
+          "SatO2 < 90%",
+          "piel fría y húmeda"
+        ],
+        "outcomes": [
+          "Perfusión tisular periférica: mantener SatO2 ≥ 95% en 2 horas",
+          "Temperatura de la piel: mantener ≥ 36°C en extremidades"
+        ],
+        "interventions": [
+          {
+            "action": "Evaluar coloración de labios, uñas y piel cada 15 minutos",
+            "rationale": "Detectar rápidamente cambios en la perfusión y responder a tiempo"
+          },
+          {
+            "action": "Administrar oxígeno suplementario según prescripción, ajustando flujo para lograr SatO2 ≥ 95%",
+            "rationale": "Incrementa la fracción inspirada de O2 y mejora la saturación tisular"
+          },
+          {
+            "action": "Mantener al paciente en posición semi‑Fowler y cubrir extremidades con mantas térmicas",
+            "rationale": "Facilita la ventilación y previene vasoconstricción por frío"
+          },
+          {
+            "action": "Registrar y reportar cualquier disminución de SatO2 o aumento de cianosis al médico",
+            "rationale": "Permite intervención médica oportuna"
+          },
+          {
+            "action": "Enseñar al paciente y familia a reconocer signos de cianosis y uso del oxígeno domiciliario",
+            "rationale": "Promueve autocuidado y prevención de recaídas"
+          }
+        ]
+      },
+      {
+        "diagnosis": "Deterioro del intercambio de gases",
+        "type": "actual",
+        "related_to": [
+          "hipoventilación",
+          "edema pulmonar",
+          "obstrucción de vías aéreas"
+        ],
+        "evidenced_by": [
+          "cianosis",
+          "disnea",
+          "taquipnea",
+          "PaO2 < 60 mmHg en gases arteriales"
+        ],
+        "outcomes": [
+          "Intercambio gaseoso: PaO2 ≥ 80 mmHg en 4 horas",
+          "Frecuencia respiratoria: mantener 12‑20 respiraciones por minuto"
+        ],
+        "interventions": [
+          {
+            "action": "Monitorizar gases arteriales y SatO2 cada 2 horas",
+            "rationale": "Evalúa la efectividad de la ventilación y oxigenación"
+          },
+          {
+            "action": "Aplicar terapia de oxígeno de alto flujo o ventilación no invasiva según indicación",
+            "rationale": "Mejora la presión parcial de oxígeno y reduce el trabajo respiratorio"
+          },
+          {
+            "action": "Fomentar respiraciones profundas y uso de dispositivos de incentivo respiratorio",
+            "rationale": "Aumenta la expansión alveolar y mejora la ventilación"
+          },
+          {
+            "action": "Mantener la cabecera elevada 30‑45° y evitar sedación excesiva",
+            "rationale": "Optimiza la mecánica respiratoria y previene atelectasias"
+          },
+          {
+            "action": "Educar al paciente sobre técnicas de tos y drenaje postural",
+            "rationale": "Facilita la eliminación de secreciones y mejora el intercambio gaseoso"
+          }
+        ]
+      }
+    ]
+  },
+  "en": {
+    "term": "Cyanosis",
+    "aliases": [
+      "cyanosis",
+      "blue color",
+      "hypoxia",
+      "desaturation",
+      "peripheral cyanosis",
+      "central cyanosis"
+    ],
+    "summary": "Bluish discoloration of the skin, mucous membranes, and nail beds indicating reduced tissue oxygenation. It can be central or peripheral depending on the underlying cause.",
+    "key_points": [
+      "Indicates significant hypoxemia (<90% SatO2).",
+      "Classified as central cyanosis (arterial) and peripheral cyanosis (venous).",
+      "Common causes: congenital heart defects, lung disease, cold exposure.",
+      "Diagnosis confirmed with pulse oximetry and arterial blood gases.",
+      "Treatment targets the underlying cause and immediate oxygenation."
+    ],
+    "sections": {
+      "pathophysiology": [
+        "Reduced partial pressure of oxygen (PaO2) in arterial blood.",
+        "Increased concentration of deoxyhemoglobin (deoxy‑Hb) >5 g/dL.",
+        "Deoxy‑Hb absorbs blue light, producing the characteristic discoloration."
+      ],
+      "risk_factors": [
+        "Congenital heart defects with right‑to‑left shunt.",
+        "Chronic lung diseases (COPD, fibrosis).",
+        "Prolonged exposure to low temperatures.",
+        "Severe anemia reducing O2 transport capacity."
+      ],
+      "signs_symptoms": [
+        "Bluish lips, tongue, and nail beds.",
+        "Cold, moist skin in peripheral cyanosis.",
+        "Dyspnea, tachypnea, fatigue.",
+        "Altered level of consciousness in severe cases."
+      ],
+      "diagnostics": [
+        "Pulse oximetry: SatO2 < 90% (central) or < 92% (peripheral).",
+        "Arterial blood gases: PaO2 < 60 mmHg, increased PaCO2 if hypoventilation.",
+        "Deoxyhemoglobin > 5 g/dL (central cyanosis).",
+        "Chest X‑ray to rule out pulmonary causes."
+      ],
+      "treatment": [
+        "Supplemental oxygen via mask or nasal cannula.",
+        "Mechanical ventilation if saturation does not improve.",
+        "Correction of underlying cause (e.g., surgical closure of PDA).",
+        "Local heat and appropriate clothing for peripheral cyanosis."
+      ],
+      "complications": [
+        "Prolonged hypoxemia → cerebral and myocardial damage.",
+        "Acute respiratory failure.",
+        "Arrhythmias from myocardial hypoxia.",
+        "Death if not corrected promptly."
+      ],
+      "nursing_care": [
+        "Assess color of lips, nails, and skin every 15‑30 min at onset.",
+        "Monitor SatO2 and respiratory rate continuously.",
+        "Position patient in semi‑Fowler to optimize lung expansion.",
+        "Maintain warm ambient temperature and avoid damp clothing.",
+        "Document changes in color and response to oxygen."
+      ],
+      "patient_teaching": [
+        "Explain the importance of seeking help if lips or nails turn blue.",
+        "Teach proper use of home oxygen devices.",
+        "Avoid prolonged cold exposure and wear appropriate clothing.",
+        "Inform about warning signs: difficulty breathing, confusion."
+      ]
+    },
+    "care_plans": [
+      {
+        "diagnosis": "Ineffective peripheral tissue perfusion",
+        "type": "actual",
+        "related_to": [
+          "hypoxia",
+          "congenital heart defect",
+          "cold exposure"
+        ],
+        "evidenced_by": [
+          "bluish discoloration of lips and nails",
+          "SatO2 < 90%",
+          "cold, moist skin"
+        ],
+        "outcomes": [
+          "Peripheral tissue perfusion: maintain SatO2 ≥ 95% within 2 hours",
+          "Skin temperature: maintain ≥ 36°C in extremities"
+        ],
+        "interventions": [
+          {
+            "action": "Assess color of lips, nails, and skin every 15 minutes",
+            "rationale": "Detect rapid changes in perfusion and respond promptly"
+          },
+          {
+            "action": "Administer supplemental oxygen per prescription, adjusting flow to achieve SatO2 ≥ 95%",
+            "rationale": "Increases inspired oxygen fraction and improves tissue saturation"
+          },
+          {
+            "action": "Position patient in semi‑Fowler and cover extremities with thermal blankets",
+            "rationale": "Facilitates ventilation and prevents vasoconstriction from cold"
+          },
+          {
+            "action": "Record and report any decrease in SatO2 or increase in cyanosis to the physician",
+            "rationale": "Allows timely medical intervention"
+          },
+          {
+            "action": "Teach patient and family to recognize signs of cyanosis and use of home oxygen",
+            "rationale": "Promotes self‑care and prevention of relapses"
+          }
+        ]
+      },
+      {
+        "diagnosis": "Impaired gas exchange",
+        "type": "actual",
+        "related_to": [
+          "hypoventilation",
+          "pulmonary edema",
+          "airway obstruction"
+        ],
+        "evidenced_by": [
+          "cyanosis",
+          "dyspnea",
+          "tachypnea",
+          "PaO2 < 60 mmHg on arterial blood gases"
+        ],
+        "outcomes": [
+          "Gas exchange: PaO2 ≥ 80 mmHg within 4 hours",
+          "Respiratory rate: maintain 12‑20 breaths per minute"
+        ],
+        "interventions": [
+          {
+            "action": "Monitor arterial blood gases and SatO2 every 2 hours",
+            "rationale": "Evaluates effectiveness of ventilation and oxygenation"
+          },
+          {
+            "action": "Apply high‑flow oxygen therapy or non‑invasive ventilation as indicated",
+            "rationale": "Improves partial pressure of oxygen and reduces work of breathing"
+          },
+          {
+            "action": "Encourage deep breathing and use of incentive spirometry",
+            "rationale": "Increases alveolar expansion and improves ventilation"
+          },
+          {
+            "action": "Maintain head of bed elevated 30‑45° and avoid excessive sedation",
+            "rationale": "Optimizes respiratory mechanics and prevents atelectasis"
+          },
+          {
+            "action": "Educate patient on coughing techniques and postural drainage",
+            "rationale": "Facilitates secretion removal and improves gas exchange"
+          }
+        ]
+      }
+    ]
+  },
+  "related": [
+    "hypoxemia",
+    "congenital-heart-disease",
+    "pulmonary-hypertension",
+    "cyanotic-heart-defect",
+    "respiratory-distress"
+  ],
+  "sources": [
+    {
+      "name": "MedlinePlus: Congenital Heart Defects",
+      "publisher": "National Library of Medicine",
+      "url": "https://medlineplus.gov/congenitalheartdefects.html",
+      "lang": "en"
+    },
+    {
+      "name": "Clinical Nursing Skills: Nursing Assessment",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/clinical-nursing-skills/pages/24-3-nursing-assessment",
+      "lang": "en",
+      "license": {
+        "name": "CC BY-NC-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+      }
+    },
+    {
+      "name": "Maternal-Newborn Nursing: Physiological Adaptation and Transition",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/maternal-newborn-nursing/pages/22-2-physiological-adaptation-and-transition",
+      "lang": "en",
+      "license": {
+        "name": "CC BY-NC-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+      }
+    }
+  ],
+  "ai_drafted": true,
+  "verified": false,
+  "updated": "2026-12-21",
+  "factcheck": {
+    "checked": "2026-12-21",
+    "model": "qwen/qwen3.8-27b",
+    "counts": {
+      "supported": 3,
+      "not_found": 36,
+      "contradicted": 0,
+      "total": 39
+    },
+    "claims": {
+      "summary.0": {
+        "status": "supported",
+        "quote": "Cyanosis is a bluish discoloration of the skin, lips, and nail beds, which if present indicates decreased perfusion and oxygenation.",
+        "source": 1
+      },
+      "summary.1": {
+        "status": "not_found"
+      },
+      "key_points.0": {
+        "status": "not_found"
+      },
+      "key_points.1": {
+        "status": "not_found"
+      },
+      "key_points.2": {
+        "status": "not_found"
+      },
+      "key_points.3": {
+        "status": "not_found"
+      },
+      "key_points.4": {
+        "status": "not_found"
+      },
+      "sections.pathophysiology.0": {
+        "status": "not_found"
+      },
+      "sections.pathophysiology.1": {
+        "status": "not_found"
+      },
+      "sections.pathophysiology.2": {
+        "status": "not_found"
+      },
+      "sections.risk_factors.0": {
+        "status": "not_found"
+      },
+      "sections.risk_factors.1": {
+        "status": "not_found"
+      },
+      "sections.risk_factors.2": {
+        "status": "not_found"
+      },
+      "sections.risk_factors.3": {
+        "status": "not_found"
+      },
+      "sections.signs_symptoms.0": {
+        "status": "supported",
+        "quote": "Cyanosis is a bluish discoloration of the skin, lips, and nail beds, which if present indicates decreased perfusion and oxygenation.",
+        "source": 1
+      },
+      "sections.signs_symptoms.1": {
+        "status": "not_found"
+      },
+      "sections.signs_symptoms.2": {
+        "status": "not_found"
+      },
+      "sections.signs_symptoms.3": {
+        "status": "not_found"
+      },
+      "sections.diagnostics.0": {
+        "status": "not_found"
+      },
+      "sections.diagnostics.1": {
+        "status": "not_found"
+      },
+      "sections.diagnostics.2": {
+        "status": "not_found"
+      },
+      "sections.diagnostics.3": {
+        "status": "not_found"
+      },
+      "sections.treatment.0": {
+        "status": "supported",
+        "quote": "Oxygen saturation: 93 percent on 2L nasal cannula",
+        "source": 1
+      },
+      "sections.treatment.1": {
+        "status": "not_found"
+      },
+      "sections.treatment.2": {
+        "status": "not_found"
+      },
+      "sections.treatment.3": {
+        "status": "not_found"
+      },
+      "sections.complications.0": {
+        "status": "not_found"
+      },
+      "sections.complications.1": {
+        "status": "not_found"
+      },
+      "sections.complications.2": {
+        "status": "not_found"
+      },
+      "sections.complications.3": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.0": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.1": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.2": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.3": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.4": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.0": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.1": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.2": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.3": {
+        "status": "not_found"
+      }
+    }
+  }
+}

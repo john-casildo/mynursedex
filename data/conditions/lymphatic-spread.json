@@ -1,0 +1,497 @@
+{
+  "id": "lymphatic-spread",
+  "category": "conditions",
+  "areas": [],
+  "es": {
+    "term": "Cáncer de mama (CM)",
+    "aliases": [
+      "cáncer de mama",
+      "cáncer mamario",
+      "tumor mamario",
+      "carcinoma mamario",
+      "cancer mama"
+    ],
+    "summary": "Neoplasia maligna que se origina en el tejido mamario y puede diseminarse a ganglios linfáticos y a distancia. La diseminación linfática es la vía más frecuente de metástasis regional.",
+    "key_points": [
+      "Mayor causa de cáncer en mujeres; 2° más frecuente en EE. UU.",
+      "Diseminación a ganglios axilares es predictor de estadio y pronóstico",
+      "Factores hormonales, edad >40 años, antecedentes familiares y mutaciones BRCA",
+      "Tratamiento multimodal: cirugía, quimioterapia, radioterapia, terapia hormonal"
+    ],
+    "sections": {
+      "pathophysiology": [
+        "Células epiteliales mamarias adquieren mutaciones que alteran proliferación/apoptosis",
+        "Formación de un tumor in situ que puede invadir la membrana basal",
+        "Invasión al estroma permite acceso a vasos linfáticos",
+        "Células tumorales migran a ganglios axilares vía linfáticos",
+        "Metástasis sistémica ocurre cuando células ingresan al torrente sanguíneo"
+      ],
+      "risk_factors": [
+        "Edad >40 años, menopausia tardía",
+        "Historia familiar de cáncer de mama o mutaciones BRCA1/2",
+        "Exposición prolongada a estrógenos (terapia hormonal, obesidad)",
+        "Radiación torácica previa",
+        "Consumo de alcohol >2 bebidas/día"
+      ],
+      "signs_symptoms": [
+        "Masa palpable indolora, dureza irregular",
+        "Cambios en piel: retracción, edema (cáncer inflamatorio)",
+        "Secreción papilar sanguinolenta",
+        "Adenopatías axilares dolorosas o no dolorosas",
+        "Pérdida de peso, fatiga, fiebre nocturna en etapas avanzadas"
+      ],
+      "diagnostics": [
+        "Mamografía: hallazgos de microcalcificaciones o masa espiculada",
+        "Ecografía mamaria: caracteriza nódulo sólido vs quístico",
+        "Biopsia con estudio histológico (tipo histológico, grado)",
+        "Ecografía/TC de ganglios axilares para estadificación N",
+        "Marcadores tumorales: CA 15‑3, CEA (elevados en enfermedad avanzada)"
+      ],
+      "treatment": [
+        "Cirugía (lumpectomía o mastectomía) con evaluación de ganglios",
+        "Quimioterapia neoadyuvante o adyuvante (p. ej., doxorrubicina, paclitaxel)",
+        "Radioterapia torácica post‑cirugía para control local",
+        "Terapia hormonal (tamoxifeno, inhibidores de aromatasa) si receptor hormonal +",
+        "Terapia dirigida (trastuzumab) si HER2 positivo"
+      ],
+      "complications": [
+        "Linfedema del brazo ipsilateral",
+        "Infección de la herida quirúrgica",
+        "Alteraciones de la imagen corporal y autoestima",
+        "Metástasis ósea, pulmonar, hepática",
+        "Toxicidad de quimioterapia (mielosupresión, náuseas)"
+      ],
+      "nursing_care": [
+        "Evaluar masa, tamaño (cm), consistencia y movilidad",
+        "Monitorear signos vitales, temperatura, dolor (escala 0‑10)",
+        "Observar ganglios axilares: tamaño, sensibilidad, edema",
+        "Cuidar la herida post‑operatoria: drenaje, asepsia",
+        "Educar sobre ejercicios de rango de movimiento para prevenir linfedema"
+      ],
+      "patient_teaching": [
+        "Auto‑exploración mamaria mensual y reporte de cambios"
+      ]
+    },
+    "care_plans": [
+      {
+        "diagnosis": "Dolor crónico",
+        "type": "actual",
+        "related_to": [
+          "Tumor invasivo",
+          "Cirugía mamaria",
+          "Radioterapia"
+        ],
+        "evidenced_by": [
+          "Reporta dolor persistente >3 meses",
+          "Escala de dolor ≥4/10",
+          "Uso de analgésicos opioides"
+        ],
+        "outcomes": [
+          "Control del dolor: puntuación ≤3 en escala de 0‑10",
+          "Participación en actividades de autocuidado sin limitación"
+        ],
+        "interventions": [
+          {
+            "action": "Evaluar dolor cada 4 h usando escala numérica",
+            "rationale": "Permite ajustar analgesia y detectar aumento del dolor"
+          },
+          {
+            "action": "Administrar analgésicos según prescripción y evaluar respuesta",
+            "rationale": "Alivio del dolor mejora movilidad y calidad de vida"
+          },
+          {
+            "action": "Aplicar técnicas de relajación y terapia de calor local",
+            "rationale": "Mecanismos no farmacológicos reducen la percepción del dolor"
+          },
+          {
+            "action": "Enseñar al paciente uso correcto de PCA o analgésicos de rescate",
+            "rationale": "Facilita autocontrol del dolor y evita sobredosis"
+          },
+          {
+            "action": "Promover posición cómoda y cambios de postura cada 2 h",
+            "rationale": "Reduce presión sobre la zona operada y alivia dolor"
+          }
+        ]
+      },
+      {
+        "diagnosis": "Riesgo de infección",
+        "type": "risk",
+        "related_to": [
+          "Inmunosupresión por quimioterapia",
+          "Incisión quirúrgica",
+          "Linfedema"
+        ],
+        "evidenced_by": [],
+        "outcomes": [
+          "Sin signos de infección: temperatura <37.5 °C, ausencia de erytrofilia",
+          "Integridad de la piel y herida mantenida sin exudado"
+        ],
+        "interventions": [
+          {
+            "action": "Monitorear temperatura y signos de infección cada 8 h",
+            "rationale": "Detección temprana permite intervención oportuna"
+          },
+          {
+            "action": "Mantener técnica aséptica al manipular drenajes y curaciones",
+            "rationale": "Previene colonización bacteriana"
+          },
+          {
+            "action": "Evaluar sitio quirúrgico: enrojecimiento, calor, exudado",
+            "rationale": "Identifica complicaciones locales rápidamente"
+          },
+          {
+            "action": "Fomentar higiene de manos del paciente y visitantes",
+            "rationale": "Reduce transmisión de microorganismos"
+          },
+          {
+            "action": "Educar al paciente sobre signos de infección y cuándo buscar ayuda",
+            "rationale": "Empodera al paciente para reportar cambios tempranos"
+          }
+        ]
+      }
+    ]
+  },
+  "en": {
+    "term": "Breast cancer (BC)",
+    "aliases": [
+      "breast cancer",
+      "mammary cancer",
+      "mammary tumor",
+      "carcinoma of the breast",
+      "cancer mama"
+    ],
+    "summary": "Malignant neoplasm originating in breast tissue that may spread to lymph nodes and distant sites. Lymphatic spread is the most common route of regional metastasis.",
+    "key_points": [
+      "Most common cancer in women; second most common in the U.S.",
+      "Axillary lymph node spread predicts stage and prognosis",
+      "Hormonal factors, age >40, family history, BRCA mutations",
+      "Multimodal treatment: surgery, chemotherapy, radiation, hormonal therapy"
+    ],
+    "sections": {
+      "pathophysiology": [
+        "Breast epithelial cells acquire mutations that alter proliferation/apoptosis",
+        "Formation of an in situ tumor that can invade the basement membrane",
+        "Invasion into stroma allows access to lymphatic vessels",
+        "Tumor cells migrate to axillary nodes via lymphatics",
+        "Systemic metastasis occurs when cells enter the bloodstream"
+      ],
+      "risk_factors": [
+        "Age >40, late menopause",
+        "Family history of breast cancer or BRCA1/2 mutations",
+        "Prolonged estrogen exposure (hormonal therapy, obesity)",
+        "Prior thoracic radiation",
+        "Alcohol consumption >2 drinks/day"
+      ],
+      "signs_symptoms": [
+        "Painless palpable mass, irregular hardness",
+        "Skin changes: retraction, edema (inflammatory breast cancer)",
+        "Blood‑tinged nipple discharge",
+        "Axillary lymphadenopathy, painful or painless",
+        "Weight loss, fatigue, night fever in advanced stages"
+      ],
+      "diagnostics": [
+        "Mammography: microcalcifications or spiculated mass",
+        "Breast ultrasound: distinguishes solid vs cystic nodule",
+        "Biopsy with histologic study (histologic type, grade)",
+        "Axillary ultrasound/CT for N staging",
+        "Tumor markers: CA 15‑3, CEA (elevated in advanced disease)"
+      ],
+      "treatment": [
+        "Surgery (lumpectomy or mastectomy) with lymph node assessment",
+        "Neoadjuvant or adjuvant chemotherapy (e.g., doxorubicin, paclitaxel)",
+        "Post‑operative chest radiation for local control",
+        "Hormonal therapy (tamoxifen, aromatase inhibitors) if hormone receptor positive",
+        "Targeted therapy (trastuzumab) if HER2 positive"
+      ],
+      "complications": [
+        "Ipsilateral arm lymphedema",
+        "Surgical wound infection",
+        "Body image changes and self‑esteem issues",
+        "Bone, lung, liver metastases",
+        "Chemotherapy toxicity (myelosuppression, nausea)"
+      ],
+      "nursing_care": [
+        "Assess mass, size (cm), consistency, mobility",
+        "Monitor vital signs, temperature, pain (0‑10 scale)",
+        "Observe axillary nodes: size, tenderness, edema",
+        "Care postoperative wound: drainage, asepsis",
+        "Educate on range‑of‑motion exercises to prevent lymphedema"
+      ],
+      "patient_teaching": [
+        "Monthly breast self‑examination and report changes"
+      ]
+    },
+    "care_plans": [
+      {
+        "diagnosis": "Chronic pain",
+        "type": "actual",
+        "related_to": [
+          "Invasive tumor",
+          "Breast surgery",
+          "Radiation therapy"
+        ],
+        "evidenced_by": [
+          "Reports pain >3 months",
+          "Pain scale ≥4/10",
+          "Use of opioid analgesics"
+        ],
+        "outcomes": [
+          "Pain control: score ≤3 on 0‑10 scale",
+          "Participation in self‑care activities without limitation"
+        ],
+        "interventions": [
+          {
+            "action": "Assess pain every 4 h using numeric scale",
+            "rationale": "Allows adjustment of analgesia and detection of pain increase"
+          },
+          {
+            "action": "Administer analgesics per prescription and evaluate response",
+            "rationale": "Pain relief improves mobility and quality of life"
+          },
+          {
+            "action": "Apply relaxation techniques and local heat therapy",
+            "rationale": "Non‑pharmacologic methods reduce pain perception"
+          },
+          {
+            "action": "Teach patient correct use of PCA or rescue analgesics",
+            "rationale": "Facilitates self‑control of pain and prevents overdose"
+          },
+          {
+            "action": "Promote comfortable positioning and change posture every 2 h",
+            "rationale": "Reduces pressure on operated area and alleviates pain"
+          }
+        ]
+      },
+      {
+        "diagnosis": "Risk for infection",
+        "type": "risk",
+        "related_to": [
+          "Chemotherapy‑induced immunosuppression",
+          "Surgical incision",
+          "Lymphedema"
+        ],
+        "evidenced_by": [],
+        "outcomes": [
+          "No signs of infection: temperature <37.5 °C, no erythema",
+          "Skin and wound integrity maintained without drainage"
+        ],
+        "interventions": [
+          {
+            "action": "Monitor temperature and infection signs every 8 h",
+            "rationale": "Early detection allows timely intervention"
+          },
+          {
+            "action": "Maintain aseptic technique when handling drains and dressings",
+            "rationale": "Prevents bacterial colonization"
+          },
+          {
+            "action": "Evaluate surgical site: redness, warmth, drainage",
+            "rationale": "Identifies local complications quickly"
+          },
+          {
+            "action": "Encourage hand hygiene for patient and visitors",
+            "rationale": "Reduces microorganism transmission"
+          },
+          {
+            "action": "Educate patient on infection signs and when to seek help",
+            "rationale": "Empowers patient to report early changes"
+          }
+        ]
+      }
+    ]
+  },
+  "related": [
+    "lymphatic-metastasis",
+    "mastectomy",
+    "chemotherapy",
+    "hormone-therapy",
+    "radiation-therapy"
+  ],
+  "sources": [
+    {
+      "name": "MedlinePlus: Breast Cancer",
+      "publisher": "National Library of Medicine",
+      "url": "https://medlineplus.gov/breastcancer.html",
+      "lang": "en"
+    },
+    {
+      "name": "Clinical Nursing Skills: Breast and Lymphatic System",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/clinical-nursing-skills/pages/23-4-breast-and-lymphatic-system",
+      "lang": "en",
+      "license": {
+        "name": "CC BY-NC-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+      }
+    },
+    {
+      "name": "Clinical Nursing Skills: Factors Affecting Skin Integrity",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/clinical-nursing-skills/pages/21-2-factors-affecting-skin-integrity",
+      "lang": "en",
+      "license": {
+        "name": "CC BY-NC-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+      }
+    }
+  ],
+  "ai_drafted": true,
+  "verified": false,
+  "updated": "2026-12-21",
+  "factcheck": {
+    "checked": "2026-12-21",
+    "model": "qwen/qwen3.8-27b",
+    "counts": {
+      "supported": 6,
+      "not_found": 33,
+      "contradicted": 3,
+      "total": 42
+    },
+    "claims": {
+      "summary.0": {
+        "status": "supported",
+        "quote": "Cancerous cells that arise within the breast tissue are easily carried through the lymphatic system into nearby lymph nodes as well as other distant sites through metastasis.",
+        "source": 1
+      },
+      "summary.1": {
+        "status": "not_found"
+      },
+      "key_points.0": {
+        "status": "contradicted",
+        "quote": "Breast cancer is the second most common type of cancer in women in the United States.",
+        "source": 0
+      },
+      "key_points.1": {
+        "status": "not_found"
+      },
+      "key_points.2": {
+        "status": "contradicted",
+        "quote": "During the interview, the nurse should make note of any risk factors for breast cancer including age over 50, family or personal history of breast or ovarian cancer, known genetic mutations (e.g., BRCA1 or BRCA2), early onset (before age 12) menstruation and/or late menopause (after age 55), first pregnancy after age 30 and/or not breastfeeding, alcohol use, sedentary lifestyle, having a higher weight, and history of or currently using hormone re",
+        "source": 1
+      },
+      "key_points.3": {
+        "status": "supported",
+        "quote": "Treatments for breast cancer include: Surgery such as A mastectomy , which removes the whole breast A lumpectomy to remove the cancer and some normal tissue around it, but not the breast itself Radiation therapy Chemotherapy Hormone therapy, which blocks cancer cells from getting the hormones they need to grow Targeted therapy, which uses drugs or other substances that attack specific cancer cells with less harm to normal cells Immunotherapy Can",
+        "source": 0
+      },
+      "sections.pathophysiology.0": {
+        "status": "not_found"
+      },
+      "sections.pathophysiology.1": {
+        "status": "not_found"
+      },
+      "sections.pathophysiology.2": {
+        "status": "not_found"
+      },
+      "sections.pathophysiology.3": {
+        "status": "not_found"
+      },
+      "sections.pathophysiology.4": {
+        "status": "not_found"
+      },
+      "sections.risk_factors.0": {
+        "status": "contradicted",
+        "quote": "During the interview, the nurse should make note of any risk factors for breast cancer including age over 50, family or personal history of breast or ovarian cancer, known genetic mutations (e.g., BRCA1 or BRCA2), early onset (before age 12) menstruation and/or late menopause (after age 55), first pregnancy after age 30 and/or not breastfeeding, alcohol use, sedentary lifestyle, having a higher weight, and history of or currently using hormone re",
+        "source": 1
+      },
+      "sections.risk_factors.1": {
+        "status": "supported",
+        "quote": "During the interview, the nurse should make note of any risk factors for breast cancer including age over 50, family or personal history of breast or ovarian cancer, known genetic mutations (e.g., BRCA1 or BRCA2), early onset (before age 12) menstruation and/or late menopause (after age 55), first pregnancy after age 30 and/or not breastfeeding, alcohol use, sedentary lifestyle, having a higher weight, and history of or currently using hormone re",
+        "source": 1
+      },
+      "sections.risk_factors.2": {
+        "status": "not_found"
+      },
+      "sections.risk_factors.3": {
+        "status": "not_found"
+      },
+      "sections.risk_factors.4": {
+        "status": "not_found"
+      },
+      "sections.signs_symptoms.0": {
+        "status": "not_found"
+      },
+      "sections.signs_symptoms.1": {
+        "status": "supported",
+        "quote": "Abnormal asymmetric findings during inspection of the breasts include the following: variations in breast size (note that this can be normal in many cases) skin color changes skin “dimpling” (skin looks like an orange peel) or retractions ( Figure 23.18 ) spontaneous nipple discharge obvious mass (note that these are not usually visible without palpation unless they are large) rash around the nipple or areola sunken nipple Figure 23.18 The right",
+        "source": 1
+      },
+      "sections.signs_symptoms.2": {
+        "status": "supported",
+        "quote": "The discharge might happen suddenly, be bloody, or happen in only one breast.",
+        "source": 0
+      },
+      "sections.signs_symptoms.3": {
+        "status": "not_found"
+      },
+      "sections.signs_symptoms.4": {
+        "status": "not_found"
+      },
+      "sections.diagnostics.0": {
+        "status": "not_found"
+      },
+      "sections.diagnostics.1": {
+        "status": "not_found"
+      },
+      "sections.diagnostics.2": {
+        "status": "not_found"
+      },
+      "sections.diagnostics.3": {
+        "status": "not_found"
+      },
+      "sections.diagnostics.4": {
+        "status": "not_found"
+      },
+      "sections.treatment.0": {
+        "status": "not_found"
+      },
+      "sections.treatment.1": {
+        "status": "not_found"
+      },
+      "sections.treatment.2": {
+        "status": "not_found"
+      },
+      "sections.treatment.3": {
+        "status": "not_found"
+      },
+      "sections.treatment.4": {
+        "status": "not_found"
+      },
+      "sections.complications.0": {
+        "status": "not_found"
+      },
+      "sections.complications.1": {
+        "status": "not_found"
+      },
+      "sections.complications.2": {
+        "status": "not_found"
+      },
+      "sections.complications.3": {
+        "status": "not_found"
+      },
+      "sections.complications.4": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.0": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.1": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.2": {
+        "status": "supported",
+        "quote": "Any swelling or tenderness of the lymph nodes should be documented and reported to the provider so that further investigation can be conducted.",
+        "source": 1
+      },
+      "sections.nursing_care.3": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.4": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.0": {
+        "status": "not_found"
+      }
+    }
+  }
+}

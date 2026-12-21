@@ -1,0 +1,476 @@
+{
+  "id": "tumor-invasion",
+  "category": "conditions",
+  "areas": [],
+  "es": {
+    "term": "Invasión tumoral (IT)",
+    "aliases": [
+      "invasion tumoral",
+      "tumor invasivo",
+      "cancer invasivo",
+      "metastasis",
+      "crecimiento tumoral"
+    ],
+    "summary": "Crecimiento de células cancerosas que invade tejido adyacente y puede comprometer estructuras cerebrales u orgánicas.",
+    "key_points": [
+      "Compromete la integridad de tejidos circundantes",
+      "Puede causar edema y aumento de la presión intracraneal",
+      "El diagnóstico se basa en imagenología y biopsia histológica",
+      "El tratamiento combina cirugía, radiación y quimioterapia"
+    ],
+    "sections": {
+      "pathophysiology": [
+        "Células neoplásicas proliferan sin control",
+        "Se rompen la membrana basal y la matriz extracelular",
+        "Infiltran vasos sanguíneos y linfáticos facilitando diseminación",
+        "Inducen angiogénesis para sostener el crecimiento"
+      ],
+      "risk_factors": [
+        "Exposición a radiación ionizante",
+        "Historia familiar de cáncer",
+        "Mutaciones genéticas (p. ej., TP53, EGFR)",
+        "Tabaquismo y consumo de alcohol"
+      ],
+      "signs_symptoms": [
+        "Dolor de cabeza persistente o progresivo",
+        "Cambios neurológicos: déficit motor, alteración del habla",
+        "Náuseas y vómitos sin causa gastrointestinal",
+        "Síntomas focales según la zona invasiva"
+      ],
+      "diagnostics": [
+        "TC o RM cerebral con contraste: masa con realce irregular",
+        "Biopsia quirúrgica: confirmación histológica y grado tumoral",
+        "Estudios de laboratorio: glucosa, electrolitos, función hepática antes de quimioterapia",
+        "Pruebas de función renal para ajustar quimioterapia"
+      ],
+      "treatment": [
+        "Resección quirúrgica cuando es posible",
+        "Radioterapia externa o braquiterapia",
+        "Quimioterapia sistémica (temozolida, cisplatino, doxorrubicina)",
+        "Terapias dirigidas (trastuzumab, erlotinib)",
+        "Inmunoterapia (nivolumab)"
+      ],
+      "complications": [
+        "Edema cerebral y aumento de la presión intracraneal",
+        "Hernia cerebral transtentorial",
+        "Déficits neurológicos permanentes",
+        "Metástasis a otros órganos"
+      ],
+      "nursing_care": [
+        "Evaluar nivel de conciencia y escala de Glasgow cada 2 h",
+        "Monitorear presión arterial, frecuencia respiratoria y signos de ICP (pupilas, vómitos)",
+        "Administrar dexametasona para reducir edema cerebral",
+        "Mantener cabeza elevada 30° y evitar maniobras que aumenten ICP",
+        "Controlar dolor con analgésicos opioides y no opioides"
+      ],
+      "patient_teaching": [
+        "Informar signos de aumento de ICP: visión borrosa, vómitos, somnolencia",
+        "Enseñar la importancia de la adherencia al esquema de quimioterapia",
+        "Explicar cuidados postoperatorios: higiene de la herida, evitar esfuerzos"
+      ]
+    },
+    "care_plans": [
+      {
+        "diagnosis": "Riesgo de perfusión tisular cerebral ineficaz",
+        "type": "risk",
+        "related_to": [
+          "Aumento de la presión intracraneal",
+          "Edema cerebral",
+          "Tumor invasivo"
+        ],
+        "evidenced_by": [],
+        "outcomes": [
+          "Perfusión cerebral adecuada: mantener presión arterial media ≥ 65 mmHg",
+          "Estado de conciencia estable: Glasgow ≥ 13"
+        ],
+        "interventions": [
+          {
+            "action": "Monitorear presión arterial y MAP cada hora",
+            "rationale": "Detectar hipotensión que pueda comprometer la perfusión cerebral"
+          },
+          {
+            "action": "Elevar la cabecera de la cama a 30°",
+            "rationale": "Facilita el retorno venoso y reduce la presión intracraneal"
+          },
+          {
+            "action": "Administrar dexametasona según prescripción",
+            "rationale": "Disminuye el edema y mejora la perfusión"
+          },
+          {
+            "action": "Evaluar nivel de conciencia y pupilas cada 2 h",
+            "rationale": "Identificar deterioro neurológico precozmente"
+          },
+          {
+            "action": "Mantener hidratación adecuada, evitando hipervolemia",
+            "rationale": "Previene aumento de la presión intracraneal"
+          }
+        ]
+      },
+      {
+        "diagnosis": "Intolerancia a la actividad",
+        "type": "actual",
+        "related_to": [
+          "Fatiga",
+          "Debilidad muscular por enfermedad y tratamiento"
+        ],
+        "evidenced_by": [
+          "Cansancio al realizar actividades de la vida diaria",
+          "Disminución de la tolerancia al ejercicio"
+        ],
+        "outcomes": [
+          "Capacidad para realizar ADL con mínima fatiga: <2 min de descanso por actividad",
+          "Nivel de energía reportado ≥ 7/10 en escala de 0‑10"
+        ],
+        "interventions": [
+          {
+            "action": "Planificar actividades en bloques de 10‑15 min con descansos",
+            "rationale": "Permite conservar energía y evitar sobrecarga"
+          },
+          {
+            "action": "Evaluar nivel de energía y fatiga cada turno usando escala de Likert",
+            "rationale": "Monitorea progreso y ajusta el plan de cuidados"
+          },
+          {
+            "action": "Promover técnicas de conservación de energía (sentarse al vestirse, usar ayudas)",
+            "rationale": "Reduce el gasto energético durante ADL"
+          },
+          {
+            "action": "Coordinar con fisioterapia para iniciar ejercicios de bajo impacto",
+            "rationale": "Mejora la resistencia sin provocar agotamiento"
+          },
+          {
+            "action": "Educar al paciente sobre la importancia de la nutrición adecuada y descanso nocturno",
+            "rationale": "Apoya la recuperación y disminuye la fatiga"
+          }
+        ]
+      }
+    ]
+  },
+  "en": {
+    "term": "Tumor invasion (TI)",
+    "aliases": [
+      "tumor invasion",
+      "invasive tumor",
+      "invasive cancer",
+      "metastasis",
+      "tumor growth"
+    ],
+    "summary": "Growth of cancerous cells that invade adjacent tissue and may compromise cerebral or organ structures.",
+    "key_points": [
+      "Compromises integrity of surrounding tissues",
+      "Can cause edema and increased intracranial pressure",
+      "Diagnosis is based on imaging and histologic biopsy",
+      "Treatment combines surgery, radiation, and chemotherapy"
+    ],
+    "sections": {
+      "pathophysiology": [
+        "Neoplastic cells proliferate uncontrollably",
+        "They break the basement membrane and extracellular matrix",
+        "They infiltrate blood vessels and lymphatics facilitating dissemination",
+        "They induce angiogenesis to sustain growth"
+      ],
+      "risk_factors": [
+        "Exposure to ionizing radiation",
+        "Family history of cancer",
+        "Genetic mutations (e.g., TP53, EGFR)",
+        "Smoking and alcohol consumption"
+      ],
+      "signs_symptoms": [
+        "Persistent or progressive headache",
+        "Neurologic changes: motor deficit, speech alteration",
+        "Nausea and vomiting without gastrointestinal cause",
+        "Focal symptoms depending on invasive area"
+      ],
+      "diagnostics": [
+        "CT or MRI brain with contrast: irregularly enhancing mass",
+        "Surgical biopsy: histologic confirmation and tumor grade",
+        "Laboratory studies: glucose, electrolytes, liver function before chemotherapy",
+        "Renal function tests to adjust chemotherapy"
+      ],
+      "treatment": [
+        "Surgical resection when possible",
+        "External beam radiation or brachytherapy",
+        "Systemic chemotherapy (temozolomide, cisplatin, doxorubicin)",
+        "Targeted therapies (trastuzumab, erlotinib)",
+        "Immunotherapy (nivolumab)"
+      ],
+      "complications": [
+        "Cerebral edema and increased intracranial pressure",
+        "Transtentorial brain herniation",
+        "Permanent neurologic deficits",
+        "Metastasis to other organs"
+      ],
+      "nursing_care": [
+        "Assess level of consciousness and Glasgow scale every 2 h",
+        "Monitor blood pressure, respiratory rate, and signs of ICP (pupils, vomiting)",
+        "Administer dexamethasone to reduce cerebral edema",
+        "Keep head elevated 30° and avoid maneuvers that increase ICP",
+        "Control pain with opioid and non‑opioid analgesics"
+      ],
+      "patient_teaching": [
+        "Inform about signs of increased ICP: blurred vision, vomiting, drowsiness",
+        "Teach importance of adherence to chemotherapy schedule",
+        "Explain postoperative care: wound hygiene, avoid exertion"
+      ]
+    },
+    "care_plans": [
+      {
+        "diagnosis": "Risk for ineffective cerebral tissue perfusion",
+        "type": "risk",
+        "related_to": [
+          "Increased intracranial pressure",
+          "Cerebral edema",
+          "Invasive tumor"
+        ],
+        "evidenced_by": [],
+        "outcomes": [
+          "Adequate cerebral perfusion: maintain mean arterial pressure ≥ 65 mmHg",
+          "Stable level of consciousness: Glasgow ≥ 13"
+        ],
+        "interventions": [
+          {
+            "action": "Monitor blood pressure and MAP hourly",
+            "rationale": "Detect hypotension that may compromise cerebral perfusion"
+          },
+          {
+            "action": "Elevate bed head to 30°",
+            "rationale": "Facilitates venous return and reduces intracranial pressure"
+          },
+          {
+            "action": "Administer dexamethasone as prescribed",
+            "rationale": "Reduces edema and improves perfusion"
+          },
+          {
+            "action": "Assess level of consciousness and pupils every 2 h",
+            "rationale": "Identify early neurologic deterioration"
+          },
+          {
+            "action": "Maintain adequate hydration, avoiding hypervolemia",
+            "rationale": "Prevents increase in intracranial pressure"
+          }
+        ]
+      },
+      {
+        "diagnosis": "Activity intolerance",
+        "type": "actual",
+        "related_to": [
+          "Fatigue",
+          "Muscle weakness due to disease and treatment"
+        ],
+        "evidenced_by": [
+          "Fatigue during activities of daily living",
+          "Reduced exercise tolerance"
+        ],
+        "outcomes": [
+          "Ability to perform ADL with minimal fatigue: <2 min rest per activity",
+          "Reported energy level ≥ 7/10 on 0‑10 scale"
+        ],
+        "interventions": [
+          {
+            "action": "Plan activities in 10‑15 min blocks with rest periods",
+            "rationale": "Conserves energy and avoids overload"
+          },
+          {
+            "action": "Assess energy level and fatigue each shift using Likert scale",
+            "rationale": "Monitor progress and adjust care plan"
+          },
+          {
+            "action": "Promote energy conservation techniques (sit while dressing, use aids)",
+            "rationale": "Reduce energy expenditure during ADL"
+          },
+          {
+            "action": "Coordinate with physical therapy to initiate low‑impact exercises",
+            "rationale": "Improve endurance without causing exhaustion"
+          },
+          {
+            "action": "Educate patient on importance of adequate nutrition and nighttime rest",
+            "rationale": "Supports recovery and reduces fatigue"
+          }
+        ]
+      }
+    ]
+  },
+  "related": [
+    "brain-tumor",
+    "edema-cerebral",
+    "intracranial-pressure",
+    "chemotherapy"
+  ],
+  "sources": [
+    {
+      "name": "Medical-Surgical Nursing: Acute Disorders of the Nervous System",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/medical-surgical-nursing/pages/17-2-acute-disorders-of-the-nervous-system",
+      "lang": "en",
+      "license": {
+        "name": "CC BY-NC-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+      }
+    },
+    {
+      "name": "Maternal-Newborn Nursing: Cancer of the Breast",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/maternal-newborn-nursing/pages/8-2-cancer-of-the-breast",
+      "lang": "en",
+      "license": {
+        "name": "CC BY-NC-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+      }
+    }
+  ],
+  "ai_drafted": true,
+  "verified": false,
+  "updated": "2026-12-21",
+  "factcheck": {
+    "checked": "2026-12-21",
+    "model": "qwen/qwen3.8-27b",
+    "counts": {
+      "supported": 13,
+      "not_found": 25,
+      "contradicted": 0,
+      "total": 38
+    },
+    "claims": {
+      "summary.0": {
+        "status": "not_found"
+      },
+      "key_points.0": {
+        "status": "supported",
+        "quote": "They also outgrow their own vasculature and sometimes develop new vasculature, while releasing toxins to surrounding tissues.",
+        "source": 0
+      },
+      "key_points.1": {
+        "status": "not_found"
+      },
+      "key_points.2": {
+        "status": "supported",
+        "quote": "The core needle biopsy procedure removes a small sample of cells from an unidentified lesion so that the cells can undergo histologic evaluation.",
+        "source": 1
+      },
+      "key_points.3": {
+        "status": "supported",
+        "quote": "The many options for treatment include surgery, chemotherapy , radiation, hormonal therapy, and other types of medications.",
+        "source": 1
+      },
+      "sections.pathophysiology.0": {
+        "status": "not_found"
+      },
+      "sections.pathophysiology.1": {
+        "status": "not_found"
+      },
+      "sections.pathophysiology.2": {
+        "status": "not_found"
+      },
+      "sections.pathophysiology.3": {
+        "status": "supported",
+        "quote": "Medical professionals are not certain what causes brain tumors, but typically, brain tumors result in genetic and molecular alterations, abnormal cell proliferation, angiogenesis (the formation of new blood vessels), infiltration and compression of normal body tissues, obstruction of CSF flow, and abnormal immune response.",
+        "source": 0
+      },
+      "sections.risk_factors.0": {
+        "status": "supported",
+        "quote": "This history should identify whether patients could be at risk for a brain tumor because of factors such as obesity, age, family history, and certain radiation exposure.",
+        "source": 0
+      },
+      "sections.risk_factors.1": {
+        "status": "supported",
+        "quote": "Transgender persons with a family history of breast cancer should be offered genetic testing to evaluate their risks.",
+        "source": 1
+      },
+      "sections.risk_factors.2": {
+        "status": "supported",
+        "quote": "The most well-known genetic mutations associated with an increased risk of breast cancer occur in the BRCA1 and BRCA2 genes, though other mutations in the PALB2 , CHEK2 , ATM , CDH1 , PTEN , and TP53 genes are also associated with an increased risk of breast cancer (American Cancer Society, 2021d).",
+        "source": 1
+      },
+      "sections.risk_factors.3": {
+        "status": "supported",
+        "quote": "Table 8.3 presents both types of risk factors specific to breast cancer.",
+        "source": 1
+      },
+      "sections.signs_symptoms.0": {
+        "status": "not_found"
+      },
+      "sections.signs_symptoms.1": {
+        "status": "supported",
+        "quote": "Changes in motor functions, reflexes, speech, and nerve functioning may be cues of GBS.",
+        "source": 0
+      },
+      "sections.signs_symptoms.2": {
+        "status": "not_found"
+      },
+      "sections.signs_symptoms.3": {
+        "status": "not_found"
+      },
+      "sections.diagnostics.0": {
+        "status": "not_found"
+      },
+      "sections.diagnostics.1": {
+        "status": "not_found"
+      },
+      "sections.diagnostics.2": {
+        "status": "not_found"
+      },
+      "sections.diagnostics.3": {
+        "status": "not_found"
+      },
+      "sections.treatment.0": {
+        "status": "supported",
+        "quote": "The desired outcomes for patients with brain tumors include the successful removal of brain tumors if possible.",
+        "source": 0
+      },
+      "sections.treatment.1": {
+        "status": "supported",
+        "quote": "There are two main types of radiation therapy for breast cancer: external beam radiation therapy and brachytherapy.",
+        "source": 1
+      },
+      "sections.treatment.2": {
+        "status": "not_found"
+      },
+      "sections.treatment.3": {
+        "status": "not_found"
+      },
+      "sections.treatment.4": {
+        "status": "not_found"
+      },
+      "sections.complications.0": {
+        "status": "not_found"
+      },
+      "sections.complications.1": {
+        "status": "not_found"
+      },
+      "sections.complications.2": {
+        "status": "supported",
+        "quote": "If the treatment is not prompt, the patient is at risk for long-term issues, such as permanent nerve damage or hearing loss.",
+        "source": 0
+      },
+      "sections.complications.3": {
+        "status": "supported",
+        "quote": "The patient is assigned a clinical stage, which informs prognosis and treatment decisions.",
+        "source": 1
+      },
+      "sections.nursing_care.0": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.1": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.2": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.3": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.4": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.0": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.1": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.2": {
+        "status": "not_found"
+      }
+    }
+  }
+}
