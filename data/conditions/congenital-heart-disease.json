@@ -1,0 +1,482 @@
+{
+  "id": "congenital-heart-disease",
+  "category": "conditions",
+  "areas": [],
+  "es": {
+    "term": "Defecto cardíaco congénito (DCC)",
+    "aliases": [
+      "defecto cardíaco congénito",
+      "cardiopatía congénita",
+      "malformación cardíaca",
+      "dcc",
+      "defecto congénito"
+    ],
+    "summary": "Anomalías estructurales del corazón presentes al nacer que alteran el flujo sanguíneo. Pueden variar desde lesiones leves sin síntomas hasta defectos críticos que requieren cirugía en el primer año de vida.",
+    "key_points": [
+      "Es la anomalía cardíaca más frecuente al nacer",
+      "Puede producir shunts izquierda‑derecha, derecha‑izquierda o ambas vías",
+      "Los síntomas dependen del tipo y la magnitud del shunt",
+      "El diagnóstico temprano permite intervenciones quirúrgicas o paliativas",
+      "El manejo incluye control de la insuficiencia cardíaca y prevención de complicaciones"
+    ],
+    "sections": {
+      "pathophysiology": [
+        "Fallo en la formación del tabique o válvulas durante la organogénesis fetal",
+        "Los shunts pueden generar sobrecarga de volumen o presión en cavidades específicas",
+        "La sobrecarga provoca hipertrofia miocárdica y posible insuficiencia cardíaca",
+        "En shunts derecha‑izquierda la sangre desoxigenada ingresa a la circulación sistémica provocando cianosis"
+      ],
+      "risk_factors": [
+        "Historia familiar de cardiopatías congénitas",
+        "Exposición materna a teratógenos (alcohol, fármacos, infecciones como rubéola)",
+        "Diabetes materna no controlada",
+        "Defectos cromosómicos (ej. síndrome de Down)",
+        "Hipoxia materna prolongada"
+      ],
+      "signs_symptoms": [
+        "Cianosis que empeora con el llanto o el esfuerzo",
+        "Soplo cardíaco audible en la auscultación",
+        "Taquipnea, dificultad respiratoria y fatiga al alimentarse",
+        "Retraso en el aumento de peso y crecimiento"
+      ],
+      "diagnostics": [
+        "Ecocardiografía fetal o posnatal: confirma tipo y gravedad del defecto",
+        "Radiografía de tórax: cardiomegalia o congestión pulmonar",
+        "Oximetría de pulso: saturación <90% en shunts derecha‑izquierda",
+        "Gasometría arterial: PaO2 disminuida en casos cianóticos"
+      ],
+      "treatment": [
+        "Prostaglandina E1 (alprostadil) para mantener conductancia del conducto arterioso en ductus‑dependientes",
+        "Diuréticos de asa (furosemida) para controlar sobrecarga de volumen",
+        "IECA (enalapril) o betabloqueantes para reducir postcarga y mejorar función ventricular",
+        "Cirugía correctiva o procedimiento de catéter (p. ej., cierre de ASD, reparación de tetralogía)",
+        "Cuidados postoperatorios: monitorización hemodinámica y soporte respiratorio"
+      ],
+      "complications": [
+        "Insuficiencia cardíaca congestiva",
+        "Hipertensión pulmonar persistente",
+        "Crecimiento y desarrollo retrasado",
+        "Endocarditis infecciosa",
+        "Arritmias"
+      ],
+      "nursing_care": [
+        "Evaluar cianosis, tono, frecuencia respiratoria y saturación de O2 cada 2‑4 h",
+        "Monitorear signos de sobrecarga de volumen: edema, aumento de peso, ingurgitación yugular",
+        "Registrar soplos y cambios hemodinámicos en la hoja de observación",
+        "Mantener vía intravenosa para prostaglandinas o diuréticos según indicación",
+        "Preparar al bebé para pruebas diagnósticas (ecocardiograma, rayos X)"
+      ],
+      "patient_teaching": [
+        "Explicar a los padres la importancia de la adherencia a medicamentos (p. ej., diuréticos)",
+        "Enseñar signos de alarma: aumento de cianosis, dificultad para alimentarse, edema",
+        "Instruir sobre control de peso y visitas regulares al cardiólogo pediátrico",
+        "Orientar sobre la necesidad de profilaxis antibiótica antes de procedimientos dentales o invasivos"
+      ]
+    },
+    "care_plans": [
+      {
+        "diagnosis": "Intolerancia a la actividad",
+        "type": "actual",
+        "related_to": [],
+        "evidenced_by": [
+          "Disnea al alimentarse",
+          "Fatiga y letargo tras esfuerzos leves",
+          "Taquipnea y cianosis con el llanto"
+        ],
+        "outcomes": [
+          "Mantendrá nivel de actividad tolerado sin signos de intolerancia durante 48 h",
+          "Mantendrá saturación de pulso ≥ 92 % durante la alimentación"
+        ],
+        "interventions": [
+          {
+            "action": "Evaluar frecuencia respiratoria y saturación de pulso antes, durante y después de la alimentación",
+            "rationale": "Detecta precozmente deterioro de la oxigenación y necesidad de intervención"
+          },
+          {
+            "action": "Administrar diurético según prescripción y registrar volumen de orina",
+            "rationale": "Reduce sobrecarga de volumen y mejora la tolerancia al esfuerzo"
+          },
+          {
+            "action": "Posicionar al recién nacido semi‑sentado o en posición de Fowler para facilitar la expansión pulmonar",
+            "rationale": "Optimiza la ventilación y disminuye el trabajo respiratorio"
+          },
+          {
+            "action": "Educar a los padres sobre técnicas de alimentación lenta y pausas frecuentes",
+            "rationale": "Previene la fatiga y la hipoxia durante la toma"
+          }
+        ]
+      },
+      {
+        "diagnosis": "Riesgo de perfusión tisular cerebral ineficaz",
+        "type": "risk",
+        "related_to": [
+          "Shunt derecha‑izquierda con cianosis",
+          "Baja salida cardíaca y bajo gasto cardíaco"
+        ],
+        "evidenced_by": [],
+        "outcomes": [
+          "Mantendrá nivel de conciencia alerta y respuesta adecuada a estímulos durante la hospitalización",
+          "Mantendrá presión arterial media ≥ 60 mmHg y saturación ≥ 90 %"
+        ],
+        "interventions": [
+          {
+            "action": "Monitorear presión arterial invasiva o no invasiva cada 4 h y registrar tendencia",
+            "rationale": "Detecta hipotensión que compromete la perfusión cerebral"
+          },
+          {
+            "action": "Mantener hidratación adecuada y balance hídrico estricto",
+            "rationale": "Previene hipovolemia y asegura perfusión adecuada"
+          },
+          {
+            "action": "Aplicar medidas de control de temperatura para evitar hipertermia o hipotermia",
+            "rationale": "Las alteraciones térmicas aumentan el consumo de oxígeno cerebral"
+          },
+          {
+            "action": "Informar al equipo médico ante cualquier descenso de saturación < 90 % o cambios en nivel de conciencia",
+            "rationale": "Permite intervención temprana para restaurar la perfusión"
+          }
+        ]
+      }
+    ]
+  },
+  "en": {
+    "term": "Congenital heart defect (CHD)",
+    "aliases": [
+      "congenital heart defect",
+      "congenital heart disease",
+      "heart malformation",
+      "chd",
+      "congenital defect"
+    ],
+    "summary": "Structural heart anomalies present at birth that alter blood flow. They can range from mild asymptomatic lesions to critical defects requiring surgery in the first year of life.",
+    "key_points": [
+      "It is the most common cardiac anomaly at birth",
+      "It can produce left‑to‑right, right‑to‑left or bidirectional shunts",
+      "Symptoms depend on the type and magnitude of the shunt",
+      "Early diagnosis allows surgical or palliative interventions",
+      "Management includes heart failure control and complication prevention"
+    ],
+    "sections": {
+      "pathophysiology": [
+        "Failure of septum or valve formation during fetal organogenesis",
+        "Shunts can cause volume or pressure overload in specific chambers",
+        "Overload leads to myocardial hypertrophy and possible heart failure",
+        "In right‑to‑left shunts deoxygenated blood enters systemic circulation causing cyanosis"
+      ],
+      "risk_factors": [
+        "Family history of congenital heart disease",
+        "Maternal exposure to teratogens (alcohol, drugs, infections such as rubella)",
+        "Uncontrolled maternal diabetes",
+        "Chromosomal defects (e.g., Down syndrome)",
+        "Prolonged maternal hypoxia"
+      ],
+      "signs_symptoms": [
+        "Cyanosis worsened by crying or exertion",
+        "Heart murmur audible on auscultation",
+        "Tachypnea, respiratory distress and fatigue during feeding",
+        "Delayed weight gain and growth"
+      ],
+      "diagnostics": [
+        "Fetal or postnatal echocardiography: confirms type and severity of defect",
+        "Chest X‑ray: cardiomegaly or pulmonary congestion",
+        "Pulse oximetry: saturation <90% in right‑to‑left shunts",
+        "Arterial blood gas: decreased PaO2 in cyanotic cases"
+      ],
+      "treatment": [
+        "Prostaglandin E1 (alprostadil) to maintain ductus arteriosus patency in ductus‑dependent lesions",
+        "Loop diuretics (furosemide) to control volume overload",
+        "ACE inhibitors (enalapril) or beta‑blockers to reduce afterload and improve ventricular function",
+        "Corrective surgery or catheter procedure (e.g., ASD closure, tetralogy repair)",
+        "Post‑operative care: hemodynamic monitoring and respiratory support"
+      ],
+      "complications": [
+        "Congestive heart failure",
+        "Persistent pulmonary hypertension",
+        "Delayed growth and development",
+        "Infective endocarditis",
+        "Arrhythmias"
+      ],
+      "nursing_care": [
+        "Assess cyanosis, tone, respiratory rate and O2 saturation every 2‑4 h",
+        "Monitor signs of volume overload: edema, weight gain, jugular venous distention",
+        "Document murmurs and hemodynamic changes on observation sheet",
+        "Maintain IV access for prostaglandins or diuretics as ordered",
+        "Prepare infant for diagnostic tests (echo, X‑ray)"
+      ],
+      "patient_teaching": [
+        "Explain to parents the importance of medication adherence (e.g., diuretics)",
+        "Teach warning signs: increased cyanosis, feeding difficulty, edema",
+        "Instruct on weight monitoring and regular pediatric cardiology visits",
+        "Advise on need for antibiotic prophylaxis before dental or invasive procedures"
+      ]
+    },
+    "care_plans": [
+      {
+        "diagnosis": "Activity intolerance",
+        "type": "actual",
+        "related_to": [],
+        "evidenced_by": [
+          "Dyspnea during feeding",
+          "Fatigue and lethargy after mild exertion",
+          "Tachypnea and cyanosis with crying"
+        ],
+        "outcomes": [
+          "Maintain tolerated activity level without intolerance signs for 48 h",
+          "Maintain pulse oximetry saturation ≥ 92 % during feeding"
+        ],
+        "interventions": [
+          {
+            "action": "Assess respiratory rate and pulse oximetry before, during, and after feeding",
+            "rationale": "Detect early oxygenation decline and need for intervention"
+          },
+          {
+            "action": "Administer diuretic per prescription and record urine output",
+            "rationale": "Reduce volume overload and improve exercise tolerance"
+          },
+          {
+            "action": "Position newborn semi‑upright or in Fowler’s position to facilitate lung expansion",
+            "rationale": "Optimizes ventilation and reduces respiratory effort"
+          },
+          {
+            "action": "Educate parents on slow feeding techniques and frequent pauses",
+            "rationale": "Prevents fatigue and hypoxia during feeding"
+          }
+        ]
+      },
+      {
+        "diagnosis": "Risk for ineffective cerebral tissue perfusion",
+        "type": "risk",
+        "related_to": [
+          "Right‑to‑left shunt with cyanosis",
+          "Low cardiac output and low cardiac index"
+        ],
+        "evidenced_by": [],
+        "outcomes": [
+          "Maintain alert level of consciousness and appropriate response to stimuli during hospitalization",
+          "Maintain mean arterial pressure ≥ 60 mmHg and saturation ≥ 90 %"
+        ],
+        "interventions": [
+          {
+            "action": "Monitor invasive or non‑invasive blood pressure every 4 h and record trend",
+            "rationale": "Detect hypotension compromising cerebral perfusion"
+          },
+          {
+            "action": "Maintain adequate hydration and strict fluid balance",
+            "rationale": "Prevent hypovolemia and ensure adequate perfusion"
+          },
+          {
+            "action": "Apply temperature control measures to avoid hyperthermia or hypothermia",
+            "rationale": "Thermal changes increase cerebral oxygen consumption"
+          },
+          {
+            "action": "Notify medical team of any saturation drop < 90 % or changes in consciousness level",
+            "rationale": "Allows early intervention to restore perfusion"
+          }
+        ]
+      }
+    ]
+  },
+  "related": [
+    "heart-failure",
+    "pulmonary-hypertension",
+    "cyanosis"
+  ],
+  "sources": [
+    {
+      "name": "MedlinePlus: Congenital Heart Defects",
+      "publisher": "National Library of Medicine",
+      "url": "https://medlineplus.gov/congenitalheartdefects.html",
+      "lang": "en"
+    },
+    {
+      "name": "Maternal-Newborn Nursing: Congenital, Genetic, and Acquired Complications",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/maternal-newborn-nursing/pages/25-2-congenital-genetic-and-acquired-complications",
+      "lang": "en",
+      "license": {
+        "name": "CC BY-NC-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+      }
+    },
+    {
+      "name": "Maternal-Newborn Nursing: Preconception Conditions Affecting Pregnancy",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/maternal-newborn-nursing/pages/12-1-preconception-conditions-affecting-pregnancy",
+      "lang": "en",
+      "license": {
+        "name": "CC BY-NC-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+      }
+    }
+  ],
+  "ai_drafted": true,
+  "verified": false,
+  "updated": "2026-12-22",
+  "factcheck": {
+    "checked": "2026-12-22",
+    "model": "qwen/qwen3.8-27b",
+    "counts": {
+      "supported": 12,
+      "not_found": 30,
+      "contradicted": 1,
+      "total": 43
+    },
+    "claims": {
+      "summary.0": {
+        "status": "supported",
+        "quote": "Congenital heart disease is one of the most common birth anomalies affecting neonates and one of the most survivable because palliative surgical options and medical management have improved significantly over the past few decades.",
+        "source": 1
+      },
+      "summary.1": {
+        "status": "supported",
+        "quote": "Congenital heart defects can range from very mild problems that never need treatment to life-threatening problems at birth.",
+        "source": 0
+      },
+      "key_points.0": {
+        "status": "not_found"
+      },
+      "key_points.1": {
+        "status": "not_found"
+      },
+      "key_points.2": {
+        "status": "supported",
+        "quote": "The signs and symptoms are different, depending on the type and number of defects and how serious they are.",
+        "source": 0
+      },
+      "key_points.3": {
+        "status": "not_found"
+      },
+      "key_points.4": {
+        "status": "not_found"
+      },
+      "sections.pathophysiology.0": {
+        "status": "not_found"
+      },
+      "sections.pathophysiology.1": {
+        "status": "not_found"
+      },
+      "sections.pathophysiology.2": {
+        "status": "not_found"
+      },
+      "sections.pathophysiology.3": {
+        "status": "supported",
+        "quote": "Congenital cardiac defects can be divided into cyanotic lesions, those defects that shunt right to left (patients who have oxygen saturations less than 90 percent), and acyanotic lesions, defects that shunt left to right (expected oxygen saturations, 90 percent and above).",
+        "source": 1
+      },
+      "sections.risk_factors.0": {
+        "status": "supported",
+        "quote": "Your family history and genetics.",
+        "source": 0
+      },
+      "sections.risk_factors.1": {
+        "status": "not_found"
+      },
+      "sections.risk_factors.2": {
+        "status": "supported",
+        "quote": "Uncontrolled diabetes during pregnancy can lead to complications such as high blood pressure, premature birth, stillbirth, and birth defects.",
+        "source": 2
+      },
+      "sections.risk_factors.3": {
+        "status": "supported",
+        "quote": "Trisomy 21 Down syndrome (DS) , or Trisomy 21 , is the most commonly occurring chromosomal anomaly.",
+        "source": 1
+      },
+      "sections.risk_factors.4": {
+        "status": "not_found"
+      },
+      "sections.signs_symptoms.0": {
+        "status": "not_found"
+      },
+      "sections.signs_symptoms.1": {
+        "status": "supported",
+        "quote": "Heart murmur - an unusual sound between heartbeats.",
+        "source": 0
+      },
+      "sections.signs_symptoms.2": {
+        "status": "not_found"
+      },
+      "sections.signs_symptoms.3": {
+        "status": "not_found"
+      },
+      "sections.diagnostics.0": {
+        "status": "not_found"
+      },
+      "sections.diagnostics.1": {
+        "status": "not_found"
+      },
+      "sections.diagnostics.2": {
+        "status": "supported",
+        "quote": "Congenital cardiac defects can be divided into cyanotic lesions, those defects that shunt right to left (patients who have oxygen saturations less than 90 percent), and acyanotic lesions, defects that shunt left to right (expected oxygen saturations, 90 percent and above).",
+        "source": 1
+      },
+      "sections.diagnostics.3": {
+        "status": "not_found"
+      },
+      "sections.treatment.0": {
+        "status": "not_found"
+      },
+      "sections.treatment.1": {
+        "status": "not_found"
+      },
+      "sections.treatment.2": {
+        "status": "contradicted",
+        "quote": "First-line antihypertensive medications during pregnancy are nifedipine (Adalat) and labetalol (Trandate) , while other hypertensive agents such as angiotensin-converting enzyme (ACE) inhibitors and angiotensin receptor blockers are contraindicated because of teratogenic effects (ACOG, 2019a).",
+        "source": 2
+      },
+      "sections.treatment.3": {
+        "status": "not_found"
+      },
+      "sections.treatment.4": {
+        "status": "not_found"
+      },
+      "sections.complications.0": {
+        "status": "not_found"
+      },
+      "sections.complications.1": {
+        "status": "not_found"
+      },
+      "sections.complications.2": {
+        "status": "supported",
+        "quote": "Children with congenital heart defects are more likely to: Be smaller than other children Have problems or delays in mental, and emotional growth, and behavior, such as: Speech and language problems Attention deficit hyperactivity disorder (ADHD)",
+        "source": 0
+      },
+      "sections.complications.3": {
+        "status": "supported",
+        "quote": "People with congenital heart defects may develop other health conditions, including: Endocarditis - an infection of lining of the heart and valves Arrhythmia - a problem with the rate or rhythm of your h",
+        "source": 0
+      },
+      "sections.complications.4": {
+        "status": "supported",
+        "quote": "People with congenital heart defects may develop other health conditions, including: Endocarditis - an infection of lining of the heart and valves Arrhythmia - a problem with the rate or rhythm of your h",
+        "source": 0
+      },
+      "sections.nursing_care.0": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.1": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.2": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.3": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.4": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.0": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.1": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.2": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.3": {
+        "status": "not_found"
+      }
+    }
+  }
+}

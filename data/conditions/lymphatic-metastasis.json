@@ -1,0 +1,460 @@
+{
+  "id": "lymphatic-metastasis",
+  "category": "conditions",
+  "areas": [],
+  "es": {
+    "term": "Metástasis linfática (ML)",
+    "aliases": [
+      "metastasis linfatica",
+      "metastasis",
+      "linfadenopatia",
+      "cancer",
+      "diseminacion linfatica"
+    ],
+    "summary": "Diseminación de células tumorales a los ganglios linfáticos, indicando progresión del cáncer y peor pronóstico.",
+    "key_points": [
+      "Indica diseminación del tumor más allá del sitio primario",
+      "Se asocia con mayor estadio y menor supervivencia",
+      "Frecuente en cáncer de mama, pulmón y melanoma",
+      "Puede provocar linfedema y compromiso inmunológico",
+      "Influye en decisiones de tratamiento (cirugía, radioterapia, quimioterapia)"
+    ],
+    "sections": {
+      "pathophysiology": [
+        "Células malignas invaden vasos linfáticos del tumor primario",
+        "Migran a través de la linfa hacia los ganglios regionales",
+        "Se establecen en el tejido ganglionar y proliferan",
+        "Alteran la filtración linfática y pueden bloquear el flujo"
+      ],
+      "risk_factors": [
+        "Tipo histológico agresivo (por ejemplo, carcinoma infiltrante)",
+        "Tamaño tumoral >2 cm",
+        "Invasión vascular o linfática detectada en biopsia",
+        "Presencia de ganglios palpables en examen físico"
+      ],
+      "signs_symptoms": [
+        "Ganglios linfáticos aumentados, firmes y no dolorosos",
+        "Edema localizado (linfedema) en extremidad drenada",
+        "Dolor o sensación de pesadez en zona afectada",
+        "Síntomas sistémicos del cáncer subyacente (pérdida de peso, fatiga)"
+      ],
+      "diagnostics": [
+        "Ecografía o TC de zona para evaluar tamaño y características de ganglios",
+        "Biopsia de ganglio (punción fina o excisional) para confirmar metástasis",
+        "PET‑CT para detección de metástasis a distancia",
+        "Marcadores tumorales en sangre según origen (CEA, CA‑15‑3)"
+      ],
+      "treatment": [
+        "Cirugía de ganglios afectados (linfadenectomía)",
+        "Radioterapia dirigida a zona ganglionar",
+        "Quimioterapia sistémica según tipo de cáncer",
+        "Terapias dirigidas o inmunoterapia cuando están indicadas"
+      ],
+      "complications": [
+        "Linfedema crónico con riesgo de infección cutánea",
+        "Dolor neuropático post‑quirúrgico",
+        "Compromiso inmunológico y mayor susceptibilidad a infecciones",
+        "Recurrencia tumoral en zona ganglionar"
+      ],
+      "nursing_care": [
+        "Evaluar tamaño, consistencia y dolor de ganglios en cada visita",
+        "Monitorear signos de linfedema: aumento de circunferencia, piel tensa",
+        "Controlar temperatura y signos de infección (rubor, calor, fiebre)",
+        "Coordinar cuidados post‑operatorios: drenajes, analgesia, movilización temprana"
+      ],
+      "patient_teaching": [
+        "Enseñar técnica de auto‑examen de ganglios y reporte de cambios",
+        "Instruir sobre medidas de prevención del linfedema (ejercicio, elevación)",
+        "Explicar importancia de higiene de la piel y observación de signos de infección",
+        "Informar sobre el plan de tratamiento oncológico y posibles efectos secundarios"
+      ]
+    },
+    "care_plans": [
+      {
+        "diagnosis": "Riesgo de infección",
+        "type": "risk",
+        "related_to": [
+          "inmunosupresión por quimioterapia",
+          "alteración de la barrera cutánea por cirugía",
+          "presencia de ganglios comprometidos"
+        ],
+        "evidenced_by": [],
+        "outcomes": [
+          "Riesgo de infección reducido: No se presentan signos de infección en 48 h",
+          "Temperatura corporal mantenida ≤ 37.5 °C"
+        ],
+        "interventions": [
+          {
+            "action": "Evaluar temperatura, pulso y aspecto de la piel cada 4 h",
+            "rationale": "Detección temprana de infección permite intervención oportuna"
+          },
+          {
+            "action": "Mantener la zona quirúrgica limpia y seca; cambiar apósitos según protocolo",
+            "rationale": "Reduce la carga bacteriana y protege la barrera cutánea"
+          },
+          {
+            "action": "Administrar profilaxis antibiótica según indicación médica",
+            "rationale": "Previene colonización en pacientes inmunocomprometidos"
+          },
+          {
+            "action": "Educar al paciente sobre signos de infección y cuándo reportarlos",
+            "rationale": "Facilita la detección precoz y la búsqueda de ayuda"
+          },
+          {
+            "action": "Promover movilización y ejercicios de rango de movimiento",
+            "rationale": "Mejora la circulación linfática y disminuye estasis que favorece infecciones"
+          }
+        ]
+      },
+      {
+        "diagnosis": "Intolerancia a la actividad",
+        "type": "actual",
+        "related_to": [
+          "dolor en zona ganglionar",
+          "linfedema moderado"
+        ],
+        "evidenced_by": [
+          "cansancio al realizar actividades de la vida diaria",
+          "disnea al caminar distancias cortas"
+        ],
+        "outcomes": [
+          "Tolerancia a la actividad aumentada: Realiza ADL con mínima fatiga",
+          "Nivel de energía mejorado: Puntaje ≥ 4 en escala de energía de 0‑5"
+        ],
+        "interventions": [
+          {
+            "action": "Evaluar nivel de energía y capacidad funcional al ingreso y cada turno",
+            "rationale": "Establece línea base y monitoriza progreso"
+          },
+          {
+            "action": "Planificar actividades graduales y descansos programados",
+            "rationale": "Previene sobrecarga y permite adaptación fisiológica"
+          },
+          {
+            "action": "Aplicar técnicas de manejo del dolor antes de la actividad",
+            "rationale": "Reduce la limitación por dolor y mejora la participación"
+          },
+          {
+            "action": "Enseñar ejercicios de drenaje linfático y respiratorios",
+            "rationale": "Facilitan el retorno venoso y reducen la fatiga"
+          },
+          {
+            "action": "Coordinar con fisioterapia para programa de fortalecimiento progresivo",
+            "rationale": "Mejora la resistencia muscular y la tolerancia a la actividad"
+          }
+        ]
+      }
+    ]
+  },
+  "en": {
+    "term": "Lymphatic metastasis (LM)",
+    "aliases": [
+      "lymphatic metastasis",
+      "metastasis",
+      "lymphadenopathy",
+      "cancer",
+      "lymphatic spread"
+    ],
+    "summary": "Dissemination of tumor cells to lymph nodes, indicating cancer progression and poorer prognosis.",
+    "key_points": [
+      "Indicates tumor spread beyond the primary site",
+      "Associated with higher stage and lower survival",
+      "Common in breast, lung, and melanoma cancers",
+      "Can cause lymphedema and immune compromise",
+      "Influences treatment decisions (surgery, radiation, chemotherapy)"
+    ],
+    "sections": {
+      "pathophysiology": [
+        "Malignant cells invade lymphatic vessels of the primary tumor",
+        "Migrate through lymph to regional nodes",
+        "Establish in nodal tissue and proliferate",
+        "Disrupt lymph filtration and may block flow"
+      ],
+      "risk_factors": [
+        "Aggressive histologic type (e.g., infiltrating carcinoma)",
+        "Tumor size >2 cm",
+        "Vascular or lymphatic invasion on biopsy",
+        "Palpable nodes on physical exam"
+      ],
+      "signs_symptoms": [
+        "Enlarged, firm, non‑tender lymph nodes",
+        "Localized edema (lymphedema) in drained limb",
+        "Pain or heaviness in affected area",
+        "Systemic symptoms of underlying cancer (weight loss, fatigue)"
+      ],
+      "diagnostics": [
+        "Ultrasound or CT of region to assess node size and characteristics",
+        "Node biopsy (fine‑needle or excisional) to confirm metastasis",
+        "PET‑CT for distant metastasis detection",
+        "Tumor markers in blood per origin (CEA, CA‑15‑3)"
+      ],
+      "treatment": [
+        "Surgery of affected nodes (lymphadenectomy)",
+        "Targeted radiation to nodal area",
+        "Systemic chemotherapy per cancer type",
+        "Targeted therapy or immunotherapy when indicated"
+      ],
+      "complications": [
+        "Chronic lymphedema with risk of skin infection",
+        "Post‑operative neuropathic pain",
+        "Immune compromise and increased infection susceptibility",
+        "Tumor recurrence in nodal area"
+      ],
+      "nursing_care": [
+        "Assess node size, consistency, and pain at each visit",
+        "Monitor for lymphedema signs: increased circumference, taut skin",
+        "Check temperature and infection signs (redness, warmth, fever)",
+        "Coordinate post‑operative care: drains, analgesia, early mobilization"
+      ],
+      "patient_teaching": [
+        "Teach self‑examination of nodes and reporting changes",
+        "Explain lymphedema prevention measures (exercise, elevation)",
+        "Emphasize skin hygiene and infection sign monitoring",
+        "Inform about oncology treatment plan and possible side effects"
+      ]
+    },
+    "care_plans": [
+      {
+        "diagnosis": "Risk for infection",
+        "type": "risk",
+        "related_to": [
+          "immunosuppression from chemotherapy",
+          "skin barrier disruption from surgery",
+          "presence of compromised nodes"
+        ],
+        "evidenced_by": [],
+        "outcomes": [
+          "Reduced infection risk: No infection signs within 48 h",
+          "Body temperature maintained ≤ 37.5 °C"
+        ],
+        "interventions": [
+          {
+            "action": "Assess temperature, pulse, and skin appearance every 4 h",
+            "rationale": "Early infection detection allows timely intervention"
+          },
+          {
+            "action": "Keep surgical site clean and dry; change dressings per protocol",
+            "rationale": "Reduces bacterial load and protects skin barrier"
+          },
+          {
+            "action": "Administer antibiotic prophylaxis as ordered",
+            "rationale": "Prevents colonization in immunocompromised patients"
+          },
+          {
+            "action": "Educate patient on infection signs and when to report",
+            "rationale": "Facilitates early detection and help-seeking"
+          },
+          {
+            "action": "Promote mobilization and range‑of‑motion exercises",
+            "rationale": "Improves lymphatic circulation and reduces stasis that favors infections"
+          }
+        ]
+      },
+      {
+        "diagnosis": "Activity intolerance",
+        "type": "actual",
+        "related_to": [
+          "pain in nodal area",
+          "moderate lymphedema"
+        ],
+        "evidenced_by": [
+          "fatigue during daily activities",
+          "short‑distance walking dyspnea"
+        ],
+        "outcomes": [
+          "Increased activity tolerance: Performs ADL with minimal fatigue",
+          "Improved energy level: Score ≥ 4 on 0‑5 energy scale"
+        ],
+        "interventions": [
+          {
+            "action": "Assess energy level and functional capacity at admission and each shift",
+            "rationale": "Establish baseline and monitor progress"
+          },
+          {
+            "action": "Plan gradual activities with scheduled rest periods",
+            "rationale": "Prevents overload and allows physiological adaptation"
+          },
+          {
+            "action": "Apply pain‑management techniques before activity",
+            "rationale": "Reduces pain limitation and improves participation"
+          },
+          {
+            "action": "Teach lymphatic drainage and breathing exercises",
+            "rationale": "Facilitate venous return and reduce fatigue"
+          },
+          {
+            "action": "Coordinate with PT for progressive strengthening program",
+            "rationale": "Improves muscle endurance and activity tolerance"
+          }
+        ]
+      }
+    ]
+  },
+  "related": [
+    "lymph-node-involvement",
+    "cancer-staging",
+    "chemotherapy",
+    "lymphedema",
+    "immune-response"
+  ],
+  "sources": [
+    {
+      "name": "Clinical Nursing Skills: Breast and Lymphatic System",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/clinical-nursing-skills/pages/23-4-breast-and-lymphatic-system",
+      "lang": "en",
+      "license": {
+        "name": "CC BY-NC-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+      }
+    },
+    {
+      "name": "Medical-Surgical Nursing: Infectious Process",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/medical-surgical-nursing/pages/22-1-infectious-process",
+      "lang": "en",
+      "license": {
+        "name": "CC BY-NC-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+      }
+    }
+  ],
+  "ai_drafted": true,
+  "verified": false,
+  "updated": "2026-12-22",
+  "factcheck": {
+    "checked": "2026-12-22",
+    "model": "qwen/qwen3.8-27b",
+    "counts": {
+      "supported": 5,
+      "not_found": 33,
+      "contradicted": 0,
+      "total": 38
+    },
+    "claims": {
+      "summary.0": {
+        "status": "supported",
+        "quote": "Cancerous cells that arise within the breast tissue are easily carried through the lymphatic system into nearby lymph nodes as well as other distant sites through metastasis.",
+        "source": 0
+      },
+      "key_points.0": {
+        "status": "supported",
+        "quote": "Cancerous cells that arise within the breast tissue are easily carried through the lymphatic system into nearby lymph nodes as well as other distant sites through metastasis."
+      },
+      "key_points.1": {
+        "status": "not_found"
+      },
+      "key_points.2": {
+        "status": "not_found"
+      },
+      "key_points.3": {
+        "status": "not_found"
+      },
+      "key_points.4": {
+        "status": "not_found"
+      },
+      "sections.pathophysiology.0": {
+        "status": "not_found"
+      },
+      "sections.pathophysiology.1": {
+        "status": "supported",
+        "quote": "Cancerous cells that arise within the breast tissue are easily carried through the lymphatic system into nearby lymph nodes as well as other distant sites through metastasis.",
+        "source": 0
+      },
+      "sections.pathophysiology.2": {
+        "status": "not_found"
+      },
+      "sections.pathophysiology.3": {
+        "status": "supported",
+        "quote": "When the lymphatic system is damaged in some way, such as by being blocked by cancer cells or destroyed by injury, protein-rich interstitial fluid accumulates (sometimes “backs up” from the lymph vessels) in the tissue spaces, and may lead to serious medical consequences.",
+        "source": 0
+      },
+      "sections.risk_factors.0": {
+        "status": "not_found"
+      },
+      "sections.risk_factors.1": {
+        "status": "not_found"
+      },
+      "sections.risk_factors.2": {
+        "status": "not_found"
+      },
+      "sections.risk_factors.3": {
+        "status": "not_found"
+      },
+      "sections.signs_symptoms.0": {
+        "status": "not_found"
+      },
+      "sections.signs_symptoms.1": {
+        "status": "not_found"
+      },
+      "sections.signs_symptoms.2": {
+        "status": "not_found"
+      },
+      "sections.signs_symptoms.3": {
+        "status": "not_found"
+      },
+      "sections.diagnostics.0": {
+        "status": "not_found"
+      },
+      "sections.diagnostics.1": {
+        "status": "not_found"
+      },
+      "sections.diagnostics.2": {
+        "status": "not_found"
+      },
+      "sections.diagnostics.3": {
+        "status": "not_found"
+      },
+      "sections.treatment.0": {
+        "status": "not_found"
+      },
+      "sections.treatment.1": {
+        "status": "not_found"
+      },
+      "sections.treatment.2": {
+        "status": "not_found"
+      },
+      "sections.treatment.3": {
+        "status": "not_found"
+      },
+      "sections.complications.0": {
+        "status": "not_found"
+      },
+      "sections.complications.1": {
+        "status": "not_found"
+      },
+      "sections.complications.2": {
+        "status": "not_found"
+      },
+      "sections.complications.3": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.0": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.1": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.2": {
+        "status": "supported",
+        "quote": "In addition to palpating for masses, the nurse should also feel the skin on the breast to make sure that it is warm, dry, and intact.",
+        "source": 0
+      },
+      "sections.nursing_care.3": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.0": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.1": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.2": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.3": {
+        "status": "not_found"
+      }
+    }
+  }
+}

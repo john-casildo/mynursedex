@@ -1,0 +1,524 @@
+{
+  "id": "acromegaly",
+  "category": "conditions",
+  "areas": [],
+  "es": {
+    "term": "Acromegalia",
+    "aliases": [
+      "acromegalia",
+      "crecimiento excesivo",
+      "hormona del crecimiento",
+      "gigantismo adulto"
+    ],
+    "summary": "Trastorno hormonal crónico causado por exceso de hormona del crecimiento, generalmente por un adenoma pituitario no canceroso.",
+    "key_points": [
+      "Se presenta en adultos y se desarrolla lentamente.",
+      "Manifiesta aumento de manos, pies y rasgos faciales.",
+      "Complicaciones cardiacas y metabólicas son frecuentes.",
+      "El diagnóstico se basa en GH y IGF‑1 elevados y pruebas de supresión.",
+      "El tratamiento incluye cirugía, análogos de somatostatina y antagonistas de GH."
+    ],
+    "sections": {
+      "pathophysiology": [
+        "Adenoma pituitario benigno secreta GH en exceso.",
+        "El GH estimula al hígado a producir IGF‑1, que promueve crecimiento óseo y de tejidos blandos.",
+        "En adultos, los epífisis ya están cerradas, por lo que el crecimiento se da en huesos y órganos.",
+        "El exceso de IGF‑1 causa hipertrofia de corazón, hígado y riñones."
+      ],
+      "risk_factors": [
+        "Presencia de adenoma pituitario (más frecuente en mujeres).",
+        "Historia familiar de tumores pituitarios.",
+        "Radiación craneal previa.",
+        "Edad adulta (30‑50 años) con inicio insidioso."
+      ],
+      "signs_symptoms": [
+        "Aumento de talla de manos, pies y anillos.",
+        "Cambios faciales: frente prominente, nariz ancha, mandíbula prognática.",
+        "Piel gruesa, oleosa, aparición de acrocordones.",
+        "Dolor articular, síndrome del túnel carpiano, fatiga.",
+        "Hipertensión, cardiomegalia, apnea del sueño."
+      ],
+      "diagnostics": [
+        "GH basal > 5 µg/L y falta de supresión < 1 µg/L tras prueba de glucosa 75 g.",
+        "IGF‑1 elevado para edad y sexo (ng/mL).",
+        "RMN pituitaria: adenoma hipofisario.",
+        "Ecocardiograma: hipertrofia ventricular izquierda."
+      ],
+      "treatment": [
+        "Resección quirúrgica transesfenoidal del adenoma.",
+        "Análogos de somatostatina (octreotida, lanreotida).",
+        "Antagonista del receptor de GH (pegvisomant).",
+        "Dopamina agonista (bromocriptina) en casos selectos.",
+        "Radioterapia cuando la cirugía no logra control total."
+      ],
+      "complications": [
+        "Cardiomiopatía hipertrófica → insuficiencia cardíaca.",
+        "Diabetes mellitus por resistencia a la insulina.",
+        "Apnea obstructiva del sueño.",
+        "Artritis degenerativa y síndrome del túnel carpiano.",
+        "Hipertensión y enfermedad vascular."
+      ],
+      "nursing_care": [
+        "Evaluar talla de manos/pies y cambios faciales en cada visita.",
+        "Monitorear presión arterial, frecuencia cardíaca y signos de insuficiencia cardíaca.",
+        "Controlar glucemia y perfil lipídico.",
+        "Observar efectos adversos de análogos (náuseas, diarrea, hipoglucemia).",
+        "Facilitar educación sobre signos de hipoglucemia y manejo de inyecciones."
+      ],
+      "patient_teaching": [
+        "Importancia de la adherencia al tratamiento farmacológico y a controles endocrinológicos.",
+        "Reconocer síntomas de hipoglucemia y cuándo buscar ayuda.",
+        "Mantener dieta balanceada y controlar peso para reducir carga cardiovascular.",
+        "Ejercicio regular, pero evitar sobrecarga articular.",
+        "Informar al médico sobre nuevos síntomas como dolor torácico o visión borrosa."
+      ]
+    },
+    "care_plans": [
+      {
+        "diagnosis": "Intolerancia a la actividad",
+        "type": "actual",
+        "related_to": [
+          "dolor articular",
+          "fatiga",
+          "hipertrofia cardíaca",
+          "apnea del sueño"
+        ],
+        "evidenced_by": [
+          "fatiga al realizar actividades de la vida diaria",
+          "disnea al subir escaleras",
+          "dolor en articulaciones al moverse"
+        ],
+        "outcomes": [
+          "NOC: Nivel de actividad: paciente reporta disminución de fatiga a < 3/10 en escala de dolor en 2 semanas.",
+          "NOC: Capacidad funcional: paciente aumenta tolerancia a caminar 30 minutos sin detenerse en 4 semanas."
+        ],
+        "interventions": [
+          {
+            "action": "Evaluar nivel de energía y tolerancia al ejercicio antes y después de la actividad.",
+            "rationale": "Permite identificar patrones de fatiga y ajustar el plan de actividad."
+          },
+          {
+            "action": "Planificar actividades en intervalos cortos con descansos programados.",
+            "rationale": "Reduce la sobrecarga y mejora la tolerancia gradual."
+          },
+          {
+            "action": "Enseñar técnicas de respiración diafragmática durante actividades.",
+            "rationale": "Optimiza la oxigenación y disminuye la disnea."
+          },
+          {
+            "action": "Coordinar con fisioterapia para programa de ejercicios de bajo impacto.",
+            "rationale": "Fortalece músculos y articulares sin exacerbar dolor."
+          },
+          {
+            "action": "Monitorear signos vitales antes y después de la actividad.",
+            "rationale": "Detecta cambios hemodinámicos que requieran intervención."
+          }
+        ]
+      },
+      {
+        "diagnosis": "Riesgo de desequilibrio electrolítico",
+        "type": "risk",
+        "related_to": [
+          "uso de análogos de somatostatina",
+          "diarrea",
+          "vómitos",
+          "hiperglucemia inducida por GH"
+        ],
+        "evidenced_by": [],
+        "outcomes": [
+          "NOC: Equilibrio electrolítico: paciente mantiene Na+ 135‑145 mEq/L y K+ 3.5‑5.0 mEq/L durante hospitalización.",
+          "NOC: Estado nutricional: paciente mantiene ingesta adecuada de líquidos y electrolitos."
+        ],
+        "interventions": [
+          {
+            "action": "Observar y registrar frecuencia y consistencia de deposiciones y vómitos.",
+            "rationale": "Identifica pérdida de electrolitos que requiera reposición."
+          },
+          {
+            "action": "Controlar niveles séricos de Na+, K+, Ca2+ y glucosa cada 24‑48 h.",
+            "rationale": "Detecta desequilibrios tempranos y guía la terapia de reposición."
+          },
+          {
+            "action": "Administrar soluciones electrolíticas según prescripción y evaluar respuesta.",
+            "rationale": "Corrige déficit y previene complicaciones cardíacas y neurológicas."
+          },
+          {
+            "action": "Educar al paciente sobre la importancia de ingerir líquidos y alimentos ricos en electrolitos.",
+            "rationale": "Promueve autocuidado y prevención de deshidratación."
+          },
+          {
+            "action": "Coordinar con el médico para ajustar dosis de análogos si aparecen efectos gastrointestinales severos.",
+            "rationale": "Reduce la causa subyacente del desequilibrio."
+          }
+        ]
+      }
+    ]
+  },
+  "en": {
+    "term": "Acromegaly",
+    "aliases": [
+      "acromegaly",
+      "excessive growth",
+      "growth hormone",
+      "adult gigantism"
+    ],
+    "summary": "Chronic hormonal disorder caused by excess growth hormone, usually from a non‑cancerous pituitary adenoma.",
+    "key_points": [
+      "Occurs in adults and develops slowly.",
+      "Manifests as enlargement of hands, feet and facial features.",
+      "Cardiac and metabolic complications are common.",
+      "Diagnosis is based on elevated GH and IGF‑1 and suppression tests.",
+      "Treatment includes surgery, somatostatin analogs and GH antagonists."
+    ],
+    "sections": {
+      "pathophysiology": [
+        "Benign pituitary adenoma secretes excess GH.",
+        "GH stimulates the liver to produce IGF‑1, which promotes bone and soft tissue growth.",
+        "In adults, epiphyses are closed, so growth occurs in bones and organs.",
+        "Excess IGF‑1 causes hypertrophy of heart, liver and kidneys."
+      ],
+      "risk_factors": [
+        "Presence of pituitary adenoma (more common in women).",
+        "Family history of pituitary tumors.",
+        "Previous cranial radiation.",
+        "Adult age (30‑50 years) with insidious onset."
+      ],
+      "signs_symptoms": [
+        "Enlarged hands, feet and rings.",
+        "Facial changes: prominent forehead, broad nose, prognathic jaw.",
+        "Thick, oily skin, appearance of acrochordons.",
+        "Joint pain, carpal tunnel syndrome, fatigue.",
+        "Hypertension, cardiomegaly, sleep apnea."
+      ],
+      "diagnostics": [
+        "Basal GH > 5 µg/L and lack of suppression < 1 µg/L after 75 g glucose tolerance test.",
+        "Elevated IGF‑1 for age and sex (ng/mL).",
+        "Pituitary MRI: pituitary adenoma.",
+        "Echocardiogram: left ventricular hypertrophy."
+      ],
+      "treatment": [
+        "Transsphenoidal surgical resection of the adenoma.",
+        "Somatostatin analogs (octreotide, lanreotide).",
+        "GH receptor antagonist (pegvisomant).",
+        "Dopamine agonist (bromocriptine) in selected cases.",
+        "Radiotherapy when surgery does not achieve total control."
+      ],
+      "complications": [
+        "Hypertrophic cardiomyopathy → heart failure.",
+        "Diabetes mellitus due to insulin resistance.",
+        "Obstructive sleep apnea.",
+        "Degenerative arthritis and carpal tunnel syndrome.",
+        "Hypertension and vascular disease."
+      ],
+      "nursing_care": [
+        "Assess hand/foot size and facial changes at each visit.",
+        "Monitor blood pressure, heart rate and signs of heart failure.",
+        "Control blood glucose and lipid profile.",
+        "Observe adverse effects of somatostatin analogs (nausea, diarrhea, hypoglycemia).",
+        "Facilitate education on hypoglycemia signs and injection management."
+      ],
+      "patient_teaching": [
+        "Importance of adherence to pharmacologic treatment and endocrine follow‑ups.",
+        "Recognize hypoglycemia symptoms and when to seek help.",
+        "Maintain a balanced diet and monitor weight to reduce cardiovascular load.",
+        "Regular exercise, but avoid joint overload.",
+        "Inform the physician of new symptoms such as chest pain or blurred vision."
+      ]
+    },
+    "care_plans": [
+      {
+        "diagnosis": "Activity intolerance",
+        "type": "actual",
+        "related_to": [
+          "joint pain",
+          "fatigue",
+          "cardiac hypertrophy",
+          "sleep apnea"
+        ],
+        "evidenced_by": [
+          "fatigue during activities of daily living",
+          "dyspnea when climbing stairs",
+          "joint pain when moving"
+        ],
+        "outcomes": [
+          "NOC: Activity Level: patient reports fatigue < 3/10 on pain scale in 2 weeks.",
+          "NOC: Functional Capacity: patient increases tolerance to walking 30 minutes without stopping in 4 weeks."
+        ],
+        "interventions": [
+          {
+            "action": "Assess energy level and exercise tolerance before and after activity.",
+            "rationale": "Identifies fatigue patterns and adjusts activity plan."
+          },
+          {
+            "action": "Plan activities in short intervals with scheduled rest.",
+            "rationale": "Reduces overload and improves gradual tolerance."
+          },
+          {
+            "action": "Teach diaphragmatic breathing techniques during activities.",
+            "rationale": "Optimizes oxygenation and reduces dyspnea."
+          },
+          {
+            "action": "Coordinate with physical therapy for low‑impact exercise program.",
+            "rationale": "Strengthens muscles and joints without exacerbating pain."
+          },
+          {
+            "action": "Monitor vital signs before and after activity.",
+            "rationale": "Detects hemodynamic changes that require intervention."
+          }
+        ]
+      },
+      {
+        "diagnosis": "Risk for electrolyte imbalance",
+        "type": "risk",
+        "related_to": [
+          "somatostatin analog use",
+          "diarrhea",
+          "vomiting",
+          "GH‑induced hyperglycemia"
+        ],
+        "evidenced_by": [],
+        "outcomes": [
+          "NOC: Electrolyte Balance: patient maintains Na+ 135‑145 mEq/L and K+ 3.5‑5.0 mEq/L during hospitalization.",
+          "NOC: Nutritional Status: patient maintains adequate fluid and electrolyte intake."
+        ],
+        "interventions": [
+          {
+            "action": "Observe and record frequency and consistency of stools and vomiting.",
+            "rationale": "Identifies electrolyte loss requiring replacement."
+          },
+          {
+            "action": "Check serum Na+, K+, Ca2+ and glucose every 24‑48 h.",
+            "rationale": "Detects early imbalances and guides replacement therapy."
+          },
+          {
+            "action": "Administer electrolyte solutions as prescribed and assess response.",
+            "rationale": "Corrects deficits and prevents cardiac and neurological complications."
+          },
+          {
+            "action": "Educate patient on importance of fluid and electrolyte‑rich foods.",
+            "rationale": "Promotes self‑care and dehydration prevention."
+          },
+          {
+            "action": "Coordinate with physician to adjust analog doses if severe GI effects occur.",
+            "rationale": "Reduces underlying cause of imbalance."
+          }
+        ]
+      }
+    ]
+  },
+  "related": [
+    "pituitary-adenoma",
+    "growth-hormone-excess",
+    "cardiomegaly",
+    "sleep-apnea",
+    "carpal-tunnel-syndrome"
+  ],
+  "sources": [
+    {
+      "name": "MedlinePlus: Growth Disorders",
+      "publisher": "National Library of Medicine",
+      "url": "https://medlineplus.gov/growthdisorders.html",
+      "lang": "en"
+    },
+    {
+      "name": "Pharmacology for Nurses: Growth Hormones and Suppressants",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/pharmacology/pages/26-2-growth-hormones-and-suppressants",
+      "lang": "en",
+      "license": {
+        "name": "CC BY-NC-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+      }
+    },
+    {
+      "name": "Clinical Nursing Skills: Head and Neck",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/clinical-nursing-skills/pages/22-1-head-and-neck",
+      "lang": "en",
+      "license": {
+        "name": "CC BY-NC-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+      }
+    }
+  ],
+  "ai_drafted": true,
+  "verified": false,
+  "updated": "2026-12-22",
+  "factcheck": {
+    "checked": "2026-12-22",
+    "model": "qwen/qwen3.8-27b",
+    "counts": {
+      "supported": 18,
+      "not_found": 25,
+      "contradicted": 0,
+      "total": 43
+    },
+    "claims": {
+      "summary.0": {
+        "status": "supported",
+        "quote": "Acromegaly A rare hormonal disorder termed acromegaly occurs when the pituitary gland, located at the base of the brain, produces an excessive amount of growth hormone (GH). Typically, the cause of the excessive GH is due to a noncancerous tumor in the pituitary gland called an adenoma .",
+        "source": 2
+      },
+      "key_points.0": {
+        "status": "not_found"
+      },
+      "key_points.1": {
+        "status": "supported",
+        "quote": "Common signs and symptoms of acromegaly include enlarged hands and feet, gradual changes in facial features (such as a prominent forehead, enlarged nose, protruding jaw, and gaps between teeth), skin changes (such as thick, oily skin; skin tags; or excessive sweating); enlarged internal organs (such as the heart, liver, and kidneys), joint pain, deepened v",
+        "source": 2
+      },
+      "key_points.2": {
+        "status": "not_found"
+      },
+      "key_points.3": {
+        "status": "not_found"
+      },
+      "key_points.4": {
+        "status": "supported",
+        "quote": "Treatment methods include surgery to remove the adenoma; medications such as somatostatin analog s (e.g., octreotide, lanreotide) and GH receptor antagonists (e.g., pegvisomant) to help control GH levels and alleviate symptoms; and radiation.",
+        "source": 2
+      },
+      "sections.pathophysiology.0": {
+        "status": "supported",
+        "quote": "Typically, the cause of the excessive GH is due to a noncancerous tumor in the pituitary gland called an adenoma .",
+        "source": 2
+      },
+      "sections.pathophysiology.1": {
+        "status": "supported",
+        "quote": "Growth hormone stimulates the production of the insulin-like growth factor-1 (IGF-1) in the liver, which promotes the growth of bone, muscle, and other tissues.",
+        "source": 1
+      },
+      "sections.pathophysiology.2": {
+        "status": "not_found"
+      },
+      "sections.pathophysiology.3": {
+        "status": "not_found"
+      },
+      "sections.risk_factors.0": {
+        "status": "not_found"
+      },
+      "sections.risk_factors.1": {
+        "status": "not_found"
+      },
+      "sections.risk_factors.2": {
+        "status": "not_found"
+      },
+      "sections.risk_factors.3": {
+        "status": "not_found"
+      },
+      "sections.signs_symptoms.0": {
+        "status": "supported",
+        "quote": "Common signs and symptoms of acromegaly include enlarged hands and feet, gradual changes in facial features (such as a prominent forehead, enlarged nose, protruding jaw, and gaps between teeth), skin changes (such as thick, oily skin; skin tags; or excessive sweating); enlarged internal organs (such as the heart, liver, and kidneys), joint pain, deepened voice, carpal tunnel syndrome, tiredness and weakness, headaches, vision problems, and sleep",
+        "source": 2
+      },
+      "sections.signs_symptoms.1": {
+        "status": "supported",
+        "quote": "Common signs and symptoms of acromegaly include enlarged hands and feet, gradual changes in facial features (such as a prominent forehead, enlarged nose, protruding jaw, and gaps between teeth), skin changes (such as thick, oily skin; skin tags; or excessive sweating); enlarged internal organs (such as the heart, liver, and kidneys), joint pain, deepened voice, carpal tunnel syndrome, tiredness and weakness, headaches, vision problems, and sleep",
+        "source": 2
+      },
+      "sections.signs_symptoms.2": {
+        "status": "supported",
+        "quote": "Common signs and symptoms of acromegaly include enlarged hands and feet, gradual changes in facial features (such as a prominent forehead, enlarged nose, protruding jaw, and gaps between teeth), skin changes (such as thick, oily skin; skin tags; or excessive sweating); enlarged internal organs (such as the heart, liver, and kidneys), joint pain, deepened voice, carpal tunnel syndrome, tiredness and weakness, headaches, vision problems, and sleep",
+        "source": 2
+      },
+      "sections.signs_symptoms.3": {
+        "status": "supported",
+        "quote": "Common signs and symptoms of acromegaly include enlarged hands and feet, gradual changes in facial features (such as a prominent forehead, enlarged nose, protruding jaw, and gaps between teeth), skin changes (such as thick, oily skin; skin tags; or excessive sweating); enlarged internal organs (such as the heart, liver, and kidneys), joint pain, deepened voice, carpal tunnel syndrome, tiredness and weakness, headaches, vision problems, and sleep",
+        "source": 2
+      },
+      "sections.signs_symptoms.4": {
+        "status": "not_found"
+      },
+      "sections.diagnostics.0": {
+        "status": "not_found"
+      },
+      "sections.diagnostics.1": {
+        "status": "not_found"
+      },
+      "sections.diagnostics.2": {
+        "status": "supported",
+        "quote": "Acromegaly is often diagnosed through a combination of physical examination, medical history review, blood tests to measure GH and insulin-like growth factor-1 (IGF-1) levels, and imaging studies like MRI or CT scans to identify if a pituitary adenoma is present.",
+        "source": 2
+      },
+      "sections.diagnostics.3": {
+        "status": "not_found"
+      },
+      "sections.treatment.0": {
+        "status": "not_found"
+      },
+      "sections.treatment.1": {
+        "status": "supported",
+        "quote": "Treatment methods include surgery to remove the adenoma; medications such as somatostatin analog s (e.g., octreotide, lanreotide) and GH receptor antagonists (e.g., pegvisomant) to help control GH levels and alleviate symptoms; and radiation.",
+        "source": 2
+      },
+      "sections.treatment.2": {
+        "status": "supported",
+        "quote": "Pegvisomant The growth hormone receptor antagonist pegvisomant is indicated for the treatment of acromegaly in clients who have inadequate response to surgery or radiation therapy or for whom these therapies are inappropriate.",
+        "source": 1
+      },
+      "sections.treatment.3": {
+        "status": "supported",
+        "quote": "These drugs are typically used to treat medical conditions such as acromegaly or gigantism.",
+        "source": 1
+      },
+      "sections.treatment.4": {
+        "status": "supported",
+        "quote": "Treatment options for acromegaly typically involve addressing the underlying cause, which is usually the pituitary adenoma.",
+        "source": 2
+      },
+      "sections.complications.0": {
+        "status": "not_found"
+      },
+      "sections.complications.1": {
+        "status": "not_found"
+      },
+      "sections.complications.2": {
+        "status": "not_found"
+      },
+      "sections.complications.3": {
+        "status": "not_found"
+      },
+      "sections.complications.4": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.0": {
+        "status": "supported",
+        "quote": "Common signs and symptoms of acromegaly include enlarged hands and feet, gradual changes in facial features (such as a prominent forehead, enlarged nose, protruding jaw, and gaps between teeth)",
+        "source": 2
+      },
+      "sections.nursing_care.1": {
+        "status": "supported",
+        "quote": "Scarring of the lung and heart tissues may lead to shortness of breath, hypertension, irregular heart rate, and congestive heart failure.",
+        "source": 2
+      },
+      "sections.nursing_care.2": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.3": {
+        "status": "supported",
+        "quote": "Common adverse effects of growth hormone suppressants include gastrointestinal symptoms such as abdominal pain, diarrhea, nausea, and vomiting; low or high blood glucose levels; vitamin B 12 deficiency; fatigue and weakness; and injection site reactions such as redness, swelling, and pain at the injec",
+        "source": 1
+      },
+      "sections.nursing_care.4": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.0": {
+        "status": "supported",
+        "quote": "Regular follow-up with medical professionals, including endocrinologists and specialists in pituitary disorders, is important for long-term management.",
+        "source": 2
+      },
+      "sections.patient_teaching.1": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.2": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.3": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.4": {
+        "status": "not_found"
+      }
+    }
+  }
+}
