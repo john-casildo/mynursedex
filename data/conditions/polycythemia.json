@@ -1,0 +1,333 @@
+{
+  "id": "polycythemia",
+  "category": "conditions",
+  "areas": [],
+  "es": {
+    "term": "Policitemia (PC)",
+    "aliases": [
+      "policitemia",
+      "pc",
+      "aumento eritrocitos",
+      "hemoglobina alta"
+    ],
+    "summary": "Aumento anormal del número de eritrocitos, hemoglobina y hematocrito que eleva la viscosidad sanguínea.",
+    "key_points": [
+      "Puede ser primaria (eritrocitosis primaria) o secundaria a hipoxia crónica, enfermedad renal o tumores.",
+      "Viscosidad aumentada predispone a trombosis y complicaciones cardiovasculares.",
+      "El diagnóstico se basa en Hb y Hct elevados y recuento de RBC > 6,0 ×10⁶/µL.",
+      "El tratamiento de elección es flebotomía terapéutica y, según caso, hidroxiurea o aspirina."
+    ],
+    "sections": {
+      "pathophysiology": [
+        "Producción excesiva de eritrocitos por médula ósea (primaria) o estímulo de eritropoyetina (secundaria).",
+        "Aumento del hematocrito eleva la viscosidad y reduce el flujo sanguíneo.",
+        "La hiperviscosidad favorece la formación de trombos y la hipertensión pulmonar."
+      ],
+      "risk_factors": [
+        "Historia familiar de policitemia vera o mutación JAK2.",
+        "Enfermedades crónicas que causan hipoxia (EPOC, apnea del sueño).",
+        "Enfermedad renal que produce eritropoyetina excesiva.",
+        "Fumar cigarrillos o vivir a gran altitud."
+      ],
+      "signs_symptoms": [
+        "Cefalea, mareos y visión borrosa por hiperviscosidad.",
+        "Prurito después de la ducha caliente (histamina).",
+        "Hipertensión, rubor facial y sensación de plenitud torácica.",
+        "Fatiga y disnea al esfuerzo."
+      ],
+      "diagnostics": [
+        "Hb > 18 g/dL (hombres) o > 16 g/dL (mujeres).",
+        "Hct > 55 % (hombres) o > 51 % (mujeres).",
+        "Recuento de RBC > 6,0 ×10⁶/µL.",
+        "EPO sérica baja en policitemia primaria; alta en secundaria."
+      ],
+      "treatment": [
+        "Flebotomía terapéutica (remover 500 mL de sangre cada 1‑2 semanas).",
+        "Hidroxiurea para reducir la proliferación medular en casos sintomáticos.",
+        "Aspirina baja dosis para prevenir trombosis.",
+        "Control de factores de riesgo: dejar de fumar, tratar apnea del sueño."
+      ],
+      "complications": [
+        "Trombosis venosa profunda y embolia pulmonar.",
+        "Infarto de miocardio o accidente cerebrovascular.",
+        "Hipertensión portal y síndrome de hiperviscosidad.",
+        "Gota por aumento de ácido úrico."
+      ],
+      "nursing_care": [
+        "Monitorear signos vitales, especialmente presión arterial y frecuencia cardíaca.",
+        "Evaluar síntomas de hiperviscosidad: cefalea, visión, prurito.",
+        "Controlar ingreso y egreso de líquidos antes y después de flebotomía.",
+        "Observar signos de trombosis: dolor, edema, calor en extremidades.",
+        "Mantener hidratación oral ≥ 2 L/día para reducir viscosidad."
+      ],
+      "patient_teaching": [
+        "Explicar la importancia de la flebotomía programada y sus efectos.",
+        "Instruir sobre hidratación adecuada y evitar deshidratación.",
+        "Advertir signos de trombosis y cuándo buscar atención médica.",
+        "Fomentar dejar de fumar y controlar enfermedades respiratorias.",
+        "Reforzar la toma de aspirina baja dosis si está prescrita."
+      ]
+    },
+    "care_plans": [
+      {
+        "diagnosis": "Intolerancia a la actividad",
+        "type": "actual",
+        "related_to": [
+          "hiperviscosidad sanguínea",
+          "disnea al esfuerzo",
+          "fatiga"
+        ],
+        "evidenced_by": [
+          "fatiga",
+          "disnea al subir escaleras",
+          "cefalea durante actividad"
+        ],
+        "outcomes": [
+          "Actividad tolerada: paciente realiza ADL sin aumento de fatiga en 1 semana",
+          "Nivel de energía: paciente reporta aumento de energía ≥ 3 en escala de 0‑10 en 2 semanas"
+        ],
+        "interventions": [
+          {
+            "action": "Evaluar nivel de energía y tolerancia al ejercicio antes y después de la intervención.",
+            "rationale": "Permite medir la respuesta al tratamiento y ajustar actividades."
+          },
+          {
+            "action": "Planificar períodos de descanso y actividades de bajo esfuerzo entre tareas.",
+            "rationale": "Reduce la demanda cardiovascular y previene exacerbación de síntomas."
+          },
+          {
+            "action": "Enseñar técnicas de respiración diafragmática para mejorar la oxigenación.",
+            "rationale": "Facilita la ventilación y disminuye la disnea durante la actividad."
+          },
+          {
+            "action": "Coordinar la flebotomía según el programa y registrar cambios en síntomas post‑procedimiento.",
+            "rationale": "La reducción del hematocrito disminuye la viscosidad y mejora la tolerancia."
+          },
+          {
+            "action": "Fomentar hidratación oral de al menos 2 L/día.",
+            "rationale": "Disminuye la viscosidad y mejora la perfusión tisular."
+          }
+        ]
+      },
+      {
+        "diagnosis": "Riesgo de desequilibrio de volumen de líquidos",
+        "type": "risk",
+        "related_to": [
+          "flebotomías frecuentes",
+          "pérdida de plasma",
+          "hidratación insuficiente"
+        ],
+        "evidenced_by": [],
+        "outcomes": [
+          "Equilibrio hídrico: paciente mantiene ingesta ≥ 2 L/día y peso estable en 3 días",
+          "Presión arterial: mantiene valores dentro de rango normal (90‑120/60‑80 mmHg) durante la terapia"
+        ],
+        "interventions": [
+          {
+            "action": "Monitorear ingesta y egreso de líquidos cada turno.",
+            "rationale": "Detecta rápidamente déficit o exceso de volumen."
+          },
+          {
+            "action": "Evaluar signos de hipovolemia: hipotensión, taquicardia, piel pálida y húmeda.",
+            "rationale": "Permite intervención temprana para prevenir shock hipovolémico."
+          },
+          {
+            "action": "Ofrecer líquidos claros y/o solución salina oral después de la flebotomía.",
+            "rationale": "Reemplaza el volumen plasmático perdido y mantiene la viscosidad adecuada."
+          },
+          {
+            "action": "Registrar peso diario y comparar con la línea base.",
+            "rationale": "El peso es un indicador sensible de cambios en el volumen corporal."
+          },
+          {
+            "action": "Educar al paciente sobre la importancia de beber al menos 250 mL cada 2 horas.",
+            "rationale": "Promueve la adherencia al plan de hidratación y previene complicaciones."
+          }
+        ]
+      }
+    ]
+  },
+  "en": {
+    "term": "Polycythemia (PC)",
+    "aliases": [
+      "polycythemia",
+      "pc",
+      "elevated red cells",
+      "high hemoglobin"
+    ],
+    "summary": "Abnormal increase in the number of red blood cells, hemoglobin, and hematocrit that raises blood viscosity.",
+    "key_points": [
+      "It can be primary (polycythemia vera) or secondary to chronic hypoxia, kidney disease, or tumors.",
+      "Increased viscosity predisposes to thrombosis and cardiovascular complications.",
+      "Diagnosis is based on elevated Hb and Hct and RBC count > 6.0 ×10⁶/µL.",
+      "The treatment of choice is therapeutic phlebotomy and, depending on the case, hydroxyurea or aspirin."
+    ],
+    "sections": {
+      "pathophysiology": [
+        "Excessive production of red blood cells by the bone marrow (primary) or stimulation by erythropoietin (secondary).",
+        "Elevated hematocrit increases viscosity and reduces blood flow.",
+        "Hyperviscosity favors thrombus formation and pulmonary hypertension."
+      ],
+      "risk_factors": [
+        "Family history of polycythemia vera or JAK2 mutation.",
+        "Chronic diseases causing hypoxia (COPD, sleep apnea).",
+        "Kidney disease producing excess erythropoietin.",
+        "Smoking or living at high altitude."
+      ],
+      "signs_symptoms": [
+        "Headache, dizziness, and blurred vision from hyperviscosity.",
+        "Pruritus after a hot shower (histamine).",
+        "Hypertension, facial flushing, and a feeling of chest fullness.",
+        "Fatigue and exertional dyspnea."
+      ],
+      "diagnostics": [
+        "Hb > 18 g/dL (men) or > 16 g/dL (women).",
+        "Hct > 55 % (men) or > 51 % (women).",
+        "RBC count > 6.0 ×10⁶/µL.",
+        "Low serum EPO in primary polycythemia; high in secondary."
+      ],
+      "treatment": [
+        "Therapeutic phlebotomy (remove 500 mL of blood every 1‑2 weeks).",
+        "Hydroxyurea to reduce marrow proliferation in symptomatic cases.",
+        "Low‑dose aspirin to prevent thrombosis.",
+        "Control of risk factors: quit smoking, treat sleep apnea."
+      ],
+      "complications": [
+        "Deep vein thrombosis and pulmonary embolism.",
+        "Myocardial infarction or stroke.",
+        "Portal hypertension and hyperviscosity syndrome.",
+        "Gout from increased uric acid."
+      ],
+      "nursing_care": [
+        "Monitor vital signs, especially blood pressure and heart rate.",
+        "Assess symptoms of hyperviscosity: headache, vision, pruritus.",
+        "Control fluid intake and output before and after phlebotomy.",
+        "Observe for signs of thrombosis: pain, swelling, warmth in extremities.",
+        "Maintain oral hydration ≥ 2 L/day to reduce viscosity."
+      ],
+      "patient_teaching": [
+        "Explain the importance of scheduled phlebotomy and its effects.",
+        "Instruct on adequate hydration and avoiding dehydration.",
+        "Warn of signs of thrombosis and when to seek medical care.",
+        "Encourage quitting smoking and managing respiratory diseases.",
+        "Reinforce taking low‑dose aspirin if prescribed."
+      ]
+    },
+    "care_plans": [
+      {
+        "diagnosis": "Activity intolerance",
+        "type": "actual",
+        "related_to": [
+          "blood hyperviscosity",
+          "exertional dyspnea",
+          "fatigue"
+        ],
+        "evidenced_by": [
+          "fatigue",
+          "dyspnea when climbing stairs",
+          "headache during activity"
+        ],
+        "outcomes": [
+          "Activity tolerated: patient performs ADL without increased fatigue in 1 week",
+          "Energy level: patient reports increased energy ≥ 3 on a 0‑10 scale in 2 weeks"
+        ],
+        "interventions": [
+          {
+            "action": "Assess energy level and exercise tolerance before and after the intervention.",
+            "rationale": "Allows measurement of treatment response and activity adjustment."
+          },
+          {
+            "action": "Plan rest periods and low‑effort activities between tasks.",
+            "rationale": "Reduces cardiovascular demand and prevents symptom exacerbation."
+          },
+          {
+            "action": "Teach diaphragmatic breathing techniques to improve oxygenation.",
+            "rationale": "Facilitates ventilation and decreases dyspnea during activity."
+          },
+          {
+            "action": "Coordinate phlebotomy per schedule and record symptom changes post‑procedure.",
+            "rationale": "Reducing hematocrit decreases viscosity and improves tolerance."
+          },
+          {
+            "action": "Encourage oral hydration of at least 2 L/day.",
+            "rationale": "Decreases viscosity and improves tissue perfusion."
+          }
+        ]
+      },
+      {
+        "diagnosis": "Risk for imbalanced fluid volume",
+        "type": "risk",
+        "related_to": [
+          "frequent phlebotomies",
+          "plasma loss",
+          "insufficient hydration"
+        ],
+        "evidenced_by": [],
+        "outcomes": [
+          "Fluid balance: patient maintains intake ≥ 2 L/day and stable weight over 3 days",
+          "Blood pressure: remains within normal range (90‑120/60‑80 mmHg) during therapy"
+        ],
+        "interventions": [
+          {
+            "action": "Monitor fluid intake and output each shift.",
+            "rationale": "Detects rapid deficit or excess of volume."
+          },
+          {
+            "action": "Assess signs of hypovolemia: hypotension, tachycardia, pale and moist skin.",
+            "rationale": "Allows early intervention to prevent hypovolemic shock."
+          },
+          {
+            "action": "Offer clear fluids and/or oral saline solution after phlebotomy.",
+            "rationale": "Replaces lost plasma volume and maintains appropriate viscosity."
+          },
+          {
+            "action": "Record daily weight and compare to baseline.",
+            "rationale": "Weight is a sensitive indicator of changes in body volume."
+          },
+          {
+            "action": "Educate the patient on the importance of drinking at least 250 mL every 2 hours.",
+            "rationale": "Promotes adherence to the hydration plan and prevents complications."
+          }
+        ]
+      }
+    ]
+  },
+  "related": [
+    "thrombosis",
+    "hyperviscosity-syndrome",
+    "secondary-polycythemia",
+    "erythropoietin",
+    "myeloproliferative-disorder"
+  ],
+  "sources": [
+    {
+      "name": "MedlinePlus: Blood Disorders",
+      "publisher": "National Library of Medicine",
+      "url": "https://medlineplus.gov/blooddisorders.html",
+      "lang": "en"
+    },
+    {
+      "name": "Medical-Surgical Nursing: Polycythemia",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/medical-surgical-nursing/pages/16-3-polycythemia",
+      "lang": "en",
+      "license": {
+        "name": "CC BY-NC-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+      }
+    },
+    {
+      "name": "Medical-Surgical Nursing: Check Your Understanding Questions",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/medical-surgical-nursing/pages/16-check-your-understanding-questions",
+      "lang": "en",
+      "license": {
+        "name": "CC BY-NC-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+      }
+    }
+  ],
+  "ai_drafted": true,
+  "verified": false,
+  "updated": "2026-12-23"
+}

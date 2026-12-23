@@ -1,0 +1,490 @@
+{
+  "id": "cancer-staging",
+  "category": "conditions",
+  "areas": [],
+  "es": {
+    "term": "Estadificación del cáncer (EC)",
+    "aliases": [
+      "estadiación",
+      "cancer",
+      "estadio",
+      "tnm",
+      "clasificacion"
+    ],
+    "summary": "Proceso de determinar la extensión del tumor mediante el sistema TNM para guiar el pronóstico y el tratamiento.",
+    "key_points": [
+      "El sistema TNM evalúa Tumor (T), Nódulos linfáticos (N) y Metástasis (M).",
+      "Estadio I: enfermedad localizada sin compromiso nodal.",
+      "Estadio II‑III: tumor local con afectación nodal regional.",
+      "Estadio IV: metástasis a sitios distantes.",
+      "La estadificación dirige la elección de cirugía, quimioterapia, radioterapia o cuidados paliativos."
+    ],
+    "sections": {
+      "pathophysiology": [
+        "Mutación genética produce proliferación celular descontrolada.",
+        "Las células tumorales evaden la apoptosis y forman un tumor primario.",
+        "Invasión de tejidos adyacentes y angiogénesis facilitan la diseminación.",
+        "Células desprendidas viajan por sangre o linfa, originando metástasis."
+      ],
+      "risk_factors": [
+        "Edad avanzada y antecedentes familiares de cáncer.",
+        "Exposición a carcinógenos (tabaco, alcohol, radiación, asbestos).",
+        "Infecciones crónicas (HPV, hepatitis B/C, H. pylori).",
+        "Estilos de vida: dieta pobre, obesidad, sedentarismo."
+      ],
+      "signs_symptoms": [
+        "Pérdida de peso inexplicada y anorexia.",
+        "Fatiga persistente y debilidad.",
+        "Dolor localizado o molestias según el órgano afectado.",
+        "Síntomas específicos del sitio (tórax, hemoptisis; mama, nódulo)."
+      ],
+      "diagnostics": [
+        "Biopsia histológica para confirmar malignidad.",
+        "Estudios de imagen: TC, RM, PET‑CT para evaluar T, N y M.",
+        "Marcadores tumorales en sangre según tipo de cáncer.",
+        "Clasificación TNM: asignación de valores T0‑T4, N0‑N3, M0‑M1."
+      ],
+      "treatment": [
+        "Cirugía curativa cuando el tumor es resecable.",
+        "Radioterapia adyuvante o como tratamiento principal.",
+        "Quimioterapia sistémica (platinados, antraciclinas, taxanos).",
+        "Terapias dirigidas (trastuzumab, inhibidores de tirosina quinasa).",
+        "Inmunoterapia (inhibidores de PD‑1/PD‑L1) en tumores seleccionados."
+      ],
+      "complications": [
+        "Metástasis a órganos vitales (hígado, pulmón, cerebro).",
+        "Síndrome de caquexia y desnutrición.",
+        "Infecciones por inmunosupresión (quimio, cirugía).",
+        "Dolor crónico y deterioro de la calidad de vida."
+      ],
+      "nursing_care": [
+        "Evaluar dolor, nivel de actividad y signos de metástasis.",
+        "Monitorear signos vitales, temperatura y recuentos hematológicos.",
+        "Administrar y registrar tratamientos oncológicos según prescripción.",
+        "Coordinar estudios de imagen y biopsias, asegurar ayuno cuando sea necesario.",
+        "Proveer apoyo emocional y facilitar comunicación con el equipo multidisciplinario."
+      ],
+      "patient_teaching": [
+        "Explicar el significado del estadio y su impacto en el plan terapéutico.",
+        "Informar sobre posibles efectos secundarios de quimioterapia y radioterapia.",
+        "Enseñar técnicas de manejo del dolor y uso de analgésicos.",
+        "Promover nutrición adecuada y actividad física según tolerancia.",
+        "Instruir sobre signos de infección y cuándo buscar atención médica."
+      ]
+    },
+    "care_plans": [
+      {
+        "diagnosis": "Intolerancia a la actividad",
+        "type": "actual",
+        "related_to": [
+          "fatiga",
+          "anemia",
+          "descondicionamiento"
+        ],
+        "evidenced_by": [
+          "cansancio al realizar actividades de la vida diaria",
+          "disminución de la tolerancia al ejercicio"
+        ],
+        "outcomes": [
+          "Nivel de actividad: paciente completa ADL sin reportar fatiga >3/10 en escala de 0‑10 en 2 semanas",
+          "Capacidad de ejercicio: paciente aumenta tiempo de caminata continua a 10 minutos en 1 semana"
+        ],
+        "interventions": [
+          {
+            "action": "Evaluar nivel de fatiga usando escala de Borg antes y después de actividades",
+            "rationale": "Permite cuantificar la intolerancia y medir la respuesta a intervenciones"
+          },
+          {
+            "action": "Planificar actividades graduales y descansos programados",
+            "rationale": "Previene sobrecarga y mejora la tolerancia progresiva"
+          },
+          {
+            "action": "Fomentar ejercicios de respiración y estiramiento de bajo impacto",
+            "rationale": "Mantiene la fuerza muscular y reduce la sensación de cansancio"
+          },
+          {
+            "action": "Colaborar con nutricionista para optimizar ingesta de hierro y proteínas",
+            "rationale": "Corrige anemia y favorece la recuperación de energía"
+          },
+          {
+            "action": "Registrar signos vitales y saturación de oxígeno durante la actividad",
+            "rationale": "Detecta deterioro temprano que pueda limitar la tolerancia"
+          }
+        ]
+      },
+      {
+        "diagnosis": "Riesgo de infección",
+        "type": "risk",
+        "related_to": [
+          "neutropenia inducida por quimioterapia",
+          "cortes quirúrgicos",
+          "uso de catéteres"
+        ],
+        "evidenced_by": [],
+        "outcomes": [
+          "Sin signos de infección (temperatura < 37.5 °C, ausencia de eritema) durante el ciclo de quimioterapia",
+          "Recuento de neutrófilos > 1500 /µL al final del ciclo"
+        ],
+        "interventions": [
+          {
+            "action": "Monitorear temperatura cada 4 horas y reportar > 37.5 °C",
+            "rationale": "Detección temprana de fiebre indica posible infección"
+          },
+          {
+            "action": "Mantener técnica aséptica al manipular catéteres y curaciones",
+            "rationale": "Reduce la introducción de microorganismos patógenos"
+          },
+          {
+            "action": "Educar al paciente sobre higiene de manos y cuidados de la zona quirúrgica",
+            "rationale": "Promueve autocuidado y disminuye riesgo de contaminación"
+          },
+          {
+            "action": "Revisar y registrar recuentos de glóbulos blancos cada 7 días",
+            "rationale": "Identifica neutropenia y permite intervención oportuna"
+          },
+          {
+            "action": "Coordinar profilaxis antibiótica según protocolo oncológico",
+            "rationale": "Previene infecciones en pacientes con alto riesgo inmunológico"
+          }
+        ]
+      }
+    ]
+  },
+  "en": {
+    "term": "Cancer staging (TNM)",
+    "aliases": [
+      "staging",
+      "cancer",
+      "stage",
+      "tnm",
+      "classification"
+    ],
+    "summary": "Process of determining tumor extent using the TNM system to guide prognosis and treatment.",
+    "key_points": [
+      "The TNM system evaluates Tumor (T), Lymph nodes (N) and Metastasis (M).",
+      "Stage I: localized disease without nodal involvement.",
+      "Stage II‑III: local tumor with regional nodal involvement.",
+      "Stage IV: metastasis to distant sites.",
+      "Staging directs the choice of surgery, chemotherapy, radiotherapy or palliative care."
+    ],
+    "sections": {
+      "pathophysiology": [
+        "Genetic mutation leads to uncontrolled cellular proliferation.",
+        "Tumor cells evade apoptosis and form a primary tumor.",
+        "Invasion of adjacent tissues and angiogenesis facilitate spread.",
+        "Detached cells travel via blood or lymph, forming metastases."
+      ],
+      "risk_factors": [
+        "Advanced age and family history of cancer.",
+        "Exposure to carcinogens (tobacco, alcohol, radiation, asbestos).",
+        "Chronic infections (HPV, hepatitis B/C, H. pylori).",
+        "Lifestyle: poor diet, obesity, sedentary behavior."
+      ],
+      "signs_symptoms": [
+        "Unexplained weight loss and anorexia.",
+        "Persistent fatigue and weakness.",
+        "Localized pain or discomfort depending on the affected organ.",
+        "Site‑specific symptoms (chest, hemoptysis; breast, nodule)."
+      ],
+      "diagnostics": [
+        "Histologic biopsy to confirm malignancy.",
+        "Imaging studies: CT, MRI, PET‑CT to assess T, N and M.",
+        "Tumor markers in blood according to cancer type.",
+        "TNM classification: assignment of T0‑T4, N0‑N3, M0‑M1 values."
+      ],
+      "treatment": [
+        "Curative surgery when the tumor is resectable.",
+        "Adjuvant or definitive radiotherapy.",
+        "Systemic chemotherapy (platinum agents, anthracyclines, taxanes).",
+        "Targeted therapies (trastuzumab, tyrosine kinase inhibitors).",
+        "Immunotherapy (PD‑1/PD‑L1 inhibitors) in selected tumors."
+      ],
+      "complications": [
+        "Metastasis to vital organs (liver, lung, brain).",
+        "Cachexia syndrome and malnutrition.",
+        "Infections due to immunosuppression (chemo, surgery).",
+        "Chronic pain and reduced quality of life."
+      ],
+      "nursing_care": [
+        "Assess pain, activity level and signs of metastasis.",
+        "Monitor vital signs, temperature and hematologic counts.",
+        "Administer and document oncologic treatments per prescription.",
+        "Coordinate imaging studies and biopsies, ensure fasting when necessary.",
+        "Provide emotional support and facilitate communication with the multidisciplinary team."
+      ],
+      "patient_teaching": [
+        "Explain the meaning of the stage and its impact on the treatment plan.",
+        "Inform about possible side effects of chemotherapy and radiotherapy.",
+        "Teach pain management techniques and analgesic use.",
+        "Promote adequate nutrition and physical activity as tolerated.",
+        "Instruct on infection signs and when to seek medical care."
+      ]
+    },
+    "care_plans": [
+      {
+        "diagnosis": "Activity intolerance",
+        "type": "actual",
+        "related_to": [
+          "fatigue",
+          "anemia",
+          "deconditioning"
+        ],
+        "evidenced_by": [
+          "fatigue during activities of daily living",
+          "reduced exercise tolerance"
+        ],
+        "outcomes": [
+          "Activity level: patient completes ADL without reporting fatigue >3/10 on a 0‑10 scale in 2 weeks",
+          "Exercise capacity: patient increases continuous walking time to 10 minutes in 1 week"
+        ],
+        "interventions": [
+          {
+            "action": "Assess fatigue level using the Borg scale before and after activities",
+            "rationale": "Allows quantification of intolerance and measurement of intervention response"
+          },
+          {
+            "action": "Plan gradual activities with scheduled rest periods",
+            "rationale": "Prevents overload and improves progressive tolerance"
+          },
+          {
+            "action": "Encourage low‑impact breathing and stretching exercises",
+            "rationale": "Maintains muscle strength and reduces fatigue sensation"
+          },
+          {
+            "action": "Collaborate with a dietitian to optimize iron and protein intake",
+            "rationale": "Corrects anemia and promotes energy recovery"
+          },
+          {
+            "action": "Record vital signs and oxygen saturation during activity",
+            "rationale": "Detects early deterioration that may limit tolerance"
+          }
+        ]
+      },
+      {
+        "diagnosis": "Risk for infection",
+        "type": "risk",
+        "related_to": [
+          "chemotherapy‑induced neutropenia",
+          "surgical wounds",
+          "catheter use"
+        ],
+        "evidenced_by": [],
+        "outcomes": [
+          "No signs of infection (temperature <37.5 °C, no erythema) during the chemotherapy cycle",
+          "Neutrophil count >1500 /µL at cycle end"
+        ],
+        "interventions": [
+          {
+            "action": "Monitor temperature every 4 hours and report >37.5 °C",
+            "rationale": "Early detection of fever indicates possible infection"
+          },
+          {
+            "action": "Maintain aseptic technique when handling catheters and dressings",
+            "rationale": "Reduces introduction of pathogenic microorganisms"
+          },
+          {
+            "action": "Educate patient on hand hygiene and wound care",
+            "rationale": "Promotes self‑care and reduces contamination risk"
+          },
+          {
+            "action": "Review and record white blood cell counts every 7 days",
+            "rationale": "Identifies neutropenia and allows timely intervention"
+          },
+          {
+            "action": "Coordinate antibiotic prophylaxis per oncology protocol",
+            "rationale": "Prevents infections in patients with high immunologic risk"
+          }
+        ]
+      }
+    ]
+  },
+  "related": [
+    "metastasis",
+    "oncology-nursing",
+    "tnm-classification"
+  ],
+  "sources": [
+    {
+      "name": "MedlinePlus: Cancer",
+      "publisher": "National Library of Medicine",
+      "url": "https://medlineplus.gov/cancer.html",
+      "lang": "en"
+    },
+    {
+      "name": "Maternal-Newborn Nursing: Cancer of the Breast",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/maternal-newborn-nursing/pages/8-2-cancer-of-the-breast",
+      "lang": "en",
+      "license": {
+        "name": "CC BY-NC-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+      }
+    },
+    {
+      "name": "Maternal-Newborn Nursing: Leading Causes of Death and Health Screenings",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/maternal-newborn-nursing/pages/3-2-leading-causes-of-death-and-health-screenings",
+      "lang": "en",
+      "license": {
+        "name": "CC BY-NC-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+      }
+    }
+  ],
+  "ai_drafted": true,
+  "verified": false,
+  "updated": "2026-12-23",
+  "factcheck": {
+    "checked": "2026-12-23",
+    "model": "qwen/qwen3.8-27b",
+    "counts": {
+      "supported": 9,
+      "not_found": 32,
+      "contradicted": 0,
+      "total": 41
+    },
+    "claims": {
+      "summary.0": {
+        "status": "supported",
+        "quote": "The tumor is staged pathologically using the TNM system: T: Tumor size N: Nodes (degree of lymph node spread) M: Metastasis The patient is assigned a clinical stage, which informs prognosis and treatment decisions.",
+        "source": 1
+      },
+      "key_points.0": {
+        "status": "supported",
+        "quote": "The tumor is staged pathologically using the TNM system: T: Tumor size N: Nodes (degree of lymph node spread) M: Metastasis",
+        "source": 1
+      },
+      "key_points.1": {
+        "status": "not_found"
+      },
+      "key_points.2": {
+        "status": "not_found"
+      },
+      "key_points.3": {
+        "status": "supported",
+        "quote": "The clinical stage is between 0 and IV, whereby a patient with stage 0 cancer has a localized tumor with a good prognosis for full recovery, and a patient with stage IV cancer has an aggressive tumor that has spread to distant organs a",
+        "source": 1
+      },
+      "key_points.4": {
+        "status": "not_found"
+      },
+      "sections.pathophysiology.0": {
+        "status": "not_found"
+      },
+      "sections.pathophysiology.1": {
+        "status": "not_found"
+      },
+      "sections.pathophysiology.2": {
+        "status": "not_found"
+      },
+      "sections.pathophysiology.3": {
+        "status": "not_found"
+      },
+      "sections.risk_factors.0": {
+        "status": "not_found"
+      },
+      "sections.risk_factors.1": {
+        "status": "not_found"
+      },
+      "sections.risk_factors.2": {
+        "status": "not_found"
+      },
+      "sections.risk_factors.3": {
+        "status": "not_found"
+      },
+      "sections.signs_symptoms.0": {
+        "status": "not_found"
+      },
+      "sections.signs_symptoms.1": {
+        "status": "not_found"
+      },
+      "sections.signs_symptoms.2": {
+        "status": "not_found"
+      },
+      "sections.signs_symptoms.3": {
+        "status": "not_found"
+      },
+      "sections.diagnostics.0": {
+        "status": "supported",
+        "quote": "The core needle biopsy procedure removes a small sample of cells from an unidentified lesion so that the cells can undergo histologic evaluation.",
+        "source": 1
+      },
+      "sections.diagnostics.1": {
+        "status": "not_found"
+      },
+      "sections.diagnostics.2": {
+        "status": "not_found"
+      },
+      "sections.diagnostics.3": {
+        "status": "not_found"
+      },
+      "sections.treatment.0": {
+        "status": "not_found"
+      },
+      "sections.treatment.1": {
+        "status": "not_found"
+      },
+      "sections.treatment.2": {
+        "status": "not_found"
+      },
+      "sections.treatment.3": {
+        "status": "not_found"
+      },
+      "sections.treatment.4": {
+        "status": "not_found"
+      },
+      "sections.complications.0": {
+        "status": "not_found"
+      },
+      "sections.complications.1": {
+        "status": "not_found"
+      },
+      "sections.complications.2": {
+        "status": "not_found"
+      },
+      "sections.complications.3": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.0": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.1": {
+        "status": "supported",
+        "quote": "Regular monitoring of blood counts will be needed to monitor these parameters.",
+        "source": 1
+      },
+      "sections.nursing_care.2": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.3": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.4": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.0": {
+        "status": "supported",
+        "quote": "Finally, you also explain that stage 3 cancer indicates that the cancer cells have spread to other parts of the body—surgery alone cannot adequately treat it.",
+        "source": 1
+      },
+      "sections.patient_teaching.1": {
+        "status": "supported",
+        "quote": "You start your education by describing the side effects that can be expected from the specific chemotherapy drugs, including hair loss and nausea and vomiting, and you include information about how to manage and minimize those side effects.",
+        "source": 1
+      },
+      "sections.patient_teaching.2": {
+        "status": "supported",
+        "quote": "Provide preoperative teaching, including what to expect during recovery, pain management, equipment that will be in place during the recovery and postoperative period, signs or symptoms that require follow-up care, and any restrictions that may be in place after surgery.",
+        "source": 1
+      },
+      "sections.patient_teaching.3": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.4": {
+        "status": "supported",
+        "quote": "The nurse must monitor this access point for patency and signs of infection and teach the patient how to care for it at home.",
+        "source": 1
+      }
+    }
+  }
+}

@@ -1,0 +1,507 @@
+{
+  "id": "eisenmenger-syndrome",
+  "category": "conditions",
+  "areas": [],
+  "es": {
+    "term": "Síndrome de Eisenmenger (SE)",
+    "aliases": [
+      "eisenmenger",
+      "sindrome eisenmenger",
+      "presión pulmonar alta",
+      "shunt inverso",
+      "cianosis"
+    ],
+    "summary": "El síndrome de Eisenmenger es la progresión de un shunt cardíaco congénito izquierda‑derecha a derecha‑izquierda por hipertensión pulmonar irreversible, produciendo cianosis y falla cardíaca derecha.",
+    "key_points": [
+      "Se origina a partir de defectos congénitos con shunt izquierda‑derecha.",
+      "La hipertensión pulmonar crónica invierte el shunt, generando cianosis.",
+      "Presenta disnea de esfuerzo, fatiga y edema periférico.",
+      "El diagnóstico se confirma con ecocardiograma y cateterismo cardíaco.",
+      "El tratamiento es principalmente sintomático y puede requerir trasplante."
+    ],
+    "sections": {
+      "pathophysiology": [
+        "Defecto congénito (p. ej., VSD, PDA) crea shunt izquierda‑derecha.",
+        "Flujo sanguíneo aumentado a la circulación pulmonar eleva presión PA.",
+        "Presión PA supera presión sistólica aórtica → shunt se invierte.",
+        "Sangre desoxigenada entra a la circulación sistémica → cianosis.",
+        "Sobrecarga del ventrículo derecho conduce a insuficiencia derecha."
+      ],
+      "risk_factors": [
+        "Defectos septales (VSD, ASD) o ductus arterioso persistente.",
+        "Diagnóstico tardío o falta de corrección quirúrgica precoz.",
+        "Exposición materna a tabaco o hipoxia durante el embarazo.",
+        "Vivir a gran altitud (presión de O₂ reducida).",
+        "Historia familiar de hipertensión pulmonar."
+      ],
+      "signs_symptoms": [
+        "Cianosis central y periférica, especialmente al ejercicio.",
+        "Disnea de esfuerzo y fatiga progresiva.",
+        "Edema de miembros inferiores y hepatomegalia.",
+        "Hemoptisis o sangrado pulmonar ocasional.",
+        "Clonus y temblores por hipoxia."
+      ],
+      "diagnostics": [
+        "Ecocardiograma con Doppler: presión sistólica PA > 50 mmHg, shunt invertido.",
+        "Cateterismo cardíaco: medición directa de presión PA y razón Qp/Qs < 1.",
+        "Oximetría de pulso: saturación < 90 % en reposo.",
+        "Radiografía de tórax: arterias pulmonares dilatadas, aumento del corazón derecho.",
+        "Hemograma: eritrocitosis compensatoria (Hb > 18 g/dL)."
+      ],
+      "treatment": [
+        "Oxígeno suplementario para mantener SaO2 ≥ 92 %.",
+        "Diuréticos de asa (p. ej., furosemida) para controlar edema.",
+        "Inhibidores de la ECA o antagonistas de endoteliina para reducir presión PA.",
+        "Anticoagulación en casos de tromboembolismo o shunt grande.",
+        "Evitar embarazo y actividades que aumenten presión intratorácica.",
+        "Trasplante pulmonar o corazón‑pulmón en enfermedad terminal."
+      ],
+      "complications": [
+        "Insuficiencia cardíaca derecha con ascitis.",
+        "Hemorragia pulmonar y hemoptisis recurrente.",
+        "Arritmias ventriculares y fibrilación auricular.",
+        "Tromboembolismo sistémico y accidente cerebrovascular.",
+        "Hipertensión pulmonar irreversible.",
+        "Muerte súbita por colapso cardiovascular."
+      ],
+      "nursing_care": [
+        "Monitorear signos vitales, presión arterial, frecuencia cardíaca y SaO2 cada 4 h.",
+        "Evaluar edema, peso diario y nivel de actividad.",
+        "Mantener posición semi‑Fowler para facilitar la expansión pulmonar.",
+        "Registrar cambios en coloración cutánea y nivel de conciencia.",
+        "Administrar diuréticos y oxígeno según prescripción, observar respuesta.",
+        "Evitar maniobras que aumenten presión intratorácica (esfuerzo, tos fuerte)."
+      ],
+      "patient_teaching": [
+        "Reconocer signos de cianosis y buscar atención inmediata.",
+        "Adherir al tratamiento con diuréticos y vasodilatadores.",
+        "Evitar ejercicio vigoroso; preferir actividades de bajo impacto.",
+        "Mantener hidratación adecuada, pero limitar ingestas de sodio.",
+        "Vacunarse contra influenza y neumococo para prevenir infecciones respiratorias.",
+        "No planificar embarazo; usar métodos anticonceptivos eficaces."
+      ]
+    },
+    "care_plans": [
+      {
+        "diagnosis": "Disminución del gasto cardíaco",
+        "type": "actual",
+        "related_to": [
+          "shunt cardíaco invertido",
+          "hipertensión pulmonar severa",
+          "sobrecarga del ventrículo derecho"
+        ],
+        "evidenced_by": [
+          "fatiga",
+          "disnea de esfuerzo",
+          "edema periférico",
+          "cianosis",
+          "pulso débil"
+        ],
+        "outcomes": [
+          "Gasto cardíaco: mantener gasto cardíaco ≥ 4 L/min",
+          "Perfusión tisular: mantener presión arterial media ≥ 65 mmHg"
+        ],
+        "interventions": [
+          {
+            "action": "Monitorear signos vitales y SaO2 cada 4 h",
+            "rationale": "Detectar deterioro hemodinámico temprano."
+          },
+          {
+            "action": "Registrar peso diario y edema",
+            "rationale": "Evaluar respuesta a diuréticos y balance de líquidos."
+          },
+          {
+            "action": "Administrar diuréticos según orden y observar diuresis",
+            "rationale": "Reducir sobrecarga de volumen y mejorar gasto cardíaco."
+          },
+          {
+            "action": "Educar al paciente sobre limitación de actividades intensas",
+            "rationale": "Prevenir aumento de la demanda cardíaca."
+          },
+          {
+            "action": "Mantener posición semi‑Fowler",
+            "rationale": "Facilita la expansión pulmonar y reduce la presión venosa central."
+          }
+        ]
+      },
+      {
+        "diagnosis": "Riesgo de perfusión tisular cerebral ineficaz",
+        "type": "risk",
+        "related_to": [
+          "hipoxia crónica",
+          "hipertensión pulmonar",
+          "cianosis persistente"
+        ],
+        "evidenced_by": [],
+        "outcomes": [
+          "Perfusión cerebral: mantener nivel de conciencia alerta",
+          "Oxigenación: mantener saturación O2 ≥ 92 % en reposo"
+        ],
+        "interventions": [
+          {
+            "action": "Evaluar nivel de conciencia y respuesta verbal cada turno",
+            "rationale": "Detectar signos tempranos de hipoperfusión cerebral."
+          },
+          {
+            "action": "Administrar oxígeno suplementario para mantener SaO2 objetivo",
+            "rationale": "Mejorar la entrega de oxígeno al cerebro."
+          },
+          {
+            "action": "Evitar cambios bruscos de posición que puedan disminuir la presión arterial",
+            "rationale": "Prevenir caídas de perfusión cerebral."
+          },
+          {
+            "action": "Controlar la temperatura corporal y evitar fiebre",
+            "rationale": "La fiebre aumenta la demanda metabólica cerebral."
+          },
+          {
+            "action": "Informar al paciente sobre signos de deterioro neurológico (confusión, visión borrosa)",
+            "rationale": "Facilita la búsqueda de ayuda oportuna."
+          }
+        ]
+      }
+    ]
+  },
+  "en": {
+    "term": "Eisenmenger Syndrome",
+    "aliases": [
+      "eisenmenger",
+      "eisenmenger syndrome",
+      "high pulmonary pressure",
+      "reverse shunt",
+      "cyanosis"
+    ],
+    "summary": "Eisenmenger syndrome is the progression of a congenital left-to-right cardiac shunt to a right-to-left shunt due to irreversible pulmonary hypertension, producing cyanosis and right heart failure.",
+    "key_points": [
+      "It originates from congenital defects with left-to-right shunt.",
+      "Chronic pulmonary hypertension reverses the shunt, causing cyanosis.",
+      "It presents with exertional dyspnea, fatigue, and peripheral edema.",
+      "Diagnosis is confirmed with echocardiography and cardiac catheterization.",
+      "Treatment is primarily symptomatic and may require transplantation."
+    ],
+    "sections": {
+      "pathophysiology": [
+        "Congenital defect (e.g., VSD, PDA) creates a left-to-right shunt.",
+        "Increased blood flow to the pulmonary circulation raises pulmonary artery pressure.",
+        "Pulmonary artery pressure exceeds systemic arterial systolic pressure → shunt reverses.",
+        "Deoxygenated blood enters the systemic circulation → cyanosis.",
+        "Right ventricular overload leads to right heart failure."
+      ],
+      "risk_factors": [
+        "Septal defects (VSD, ASD) or persistent ductus arteriosus.",
+        "Late diagnosis or lack of early surgical correction.",
+        "Maternal exposure to tobacco or hypoxia during pregnancy.",
+        "Living at high altitude (reduced O₂ pressure).",
+        "Family history of pulmonary hypertension."
+      ],
+      "signs_symptoms": [
+        "Central and peripheral cyanosis, especially with exercise.",
+        "Exertional dyspnea and progressive fatigue.",
+        "Lower extremity edema and hepatomegaly.",
+        "Hemoptysis or occasional pulmonary bleeding.",
+        "Clonus and tremors due to hypoxia."
+      ],
+      "diagnostics": [
+        "Echocardiogram with Doppler: systolic pulmonary artery pressure > 50 mmHg, reversed shunt.",
+        "Cardiac catheterization: direct measurement of pulmonary artery pressure and Qp/Qs ratio < 1.",
+        "Pulse oximetry: saturation < 90 % at rest.",
+        "Chest X‑ray: dilated pulmonary arteries, right heart enlargement.",
+        "Complete blood count: compensatory erythrocytosis (Hb > 18 g/dL)."
+      ],
+      "treatment": [
+        "Supplemental oxygen to maintain SaO₂ ≥ 92 %.",
+        "Loop diuretics (e.g., furosemide) to control edema.",
+        "ACE inhibitors or endothelin receptor antagonists to reduce pulmonary artery pressure.",
+        "Anticoagulation in cases of thromboembolism or large shunt.",
+        "Avoid pregnancy and activities that increase intrathoracic pressure.",
+        "Pulmonary or heart‑lung transplantation in end‑stage disease."
+      ],
+      "complications": [
+        "Right heart failure with ascites.",
+        "Recurrent pulmonary hemorrhage and hemoptysis.",
+        "Ventricular arrhythmias and atrial fibrillation.",
+        "Systemic thromboembolism and stroke.",
+        "Irreversible pulmonary hypertension.",
+        "Sudden death from cardiovascular collapse."
+      ],
+      "nursing_care": [
+        "Monitor vital signs, blood pressure, heart rate, and SaO₂ every 4 h.",
+        "Assess edema, daily weight, and activity level.",
+        "Maintain semi‑Fowler position to facilitate lung expansion.",
+        "Document changes in skin color and level of consciousness.",
+        "Administer diuretics and oxygen per prescription, observe response.",
+        "Avoid maneuvers that increase intrathoracic pressure (exertion, forceful cough)."
+      ],
+      "patient_teaching": [
+        "Recognize signs of cyanosis and seek immediate care.",
+        "Adhere to diuretic and vasodilator therapy.",
+        "Avoid vigorous exercise; prefer low‑impact activities.",
+        "Maintain adequate hydration but limit sodium intake.",
+        "Vaccinate against influenza and pneumococcus to prevent respiratory infections.",
+        "Do not plan pregnancy; use effective contraception."
+      ]
+    },
+    "care_plans": [
+      {
+        "diagnosis": "Decreased cardiac output",
+        "type": "actual",
+        "related_to": [
+          "reversed cardiac shunt",
+          "severe pulmonary hypertension",
+          "right ventricular overload"
+        ],
+        "evidenced_by": [
+          "fatigue",
+          "exertional dyspnea",
+          "peripheral edema",
+          "cyanosis",
+          "weak pulse"
+        ],
+        "outcomes": [
+          "Cardiac output: maintain cardiac output ≥ 4 L/min",
+          "Tissue perfusion: maintain mean arterial pressure ≥ 65 mmHg"
+        ],
+        "interventions": [
+          {
+            "action": "Monitor vital signs and SaO₂ every 4 h",
+            "rationale": "Detect early hemodynamic deterioration."
+          },
+          {
+            "action": "Record daily weight and edema",
+            "rationale": "Assess response to diuretics and fluid balance."
+          },
+          {
+            "action": "Administer diuretics as ordered and monitor diuresis",
+            "rationale": "Reduce volume overload and improve cardiac output."
+          },
+          {
+            "action": "Educate patient on limiting intense activities",
+            "rationale": "Prevent increased cardiac demand."
+          },
+          {
+            "action": "Maintain semi‑Fowler position",
+            "rationale": "Facilitates lung expansion and reduces central venous pressure."
+          }
+        ]
+      },
+      {
+        "diagnosis": "Risk for ineffective cerebral tissue perfusion",
+        "type": "risk",
+        "related_to": [
+          "chronic hypoxia",
+          "pulmonary hypertension",
+          "persistent cyanosis"
+        ],
+        "evidenced_by": [],
+        "outcomes": [
+          "Cerebral perfusion: maintain alert level of consciousness",
+          "Oxygenation: maintain O₂ saturation ≥ 92 % at rest"
+        ],
+        "interventions": [
+          {
+            "action": "Assess level of consciousness and verbal response each shift",
+            "rationale": "Detect early signs of cerebral hypoperfusion."
+          },
+          {
+            "action": "Administer supplemental oxygen to maintain target SaO₂",
+            "rationale": "Improve oxygen delivery to the brain."
+          },
+          {
+            "action": "Avoid sudden positional changes that may lower blood pressure",
+            "rationale": "Prevent drops in cerebral perfusion."
+          },
+          {
+            "action": "Control body temperature and avoid fever",
+            "rationale": "Fever increases cerebral metabolic demand."
+          },
+          {
+            "action": "Inform patient about neurological deterioration signs (confusion, blurred vision)",
+            "rationale": "Facilitates timely help-seeking."
+          }
+        ]
+      }
+    ]
+  },
+  "related": [
+    "pulmonary-hypertension",
+    "right-heart-failure",
+    "cyanosis",
+    "congenital-heart-defect",
+    "shunt-reversal"
+  ],
+  "sources": [
+    {
+      "name": "MedlinePlus: Congenital Heart Defects",
+      "publisher": "National Library of Medicine",
+      "url": "https://medlineplus.gov/congenitalheartdefects.html",
+      "lang": "en"
+    }
+  ],
+  "ai_drafted": true,
+  "verified": false,
+  "updated": "2026-12-23",
+  "factcheck": {
+    "checked": "2026-12-23",
+    "model": "qwen/qwen3.8-27b",
+    "counts": {
+      "supported": 1,
+      "not_found": 49,
+      "contradicted": 0,
+      "total": 50
+    },
+    "claims": {
+      "summary.0": {
+        "status": "not_found"
+      },
+      "key_points.0": {
+        "status": "not_found"
+      },
+      "key_points.1": {
+        "status": "not_found"
+      },
+      "key_points.2": {
+        "status": "not_found"
+      },
+      "key_points.3": {
+        "status": "not_found"
+      },
+      "key_points.4": {
+        "status": "not_found"
+      },
+      "sections.pathophysiology.0": {
+        "status": "not_found"
+      },
+      "sections.pathophysiology.1": {
+        "status": "not_found"
+      },
+      "sections.pathophysiology.2": {
+        "status": "not_found"
+      },
+      "sections.pathophysiology.3": {
+        "status": "supported",
+        "quote": "Cyanosis - a bluish color to the skin, lips, and fingernails. It happens when there isn't enough oxygen in the blood.",
+        "source": 0
+      },
+      "sections.pathophysiology.4": {
+        "status": "not_found"
+      },
+      "sections.risk_factors.0": {
+        "status": "not_found"
+      },
+      "sections.risk_factors.1": {
+        "status": "not_found"
+      },
+      "sections.risk_factors.2": {
+        "status": "not_found"
+      },
+      "sections.risk_factors.3": {
+        "status": "not_found"
+      },
+      "sections.risk_factors.4": {
+        "status": "not_found"
+      },
+      "sections.signs_symptoms.0": {
+        "status": "not_found"
+      },
+      "sections.signs_symptoms.1": {
+        "status": "not_found"
+      },
+      "sections.signs_symptoms.2": {
+        "status": "not_found"
+      },
+      "sections.signs_symptoms.3": {
+        "status": "not_found"
+      },
+      "sections.signs_symptoms.4": {
+        "status": "not_found"
+      },
+      "sections.diagnostics.0": {
+        "status": "not_found"
+      },
+      "sections.diagnostics.1": {
+        "status": "not_found"
+      },
+      "sections.diagnostics.2": {
+        "status": "not_found"
+      },
+      "sections.diagnostics.3": {
+        "status": "not_found"
+      },
+      "sections.diagnostics.4": {
+        "status": "not_found"
+      },
+      "sections.treatment.0": {
+        "status": "not_found"
+      },
+      "sections.treatment.1": {
+        "status": "not_found"
+      },
+      "sections.treatment.2": {
+        "status": "not_found"
+      },
+      "sections.treatment.3": {
+        "status": "not_found"
+      },
+      "sections.treatment.4": {
+        "status": "not_found"
+      },
+      "sections.treatment.5": {
+        "status": "not_found"
+      },
+      "sections.complications.0": {
+        "status": "not_found"
+      },
+      "sections.complications.1": {
+        "status": "not_found"
+      },
+      "sections.complications.2": {
+        "status": "not_found"
+      },
+      "sections.complications.3": {
+        "status": "not_found"
+      },
+      "sections.complications.4": {
+        "status": "not_found"
+      },
+      "sections.complications.5": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.0": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.1": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.2": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.3": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.4": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.5": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.0": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.1": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.2": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.3": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.4": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.5": {
+        "status": "not_found"
+      }
+    }
+  }
+}
