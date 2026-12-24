@@ -1,0 +1,524 @@
+{
+  "id": "coma",
+  "category": "conditions",
+  "areas": [],
+  "es": {
+    "term": "Coma",
+    "aliases": [
+      "coma",
+      "estado de inconsciencia",
+      "pérdida de consciencia",
+      "coma prolongado",
+      "coma neurológico"
+    ],
+    "summary": "El coma es un estado profundo de inconsciencia en el que el paciente no responde a estímulos externos y no puede moverse voluntariamente. Es consecuencia de daño cerebral grave o de alteraciones metabólicas que afectan el sistema reticular activador ascendente.",
+    "key_points": [
+      "Duración típica: 2‑4 semanas; más prolongado indica daño severo.",
+      "Causas principales: traumatismo craneal, hemorragia intracraneal, hipoxia, intoxicaciones.",
+      "Evaluación: escala de Glasgow, reflejos pupilares y respiratorios.",
+      "Complicaciones frecuentes: aspiración, infección pulmonar, úlceras por presión.",
+      "Manejo: asegurar vía aérea, monitorizar signos vitales y tratar la causa subyacente."
+    ],
+    "sections": {
+      "pathophysiology": [
+        "Daño al tronco encefálico o al sistema reticular activador ascendente (RAS) impide la transmisión de estímulos de alerta.",
+        "Alteración del flujo sanguíneo cerebral reduce el suministro de oxígeno y glucosa a neuronas críticas.",
+        "Acumulación de metabolitos tóxicos (ej. amoníaco) o edema cerebral aumenta la presión intracraneal.",
+        "Disfunción de los neurotransmisores excitatorios e inhibitorios disminuye la actividad cortical."
+      ],
+      "risk_factors": [
+        "Traumatismo craneal grave.",
+        "Hemorragia intracraneal o infarto cerebral.",
+        "Hipoxia prolongada (paro cardiorrespiratorio, ahogamiento).",
+        "Intoxicaciones por drogas, alcohol o agentes químicos.",
+        "Infecciones graves del SNC (meningitis, encefalitis)."
+      ],
+      "signs_symptoms": [
+        "Ausencia de respuesta verbal y motora a estímulos.",
+        "Ojos cerrados, sin apertura al dolor.",
+        "Pupilas fijas o reactivas según nivel de daño.",
+        "Alteración del patrón respiratorio (respiración de Cheyne‑Stokes, apnea).",
+        "Hipotensión y bradicardia en lesiones del tronco encefálico."
+      ],
+      "diagnostics": [
+        "Escala de Glasgow (≤8 indica coma).",
+        "Tomografía axial computarizada (TC) o resonancia magnética para localizar lesión.",
+        "Gases arteriales: PaO2 < 60 mmHg, PaCO2 > 45 mmHg, pH < 7.35.",
+        "Laboratorio: glucosa < 70 mg/dL o > 200 mg/dL, electrolitos desbalanceados (Na⁺, K⁺).",
+        "EEG: actividad eléctrica lenta o ausencia de ondas alfa."
+      ],
+      "treatment": [
+        "Asegurar vía aérea: intubación endotraqueal y ventilación mecánica si es necesario.",
+        "Oxígeno suplementario para mantener SpO2 > 95 %.",
+        "Control de la presión intracraneal (manitol, elevación de cabecera 30°).",
+        "Tratamiento de la causa subyacente (cirugía, antibióticos, antídotos).",
+        "Monitorización continua de signos vitales y gases arteriales."
+      ],
+      "complications": [
+        "Aspiración y neumonía asociada a ventilación.",
+        "Úlceras por presión por inmovilidad prolongada.",
+        "Trombosis venosa profunda y embolia pulmonar.",
+        "Desnutrición y desequilibrio electrolítico.",
+        "Daño neurológico permanente o muerte."
+      ],
+      "nursing_care": [
+        "Evaluar nivel de conciencia cada 15‑30 min con escala de Glasgow.",
+        "Mantener vía aérea permeable: posición semisentada, succión de secreciones.",
+        "Controlar presión arterial, frecuencia cardíaca y saturación de O₂.",
+        "Prevención de úlceras: cambios de posición cada 2 h, piel limpia y seca.",
+        "Vigilancia de signos de infección: fiebre, leucocitosis, cambios en secreciones."
+      ],
+      "patient_teaching": [
+        "Explicar a la familia la importancia de la posición semisentada y la movilización temprana.",
+        "Enseñar técnicas de higiene bucal para reducir riesgo de aspiración.",
+        "Informar sobre signos de infección y cuándo notificar al personal de salud.",
+        "Promover la participación del cuidador en la observación de cambios en el nivel de conciencia."
+      ]
+    },
+    "care_plans": [
+      {
+        "diagnosis": "Riesgo de aspiración",
+        "type": "risk",
+        "related_to": [
+          "alteración del nivel de conciencia",
+          "reflejo de deglución disminuido",
+          "presencia de tubo endotraqueal"
+        ],
+        "evidenced_by": [],
+        "outcomes": [
+          "Seguridad de la vía aérea: sin evidencia de aspiración durante la hospitalización",
+          "Oxigenación adecuada: SpO2 ≥ 95 % en reposo"
+        ],
+        "interventions": [
+          {
+            "action": "Mantener al paciente en posición semisentada (30‑45°) con la cabeza alineada.",
+            "rationale": "Facilita el drenaje de secreciones y reduce el riesgo de ingreso de contenido a las vías respiratorias."
+          },
+          {
+            "action": "Realizar succión de secreciones antes de cada manipulación de la vía aérea.",
+            "rationale": "Previene la acumulación de secreciones que pueden ser aspiradas."
+          },
+          {
+            "action": "Evaluar reflejo de tos y deglución antes de ofrecer alimentos o medicación oral.",
+            "rationale": "Asegura que el paciente pueda proteger su vía aérea al ingerir."
+          },
+          {
+            "action": "Administrar oxígeno suplementario según orden médica y monitorizar SpO2.",
+            "rationale": "Mantiene una saturación adecuada y reduce la hipóxia que favorece la aspiración."
+          },
+          {
+            "action": "Educar al cuidador sobre signos de aspiración (tos, sibilancias, fiebre) y la necesidad de reportarlos.",
+            "rationale": "Permite la detección temprana y el manejo oportuno de la complicación."
+          }
+        ]
+      },
+      {
+        "diagnosis": "Deterioro del intercambio de gases",
+        "type": "actual",
+        "related_to": [
+          "hipoventilación por depresión del centro respiratorio",
+          "obstrucción de la vía aérea",
+          "edema pulmonar secundario a lesión cerebral"
+        ],
+        "evidenced_by": [
+          "cianosis",
+          "PaO2 < 80 mmHg",
+          "Frecuencia respiratoria irregular",
+          "pH arterial < 7.35"
+        ],
+        "outcomes": [
+          "Intercambio gaseoso eficaz: PaO2 ≥ 80 mmHg y PaCO2 35‑45 mmHg",
+          "Saturación de oxígeno ≥ 95 % en reposo"
+        ],
+        "interventions": [
+          {
+            "action": "Administrar oxígeno por máscara facial o ventilación mecánica según prescripción.",
+            "rationale": "Mejora la presión parcial de oxígeno y corrige la hipoxemia."
+          },
+          {
+            "action": "Monitorear gases arteriales cada 4‑6 h y ajustar la terapia respiratoria.",
+            "rationale": "Permite evaluar la efectividad del tratamiento y prevenir alcalosis o acidosis respiratoria."
+          },
+          {
+            "action": "Posicionar al paciente en decúbito supino con la cabecera elevada 30‑45°.",
+            "rationale": "Optimiza la expansión pulmonar y facilita la ventilación."
+          },
+          {
+            "action": "Realizar fisioterapia respiratoria y ejercicios de expansión pulmonar.",
+            "rationale": "Previene atelectasias y mejora la ventilación‑perfusión."
+          },
+          {
+            "action": "Controlar temperatura corporal y evitar fiebre que aumente la demanda metabólica.",
+            "rationale": "Reduce el consumo de oxígeno y la carga respiratoria."
+          },
+          {
+            "action": "Educar al cuidador sobre la importancia de mantener la vía aérea libre y reportar cambios en la respiración.",
+            "rationale": "Facilita la detección precoz de deterioro respiratorio."
+          }
+        ]
+      }
+    ]
+  },
+  "en": {
+    "term": "Coma",
+    "aliases": [
+      "coma",
+      "estado de inconsciencia",
+      "pérdida de consciencia",
+      "coma prolongado",
+      "coma neurológico"
+    ],
+    "summary": "Coma is a deep state of unconsciousness in which the patient does not respond to external stimuli and cannot move voluntarily. It results from severe brain injury or metabolic disturbances that affect the ascending reticular activating system.",
+    "key_points": [
+      "Typical duration: 2‑4 weeks; longer indicates severe damage.",
+      "Main causes: traumatic brain injury, intracranial hemorrhage, hypoxia, intoxications.",
+      "Assessment: Glasgow Coma Scale, pupillary and respiratory reflexes.",
+      "Common complications: aspiration, pulmonary infection, pressure ulcers.",
+      "Management: secure airway, monitor vital signs, treat underlying cause."
+    ],
+    "sections": {
+      "pathophysiology": [
+        "Damage to the brainstem or the ascending reticular activating system (RAS) blocks alert stimulus transmission.",
+        "Altered cerebral blood flow reduces oxygen and glucose supply to critical neurons.",
+        "Accumulation of toxic metabolites (e.g., ammonia) or cerebral edema increases intracranial pressure.",
+        "Dysfunction of excitatory and inhibitory neurotransmitters decreases cortical activity."
+      ],
+      "risk_factors": [
+        "Severe traumatic brain injury.",
+        "Intracranial hemorrhage or cerebral infarction.",
+        "Prolonged hypoxia (cardiorespiratory arrest, drowning).",
+        "Intoxication by drugs, alcohol or chemicals.",
+        "Severe CNS infections (meningitis, encephalitis)."
+      ],
+      "signs_symptoms": [
+        "No verbal or motor response to stimuli.",
+        "Eyes closed, no opening to pain.",
+        "Pupils fixed or reactive depending on damage level.",
+        "Altered breathing pattern (Cheyne‑Stokes respiration, apnea).",
+        "Hypotension and bradycardia in brainstem lesions."
+      ],
+      "diagnostics": [
+        "Glasgow Coma Scale (≤8 indicates coma).",
+        "CT or MRI to locate lesion.",
+        "Arterial blood gases: PaO2 < 60 mmHg, PaCO2 > 45 mmHg, pH < 7.35.",
+        "Lab: glucose < 70 mg/dL or > 200 mg/dL, electrolyte imbalance (Na⁺, K⁺).",
+        "EEG: slow electrical activity or absence of alpha waves."
+      ],
+      "treatment": [
+        "Secure airway: endotracheal intubation and mechanical ventilation if needed.",
+        "Supplemental oxygen to maintain SpO2 > 95 %.",
+        "Intracranial pressure control (mannitol, head elevation 30°).",
+        "Treat underlying cause (surgery, antibiotics, antidotes).",
+        "Continuous monitoring of vital signs and arterial gases."
+      ],
+      "complications": [
+        "Aspiration and ventilator‑associated pneumonia.",
+        "Pressure ulcers from prolonged immobility.",
+        "Deep vein thrombosis and pulmonary embolism.",
+        "Malnutrition and electrolyte imbalance.",
+        "Permanent neurological damage or death."
+      ],
+      "nursing_care": [
+        "Assess level of consciousness every 15‑30 min with the Glasgow Coma Scale.",
+        "Maintain a patent airway: semi‑recumbent position, suction secretions.",
+        "Monitor blood pressure, heart rate, and O₂ saturation.",
+        "Prevent pressure ulcers: reposition every 2 h, keep skin clean and dry.",
+        "Watch for signs of infection: fever, leukocytosis, changes in secretions."
+      ],
+      "patient_teaching": [
+        "Explain to family the importance of semi‑recumbent positioning and early mobilization.",
+        "Teach oral hygiene techniques to reduce aspiration risk.",
+        "Inform about infection signs and when to notify health staff.",
+        "Encourage caregiver participation in monitoring changes in consciousness."
+      ]
+    },
+    "care_plans": [
+      {
+        "diagnosis": "Risk for aspiration",
+        "type": "risk",
+        "related_to": [
+          "altered level of consciousness",
+          "decreased swallowing reflex",
+          "presence of endotracheal tube"
+        ],
+        "evidenced_by": [],
+        "outcomes": [
+          "Airway safety: no evidence of aspiration during hospitalization",
+          "Adequate oxygenation: SpO2 ≥ 95 % at rest"
+        ],
+        "interventions": [
+          {
+            "action": "Keep patient in semi‑recumbent position (30‑45°) with head aligned.",
+            "rationale": "Facilitates secretion drainage and reduces risk of airway entry."
+          },
+          {
+            "action": "Suction secretions before each airway manipulation.",
+            "rationale": "Prevents accumulation of secretions that may be aspirated."
+          },
+          {
+            "action": "Assess cough and swallowing reflex before offering oral food or medication.",
+            "rationale": "Ensures patient can protect airway when ingesting."
+          },
+          {
+            "action": "Administer supplemental oxygen as ordered and monitor SpO2.",
+            "rationale": "Maintains adequate saturation and reduces hypoxia that favors aspiration."
+          },
+          {
+            "action": "Educate caregiver on aspiration signs (cough, wheeze, fever) and the need to report them.",
+            "rationale": "Allows early detection and timely management of the complication."
+          }
+        ]
+      },
+      {
+        "diagnosis": "Impaired gas exchange",
+        "type": "actual",
+        "related_to": [
+          "hypoventilation due to respiratory center depression",
+          "airway obstruction",
+          "pulmonary edema secondary to brain injury"
+        ],
+        "evidenced_by": [
+          "cyanosis",
+          "PaO2 < 80 mmHg",
+          "irregular respiratory rate",
+          "arterial pH < 7.35"
+        ],
+        "outcomes": [
+          "Effective gas exchange: PaO2 ≥ 80 mmHg and PaCO2 35‑45 mmHg",
+          "O₂ saturation ≥ 95 % at rest"
+        ],
+        "interventions": [
+          {
+            "action": "Administer oxygen via face mask or mechanical ventilation as prescribed.",
+            "rationale": "Improves partial pressure of oxygen and corrects hypoxemia."
+          },
+          {
+            "action": "Monitor arterial gases every 4‑6 h and adjust respiratory therapy.",
+            "rationale": "Allows assessment of treatment effectiveness and prevention of respiratory alkalosis or acidosis."
+          },
+          {
+            "action": "Position patient supine with head elevated 30‑45°.",
+            "rationale": "Optimizes lung expansion and facilitates ventilation."
+          },
+          {
+            "action": "Perform respiratory physiotherapy and lung expansion exercises.",
+            "rationale": "Prevents atelectasis and improves ventilation‑perfusion."
+          },
+          {
+            "action": "Control body temperature and avoid fever that increases metabolic demand.",
+            "rationale": "Reduces oxygen consumption and respiratory load."
+          },
+          {
+            "action": "Educate caregiver on the importance of keeping airway clear and reporting respiratory changes.",
+            "rationale": "Facilitates early detection of respiratory deterioration."
+          }
+        ]
+      }
+    ]
+  },
+  "related": [
+    "brain-injury",
+    "hypoxia",
+    "intracranial-pressure",
+    "respiratory-failure"
+  ],
+  "sources": [
+    {
+      "name": "MedlinePlus: Coma",
+      "publisher": "National Library of Medicine",
+      "url": "https://medlineplus.gov/coma.html",
+      "lang": "en"
+    },
+    {
+      "name": "MedlinePlus en español: Coma",
+      "publisher": "National Library of Medicine",
+      "url": "https://medlineplus.gov/spanish/coma.html",
+      "lang": "es"
+    },
+    {
+      "name": "Fundamentals of Nursing: Sensory Functioning",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/fundamentals-nursing/pages/29-1-sensory-functioning",
+      "lang": "en",
+      "license": {
+        "name": "CC BY-NC-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+      }
+    }
+  ],
+  "ai_drafted": true,
+  "verified": false,
+  "updated": "2026-12-24",
+  "factcheck": {
+    "checked": "2026-12-24",
+    "model": "qwen/qwen3.8-27b",
+    "counts": {
+      "supported": 13,
+      "not_found": 32,
+      "contradicted": 0,
+      "total": 45
+    },
+    "claims": {
+      "summary.0": {
+        "status": "supported",
+        "quote": "A coma is a deep state of unconsciousness.",
+        "source": 0
+      },
+      "summary.1": {
+        "status": "supported",
+        "quote": "Dysfunction of the RAS can lead to disruptions in arousal states, manifesting as conditions such as coma (an extreme form of unconsciousness, where individuals are in a profound state of unresponsiveness and lack awareness of their surroundings, typically resulting from severe neurological injury or dysfunction), attention deficit disorders, and sleep disturbances (Arguinchona & Tadi, 2023).",
+        "source": 2
+      },
+      "key_points.0": {
+        "status": "supported",
+        "quote": "A coma rarely lasts more than 2 to 4 weeks.",
+        "source": 0
+      },
+      "key_points.1": {
+        "status": "not_found"
+      },
+      "key_points.2": {
+        "status": "supported",
+        "quote": "Additionally, nurses assess patients’ overall level of arousal, attention, and consciousness, utilizing standardized tools like the Glasgow Coma Scale to evaluate responsiveness and consciousness.",
+        "source": 2
+      },
+      "key_points.3": {
+        "status": "supported",
+        "quote": "Nurses maintain a vigilant watch over the patient’s vital signs, airway, and neurological status, implementing interventions to prevent aspiration, pressure injuries, and other complications associated with decreased consciousness.",
+        "source": 2
+      },
+      "key_points.4": {
+        "status": "supported",
+        "quote": "Nurses maintain a vigilant watch over the patient’s vital signs, airway, and neurological status, implementing interventions to prevent aspiration, pressure injuries, and other complications associated with decreased consciousness.",
+        "source": 2
+      },
+      "sections.pathophysiology.0": {
+        "status": "not_found"
+      },
+      "sections.pathophysiology.1": {
+        "status": "not_found"
+      },
+      "sections.pathophysiology.2": {
+        "status": "not_found"
+      },
+      "sections.pathophysiology.3": {
+        "status": "not_found"
+      },
+      "sections.risk_factors.0": {
+        "status": "supported",
+        "quote": "Scenario: Mr. Thompson, a 70-year-old patient with a history of severe traumatic brain injury following a car accident, is admitted to the intensive care unit (ICU) in a medically induced coma .",
+        "source": 2
+      },
+      "sections.risk_factors.1": {
+        "status": "supported",
+        "quote": "He underwent emergency neurosurgery to address intracranial bleeding and swelling, and his medical team decided to induce a coma to reduce cerebral metabolic demands and protect his brain from further injury.",
+        "source": 2
+      },
+      "sections.risk_factors.2": {
+        "status": "not_found"
+      },
+      "sections.risk_factors.3": {
+        "status": "not_found"
+      },
+      "sections.risk_factors.4": {
+        "status": "not_found"
+      },
+      "sections.signs_symptoms.0": {
+        "status": "supported",
+        "quote": "The individual is unresponsive to all forms of stimulation, including pain, light, and sound."
+      },
+      "sections.signs_symptoms.1": {
+        "status": "supported",
+        "quote": "They do not open their eyes, exhibit purposeful movements, or communicate in any way.",
+        "source": 2
+      },
+      "sections.signs_symptoms.2": {
+        "status": "not_found"
+      },
+      "sections.signs_symptoms.3": {
+        "status": "not_found"
+      },
+      "sections.signs_symptoms.4": {
+        "status": "not_found"
+      },
+      "sections.diagnostics.0": {
+        "status": "not_found"
+      },
+      "sections.diagnostics.1": {
+        "status": "not_found"
+      },
+      "sections.diagnostics.2": {
+        "status": "not_found"
+      },
+      "sections.diagnostics.3": {
+        "status": "not_found"
+      },
+      "sections.diagnostics.4": {
+        "status": "not_found"
+      },
+      "sections.treatment.0": {
+        "status": "not_found"
+      },
+      "sections.treatment.1": {
+        "status": "not_found"
+      },
+      "sections.treatment.2": {
+        "status": "not_found"
+      },
+      "sections.treatment.3": {
+        "status": "not_found"
+      },
+      "sections.treatment.4": {
+        "status": "supported",
+        "quote": "Regular monitoring of intracranial pressure would help to ensure effective management of cerebral edema, while continuous assessment of arterial blood gases and neurological stability would confirm proper respiratory and neurological function, even in the absence of consciousness.",
+        "source": 2
+      },
+      "sections.complications.0": {
+        "status": "not_found"
+      },
+      "sections.complications.1": {
+        "status": "not_found"
+      },
+      "sections.complications.2": {
+        "status": "not_found"
+      },
+      "sections.complications.3": {
+        "status": "not_found"
+      },
+      "sections.complications.4": {
+        "status": "supported",
+        "quote": "People may come out of a coma with physical, intellectual, and psychological problems.",
+        "source": 0
+      },
+      "sections.nursing_care.0": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.1": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.2": {
+        "status": "supported",
+        "quote": "In this scenario, stable vital signs, such as heart rate, blood pressure, and oxygen saturation levels, would suggest the body’s cardiovascular and respiratory systems were functioning adequately.",
+        "source": 2
+      },
+      "sections.nursing_care.3": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.4": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.0": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.1": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.2": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.3": {
+        "status": "not_found"
+      }
+    }
+  }
+}

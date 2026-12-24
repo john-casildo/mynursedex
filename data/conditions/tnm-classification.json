@@ -1,0 +1,323 @@
+{
+  "id": "tnm-classification",
+  "category": "conditions",
+  "areas": [],
+  "es": {
+    "term": "Clasificación TNM (Tumor, Nódulo, Metástasis)",
+    "aliases": [
+      "tnm",
+      "clasificacion tnm",
+      "estadio cancer",
+      "tumor nodulo metastasis",
+      "estadiación"
+    ],
+    "summary": "Sistema internacional que describe la extensión del cáncer mediante tres componentes: T (tamaño/ extensión del tumor), N (afectación de ganglios linfáticos) y M (presencia de metástasis a distancia).",
+    "key_points": [
+      "T evalúa tamaño del tumor y su invasión local.",
+      "N describe número, tamaño y ubicación de ganglios linfáticos comprometidos.",
+      "M indica si hay metástasis a órganos distantes.",
+      "La combinación T‑N‑M determina el estadio global (I‑IV).",
+      "Estadios guían decisiones terapéuticas y pronóstico.",
+      "Se actualiza periódicamente (última versión AJCC 8ª edición)."
+    ],
+    "sections": {
+      "pathophysiology": [
+        "El cáncer se origina por mutaciones que permiten proliferación descontrolada.",
+        "El tumor crece localmente (T) y puede invadir estructuras adyacentes.",
+        "Células tumorales pueden diseminarse a ganglios (N) y a órganos distantes (M) mediante vasos sanguíneos o linfáticos."
+      ],
+      "risk_factors": [
+        "Tipo histológico del cáncer (ej. carcinoma escamoso vs. adenocarcinoma).",
+        "Grado de diferenciación tumoral (alto vs. bajo).",
+        "Presencia de marcadores moleculares agresivos (p. ej. HER2+, KRAS).",
+        "Tamaño del tumor >5 cm aumenta probabilidad de metástasis."
+      ],
+      "signs_symptoms": [
+        "Síntomas dependen del órgano de origen (dolor, masa palpable, sangrado).",
+        "Síntomas sistémicos como pérdida de peso, fatiga y fiebre pueden indicar enfermedad avanzada.",
+        "Aparición de metástasis produce signos específicos (ej. disnea por metástasis pulmonar)."
+      ],
+      "diagnostics": [
+        "Biopsia con estudio histopatológico para confirmar diagnóstico.",
+        "Imagenología: TC, RM, PET‑CT para evaluar T, N y M.",
+        "Ecografía de ganglios linfáticos cervicales o axilares.",
+        "Marcadores tumorales en sangre (CEA, CA‑125) como apoyo, no como criterio de estadio."
+      ],
+      "treatment": [
+        "Cirugía curativa en estadios I‑II cuando el tumor es resecable.",
+        "Quimioterapia neoadyuvante o adyuvante según estadio y tipo histológico.",
+        "Radioterapia para control local o como paliativo en metástasis óseas.",
+        "Terapias dirigidas (trastuzumab, imatinib) según perfil molecular.",
+        "Cuidados paliativos en estadio IV para manejo de síntomas."
+      ],
+      "complications": [
+        "Metástasis a órganos vitales (hígado, cerebro, hueso).",
+        "Obstrucción de vías respiratorias o digestivas por tumor local avanzado.",
+        "Síndrome de lisis tumoral tras quimioterapia.",
+        "Inmunosupresión y riesgo de infecciones secundarias."
+      ],
+      "nursing_care": [
+        "Evaluar tamaño del tumor y cambios en la masa mediante inspección y palpación.",
+        "Monitorear signos vitales y síntomas de metástasis (dolor, disnea).",
+        "Registrar resultados de pruebas de imagen y marcadores tumorales.",
+        "Coordinar cuidados multidisciplinarios (oncología, cirugía, radiología).",
+        "Proveer apoyo emocional y educación sobre el proceso de estadificación."
+      ],
+      "patient_teaching": [
+        "Explicar el significado de T, N y M y cómo determinan el estadio.",
+        "Informar la importancia de los estudios de imagen y biopsias para el plan de tratamiento.",
+        "Enfatizar la necesidad de asistir a todas las citas de seguimiento.",
+        "Orientar sobre signos de complicaciones que requieren atención inmediata."
+      ]
+    },
+    "care_plans": [
+      {
+        "diagnosis": "Riesgo de infección",
+        "type": "risk",
+        "related_to": [
+          "quimioterapia",
+          "radioterapia",
+          "inmunosupresión",
+          "cáncer avanzado"
+        ],
+        "evidenced_by": [],
+        "outcomes": [
+          "NOC: Incidencia de infección: ausencia de signos de infección durante el periodo de tratamiento.",
+          "NOC: Estado inmunológico: mantenimiento de leucocitos dentro de rango esperado para la terapia."
+        ],
+        "interventions": [
+          {
+            "action": "Evaluar temperatura, frecuencia cardíaca y signos locales de infección cada 4 h.",
+            "rationale": "Detección temprana permite intervención rápida y reduce morbilidad."
+          },
+          {
+            "action": "Mantener técnica aséptica al manipular vías intravenosas y catéteres.",
+            "rationale": "Previene la introducción de microorganismos patógenos."
+          },
+          {
+            "action": "Educar al paciente sobre higiene personal y cuidados de la piel.",
+            "rationale": "Reduce la colonización bacteriana y el riesgo de infecciones cutáneas."
+          },
+          {
+            "action": "Coordinar con el médico la administración profiláctica de antibióticos cuando esté indicado.",
+            "rationale": "Protege al paciente inmunocomprometido durante periodos de neutropenia."
+          }
+        ]
+      },
+      {
+        "diagnosis": "Fatiga",
+        "type": "actual",
+        "related_to": [
+          "cáncer avanzado",
+          "tratamiento oncológico",
+          "anemia"
+        ],
+        "evidenced_by": [
+          "cansancio constante",
+          "disminución de la energía",
+          "dificultad para realizar actividades diarias"
+        ],
+        "outcomes": [
+          "NOC: Nivel de energía: aumento a 4/5 en escala de 0‑5 dentro de 2 semanas.",
+          "NOC: Capacidad para realizar actividades de la vida diaria: independiente en 80 % de las actividades."
+        ],
+        "interventions": [
+          {
+            "action": "Evaluar nivel de energía y patrones de sueño cada turno.",
+            "rationale": "Identifica fluctuaciones y permite ajustar el plan de cuidados."
+          },
+          {
+            "action": "Planificar actividades de la jornada con períodos de descanso programados.",
+            "rationale": "Distribuye la carga de energía y previene agotamiento."
+          },
+          {
+            "action": "Fomentar una nutrición adecuada con alimentos ricos en proteínas y calorías.",
+            "rationale": "Mejora la reserva energética y ayuda a combatir la fatiga."
+          },
+          {
+            "action": "Promover ejercicio leve (caminar 5‑10 min) según tolerancia.",
+            "rationale": "El ejercicio moderado incrementa la resistencia y reduce la sensación de cansancio."
+          },
+          {
+            "action": "Educar al paciente sobre la importancia de la hidratación (≥2 L/día) y manejo del estrés.",
+            "rationale": "La deshidratación y el estrés aumentan la percepción de fatiga."
+          }
+        ]
+      }
+    ]
+  },
+  "en": {
+    "term": "TNM Classification (Tumor, Node, Metastasis)",
+    "aliases": [
+      "tnm",
+      "tnm classification",
+      "cancer stage",
+      "tumor node metastasis",
+      "staging"
+    ],
+    "summary": "International system that describes cancer extent through three components: T (tumor size/extent), N (lymph node involvement), and M (presence of distant metastasis).",
+    "key_points": [
+      "T assesses tumor size and local invasion.",
+      "N describes number, size, and location of affected lymph nodes.",
+      "M indicates whether distant organ metastasis is present.",
+      "The T‑N‑M combination determines the overall stage (I‑IV).",
+      "Stages guide therapeutic decisions and prognosis.",
+      "It is periodically updated (latest AJCC 8th edition)."
+    ],
+    "sections": {
+      "pathophysiology": [
+        "Cancer originates from mutations that allow uncontrolled proliferation.",
+        "The tumor grows locally (T) and may invade adjacent structures.",
+        "Tumor cells can spread to nodes (N) and distant organs (M) via blood vessels or lymphatics."
+      ],
+      "risk_factors": [
+        "Histologic type of cancer (e.g., squamous cell vs. adenocarcinoma).",
+        "Tumor differentiation grade (high vs. low).",
+        "Presence of aggressive molecular markers (e.g., HER2+, KRAS).",
+        "Tumor size >5 cm increases likelihood of metastasis."
+      ],
+      "signs_symptoms": [
+        "Symptoms depend on the organ of origin (pain, palpable mass, bleeding).",
+        "Systemic symptoms such as weight loss, fatigue, and fever may indicate advanced disease.",
+        "Appearance of metastasis produces specific signs (e.g., dyspnea from pulmonary metastasis)."
+      ],
+      "diagnostics": [
+        "Biopsy with histopathologic study to confirm diagnosis.",
+        "Imaging: CT, MRI, PET‑CT to evaluate T, N, and M.",
+        "Ultrasound of cervical or axillary lymph nodes.",
+        "Tumor markers in blood (CEA, CA‑125) as supportive, not staging criteria."
+      ],
+      "treatment": [
+        "Curative surgery in stages I‑II when the tumor is resectable.",
+        "Neoadjuvant or adjuvant chemotherapy depending on stage and histology.",
+        "Radiation therapy for local control or palliation in bone metastases.",
+        "Targeted therapies (trastuzumab, imatinib) based on molecular profile.",
+        "Palliative care in stage IV for symptom management."
+      ],
+      "complications": [
+        "Metastasis to vital organs (liver, brain, bone).",
+        "Obstruction of airways or digestive tract by advanced local tumor.",
+        "Tumor lysis syndrome after chemotherapy.",
+        "Immunosuppression and risk of secondary infections."
+      ],
+      "nursing_care": [
+        "Assess tumor size and changes in the mass by inspection and palpation.",
+        "Monitor vital signs and signs of metastasis (pain, dyspnea).",
+        "Document imaging results and tumor marker levels.",
+        "Coordinate multidisciplinary care (oncology, surgery, radiology).",
+        "Provide emotional support and education about the staging process."
+      ],
+      "patient_teaching": [
+        "Explain the meaning of T, N, and M and how they determine the stage.",
+        "Inform about the importance of imaging studies and biopsies for the treatment plan.",
+        "Emphasize the need to attend all follow‑up appointments.",
+        "Guide on signs of complications that require immediate attention."
+      ]
+    },
+    "care_plans": [
+      {
+        "diagnosis": "Risk for infection",
+        "type": "risk",
+        "related_to": [
+          "chemotherapy",
+          "radiotherapy",
+          "immunosuppression",
+          "advanced cancer"
+        ],
+        "evidenced_by": [],
+        "outcomes": [
+          "NOC: Incidence of infection: absence of signs of infection during treatment period.",
+          "NOC: Immune status: maintenance of leukocytes within expected range for therapy."
+        ],
+        "interventions": [
+          {
+            "action": "Assess temperature, heart rate, and local infection signs every 4 h.",
+            "rationale": "Early detection allows rapid intervention and reduces morbidity."
+          },
+          {
+            "action": "Maintain aseptic technique when handling intravenous lines and catheters.",
+            "rationale": "Prevents introduction of pathogenic microorganisms."
+          },
+          {
+            "action": "Educate the patient on personal hygiene and skin care.",
+            "rationale": "Reduces bacterial colonization and risk of skin infections."
+          },
+          {
+            "action": "Coordinate with the physician for prophylactic antibiotic administration when indicated.",
+            "rationale": "Protects the immunocompromised patient during neutropenic periods."
+          }
+        ]
+      },
+      {
+        "diagnosis": "Fatigue",
+        "type": "actual",
+        "related_to": [
+          "advanced cancer",
+          "oncologic treatment",
+          "anemia"
+        ],
+        "evidenced_by": [
+          "constant tiredness",
+          "decreased energy",
+          "difficulty performing daily activities"
+        ],
+        "outcomes": [
+          "NOC: Energy level: increase to 4/5 on 0‑5 scale within 2 weeks.",
+          "NOC: Ability to perform activities of daily living: independent in 80 % of activities."
+        ],
+        "interventions": [
+          {
+            "action": "Assess energy level and sleep patterns each shift.",
+            "rationale": "Identifies fluctuations and allows adjustment of care plan."
+          },
+          {
+            "action": "Plan daily activities with scheduled rest periods.",
+            "rationale": "Distributes energy load and prevents exhaustion."
+          },
+          {
+            "action": "Encourage adequate nutrition with protein‑rich, high‑calorie foods.",
+            "rationale": "Improves energy reserves and helps combat fatigue."
+          },
+          {
+            "action": "Promote light exercise (walk 5‑10 min) as tolerated.",
+            "rationale": "Moderate exercise increases endurance and reduces fatigue sensation."
+          },
+          {
+            "action": "Educate the patient on importance of hydration (≥2 L/day) and stress management.",
+            "rationale": "Dehydration and stress increase perceived fatigue."
+          }
+        ]
+      }
+    ]
+  },
+  "related": [
+    "cancer-staging",
+    "metastasis",
+    "oncology-nursing"
+  ],
+  "sources": [
+    {
+      "name": "Pharmacology for Nurses: Drug Classifications and Prototypes",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/pharmacology/pages/1-3-drug-classifications-and-prototypes",
+      "lang": "en",
+      "license": {
+        "name": "CC BY-NC-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+      }
+    },
+    {
+      "name": "Clinical Nursing Skills: Wound Classification",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/clinical-nursing-skills/pages/8-1-wound-classification",
+      "lang": "en",
+      "license": {
+        "name": "CC BY-NC-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+      }
+    }
+  ],
+  "ai_drafted": true,
+  "verified": false,
+  "updated": "2026-12-24"
+}

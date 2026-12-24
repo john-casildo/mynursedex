@@ -1,0 +1,523 @@
+{
+  "id": "fracture-risk",
+  "category": "conditions",
+  "areas": [],
+  "es": {
+    "term": "Osteoporosis (OP)",
+    "aliases": [
+      "osteoporosis",
+      "huesos frágiles",
+      "riesgo de fractura",
+      "densidad ósea baja",
+      "osteopenia",
+      "fractura"
+    ],
+    "summary": "Enfermedad crónica caracterizada por disminución de la densidad mineral ósea y mayor fragilidad esquelética.",
+    "key_points": [
+      "Disminución de la densidad mineral ósea (DMO).",
+      "Mayor riesgo de fracturas de cadera, columna y muñeca.",
+      "Generalmente asintomática hasta que ocurre una fractura.",
+      "Diagnóstico con densitometría ósea (DXA) y T‑score ≤ -2.5.",
+      "Tratamiento con calcio, vitamina D y bisfosfonatos.",
+      "Prevención mediante ejercicio de carga y medidas anti‑caídas."
+    ],
+    "sections": {
+      "pathophysiology": [
+        "El remodelado óseo se desequilibra: resorción > formación.",
+        "Disminuye la masa ósea y la microarquitectura se vuelve porosa.",
+        "Reducción del contenido de colágeno y minerales (calcio, fósforo).",
+        "Mayor susceptibilidad a microfracturas que se convierten en fracturas clínicas."
+      ],
+      "risk_factors": [
+        "Edad avanzada, especialmente >65 años.",
+        "Sexo femenino y menopausia (baja estrógeno).",
+        "Historia familiar de osteoporosis.",
+        "Uso crónico de glucocorticoides o anticonceptivos hormonales.",
+        "Deficiencia de calcio/vitamina D, tabaquismo y consumo excesivo de alcohol."
+      ],
+      "signs_symptoms": [
+        "Generalmente asintomática.",
+        "Dolor lumbar o de cadera por microfracturas.",
+        "Pérdida de estatura y cifosis dorsal.",
+        "Fracturas por mínima trauma (fractura de fragilidad)."
+      ],
+      "diagnostics": [
+        "DXA (densitometría ósea): T‑score ≤ -2.5 confirma osteoporosis.",
+        "Radiografía para descartar fracturas actuales.",
+        "Laboratorio: calcio sérico, fosfato, 25‑OH vitamina D, PTH.",
+        "Marcadores de remodelado óseo (fosfatasa alcalina ósea, osteocalcina)."
+      ],
+      "treatment": [
+        "Suplementación de calcio (≥1000 mg/d) y vitamina D (≥800 UI/d).",
+        "Bisfosfonatos (alendronato, risedronato) como terapia de primera línea.",
+        "Modificadores de la resorción ósea: denosumab, teriparatida según indicación.",
+        "Ejercicio de carga y resistencia 3‑5 veces/semana.",
+        "Educación para prevención de caídas y ambiente seguro."
+      ],
+      "complications": [
+        "Fractura de cadera con alta morbilidad y mortalidad.",
+        "Fractura vertebral → dolor crónico y deformidad torácica.",
+        "Pérdida de movilidad y dependencia funcional.",
+        "Hipercalcemia por terapia excesiva de suplementos."
+      ],
+      "nursing_care": [
+        "Evaluar riesgo de caídas (escala de Morse) y documentar historial de fracturas.",
+        "Monitorear dolor, movilidad y signos de hipercalcemia.",
+        "Promover ingesta adecuada de calcio y vitamina D; registrar adherencia.",
+        "Facilitar ejercicios de bajo impacto y fisioterapia.",
+        "Asegurar ambiente libre de obstáculos y suelos antideslizantes."
+      ],
+      "patient_teaching": [
+        "Importancia de la dieta rica en calcio (lácteos, vegetales de hoja verde).",
+        "Tomar suplementos según indicación y no exceder dosis recomendada.",
+        "Realizar ejercicio regular: caminar, subir escaleras, entrenamiento de fuerza.",
+        "Medidas de prevención de caídas: calzado adecuado, iluminación y barandillas.",
+        "Reportar dolor súbito o pérdida de altura al profesional de salud."
+      ]
+    },
+    "care_plans": [
+      {
+        "diagnosis": "Riesgo de lesión",
+        "type": "risk",
+        "related_to": [
+          "densidad ósea disminuida",
+          "edad avanzada",
+          "menopausia",
+          "uso crónico de glucocorticoides",
+          "caídas previas"
+        ],
+        "evidenced_by": [],
+        "outcomes": [
+          "Mantener integridad ósea: sin fracturas durante la hospitalización",
+          "Seguir plan de prevención de caídas: 100% cumplimiento"
+        ],
+        "interventions": [
+          {
+            "action": "Evaluar riesgo de caídas usando la escala de Morse al ingreso",
+            "rationale": "Identifica pacientes con mayor probabilidad de caerse y fracturarse"
+          },
+          {
+            "action": "Colocar al paciente en habitación con piso antideslizante y eliminar obstáculos",
+            "rationale": "Reduce la exposición a factores ambientales que provocan caídas"
+          },
+          {
+            "action": "Enseñar el uso correcto de dispositivos de apoyo (bastón, andador)",
+            "rationale": "Mejora la estabilidad al caminar y previene caídas"
+          },
+          {
+            "action": "Promover ingesta de calcio ≥1000 mg/d y vitamina D ≥800 UI/d",
+            "rationale": "Contribuye a la mineralización ósea y disminuye fragilidad"
+          },
+          {
+            "action": "Fomentar ejercicio de bajo impacto (caminar, tai chi) 3 veces/semana",
+            "rationale": "Estimula la formación ósea y mejora el equilibrio"
+          },
+          {
+            "action": "Revisar y ajustar medicación que aumente riesgo de caídas (sedantes, antihipertensivos)",
+            "rationale": "Minimiza efectos secundarios que puedan provocar pérdida de equilibrio"
+          }
+        ]
+      },
+      {
+        "diagnosis": "Intolerancia a la actividad",
+        "type": "actual",
+        "related_to": [
+          "dolor óseo",
+          "fractura reciente",
+          "debilidad muscular"
+        ],
+        "evidenced_by": [
+          "fatiga al caminar",
+          "incapacidad para realizar actividades de la vida diaria"
+        ],
+        "outcomes": [
+          "Aumentar tolerancia a la actividad: caminar 30 min sin dolor en 2 semanas",
+          "Mantener nivel de energía: reporte de menos fatiga en actividades cotidianas"
+        ],
+        "interventions": [
+          {
+            "action": "Planificar actividades de bajo impacto con descansos programados",
+            "rationale": "Permite al paciente participar sin exacerbar el dolor"
+          },
+          {
+            "action": "Monitorear dolor antes y después de la actividad usando escala de 0‑10",
+            "rationale": "Facilita ajuste de intensidad y necesidad de analgesia"
+          },
+          {
+            "action": "Enseñar técnicas de conservación de energía (sentarse para tareas, dividir actividades)",
+            "rationale": "Reduce la demanda física y previene agotamiento"
+          },
+          {
+            "action": "Coordinar fisioterapia para fortalecimiento muscular y mejora del equilibrio",
+            "rationale": "Aumenta la capacidad funcional y disminuye la intolerancia"
+          },
+          {
+            "action": "Evaluar signos vitales y saturación durante ejercicio supervisado",
+            "rationale": "Detecta respuesta fisiológica adversa al esfuerzo"
+          },
+          {
+            "action": "Proveer educación sobre la progresión gradual del ejercicio según tolerancia",
+            "rationale": "Fomenta adherencia y evita sobrecarga temprana"
+          }
+        ]
+      }
+    ]
+  },
+  "en": {
+    "term": "Osteoporosis (OP)",
+    "aliases": [
+      "osteoporosis",
+      "fragile bones",
+      "fracture risk",
+      "low bone density",
+      "osteopenia",
+      "fracture"
+    ],
+    "summary": "Chronic disease characterized by decreased bone mineral density and increased skeletal fragility.",
+    "key_points": [
+      "Decreased bone mineral density (BMD).",
+      "Higher risk of fractures of hip, spine, and wrist.",
+      "Generally asymptomatic until a fracture occurs.",
+      "Diagnosis with bone densitometry (DXA) and T‑score ≤ -2.5.",
+      "Treatment with calcium, vitamin D, and bisphosphonates.",
+      "Prevention through weight‑bearing exercise and fall‑prevention measures."
+    ],
+    "sections": {
+      "pathophysiology": [
+        "Bone remodeling is imbalanced: resorption > formation.",
+        "Bone mass decreases and microarchitecture becomes porous.",
+        "Reduction in collagen and mineral content (calcium, phosphorus).",
+        "Increased susceptibility to microfractures that become clinical fractures."
+      ],
+      "risk_factors": [
+        "Advanced age, especially >65 years.",
+        "Female sex and menopause (low estrogen).",
+        "Family history of osteoporosis.",
+        "Chronic use of glucocorticoids or hormonal contraceptives.",
+        "Calcium/vitamin D deficiency, smoking, and excessive alcohol use."
+      ],
+      "signs_symptoms": [
+        "Generally asymptomatic.",
+        "Low back or hip pain from microfractures.",
+        "Loss of height and thoracic kyphosis.",
+        "Fractures from minimal trauma (fragility fracture)."
+      ],
+      "diagnostics": [
+        "DXA (bone densitometry): T‑score ≤ -2.5 confirms osteoporosis.",
+        "X‑ray to rule out current fractures.",
+        "Laboratory: serum calcium, phosphate, 25‑OH vitamin D, PTH.",
+        "Bone remodeling markers (serum alkaline phosphatase, osteocalcin)."
+      ],
+      "treatment": [
+        "Calcium supplementation (≥1000 mg/d) and vitamin D (≥800 IU/d).",
+        "Bisphosphonates (alendronate, risedronate) as first‑line therapy.",
+        "Bone resorption modifiers: denosumab, teriparatide as indicated.",
+        "Weight‑bearing and resistance exercise 3‑5 times/week.",
+        "Education on fall prevention and safe environment."
+      ],
+      "complications": [
+        "Hip fracture with high morbidity and mortality.",
+        "Vertebral fracture → chronic pain and thoracic deformity.",
+        "Loss of mobility and functional dependence.",
+        "Hypercalcemia from excessive supplement therapy."
+      ],
+      "nursing_care": [
+        "Assess fall risk (Morse scale) and document fracture history.",
+        "Monitor pain, mobility, and signs of hypercalcemia.",
+        "Promote adequate intake of calcium and vitamin D; record adherence.",
+        "Facilitate low‑impact exercises and physical therapy.",
+        "Ensure obstacle‑free environment and non‑slip flooring."
+      ],
+      "patient_teaching": [
+        "Importance of a calcium‑rich diet (dairy, leafy greens).",
+        "Take supplements as prescribed and do not exceed recommended dose.",
+        "Engage in regular exercise: walking, stair climbing, strength training.",
+        "Fall prevention measures: proper footwear, lighting, handrails.",
+        "Report sudden pain or height loss to healthcare provider."
+      ]
+    },
+    "care_plans": [
+      {
+        "diagnosis": "Risk for injury",
+        "type": "risk",
+        "related_to": [
+          "decreased bone density",
+          "advanced age",
+          "menopause",
+          "chronic glucocorticoid use",
+          "previous falls"
+        ],
+        "evidenced_by": [],
+        "outcomes": [
+          "Maintain bone integrity: no fractures during hospitalization",
+          "Follow fall‑prevention plan: 100% compliance"
+        ],
+        "interventions": [
+          {
+            "action": "Assess fall risk using the Morse scale upon admission",
+            "rationale": "Identifies patients with higher likelihood of falling and fracturing"
+          },
+          {
+            "action": "Place patient in a room with non‑slip flooring and remove obstacles",
+            "rationale": "Reduces exposure to environmental factors that cause falls"
+          },
+          {
+            "action": "Teach proper use of assistive devices (cane, walker)",
+            "rationale": "Improves stability while walking and prevents falls"
+          },
+          {
+            "action": "Promote intake of calcium ≥1000 mg/d and vitamin D ≥800 IU/d",
+            "rationale": "Contributes to bone mineralization and reduces fragility"
+          },
+          {
+            "action": "Encourage low‑impact exercise (walking, tai chi) 3 times/week",
+            "rationale": "Stimulates bone formation and improves balance"
+          },
+          {
+            "action": "Review and adjust medications that increase fall risk (sedatives, antihypertensives)",
+            "rationale": "Minimizes side effects that may cause loss of balance"
+          }
+        ]
+      },
+      {
+        "diagnosis": "Activity intolerance",
+        "type": "actual",
+        "related_to": [
+          "bone pain",
+          "recent fracture",
+          "muscle weakness"
+        ],
+        "evidenced_by": [
+          "fatigue when walking",
+          "inability to perform activities of daily living"
+        ],
+        "outcomes": [
+          "Increase activity tolerance: walk 30 min without pain in 2 weeks",
+          "Maintain energy level: report less fatigue in daily activities"
+        ],
+        "interventions": [
+          {
+            "action": "Plan low‑impact activities with scheduled rest periods",
+            "rationale": "Allows patient to participate without exacerbating pain"
+          },
+          {
+            "action": "Monitor pain before and after activity using a 0‑10 scale",
+            "rationale": "Facilitates adjustment of intensity and analgesia need"
+          },
+          {
+            "action": "Teach energy conservation techniques (sitting for tasks, dividing activities)",
+            "rationale": "Reduces physical demand and prevents exhaustion"
+          },
+          {
+            "action": "Coordinate physical therapy for muscle strengthening and balance improvement",
+            "rationale": "Increases functional capacity and reduces intolerance"
+          },
+          {
+            "action": "Assess vital signs and saturation during supervised exercise",
+            "rationale": "Detects adverse physiological response to exertion"
+          },
+          {
+            "action": "Provide education on gradual exercise progression based on tolerance",
+            "rationale": "Encourages adherence and avoids early overload"
+          }
+        ]
+      }
+    ]
+  },
+  "related": [
+    "osteopenia",
+    "bone-mineral-density",
+    "fracture",
+    "fall-risk",
+    "bisphosphonates"
+  ],
+  "sources": [
+    {
+      "name": "MedlinePlus: Osteoporosis",
+      "publisher": "National Library of Medicine",
+      "url": "https://medlineplus.gov/osteoporosis.html",
+      "lang": "en"
+    },
+    {
+      "name": "Medical-Surgical Nursing: Bone Fractures",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/medical-surgical-nursing/pages/13-3-bone-fractures",
+      "lang": "en",
+      "license": {
+        "name": "CC BY-NC-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+      }
+    },
+    {
+      "name": "Clinical Nursing Skills: Limited Movement Devices",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/clinical-nursing-skills/pages/9-5-limited-movement-devices",
+      "lang": "en",
+      "license": {
+        "name": "CC BY-NC-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+      }
+    }
+  ],
+  "ai_drafted": true,
+  "verified": false,
+  "updated": "2026-12-24",
+  "factcheck": {
+    "checked": "2026-12-24",
+    "model": "qwen/qwen3.8-27b",
+    "counts": {
+      "supported": 9,
+      "not_found": 34,
+      "contradicted": 0,
+      "total": 43
+    },
+    "claims": {
+      "summary.0": {
+        "status": "supported",
+        "quote": "Osteoporosis is a disease in which your bones become weak and are likely to fracture (break). The disease can develop when your bone mineral density and bone mass decrease.",
+        "source": 0
+      },
+      "key_points.0": {
+        "status": "supported",
+        "quote": "The disease can develop when your bone mineral density and bone mass decrease.",
+        "source": 0
+      },
+      "key_points.1": {
+        "status": "supported",
+        "quote": "This could happen with any bone, but it's most common in the bones of your hip, vertebrae in the spine, and wrist.",
+        "source": 0
+      },
+      "key_points.2": {
+        "status": "supported",
+        "quote": "You may not even know you have the disease until you break a bone."
+      },
+      "key_points.3": {
+        "status": "not_found"
+      },
+      "key_points.4": {
+        "status": "not_found"
+      },
+      "key_points.5": {
+        "status": "supported",
+        "quote": "Regular physical activity including weight-bearing exercise (like walking), strength training, and balance exercises Fall prevention to help prevent fractures",
+        "source": 0
+      },
+      "sections.pathophysiology.0": {
+        "status": "not_found"
+      },
+      "sections.pathophysiology.1": {
+        "status": "supported",
+        "quote": "The disease can develop when your bone mineral density and bone mass decrease.",
+        "source": 0
+      },
+      "sections.pathophysiology.2": {
+        "status": "not_found"
+      },
+      "sections.pathophysiology.3": {
+        "status": "not_found"
+      },
+      "sections.risk_factors.0": {
+        "status": "not_found"
+      },
+      "sections.risk_factors.1": {
+        "status": "supported",
+        "quote": "Osteoporosis is more common in women, especially after menopause (postmenopausal).",
+        "source": 0
+      },
+      "sections.risk_factors.2": {
+        "status": "supported",
+        "quote": "Your risk of osteoporosis may be higher if one of your parents has osteoporosis or broke their hip.",
+        "source": 0
+      },
+      "sections.risk_factors.3": {
+        "status": "not_found"
+      },
+      "sections.risk_factors.4": {
+        "status": "supported",
+        "quote": "Getting regular physical activity, limiting alcohol, and not smoking can also help.",
+        "source": 0
+      },
+      "sections.signs_symptoms.0": {
+        "status": "not_found"
+      },
+      "sections.signs_symptoms.1": {
+        "status": "not_found"
+      },
+      "sections.signs_symptoms.2": {
+        "status": "not_found"
+      },
+      "sections.signs_symptoms.3": {
+        "status": "not_found"
+      },
+      "sections.diagnostics.0": {
+        "status": "not_found"
+      },
+      "sections.diagnostics.1": {
+        "status": "not_found"
+      },
+      "sections.diagnostics.2": {
+        "status": "not_found"
+      },
+      "sections.diagnostics.3": {
+        "status": "not_found"
+      },
+      "sections.treatment.0": {
+        "status": "not_found"
+      },
+      "sections.treatment.1": {
+        "status": "not_found"
+      },
+      "sections.treatment.2": {
+        "status": "not_found"
+      },
+      "sections.treatment.3": {
+        "status": "not_found"
+      },
+      "sections.treatment.4": {
+        "status": "not_found"
+      },
+      "sections.complications.0": {
+        "status": "not_found"
+      },
+      "sections.complications.1": {
+        "status": "not_found"
+      },
+      "sections.complications.2": {
+        "status": "not_found"
+      },
+      "sections.complications.3": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.0": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.1": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.2": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.3": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.4": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.0": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.1": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.2": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.3": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.4": {
+        "status": "not_found"
+      }
+    }
+  }
+}

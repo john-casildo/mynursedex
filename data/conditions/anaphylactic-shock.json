@@ -1,0 +1,507 @@
+{
+  "id": "anaphylactic-shock",
+  "category": "conditions",
+  "areas": [],
+  "es": {
+    "term": "Shock anafiláctico",
+    "aliases": [
+      "anafilaxis",
+      "anafilaxia",
+      "shock anafilactico",
+      "shock alérgico",
+      "reacción anafiláctica"
+    ],
+    "summary": "Reacción alérgica grave que produce vasodilatación masiva, edema de vías aéreas y caída brusca de la presión arterial.",
+    "key_points": [
+      "Inicio en minutos después del desencadenante.",
+      "Compromiso de vía aérea y hipotensión severa.",
+      "Epinefrina IM es el primer fármaco de elección.",
+      "Puede presentarse sin síntomas cutáneos.",
+      "Riesgo de recurrencia en las primeras 24 h."
+    ],
+    "sections": {
+      "pathophysiology": [
+        "El alérgeno activa IgE que libera histamina y mediadores inflamatorios.",
+        "Mediadores provocan vasodilatación, aumento de la permeabilidad capilar y edema de mucosas.",
+        "Disminución del retorno venoso → caída del gasto cardíaco y presión arterial.",
+        "Broncoconstricción y edema de laringe comprometen la respiración."
+      ],
+      "risk_factors": [
+        "Historia previa de anafilaxis.",
+        "Asma o alergias respiratorias.",
+        "Uso de inhibidores de la ECA o betabloqueantes (pueden retrasar respuesta a epinefrina).",
+        "Exposición a alérgenos comunes: frutos secos, mariscos, látex, ciertos fármacos."
+      ],
+      "signs_symptoms": [
+        "Urticaria, prurito o angioedema (puede estar ausente).",
+        "Disnea, sibilancias, estridor.",
+        "Hipotensión (PA <90/60 mmHg) y taquicardia >100 lpm.",
+        "Mareos, síncope, sensación de desmayo."
+      ],
+      "diagnostics": [
+        "Evaluación clínica inmediata; no se requieren pruebas de laboratorio para iniciar tratamiento.",
+        "Gasometría arterial: posible acidosis metabólica.",
+        "Lactato sérico >2 mmol/L indica hipoperfusión.",
+        "Hemograma: eosinofilia no útil en fase aguda."
+      ],
+      "treatment": [
+        "Epinefrina 0.3‑0.5 mg IM en muslo (repetir cada 5‑15 min si persiste).",
+        "Oxígeno 10‑15 L/min por máscara facial.",
+        "Fluidos IV cristaloides (solución salina al 0.9 %).",
+        "Antihistamínico H1 (difenhidramina 25‑50 mg IV).",
+        "Corticoide (metilprednisolona 125 mg IV) para prevenir fase biphasica."
+      ],
+      "complications": [
+        "Shock irreversible y falla multiorgánica.",
+        "Arritmias por hipoxia o hiperkalemia secundaria.",
+        "Paro respiratorio por edema de vías aéreas.",
+        "Recurrencia (fase biphasica) hasta 24 h después."
+      ],
+      "nursing_care": [
+        "Evaluar rápidamente vía aérea, respiración y circulación (ABCs).",
+        "Administrar epinefrina según protocolo y monitorizar frecuencia cardíaca y PA.",
+        "Mantener acceso venoso amplio; iniciar fluidos isotónicos.",
+        "Monitorizar saturación de O₂, nivel de conciencia y signos de mejoría o deterioro.",
+        "Preparar equipo de intubación y considerar elevación de piernas (posición de Trendelenburg)."
+      ],
+      "patient_teaching": [
+        "Identificar y evitar alérgenos conocidos.",
+        "Portar autoinyector de epinefrina y saber usarlo.",
+        "Usar pulsera o collar de alerta médica.",
+        "Buscar atención de urgencia inmediatamente después de una reacción.",
+        "Revisar con el médico la necesidad de terapia de mantenimiento (desensibilización)."
+      ]
+    },
+    "care_plans": [
+      {
+        "diagnosis": "Disminución del gasto cardíaco",
+        "type": "actual",
+        "related_to": [
+          "vasodilatación masiva",
+          "hipovolemia por extravasación",
+          "edema de vías aéreas"
+        ],
+        "evidenced_by": [
+          "presión arterial <90/60 mmHg",
+          "taquicardia >100 lpm",
+          "palidez",
+          "disminución del nivel de conciencia"
+        ],
+        "outcomes": [
+          "NOC: Perfusión tisular mejorada – PA ≥100/60 mmHg en 30 min",
+          "NOC: Estado hemodinámico estable – HR 60‑100 lpm en 1 h"
+        ],
+        "interventions": [
+          {
+            "action": "Administrar epinefrina IM según protocolo y registrar tiempo de aplicación.",
+            "rationale": "Restablece vasoconstricción y aumenta el gasto cardíaco rápidamente."
+          },
+          {
+            "action": "Iniciar fluidos IV con solución salina al 0.9 % a 20 mL/kg en la primera hora.",
+            "rationale": "Corrige la hipovolemia y mejora el retorno venoso."
+          },
+          {
+            "action": "Monitorizar presión arterial invasiva o no invasiva cada 5 min.",
+            "rationale": "Detecta respuesta al tratamiento y permite ajustes tempranos."
+          },
+          {
+            "action": "Colocar al paciente en posición de Trendelenburg y elevar piernas 15‑30 cm.",
+            "rationale": "Facilita el retorno venoso y aumenta la presión arterial."
+          },
+          {
+            "action": "Evaluar signos de mejoría de la perfusión (capilaridad, nivel de conciencia).",
+            "rationale": "Permite valorar la efectividad de las intervenciones."
+          }
+        ]
+      },
+      {
+        "diagnosis": "Riesgo de déficit de volumen de líquidos",
+        "type": "risk",
+        "related_to": [
+          "vasodilatación",
+          "aumento de permeabilidad capilar",
+          "pérdida de plasma al espacio intersticial"
+        ],
+        "evidenced_by": [],
+        "outcomes": [
+          "NOC: Balance hídrico mantenido – Entrada y salida de líquidos equilibradas en 24 h",
+          "NOC: Signos vitales estables – PA ≥100/60 mmHg y HR 60‑100 lpm en 12 h"
+        ],
+        "interventions": [
+          {
+            "action": "Establecer acceso venoso de calibre amplio y iniciar fluidos isotónicos según orden médica.",
+            "rationale": "Previene la hipovolemia y mantiene la perfusión tisular."
+          },
+          {
+            "action": "Registrar ingesta y eliminación de líquidos cada hora.",
+            "rationale": "Facilita la detección temprana de déficit de volumen."
+          },
+          {
+            "action": "Monitorizar peso corporal y edema periférico.",
+            "rationale": "Identifica acumulación o pérdida de líquidos."
+          },
+          {
+            "action": "Evaluar signos de deshidratación (turgencia cutánea, mucosas secas).",
+            "rationale": "Permite intervenciones oportunas para reponer líquidos."
+          },
+          {
+            "action": "Educar al paciente y familia sobre la importancia de informar cualquier sangrado o diarrea.",
+            "rationale": "Reduce factores que puedan agravar la pérdida de volumen."
+          }
+        ]
+      }
+    ]
+  },
+  "en": {
+    "term": "Anaphylactic shock",
+    "aliases": [
+      "anaphylaxis",
+      "anaphylactic shock",
+      "allergic shock",
+      "anaphylactic reaction"
+    ],
+    "summary": "Severe allergic reaction causing massive vasodilation, airway edema, and sudden drop in blood pressure.",
+    "key_points": [
+      "Onset within minutes after trigger.",
+      "Airway compromise and severe hypotension.",
+      "Intramuscular epinephrine is first‑line drug.",
+      "May occur without skin symptoms.",
+      "Risk of recurrence in first 24 h."
+    ],
+    "sections": {
+      "pathophysiology": [
+        "Allergen activates IgE releasing histamine and inflammatory mediators.",
+        "Mediators cause vasodilation, increased capillary permeability, and mucosal edema.",
+        "Reduced venous return → drop in cardiac output and blood pressure.",
+        "Bronchoconstriction and laryngeal edema impair breathing."
+      ],
+      "risk_factors": [
+        "History of prior anaphylaxis.",
+        "Asthma or respiratory allergies.",
+        "Use of ACE inhibitors or beta‑blockers (may delay response to epinephrine).",
+        "Exposure to common allergens: nuts, shellfish, latex, certain drugs."
+      ],
+      "signs_symptoms": [
+        "Urticaria, pruritus, or angioedema (may be absent).",
+        "Dyspnea, wheezing, stridor.",
+        "Hypotension (SBP <90 mmHg) and tachycardia >100 bpm.",
+        "Dizziness, syncope, feeling faint."
+      ],
+      "diagnostics": [
+        "Immediate clinical assessment; no lab tests needed to start treatment.",
+        "Arterial blood gas: possible metabolic acidosis.",
+        "Serum lactate >2 mmol/L indicates hypoperfusion.",
+        "CBC: eosinophilia not useful in acute phase."
+      ],
+      "treatment": [
+        "Epinephrine 0.3‑0.5 mg IM in thigh (repeat every 5‑15 min if persists).",
+        "Oxygen 10‑15 L/min via face mask.",
+        "IV crystalloids (0.9 % saline solution).",
+        "H1 antihistamine (diphenhydramine 25‑50 mg IV).",
+        "Corticosteroid (methylprednisolone 125 mg IV) to prevent biphasic phase."
+      ],
+      "complications": [
+        "Irreversible shock and multi‑organ failure.",
+        "Arrhythmias from hypoxia or secondary hyperkalemia.",
+        "Respiratory arrest from airway edema.",
+        "Recurrence (biphasic phase) up to 24 h later."
+      ],
+      "nursing_care": [
+        "Rapidly assess airway, breathing, and circulation (ABCs).",
+        "Administer epinephrine per protocol and monitor heart rate and blood pressure.",
+        "Maintain wide venous access; start isotonic fluids.",
+        "Monitor SpO₂, level of consciousness, and signs of improvement or deterioration.",
+        "Prepare intubation equipment and consider Trendelenburg position."
+      ],
+      "patient_teaching": [
+        "Identify and avoid known allergens.",
+        "Carry epinephrine auto‑injector and know how to use it.",
+        "Use medical alert bracelet or necklace.",
+        "Seek emergency care immediately after a reaction.",
+        "Discuss with physician the need for maintenance therapy (desensitization)."
+      ]
+    },
+    "care_plans": [
+      {
+        "diagnosis": "Decreased cardiac output",
+        "type": "actual",
+        "related_to": [
+          "massive vasodilation",
+          "hypovolemia from extravasation",
+          "airway edema"
+        ],
+        "evidenced_by": [
+          "Blood pressure <90/60 mmHg",
+          "Tachycardia >100 bpm",
+          "Pallor",
+          "Reduced level of consciousness"
+        ],
+        "outcomes": [
+          "NOC: Improved tissue perfusion – BP ≥100/60 mmHg within 30 min",
+          "NOC: Stable hemodynamic state – HR 60‑100 bpm within 1 h"
+        ],
+        "interventions": [
+          {
+            "action": "Administer intramuscular epinephrine per protocol and record time of administration.",
+            "rationale": "Restores vasoconstriction and rapidly increases cardiac output."
+          },
+          {
+            "action": "Initiate IV fluids with 0.9 % saline at 20 mL/kg in first hour.",
+            "rationale": "Corrects hypovolemia and improves venous return."
+          },
+          {
+            "action": "Monitor blood pressure invasively or non‑invasively every 5 min.",
+            "rationale": "Detects response to treatment and allows early adjustments."
+          },
+          {
+            "action": "Place patient in Trendelenburg position and elevate legs 15‑30 cm.",
+            "rationale": "Facilitates venous return and increases blood pressure."
+          },
+          {
+            "action": "Assess signs of perfusion improvement (capillary refill, level of consciousness).",
+            "rationale": "Allows evaluation of intervention effectiveness."
+          }
+        ]
+      },
+      {
+        "diagnosis": "Risk for deficient fluid volume",
+        "type": "risk",
+        "related_to": [
+          "vasodilation",
+          "increased capillary permeability",
+          "plasma loss to interstitial space"
+        ],
+        "evidenced_by": [],
+        "outcomes": [
+          "NOC: Maintained fluid balance – fluid intake and output equal in 24 h",
+          "NOC: Stable vital signs – BP ≥100/60 mmHg and HR 60‑100 bpm in 12 h"
+        ],
+        "interventions": [
+          {
+            "action": "Establish wide‑caliber venous access and start isotonic fluids per physician order.",
+            "rationale": "Prevents hypovolemia and maintains tissue perfusion."
+          },
+          {
+            "action": "Record fluid intake and output hourly.",
+            "rationale": "Facilitates early detection of volume deficit."
+          },
+          {
+            "action": "Monitor body weight and peripheral edema.",
+            "rationale": "Identifies fluid accumulation or loss."
+          },
+          {
+            "action": "Assess signs of dehydration (skin turgor, dry mucous membranes).",
+            "rationale": "Allows timely interventions to replace fluids."
+          },
+          {
+            "action": "Educate patient and family on importance of reporting any bleeding or diarrhea.",
+            "rationale": "Reduces factors that may worsen volume loss."
+          }
+        ]
+      }
+    ]
+  },
+  "related": [
+    "hypotension",
+    "airway-obstruction",
+    "epinephrine",
+    "anaphylaxis",
+    "distributive-shock"
+  ],
+  "sources": [
+    {
+      "name": "MedlinePlus: Anaphylaxis",
+      "publisher": "National Library of Medicine",
+      "url": "https://medlineplus.gov/anaphylaxis.html",
+      "lang": "en"
+    },
+    {
+      "name": "Medical-Surgical Nursing: Neurogenic Shock",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/medical-surgical-nursing/pages/23-4-neurogenic-shock",
+      "lang": "en",
+      "license": {
+        "name": "CC BY-NC-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+      }
+    },
+    {
+      "name": "Medical-Surgical Nursing: Hypovolemic Shock",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/medical-surgical-nursing/pages/23-2-hypovolemic-shock",
+      "lang": "en",
+      "license": {
+        "name": "CC BY-NC-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+      }
+    }
+  ],
+  "ai_drafted": true,
+  "verified": false,
+  "updated": "2026-12-24",
+  "factcheck": {
+    "checked": "2026-12-24",
+    "model": "qwen/qwen3.8-27b",
+    "counts": {
+      "supported": 14,
+      "not_found": 26,
+      "contradicted": 1,
+      "total": 41
+    },
+    "claims": {
+      "summary.0": {
+        "status": "not_found"
+      },
+      "key_points.0": {
+        "status": "supported",
+        "quote": "Symptoms usually begin within minutes after you come into contact with a trigger.",
+        "source": 0
+      },
+      "key_points.1": {
+        "status": "not_found"
+      },
+      "key_points.2": {
+        "status": "not_found"
+      },
+      "key_points.3": {
+        "status": "supported",
+        "quote": "You can have anaphylaxis without skin symptoms.",
+        "source": 0
+      },
+      "key_points.4": {
+        "status": "not_found"
+      },
+      "sections.pathophysiology.0": {
+        "status": "not_found"
+      },
+      "sections.pathophysiology.1": {
+        "status": "not_found"
+      },
+      "sections.pathophysiology.2": {
+        "status": "not_found"
+      },
+      "sections.pathophysiology.3": {
+        "status": "not_found"
+      },
+      "sections.risk_factors.0": {
+        "status": "supported",
+        "quote": "Anaphylaxis is diagnosed mainly from your symptoms and medical history.",
+        "source": 0
+      },
+      "sections.risk_factors.1": {
+        "status": "supported",
+        "quote": "You may be at greater risk of anaphylaxis if you: Have had anaphylaxis before Have asthma or certain allergies What are the symptoms of anaphylaxis?",
+        "source": 0
+      },
+      "sections.risk_factors.2": {
+        "status": "not_found"
+      },
+      "sections.risk_factors.3": {
+        "status": "supported",
+        "quote": "Anaphylaxis can be triggered by: Foods , such as peanuts, tree nuts, shellfish, fish, milk, and eggs Medicines , such as certain antibiotics and pain relievers Insect stings , such as from bees, wasps, and fire ants Latex , which is used in some gloves and balloons Exercise, although this is rare.",
+        "source": 0
+      },
+      "sections.signs_symptoms.0": {
+        "status": "not_found"
+      },
+      "sections.signs_symptoms.1": {
+        "status": "supported",
+        "quote": "Shortness of breath , coughing , wheezing, or chest pain or tightness.",
+        "source": 0
+      },
+      "sections.signs_symptoms.2": {
+        "status": "not_found"
+      },
+      "sections.signs_symptoms.3": {
+        "status": "supported",
+        "quote": "Nervous system . Dizziness , fainting , or confusion.",
+        "source": 0
+      },
+      "sections.diagnostics.0": {
+        "status": "not_found"
+      },
+      "sections.diagnostics.1": {
+        "status": "not_found"
+      },
+      "sections.diagnostics.2": {
+        "status": "not_found"
+      },
+      "sections.diagnostics.3": {
+        "status": "not_found"
+      },
+      "sections.treatment.0": {
+        "status": "not_found"
+      },
+      "sections.treatment.1": {
+        "status": "not_found"
+      },
+      "sections.treatment.2": {
+        "status": "supported",
+        "quote": "the nurse will anticipate hanging crystalloid solution of 0.9 percent isotonic normal saline or lactated Ringer’s solution.",
+        "source": 2
+      },
+      "sections.treatment.3": {
+        "status": "not_found"
+      },
+      "sections.treatment.4": {
+        "status": "not_found"
+      },
+      "sections.complications.0": {
+        "status": "supported",
+        "quote": "Cells and tissues die, and multiple organ failure develops.",
+        "source": 2
+      },
+      "sections.complications.1": {
+        "status": "not_found"
+      },
+      "sections.complications.2": {
+        "status": "not_found"
+      },
+      "sections.complications.3": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.0": {
+        "status": "supported",
+        "quote": "Nursing care of a patient with neurogenic shock in the emergent phase consists of following the ABCs of care: A = The patient’s airway should be assessed and maintained.",
+        "source": 1
+      },
+      "sections.nursing_care.1": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.2": {
+        "status": "supported",
+        "quote": "Other top nursing priorities include inserting and maintaining intravenous access devices to supply potential blood and blood products or other fluids.",
+        "source": 2
+      },
+      "sections.nursing_care.3": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.4": {
+        "status": "contradicted",
+        "quote": "Unlike the Trendelenburg position, this position will not impair the patient’s breathing ability.",
+        "source": 2
+      },
+      "sections.patient_teaching.0": {
+        "status": "supported",
+        "quote": "The best way to prevent anaphylaxis is to avoid your known triggers.",
+        "source": 0
+      },
+      "sections.patient_teaching.1": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.2": {
+        "status": "supported",
+        "quote": "Wear a medical alert bracelet or necklace",
+        "source": 0
+      },
+      "sections.patient_teaching.3": {
+        "status": "supported",
+        "quote": "It may be life-threatening and needs emergency medical help right away.",
+        "source": 0
+      },
+      "sections.patient_teaching.4": {
+        "status": "not_found"
+      }
+    }
+  }
+}

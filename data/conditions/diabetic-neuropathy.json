@@ -1,0 +1,507 @@
+{
+  "id": "diabetic-neuropathy",
+  "category": "conditions",
+  "areas": [],
+  "es": {
+    "term": "Neuropatía diabética",
+    "aliases": [
+      "neuropatia diabetica",
+      "neuropatia diabética",
+      "neuropatia",
+      "diabetes neuropatia",
+      "neuropatia periférica",
+      "neuropatia crónica"
+    ],
+    "summary": "Daño progresivo de nervios periféricos y autonómicos causado por hiperglucemia crónica en pacientes diabéticos.",
+    "key_points": [
+      "Control estricto de la glucemia previene o retrasa la progresión.",
+      "Dolor neuropático suele ser quemante, punzante o alodínico.",
+      "La inspección diaria de pies es esencial para evitar úlceras.",
+      "Tratamiento sintomático incluye gabapentina, pregabalina y antidepresivos.",
+      "Complicaciones graves: úlceras, infección y amputación.",
+      "La neuropatía autonómica puede causar disfunción vesical y sudoración anormal."
+    ],
+    "sections": {
+      "pathophysiology": [
+        "Hiperglucemia crónica genera glicación avanzada de proteínas y estrés oxidativo.",
+        "Daño a los vasos vasa nervorum reduce aporte de oxígeno y nutrientes.",
+        "Desmielinización y pérdida axonal alteran la transmisión nerviosa.",
+        "Inflamación local y acumulación de sorbitol aumentan la presión osmótica."
+      ],
+      "risk_factors": [
+        "Diabetes tipo 1 o 2 de larga duración (>10 años).",
+        "Mala adherencia al control glucémico (HbA1c >7%).",
+        "Hipertensión arterial y dislipidemia.",
+        "Tabaquismo y consumo excesivo de alcohol."
+      ],
+      "signs_symptoms": [
+        "Parestesias, hormigueo y pérdida de sensibilidad distal.",
+        "Dolor quemante o punzante, a menudo nocturno.",
+        "Alteraciones de la sudoración y temperatura en extremidades.",
+        "Disfunción vesical o sexual en neuropatía autonómica."
+      ],
+      "diagnostics": [
+        "Examen físico: prueba de monofilamento y sensibilidad vibratoria.",
+        "Estudios de conducción nerviosa (EMG) para confirmar polineuropatía.",
+        "HbA1c para evaluar control glucémico (objetivo <7%).",
+        "Exámenes de laboratorio: glucosa en ayunas, perfil lipídico, función renal."
+      ],
+      "treatment": [
+        "Control estricto de glucemia con insulina o antidiabéticos orales.",
+        "Analgesia neuropática: gabapentina, pregabalina, duloxetina.",
+        "Antidepresivos tricíclicos (amitriptilina) para dolor crónico.",
+        "Cuidado de pies: hidratación, calzado adecuado y desbridamiento de callos.",
+        "Educación en ejercicio regular y pérdida de peso."
+      ],
+      "complications": [
+        "Úlceras plantares y riesgo de infección.",
+        "Amputación por infección no controlada.",
+        "Disfunción autonómica: hipotensión ortostática, gastroparesia.",
+        "Pérdida de la fuerza muscular y marcha inestable."
+      ],
+      "nursing_care": [
+        "Evaluar dolor con escala numérica y describir calidad.",
+        "Inspeccionar pies diariamente: piel, uñas, deformidades.",
+        "Monitorear glucemia capilar y registrar tendencias.",
+        "Mantener posición supina con almohadas para evitar presión.",
+        "Promover hidratación adecuada y evitar ropa restrictiva."
+      ],
+      "patient_teaching": [
+        "Importancia de mantener HbA1c <7% mediante dieta y medicación.",
+        "Revisar pies cada día; reportar heridas o cambios de color.",
+        "Usar calzado cerrado, sin costuras que rocen, y calcetines de algodón.",
+        "Tomar analgésicos según prescripción y no interrumpir sin avisar.",
+        "Evitar tabaco y alcohol; fomentar actividad física moderada."
+      ]
+    },
+    "care_plans": [
+      {
+        "diagnosis": "Dolor crónico",
+        "type": "actual",
+        "related_to": [
+          "daño nervioso periférico",
+          "hiperglucemia crónica",
+          "inflamación neuronal"
+        ],
+        "evidenced_by": [
+          "dolor quemante en pies",
+          "sensación de hormigueo",
+          "alteración del sueño por dolor"
+        ],
+        "outcomes": [
+          "Control del dolor: nivel de dolor ≤3/10 en escala numérica",
+          "Participación en actividades de autocuidado sin limitación por dolor"
+        ],
+        "interventions": [
+          {
+            "action": "Evaluar dolor cada 4 h usando escala numérica y describir características.",
+            "rationale": "Permite ajustar la analgesia y detectar cambios en la intensidad."
+          },
+          {
+            "action": "Administrar gabapentina o pregabalina según orden médica y observar efectos secundarios.",
+            "rationale": "Medicamentos de primera línea para dolor neuropático."
+          },
+          {
+            "action": "Enseñar técnicas de relajación y uso de calor local moderado.",
+            "rationale": "Reduce la percepción del dolor y mejora el confort."
+          },
+          {
+            "action": "Promover posición semisentada con apoyo lumbar para dormir.",
+            "rationale": "Disminuye la presión sobre nervios y mejora la calidad del sueño."
+          },
+          {
+            "action": "Registrar respuesta al tratamiento y comunicar al médico si el dolor persiste >3/10.",
+            "rationale": "Facilita la reevaluación y ajuste terapéutico."
+          }
+        ]
+      },
+      {
+        "diagnosis": "Riesgo de infección",
+        "type": "risk",
+        "related_to": [
+          "neuropatía periférica",
+          "pérdida de sensibilidad plantar",
+          "úlceras potenciales",
+          "hiperglucemia"
+        ],
+        "evidenced_by": [],
+        "outcomes": [
+          "Integridad cutánea de pies mantenida sin signos de infección",
+          "Ausencia de úlceras o lesiones abiertas durante la hospitalización"
+        ],
+        "interventions": [
+          {
+            "action": "Inspeccionar pies al menos una vez por turno, buscando enrojecimiento, edema o heridas.",
+            "rationale": "Detección temprana previene progresión a infección."
+          },
+          {
+            "action": "Mantener piel de pies limpia y seca; aplicar crema hidratante sin fragancia.",
+            "rationale": "Previene fissuras y maceración que favorecen bacterias."
+          },
+          {
+            "action": "Educar al paciente sobre higiene diaria de pies y uso de calzado adecuado.",
+            "rationale": "Promueve autocuidado y reduce exposición a agentes patógenos."
+          },
+          {
+            "action": "Controlar glucemia y reportar valores >180 mg/dL al equipo médico.",
+            "rationale": "Hiperglucemia compromete la respuesta inmune y cicatrización."
+          },
+          {
+            "action": "Notificar al médico ante cualquier signo de infección (pus, calor, dolor creciente).",
+            "rationale": "Intervención temprana con antibióticos reduce complicaciones."
+          }
+        ]
+      }
+    ]
+  },
+  "en": {
+    "term": "Diabetic neuropathy",
+    "aliases": [
+      "diabetic neuropathy",
+      "diabetes neuropathy",
+      "peripheral neuropathy",
+      "chronic neuropathy"
+    ],
+    "summary": "Progressive damage to peripheral and autonomic nerves caused by chronic hyperglycemia in diabetic patients.",
+    "key_points": [
+      "Strict glucose control prevents or delays progression.",
+      "Neuropathic pain is usually burning, stabbing, or allodynic.",
+      "Daily foot inspection is essential to prevent ulcers.",
+      "Symptomatic treatment includes gabapentin, pregabalin, and antidepressants.",
+      "Severe complications: ulcers, infection, and amputation.",
+      "Autonomic neuropathy can cause bladder dysfunction and abnormal sweating."
+    ],
+    "sections": {
+      "pathophysiology": [
+        "Chronic hyperglycemia leads to advanced glycation end products and oxidative stress.",
+        "Damage to vasa nervorum vessels reduces oxygen and nutrient supply.",
+        "Demyelination and axonal loss alter nerve conduction.",
+        "Local inflammation and sorbitol accumulation increase osmotic pressure."
+      ],
+      "risk_factors": [
+        "Long‑duration type 1 or 2 diabetes (>10 years).",
+        "Poor glycemic control (HbA1c >7%).",
+        "Hypertension and dyslipidemia.",
+        "Smoking and excessive alcohol consumption."
+      ],
+      "signs_symptoms": [
+        "Paresthesias, tingling, and distal sensory loss.",
+        "Burning or stabbing pain, often nocturnal.",
+        "Sweat and temperature changes in extremities.",
+        "Bladder or sexual dysfunction in autonomic neuropathy."
+      ],
+      "diagnostics": [
+        "Physical exam: monofilament test and vibration sense.",
+        "Nerve conduction studies (EMG) to confirm polyneuropathy.",
+        "HbA1c to assess glycemic control (goal <7%).",
+        "Laboratory tests: fasting glucose, lipid profile, renal function."
+      ],
+      "treatment": [
+        "Strict glucose control with insulin or oral antidiabetics.",
+        "Neuropathic analgesia: gabapentin, pregabalin, duloxetine.",
+        "Tricyclic antidepressants (amitriptyline) for chronic pain.",
+        "Foot care: hydration, appropriate footwear, and callus debridement.",
+        "Education on regular exercise and weight loss."
+      ],
+      "complications": [
+        "Plantar ulcers and infection risk.",
+        "Amputation from uncontrolled infection.",
+        "Autonomic dysfunction: orthostatic hypotension, gastroparesis.",
+        "Muscle weakness and unstable gait."
+      ],
+      "nursing_care": [
+        "Assess pain with numeric rating scale and describe quality.",
+        "Inspect feet daily: skin, nails, deformities.",
+        "Monitor capillary glucose and record trends.",
+        "Maintain supine position with pillows to avoid pressure.",
+        "Promote adequate hydration and avoid restrictive clothing."
+      ],
+      "patient_teaching": [
+        "Importance of keeping HbA1c <7% through diet and medication.",
+        "Check feet daily; report wounds or color changes.",
+        "Wear closed shoes without irritating seams and cotton socks.",
+        "Take prescribed analgesics and do not stop without notifying.",
+        "Avoid tobacco and alcohol; encourage moderate physical activity."
+      ]
+    },
+    "care_plans": [
+      {
+        "diagnosis": "Chronic pain",
+        "type": "actual",
+        "related_to": [
+          "peripheral nerve damage",
+          "chronic hyperglycemia",
+          "neuronal inflammation"
+        ],
+        "evidenced_by": [
+          "burning pain in feet",
+          "tingling sensation",
+          "sleep disturbance due to pain"
+        ],
+        "outcomes": [
+          "Pain control: pain level ≤3/10 on numeric rating scale",
+          "Participation in self‑care activities without pain limitation"
+        ],
+        "interventions": [
+          {
+            "action": "Assess pain every 4 h using numeric rating scale and describe characteristics.",
+            "rationale": "Allows adjustment of analgesia and detection of intensity changes."
+          },
+          {
+            "action": "Administer gabapentin or pregabalin per order and monitor for side effects.",
+            "rationale": "First‑line medications for neuropathic pain."
+          },
+          {
+            "action": "Teach relaxation techniques and use of moderate local heat.",
+            "rationale": "Reduces pain perception and improves comfort."
+          },
+          {
+            "action": "Promote semi‑recumbent position with lumbar support for sleep.",
+            "rationale": "Reduces pressure on nerves and improves sleep quality."
+          },
+          {
+            "action": "Document treatment response and notify physician if pain persists >3/10.",
+            "rationale": "Facilitates reevaluation and therapeutic adjustment."
+          }
+        ]
+      },
+      {
+        "diagnosis": "Risk for infection",
+        "type": "risk",
+        "related_to": [
+          "peripheral neuropathy",
+          "loss of plantar sensation",
+          "potential ulcers",
+          "hyperglycemia"
+        ],
+        "evidenced_by": [],
+        "outcomes": [
+          "Foot skin integrity maintained without signs of infection",
+          "No ulcers or open lesions during hospitalization"
+        ],
+        "interventions": [
+          {
+            "action": "Inspect feet at least once per shift for redness, edema, or wounds.",
+            "rationale": "Early detection prevents progression to infection."
+          },
+          {
+            "action": "Keep foot skin clean and dry; apply fragrance‑free moisturizer.",
+            "rationale": "Prevents fissures and maceration that favor bacteria."
+          },
+          {
+            "action": "Educate patient on daily foot hygiene and appropriate footwear.",
+            "rationale": "Promotes self‑care and reduces exposure to pathogens."
+          },
+          {
+            "action": "Monitor glucose and report values >180 mg/dL to the medical team.",
+            "rationale": "Hyperglycemia impairs immune response and healing."
+          },
+          {
+            "action": "Notify physician of any infection signs (pus, heat, increasing pain).",
+            "rationale": "Early antibiotic intervention reduces complications."
+          }
+        ]
+      }
+    ]
+  },
+  "related": [
+    "peripheral-neuropathy",
+    "hyperglycemia",
+    "autonomic-neuropathy",
+    "foot-ulcer",
+    "pain-management"
+  ],
+  "sources": [
+    {
+      "name": "MedlinePlus: Diabetic Nerve Problems",
+      "publisher": "National Library of Medicine",
+      "url": "https://medlineplus.gov/diabeticnerveproblems.html",
+      "lang": "en"
+    },
+    {
+      "name": "Pharmacology for Nurses: Oral Antidiabetic Drugs",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/pharmacology/pages/28-3-oral-antidiabetic-drugs",
+      "lang": "en",
+      "license": {
+        "name": "CC BY-NC-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+      }
+    },
+    {
+      "name": "Medical-Surgical Nursing: Polyneuropathy",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/medical-surgical-nursing/pages/17-6-polyneuropathy",
+      "lang": "en",
+      "license": {
+        "name": "CC BY-NC-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+      }
+    }
+  ],
+  "ai_drafted": true,
+  "verified": false,
+  "updated": "2026-12-24",
+  "factcheck": {
+    "checked": "2026-12-24",
+    "model": "qwen/qwen3.8-27b",
+    "counts": {
+      "supported": 12,
+      "not_found": 30,
+      "contradicted": 0,
+      "total": 42
+    },
+    "claims": {
+      "summary.0": {
+        "status": "not_found"
+      },
+      "key_points.0": {
+        "status": "not_found"
+      },
+      "key_points.1": {
+        "status": "supported",
+        "quote": "Symptoms include loss of reflexes; lack of coordination and/or balance; numbness, particularly in the hands and feet; feelings of sensitivity and pain from things that should not hurt, such as clothing; feeling like pins and needles are sticking in the skin; and burning sensations.",
+        "source": 2
+      },
+      "key_points.2": {
+        "status": "not_found"
+      },
+      "key_points.3": {
+        "status": "supported",
+        "quote": "Some patients may benefit by taking antiseizure medicines, such as gabapentin and pregabalin, which can also relieve pain.",
+        "source": 2
+      },
+      "key_points.4": {
+        "status": "not_found"
+      },
+      "key_points.5": {
+        "status": "supported",
+        "quote": "Symptoms include heat intolerance, gastrointestinal issues, loss of bowel and/or bladder control, sweating excessively, lack of expansion and contraction in the small blood vessels, dizziness from drops in blood pressure, and breathing difficulties if the muscles that control the lung",
+        "source": 2
+      },
+      "sections.pathophysiology.0": {
+        "status": "not_found"
+      },
+      "sections.pathophysiology.1": {
+        "status": "supported",
+        "quote": "Over time, this can damage the covering on your nerves or the blood vessels that bring oxygen to your nerves.",
+        "source": 0
+      },
+      "sections.pathophysiology.2": {
+        "status": "supported",
+        "quote": "Nerve conduction studies measure the speed and strength of signals in the motor and sensory nerves and whether the myelin sheath or axons have been damaged.",
+        "source": 2
+      },
+      "sections.pathophysiology.3": {
+        "status": "not_found"
+      },
+      "sections.risk_factors.0": {
+        "status": "not_found"
+      },
+      "sections.risk_factors.1": {
+        "status": "not_found"
+      },
+      "sections.risk_factors.2": {
+        "status": "not_found"
+      },
+      "sections.risk_factors.3": {
+        "status": "not_found"
+      },
+      "sections.signs_symptoms.0": {
+        "status": "supported",
+        "quote": "Symptoms may include: Numbness in your hands, legs, or feet Shooting pains, burning, or tingling Nausea, vomiting, constipation, or diarrhea Problems with sexual function Urinary problems Dizziness when you change positions quickly Your doctor will diagnose diabetic neuropathy with a physical exam and nerve tests.",
+        "source": 0
+      },
+      "sections.signs_symptoms.1": {
+        "status": "not_found"
+      },
+      "sections.signs_symptoms.2": {
+        "status": "not_found"
+      },
+      "sections.signs_symptoms.3": {
+        "status": "supported",
+        "quote": "Symptoms may include: Numbness in your hands, legs, or feet Shooting pains, burning, or tingling Nausea, vomiting, constipation, or diarrhea Problems with sexual function Urinary problems Dizziness when you change positions quickly Your doctor will diagnose diabetic neuropathy with a physical exam and nerve tests.",
+        "source": 0
+      },
+      "sections.diagnostics.0": {
+        "status": "not_found"
+      },
+      "sections.diagnostics.1": {
+        "status": "supported",
+        "quote": "Other ways to assess and diagnose polyneuropathy include blood and urine tests, lumbar puncture, imaging tests, spirometry, EMG , and nerve conduction studies .",
+        "source": 2
+      },
+      "sections.diagnostics.2": {
+        "status": "not_found"
+      },
+      "sections.diagnostics.3": {
+        "status": "not_found"
+      },
+      "sections.treatment.0": {
+        "status": "not_found"
+      },
+      "sections.treatment.1": {
+        "status": "supported",
+        "quote": "Some patients may benefit by taking antiseizure medicines, such as gabapentin and pregabalin, which can also relieve pain.",
+        "source": 2
+      },
+      "sections.treatment.2": {
+        "status": "not_found"
+      },
+      "sections.treatment.3": {
+        "status": "not_found"
+      },
+      "sections.treatment.4": {
+        "status": "supported",
+        "quote": "Make lifestyle modifications as directed by their health care provider, such as diet, exercise, and weight loss, to help control blood glucose levels.",
+        "source": 1
+      },
+      "sections.complications.0": {
+        "status": "not_found"
+      },
+      "sections.complications.1": {
+        "status": "not_found"
+      },
+      "sections.complications.2": {
+        "status": "not_found"
+      },
+      "sections.complications.3": {
+        "status": "supported",
+        "quote": "Symptoms include muscle weakness and/or shrinking, cramps, inability to move body parts under voluntary control such as the hands and feet, and fasciculation , which is an uncontrolled twitching in the muscles.",
+        "source": 2
+      },
+      "sections.nursing_care.0": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.1": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.2": {
+        "status": "supported",
+        "quote": "Monitor blood glucose levels as ordered and as needed when symptoms of hypoglycemia/hyperglycemia are present.",
+        "source": 1
+      },
+      "sections.nursing_care.3": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.4": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.0": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.1": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.2": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.3": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.4": {
+        "status": "not_found"
+      }
+    }
+  }
+}
