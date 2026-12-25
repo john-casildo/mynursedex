@@ -1,0 +1,296 @@
+{
+  "id": "bone-mineral-density",
+  "category": "labs",
+  "areas": [],
+  "es": {
+    "term": "Densidad ósea (DO)",
+    "aliases": [
+      "densidad",
+      "bmd",
+      "osteopenia",
+      "osteoporosis",
+      "dexascan"
+    ],
+    "summary": "La densidad ósea mide la cantidad de mineral en el hueso; valores bajos indican osteopenia u osteoporosis y aumentan el riesgo de fractura.",
+    "key_points": [
+      "Se evalúa con DEXA y se reporta como T‑score.",
+      "T‑score > ‑1 = normal; entre ‑1 y ‑2.5 = osteopenia; ≤ ‑2.5 = osteoporosis.",
+      "Factores de riesgo: edad, menopausia, glucocorticoides crónicos, deficiencia de Ca y Vit D.",
+      "Complicación principal: fracturas, especialmente de cadera, columna y muñeca."
+    ],
+    "sections": {
+      "normal_values": [
+        "T‑score > ‑1 (≈ 1.0 g/cm² o superior, según el equipo)."
+      ],
+      "high_values": [
+        "Osteosclerosis/osteopetrosis (T‑score > +2); causas genéticas, exposición a talio; puede producir dolor óseo y fracturas patológicas."
+      ],
+      "low_values": [
+        "Osteopenia (T‑score ‑1 a ‑2.5); pérdida gradual de mineral, dolor óseo leve, mayor riesgo de fractura.",
+        "Osteoporosis (T‑score ≤ ‑2.5); fracturas espontáneas, pérdida de altura, postura encorvada."
+      ],
+      "specimen": [
+        "Prueba DEXA (dual‑energy X‑ray absorptiometry) del lumbar o cadera.",
+        "No requiere ayuno; evitar suplementos de calcio 24 h antes del estudio.",
+        "Posición supina, sin metal que interfiera con la imagen.",
+        "Errores comunes: movimiento del paciente, uso de ropa con metal, calibración del equipo."
+      ],
+      "nursing_care": [
+        "Evaluar historial de caídas y fracturas previas.",
+        "Educar sobre ingesta adecuada de calcio (≈ 1000 mg/día) y vitamina D (≈ 800 UI/día).",
+        "Promover ejercicio de carga y resistencia al menos 3 veces/semana.",
+        "Monitorear niveles séricos de Ca, fósforo y 25‑OH‑vitamina D.",
+        "Revisar uso de glucocorticoides, anticonvulsivos y otros fármacos que disminuyen la densidad ósea.",
+        "Coordinar la realización de DEXA y seguimiento de resultados."
+      ]
+    },
+    "care_plans": [
+      {
+        "diagnosis": "Riesgo de lesión",
+        "type": "risk",
+        "related_to": [
+          "baja densidad ósea",
+          "edad avanzada",
+          "menopausia",
+          "uso crónico de glucocorticoides",
+          "deficiencia de calcio y vitamina D"
+        ],
+        "evidenced_by": [],
+        "outcomes": [
+          "Integridad ósea: mantener T‑score > ‑1 en 12 meses",
+          "Prevención de fracturas: sin caídas ni fracturas en 6 meses"
+        ],
+        "interventions": [
+          {
+            "action": "Evaluar historial de caídas y factores de riesgo óseo al ingreso.",
+            "rationale": "Identifica pacientes con mayor probabilidad de fractura."
+          },
+          {
+            "action": "Educar al paciente sobre dieta rica en calcio y vitamina D y la importancia de la suplementación.",
+            "rationale": "Mejora la mineralización ósea y reduce el riesgo de pérdida ósea."
+          },
+          {
+            "action": "Programar y coordinar estudio DEXA cada 1‑2 años según indicación médica.",
+            "rationale": "Permite monitorear la evolución de la densidad ósea."
+          },
+          {
+            "action": "Fomentar ejercicio de carga (caminar, subir escaleras) y entrenamiento de fuerza.",
+            "rationale": "Estimula la formación ósea y mejora la fuerza muscular, reduciendo caídas."
+          },
+          {
+            "action": "Revisar y notificar al médico los medicamentos que afectan la densidad ósea (glucocorticoides, anticonvulsivos).",
+            "rationale": "Facilita ajustes terapéuticos para proteger el esqueleto."
+          },
+          {
+            "action": "Monitorear niveles séricos de calcio, fósforo y 25‑OH‑vitamina D cada 6 meses.",
+            "rationale": "Detecta deficiencias que pueden empeorar la pérdida ósea."
+          }
+        ]
+      }
+    ]
+  },
+  "en": {
+    "term": "Bone density (BMD)",
+    "aliases": [
+      "bone density",
+      "bmd",
+      "osteopenia",
+      "osteoporosis",
+      "dexa"
+    ],
+    "summary": "Bone density measures the amount of mineral in bone; low values indicate osteopenia or osteoporosis and increase fracture risk.",
+    "key_points": [
+      "It is assessed with DEXA and reported as a T‑score.",
+      "T‑score > ‑1 = normal; between ‑1 and ‑2.5 = osteopenia; ≤ ‑2.5 = osteoporosis.",
+      "Risk factors: age, menopause, chronic glucocorticoids, calcium and vitamin D deficiency.",
+      "Primary complication: fractures, especially of hip, spine and wrist."
+    ],
+    "sections": {
+      "normal_values": [
+        "T‑score > ‑1 (≈ 1.0 g/cm² or higher, depending on equipment)."
+      ],
+      "high_values": [
+        "Osteosclerosis/osteopetrosis (T‑score > +2); genetic causes, thallium exposure; may cause bone pain and pathological fractures."
+      ],
+      "low_values": [
+        "Osteopenia (T‑score ‑1 to ‑2.5); gradual mineral loss, mild bone pain, higher fracture risk.",
+        "Osteoporosis (T‑score ≤ ‑2.5); spontaneous fractures, height loss, stooped posture."
+      ],
+      "specimen": [
+        "DEXA (dual‑energy X‑ray absorptiometry) of lumbar spine or hip.",
+        "No fasting required; avoid calcium supplements 24 h before the study.",
+        "Supine position, no metal interfering with the image.",
+        "Common errors: patient movement, clothing with metal, equipment calibration."
+      ],
+      "nursing_care": [
+        "Assess history of falls and prior fractures.",
+        "Educate on adequate calcium intake (≈ 1000 mg/day) and vitamin D (≈ 800 IU/day).",
+        "Promote weight‑bearing and resistance exercise at least 3 times/week.",
+        "Monitor serum levels of calcium, phosphorus and 25‑OH‑vitamin D.",
+        "Review use of glucocorticoids, anticonvulsants and other drugs that decrease bone density.",
+        "Coordinate DEXA testing and follow‑up of results."
+      ]
+    },
+    "care_plans": [
+      {
+        "diagnosis": "Risk for injury",
+        "type": "risk",
+        "related_to": [
+          "low bone density",
+          "advanced age",
+          "menopause",
+          "chronic glucocorticoid use",
+          "calcium and vitamin D deficiency"
+        ],
+        "evidenced_by": [],
+        "outcomes": [
+          "Bone integrity: maintain T‑score > ‑1 in 12 months",
+          "Fracture prevention: no falls or fractures in 6 months"
+        ],
+        "interventions": [
+          {
+            "action": "Assess history of falls and bone‑risk factors upon admission.",
+            "rationale": "Identifies patients with higher fracture probability."
+          },
+          {
+            "action": "Educate the patient on a calcium‑rich diet, vitamin D and the importance of supplementation.",
+            "rationale": "Improves bone mineralization and reduces bone loss risk."
+          },
+          {
+            "action": "Schedule and coordinate DEXA studies every 1‑2 years as indicated by the physician.",
+            "rationale": "Allows monitoring of bone density changes."
+          },
+          {
+            "action": "Encourage weight‑bearing exercise (walking, stair climbing) and strength training.",
+            "rationale": "Stimulates bone formation and improves muscle strength, reducing falls."
+          },
+          {
+            "action": "Review and notify the physician of medications affecting bone density (glucocorticoids, anticonvulsants).",
+            "rationale": "Facilitates therapeutic adjustments to protect the skeleton."
+          },
+          {
+            "action": "Monitor serum calcium, phosphorus and 25‑OH‑vitamin D every 6 months.",
+            "rationale": "Detects deficiencies that may worsen bone loss."
+          }
+        ]
+      }
+    ]
+  },
+  "related": [
+    "osteoporosis",
+    "osteopenia",
+    "bone-remodeling",
+    "calcium-metabolism",
+    "fracture-risk"
+  ],
+  "sources": [
+    {
+      "name": "MedlinePlus: Bone Density",
+      "publisher": "National Library of Medicine",
+      "url": "https://medlineplus.gov/bonedensity.html",
+      "lang": "en"
+    },
+    {
+      "name": "MedlinePlus en español: Densidad ósea",
+      "publisher": "National Library of Medicine",
+      "url": "https://medlineplus.gov/spanish/bonedensity.html",
+      "lang": "es"
+    },
+    {
+      "name": "Pharmacology for Nurses: Vitamins, Minerals, and Complementary and Alternative Therapies",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/pharmacology/pages/5-4-vitamins-minerals-and-complementary-and-alternative-therapies",
+      "lang": "en",
+      "license": {
+        "name": "CC BY-NC-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+      }
+    },
+    {
+      "name": "Pharmacology for Nurses: Glucocorticoids and Mineralocorticoids",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/pharmacology/pages/26-4-glucocorticoids-and-mineralocorticoids",
+      "lang": "en",
+      "license": {
+        "name": "CC BY-NC-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+      }
+    }
+  ],
+  "ai_drafted": true,
+  "verified": false,
+  "updated": "2026-12-25",
+  "factcheck": {
+    "checked": "2026-12-25",
+    "model": "qwen/qwen3.8-27b",
+    "counts": {
+      "supported": 2,
+      "not_found": 17,
+      "contradicted": 0,
+      "total": 19
+    },
+    "claims": {
+      "summary.0": {
+        "status": "supported",
+        "quote": "This is a disease that can make your bones more likely to break.",
+        "source": 0
+      },
+      "key_points.0": {
+        "status": "not_found"
+      },
+      "key_points.1": {
+        "status": "not_found"
+      },
+      "key_points.2": {
+        "status": "supported",
+        "quote": "Your bones become less dense as you age.",
+        "source": 0
+      },
+      "key_points.3": {
+        "status": "not_found"
+      },
+      "sections.normal_values.0": {
+        "status": "not_found"
+      },
+      "sections.high_values.0": {
+        "status": "not_found"
+      },
+      "sections.low_values.0": {
+        "status": "not_found"
+      },
+      "sections.low_values.1": {
+        "status": "not_found"
+      },
+      "sections.specimen.0": {
+        "status": "not_found"
+      },
+      "sections.specimen.1": {
+        "status": "not_found"
+      },
+      "sections.specimen.2": {
+        "status": "not_found"
+      },
+      "sections.specimen.3": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.0": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.1": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.2": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.3": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.4": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.5": {
+        "status": "not_found"
+      }
+    }
+  }
+}

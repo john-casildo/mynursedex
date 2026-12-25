@@ -1,0 +1,334 @@
+{
+  "id": "nerve-conduction-study",
+  "category": "labs",
+  "areas": [],
+  "es": {
+    "term": "Estudio de conducción nerviosa (ECN)",
+    "aliases": [
+      "estudio de conducción nerviosa",
+      "prueba de conducción nerviosa",
+      "estudio neurofisiológico",
+      "conducción nerviosa",
+      "prueba neurofisiológica"
+    ],
+    "summary": "Prueba electrofisiológica que mide la velocidad, latencia y amplitud de los impulsos eléctricos a lo largo de nervios periféricos.",
+    "key_points": [
+      "Evalúa velocidad de conducción (m/s), latencia (ms) y amplitud (µV).",
+      "Útil para diagnosticar neuropatías desmielinizantes y axonales.",
+      "Los valores normales dependen de la temperatura de la piel (>32 °C).",
+      "Se compara con rangos de referencia del laboratorio y con estudios previos.",
+      "Los resultados orientan el manejo y la necesidad de estudios complementarios."
+    ],
+    "sections": {
+      "normal_values": [
+        "Velocidad de conducción motor en nervio mediano: 50‑60 m/s.",
+        "Velocidad de conducción sensorial en nervio sural: 45‑55 m/s.",
+        "Latencia distal motor < 6 ms; latencia sensorial < 3 ms.",
+        "Amplitud de respuesta sensorial > 5 µV; amplitud motora > 2 mV.",
+        "Rangos pueden variar según edad, sexo y laboratorio."
+      ],
+      "high_values": [
+        "Velocidades muy altas (> 80 m/s) pueden indicar hiperexcitabilidad o artefacto.",
+        "Causas: fiebre, uso de quinina, trastornos de canal iónico.",
+        "Signos: fasciculaciones, parestesias intensas."
+      ],
+      "low_values": [
+        "Velocidad < 40 m/s sugiere neuropatía desmielinizante.",
+        "Latencia prolongada (> 6 ms) indica daño de la vaina de mielina.",
+        "Amplitud reducida (< 5 µV sensitivo, < 2 mV motor) indica neuropatía axonal.",
+        "Causas comunes: diabetes, quimioterapia, alcoholismo, deficiencia de B12."
+      ],
+      "specimen": [
+        "No se requiere muestra biológica; se registra la respuesta eléctrica.",
+        "Mantener la piel del área a > 32 °C (calentar con manta si es necesario).",
+        "Retirar cremas o lociones que puedan interferir con la conductividad.",
+        "Paciente en ayuno de cafeína 2 h y de medicamentos que alteren la conducción (ej. carbamazepina, quinina) si lo indica el médico.",
+        "Errores frecuentes: temperatura ambiente baja, electrodos mal adheridos, movimiento del paciente."
+      ],
+      "nursing_care": [
+        "Verificar orden y explicar al paciente el procedimiento y su finalidad.",
+        "Asegurar comodidad, posición adecuada y control de temperatura cutánea.",
+        "Observar y registrar cualquier molestia o parestesia durante la prueba.",
+        "Revisar lista de medicamentos que pueden modificar los resultados (carbamazepina, gabapentina, quinina, lidocaína).",
+        "Comunicar al médico resultados anormales y posibles causas subyacentes.",
+        "Documentar hallazgos y plan de seguimiento en la historia clínica."
+      ]
+    },
+    "care_plans": [
+      {
+        "diagnosis": "Riesgo de lesión",
+        "type": "risk",
+        "related_to": [
+          "neuropatía diabética",
+          "quimioterapia neurotóxica",
+          "deficiencia de vitamina B12",
+          "alcoholismo crónico"
+        ],
+        "evidenced_by": [],
+        "outcomes": [
+          "Integridad cutánea: sin lesiones visibles en 48 h",
+          "Seguridad del paciente: sin caídas ni traumatismos durante la estancia"
+        ],
+        "interventions": [
+          {
+            "action": "Evaluar sensibilidad táctil, térmica y propioceptiva en extremidades cada 4 h.",
+            "rationale": "Detectar pérdida sensitiva temprana que pueda predisponer a lesiones."
+          },
+          {
+            "action": "Enseñar al paciente cuidados de los pies y uso de calzado adecuado.",
+            "rationale": "Reducir el riesgo de úlceras y traumatismos en áreas con disminución sensitiva."
+          },
+          {
+            "action": "Mantener la piel del paciente limpia y seca; aplicar hidratante si está reseca.",
+            "rationale": "Preservar la integridad cutánea y prevenir fissuras."
+          },
+          {
+            "action": "Revisar y registrar medicamentos que alteren la conducción nerviosa.",
+            "rationale": "Identificar factores farmacológicos que puedan empeorar la neuropatía."
+          },
+          {
+            "action": "Coordinar con fisioterapia para ejercicios de propiocepción y fortalecimiento.",
+            "rationale": "Mejorar la coordinación y disminuir el riesgo de caídas."
+          },
+          {
+            "action": "Notificar al médico cualquier cambio súbito en la fuerza o sensibilidad.",
+            "rationale": "Permitir intervención temprana ante progresión de la neuropatía."
+          }
+        ]
+      }
+    ]
+  },
+  "en": {
+    "term": "Nerve conduction study (NCS)",
+    "aliases": [
+      "nerve conduction study",
+      "nerve conduction test",
+      "neurophysiologic study",
+      "nerve conduction",
+      "neurophysiologic test"
+    ],
+    "summary": "Electrophysiologic test that measures the speed, latency, and amplitude of electrical impulses along peripheral nerves.",
+    "key_points": [
+      "Assesses conduction velocity (m/s), latency (ms), and amplitude (µV).",
+      "Useful for diagnosing demyelinating and axonal neuropathies.",
+      "Normal values depend on skin temperature (>32 °C).",
+      "Results are compared to laboratory reference ranges and prior studies.",
+      "Findings guide management and the need for additional studies."
+    ],
+    "sections": {
+      "normal_values": [
+        "Motor conduction velocity in the median nerve: 50‑60 m/s.",
+        "Sensory conduction velocity in the sural nerve: 45‑55 m/s.",
+        "Distal motor latency < 6 ms; sensory latency < 3 ms.",
+        "Sensory response amplitude > 5 µV; motor amplitude > 2 mV.",
+        "Ranges may vary by age, sex, and laboratory."
+      ],
+      "high_values": [
+        "Very high velocities (> 80 m/s) may indicate hyperexcitability or artifact.",
+        "Causes: fever, quinine use, ion channel disorders.",
+        "Signs: fasciculations, intense paresthesias."
+      ],
+      "low_values": [
+        "Velocity < 40 m/s suggests demyelinating neuropathy.",
+        "Prolonged latency (> 6 ms) indicates myelin sheath damage.",
+        "Reduced amplitude (< 5 µV sensory, < 2 mV motor) indicates axonal neuropathy.",
+        "Common causes: diabetes, chemotherapy, alcoholism, B12 deficiency."
+      ],
+      "specimen": [
+        "No biological sample is required; the electrical response is recorded.",
+        "Maintain skin temperature > 32 °C (warm with blanket if needed).",
+        "Remove creams or lotions that may interfere with conductivity.",
+        "Patient should avoid caffeine 2 h and medications that alter conduction (e.g., carbamazepine, quinine) if indicated by the physician.",
+        "Common errors: low ambient temperature, poorly adhered electrodes, patient movement."
+      ],
+      "nursing_care": [
+        "Verify the order and explain the procedure and its purpose to the patient.",
+        "Ensure comfort, proper positioning, and skin temperature control.",
+        "Observe and record any discomfort or paresthesia during the test.",
+        "Review medications that may modify results (carbamazepine, gabapentin, quinine, lidocaine).",
+        "Notify the physician of abnormal results and potential underlying causes.",
+        "Document findings and follow‑up plan in the medical record."
+      ]
+    },
+    "care_plans": [
+      {
+        "diagnosis": "Risk for injury",
+        "type": "risk",
+        "related_to": [
+          "diabetic neuropathy",
+          "neurotoxic chemotherapy",
+          "vitamin B12 deficiency",
+          "chronic alcoholism"
+        ],
+        "evidenced_by": [],
+        "outcomes": [
+          "Skin integrity: no visible lesions within 48 h",
+          "Patient safety: no falls or trauma during stay"
+        ],
+        "interventions": [
+          {
+            "action": "Assess tactile, thermal, and proprioceptive sensitivity in extremities every 4 h.",
+            "rationale": "Detect early sensory loss that may predispose to injury."
+          },
+          {
+            "action": "Teach the patient foot care and appropriate footwear.",
+            "rationale": "Reduce the risk of ulcers and trauma in areas with decreased sensation."
+          },
+          {
+            "action": "Keep the patient’s skin clean and dry; apply moisturizer if dry.",
+            "rationale": "Preserve skin integrity and prevent fissures."
+          },
+          {
+            "action": "Review and record medications that alter nerve conduction.",
+            "rationale": "Identify pharmacologic factors that may worsen neuropathy."
+          },
+          {
+            "action": "Coordinate with physical therapy for proprioceptive exercises and strengthening.",
+            "rationale": "Improve coordination and reduce fall risk."
+          },
+          {
+            "action": "Notify the physician of any sudden changes in strength or sensation.",
+            "rationale": "Allow early intervention for neuropathy progression."
+          }
+        ]
+      }
+    ]
+  },
+  "related": [
+    "peripheral-neuropathy",
+    "electromyography",
+    "multiple-sclerosis"
+  ],
+  "sources": [
+    {
+      "name": "MedlinePlus: Amyotrophic Lateral Sclerosis",
+      "publisher": "National Library of Medicine",
+      "url": "https://medlineplus.gov/amyotrophiclateralsclerosis.html",
+      "lang": "en"
+    },
+    {
+      "name": "Pharmacology for Nurses: Conduction of Electrical Impulses",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/pharmacology/pages/16-3-conduction-of-electrical-impulses",
+      "lang": "en",
+      "license": {
+        "name": "CC BY-NC-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+      }
+    },
+    {
+      "name": "Medical-Surgical Nursing: Evidence-Based Practice",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/medical-surgical-nursing/pages/1-4-evidence-based-practice",
+      "lang": "en",
+      "license": {
+        "name": "CC BY-NC-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+      }
+    }
+  ],
+  "ai_drafted": true,
+  "verified": false,
+  "updated": "2026-12-25",
+  "factcheck": {
+    "checked": "2026-12-25",
+    "model": "qwen/qwen3.8-27b",
+    "counts": {
+      "supported": 1,
+      "not_found": 28,
+      "contradicted": 0,
+      "total": 29
+    },
+    "claims": {
+      "summary.0": {
+        "status": "not_found"
+      },
+      "key_points.0": {
+        "status": "not_found"
+      },
+      "key_points.1": {
+        "status": "not_found"
+      },
+      "key_points.2": {
+        "status": "not_found"
+      },
+      "key_points.3": {
+        "status": "not_found"
+      },
+      "key_points.4": {
+        "status": "not_found"
+      },
+      "sections.normal_values.0": {
+        "status": "not_found"
+      },
+      "sections.normal_values.1": {
+        "status": "not_found"
+      },
+      "sections.normal_values.2": {
+        "status": "not_found"
+      },
+      "sections.normal_values.3": {
+        "status": "not_found"
+      },
+      "sections.normal_values.4": {
+        "status": "not_found"
+      },
+      "sections.high_values.0": {
+        "status": "not_found"
+      },
+      "sections.high_values.1": {
+        "status": "not_found"
+      },
+      "sections.high_values.2": {
+        "status": "not_found"
+      },
+      "sections.low_values.0": {
+        "status": "not_found"
+      },
+      "sections.low_values.1": {
+        "status": "not_found"
+      },
+      "sections.low_values.2": {
+        "status": "not_found"
+      },
+      "sections.low_values.3": {
+        "status": "not_found"
+      },
+      "sections.specimen.0": {
+        "status": "supported",
+        "quote": "In a typical ECG, 12 leads are placed on the client’s chest and limbs in a specific orientation that allows them to detect the electrical activity of the cardiac conduction system.",
+        "source": 1
+      },
+      "sections.specimen.1": {
+        "status": "not_found"
+      },
+      "sections.specimen.2": {
+        "status": "not_found"
+      },
+      "sections.specimen.3": {
+        "status": "not_found"
+      },
+      "sections.specimen.4": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.0": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.1": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.2": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.3": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.4": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.5": {
+        "status": "not_found"
+      }
+    }
+  }
+}
