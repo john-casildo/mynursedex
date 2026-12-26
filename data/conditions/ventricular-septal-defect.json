@@ -1,0 +1,343 @@
+{
+  "id": "ventricular-septal-defect",
+  "category": "conditions",
+  "areas": [],
+  "es": {
+    "term": "Defecto del septo ventricular (DSV)",
+    "aliases": [
+      "defecto septal ventricular",
+      "defecto del septo ventricular",
+      "agujero septal ventricular",
+      "dsv",
+      "defecto del septo",
+      "ventricular septal defect"
+    ],
+    "summary": "Apertura en la pared que separa los ventrículos izquierdo y derecho, generando un shunt izquierda‑derecha. El tamaño del defecto determina la gravedad clínica.",
+    "key_points": [
+      "Shunt izquierda‑derecha produce sobrecarga de volumen pulmonar",
+      "Murmuro holosistólico en foco tricuspídeo con irradiación al borde esternal",
+      "Defectos pequeños pueden cerrar espontáneamente; los grandes requieren cierre quirúrgico",
+      "Puede progresar a insuficiencia cardíaca o síndrome de Eisenmenger"
+    ],
+    "sections": {
+      "pathophysiology": [
+        "Fallo en la formación del tabique interventricular durante la organogénesis",
+        "La sangre oxigenada del ventrículo izquierdo pasa al ventrículo derecho (shunt izquierda‑derecha)",
+        "Aumento del retorno pulmonar genera sobrecarga de volumen en la aurícula y ventrículo izquierdos",
+        "Hipertensión pulmonar crónica puede invertir el shunt (Eisenmenger)"
+      ],
+      "risk_factors": [
+        "Diabetes materna pregestacional",
+        "Infección por rubéola durante el primer trimestre",
+        "Consumo de alcohol o tabaco en el embarazo",
+        "Síndromes genéticos (p. ej. síndrome de Down)"
+      ],
+      "signs_symptoms": [
+        "Murmuro holosistólico en foco tricuspídeo, irradiado al borde esternal",
+        "Disnea y taquipnea, especialmente al alimentarse",
+        "Crecimiento y aumento de peso deficientes",
+        "Edema periférico, crepitantes pulmonares en casos de insuficiencia"
+      ],
+      "diagnostics": [
+        "Ecocardiograma transtorácico: confirma tamaño y localización del defecto",
+        "Ecocardiografía Doppler: cuantifica el flujo izquierda‑derecha",
+        "Radiografía de tórax: cardiomegalia y vasculatura pulmonar aumentada",
+        "Oximetría de pulso: puede mostrar cianosis en shunts grandes"
+      ],
+      "treatment": [
+        "Monitoreo de signos vitales y balance hídrico",
+        "Diuréticos (p. ej. furosemida) para controlar la sobrecarga de volumen",
+        "Inhibidores de la ECA o bloqueadores de AR para reducir la poscarga",
+        "Profilaxis antibiótica contra endocarditis según indicación",
+        "Cierre percutáneo o reparación quirúrgica en defectos moderados‑grandes"
+      ],
+      "complications": [
+        "Insuficiencia cardíaca congestiva",
+        "Hipertensión pulmonar y síndrome de Eisenmenger",
+        "Endocarditis infecciosa",
+        "Retraso del crecimiento y del desarrollo"
+      ],
+      "nursing_care": [
+        "Evaluar signos vitales, saturación y auscultar ruidos cardiopulmonares cada 4 h",
+        "Registrar ingesta y eliminación; pesar al paciente diariamente",
+        "Mantener posición semi‑Fowler para facilitar la respiración",
+        "Administrar diuréticos y observar respuesta (diuresis, edema)",
+        "Preparar al paciente y familia para posible cirugía de cierre"
+      ],
+      "patient_teaching": [
+        "Importancia de controles ecocardiográficos regulares",
+        "Reconocer signos de insuficiencia (edema, dificultad respiratoria) y reportarlos"
+      ]
+    },
+    "care_plans": [
+      {
+        "diagnosis": "Exceso de volumen de líquidos",
+        "type": "actual",
+        "related_to": [
+          "shunt izquierda‑derecha",
+          "aumento del flujo pulmonar",
+          "insuficiencia cardíaca"
+        ],
+        "evidenced_by": [
+          "edema periférico",
+          "crepitantes pulmonares",
+          "aumento de peso",
+          "ingesta > salida"
+        ],
+        "outcomes": [
+          "Balance hídrico: peso estable dentro de ±0.5 kg en 48 h",
+          "Intercambio gaseoso: SpO2 ≥ 95 % en reposo",
+          "Función cardíaca: ausencia de edema en extremidades"
+        ],
+        "interventions": [
+          {
+            "action": "Monitorear ingesta y eliminación cada 8 h y registrar peso diario",
+            "rationale": "Permite detectar acumulación de líquido y guiar la terapia diurética"
+          },
+          {
+            "action": "Auscultar campos pulmonares y registrar ruidos cada 4 h",
+            "rationale": "Identifica aparición o empeoramiento de crepitantes que indican sobrecarga"
+          },
+          {
+            "action": "Administrar furosemida según orden y observar diuresis",
+            "rationale": "Reduce la sobrecarga de volumen y alivia la disnea"
+          },
+          {
+            "action": "Mantener al paciente en posición semi‑Fowler (30‑45°)",
+            "rationale": "Facilita la expansión pulmonar y mejora la oxigenación"
+          },
+          {
+            "action": "Educar a la familia sobre signos de edema y cuándo notificar al personal",
+            "rationale": "Promueve detección temprana y manejo oportuno"
+          }
+        ]
+      },
+      {
+        "diagnosis": "Riesgo de perfusión tisular cerebral ineficaz",
+        "type": "risk",
+        "related_to": [
+          "shunt significativo",
+          "hipoxia",
+          "cianosis"
+        ],
+        "evidenced_by": [],
+        "outcomes": [
+          "Perfusión cerebral: nivel de conciencia alerta y orientado",
+          "Oxigenación: SpO2 ≥ 95 % sin suplementación",
+          "Neurológico: ausencia de signos de deterioro neurológico"
+        ],
+        "interventions": [
+          {
+            "action": "Evaluar nivel de conciencia y respuesta pupilar cada 4 h",
+            "rationale": "Detecta alteraciones tempranas de la perfusión cerebral"
+          },
+          {
+            "action": "Mantener SpO2 ≥ 95 % mediante oxígeno suplementario si es necesario",
+            "rationale": "Garantiza suministro adecuado de oxígeno al cerebro"
+          },
+          {
+            "action": "Posicionar la cabecera a 30° y evitar hipoventilación",
+            "rationale": "Optimiza la ventilación‑perfusión cerebral"
+          },
+          {
+            "action": "Informar al equipo médico ante cualquier cambio en el estado mental",
+            "rationale": "Permite intervención rápida para prevenir daño cerebral"
+          },
+          {
+            "action": "Educar a los cuidadores sobre signos de deterioro neurológico (letargo, irritabilidad)",
+            "rationale": "Facilita la detección precoz fuera del entorno hospitalario"
+          }
+        ]
+      }
+    ]
+  },
+  "en": {
+    "term": "Ventricular septal defect",
+    "aliases": [
+      "ventricular septal defect",
+      "vsc"
+    ],
+    "summary": "Opening in the wall that separates the left and right ventricles, creating a left-to-right shunt. The size of the defect determines the clinical severity.",
+    "key_points": [
+      "Left-to-right shunt causes pulmonary volume overload",
+      "Holosystolic murmur at the tricuspid focus with radiation to the sternal border",
+      "Small defects may close spontaneously; large ones require surgical closure",
+      "Can progress to heart failure or Eisenmenger syndrome"
+    ],
+    "sections": {
+      "pathophysiology": [
+        "Failure of the interventricular septum to form during organogenesis",
+        "Oxygenated blood from the left ventricle passes to the right ventricle (left-to-right shunt)",
+        "Increased pulmonary return causes volume overload in the left atrium and ventricle",
+        "Chronic pulmonary hypertension can reverse the shunt (Eisenmenger)"
+      ],
+      "risk_factors": [
+        "Pre‑gestational maternal diabetes",
+        "Rubella infection during the first trimester",
+        "Alcohol or tobacco use during pregnancy",
+        "Genetic syndromes (e.g., Down syndrome)"
+      ],
+      "signs_symptoms": [
+        "Holosystolic murmur at the tricuspid focus, radiating to the sternal border",
+        "Dyspnea and tachypnea, especially when feeding",
+        "Poor growth and weight gain",
+        "Peripheral edema, pulmonary crackles in cases of heart failure"
+      ],
+      "diagnostics": [
+        "Transthoracic echocardiogram: confirms size and location of the defect",
+        "Doppler echocardiography: quantifies left-to-right flow",
+        "Chest X‑ray: cardiomegaly and increased pulmonary vasculature",
+        "Pulse oximetry: may show cyanosis in large shunts"
+      ],
+      "treatment": [
+        "Monitoring of vital signs and fluid balance",
+        "Diuretics (e.g., furosemide) to control volume overload",
+        "ACE inhibitors or ARBs to reduce afterload",
+        "Prophylactic antibiotics for endocarditis as indicated",
+        "Percutaneous closure or surgical repair for moderate-to-large defects"
+      ],
+      "complications": [
+        "Congestive heart failure",
+        "Pulmonary hypertension and Eisenmenger syndrome",
+        "Infective endocarditis",
+        "Growth and developmental delay"
+      ],
+      "nursing_care": [
+        "Assess vital signs, saturation, and auscultate cardiopulmonary sounds every 4 h",
+        "Record intake and output; weigh the patient daily",
+        "Maintain semi‑Fowler position to facilitate breathing",
+        "Administer diuretics and monitor response (diuresis, edema)",
+        "Prepare the patient and family for possible closure surgery"
+      ],
+      "patient_teaching": [
+        "Importance of regular echocardiographic follow‑ups",
+        "Recognize signs of heart failure (edema, breathing difficulty) and report them"
+      ]
+    },
+    "care_plans": [
+      {
+        "diagnosis": "Excess fluid volume",
+        "type": "actual",
+        "related_to": [
+          "left-to-right shunt",
+          "increased pulmonary flow",
+          "heart failure"
+        ],
+        "evidenced_by": [
+          "peripheral edema",
+          "pulmonary crackles",
+          "weight gain",
+          "intake > output"
+        ],
+        "outcomes": [
+          "Fluid balance: weight stable within ±0.5 kg in 48 h",
+          "Gas exchange: SpO₂ ≥ 95 % at rest",
+          "Cardiac function: absence of limb edema"
+        ],
+        "interventions": [
+          {
+            "action": "Monitor intake and output every 8 h and record daily weight",
+            "rationale": "Allows detection of fluid accumulation and guides diuretic therapy"
+          },
+          {
+            "action": "Auscultate lung fields and record sounds every 4 h",
+            "rationale": "Identifies onset or worsening of crackles indicating overload"
+          },
+          {
+            "action": "Administer furosemide as ordered and observe diuresis",
+            "rationale": "Reduces volume overload and relieves dyspnea"
+          },
+          {
+            "action": "Maintain the patient in semi‑Fowler position (30‑45°)",
+            "rationale": "Facilitates lung expansion and improves oxygenation"
+          },
+          {
+            "action": "Educate the family on signs of edema and when to notify staff",
+            "rationale": "Promotes early detection and timely management"
+          }
+        ]
+      },
+      {
+        "diagnosis": "Risk for ineffective cerebral tissue perfusion",
+        "type": "risk",
+        "related_to": [
+          "significant shunt",
+          "hypoxia",
+          "cyanosis"
+        ],
+        "evidenced_by": [],
+        "outcomes": [
+          "Cerebral perfusion: alert and oriented level of consciousness",
+          "Oxygenation: SpO₂ ≥ 95 % without supplemental oxygen",
+          "Neurologic: absence of neurological deterioration"
+        ],
+        "interventions": [
+          {
+            "action": "Assess level of consciousness and pupillary response every 4 h",
+            "rationale": "Detects early changes in cerebral perfusion"
+          },
+          {
+            "action": "Maintain SpO₂ ≥ 95 % with supplemental oxygen if needed",
+            "rationale": "Ensures adequate oxygen supply to the brain"
+          },
+          {
+            "action": "Position the head at 30° and avoid hypoventilation",
+            "rationale": "Optimizes ventilation‑perfusion for the brain"
+          },
+          {
+            "action": "Notify the medical team of any changes in mental status",
+            "rationale": "Allows rapid intervention to prevent brain injury"
+          },
+          {
+            "action": "Educate caregivers on signs of neurological decline (lethargy, irritability)",
+            "rationale": "Facilitates early detection outside the hospital setting"
+          }
+        ]
+      }
+    ]
+  },
+  "related": [
+    "atrial-septal-defect",
+    "eisenmenger-syndrome",
+    "congestive-heart-failure",
+    "pulmonary-hypertension",
+    "endocarditis"
+  ],
+  "sources": [
+    {
+      "name": "MedlinePlus: Congenital Heart Defects",
+      "publisher": "National Library of Medicine",
+      "url": "https://medlineplus.gov/congenitalheartdefects.html",
+      "lang": "en"
+    },
+    {
+      "name": "MedlinePlus en español: Defectos cardíacos congénitos",
+      "publisher": "National Library of Medicine",
+      "url": "https://medlineplus.gov/spanish/congenitalheartdefects.html",
+      "lang": "es"
+    },
+    {
+      "name": "Pharmacology for Nurses: Cardiac Emergency Drugs",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/pharmacology/pages/22-2-cardiac-emergency-drugs",
+      "lang": "en",
+      "license": {
+        "name": "CC BY-NC-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+      }
+    },
+    {
+      "name": "Medical-Surgical Nursing: Dysrhythmia",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/medical-surgical-nursing/pages/12-2-dysrhythmia",
+      "lang": "en",
+      "license": {
+        "name": "CC BY-NC-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+      }
+    }
+  ],
+  "ai_drafted": true,
+  "verified": false,
+  "updated": "2026-12-26"
+}

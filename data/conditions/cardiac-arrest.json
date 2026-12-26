@@ -1,0 +1,539 @@
+{
+  "id": "cardiac-arrest",
+  "category": "conditions",
+  "areas": [],
+  "es": {
+    "term": "Paro cardíaco (PC)",
+    "aliases": [
+      "paro cardiaco",
+      "paro cardiaco súbito",
+      "arresto cardiaco",
+      "sudden cardiac arrest",
+      "sca"
+    ],
+    "summary": "Cese súbito de la actividad mecánica del corazón que impide la circulación sanguínea a órganos vitales. Requiere reanimación cardiopulmonar y desfibrilación inmediata.",
+    "key_points": [
+      "Paro cardíaco = cese súbito del bombeo cardíaco",
+      "Necesita RCP y desfibrilación en ≤4 min para supervivencia",
+      "Causa más frecuente arritmia ventricular (FV/TV)",
+      "Factores de riesgo: enfermedad coronaria, infarto previo, desequilibrios electrolíticos",
+      "Diagnóstico: ausencia de pulso y ritmo en monitor",
+      "Mortalidad alta sin intervención rápida"
+    ],
+    "sections": {
+      "pathophysiology": [
+        "Falla del sistema eléctrico cardíaco genera arritmia ventricular caótica",
+        "La arritmia impide la contracción eficaz del miocardio",
+        "Se detiene el gasto cardíaco y la perfusión sistémica",
+        "Hipoxia cerebral y de órganos ocurre en segundos"
+      ],
+      "risk_factors": [
+        "Enfermedad coronaria y aterosclerosis",
+        "Infarto agudo de miocardio previo",
+        "Desequilibrios de potasio, magnesio o calcio",
+        "Síndrome de QT largo congénito",
+        "Uso de drogas que prolongan QT (antiarrítmicos, antipsicóticos)"
+      ],
+      "signs_symptoms": [
+        "Pérdida súbita de conciencia",
+        "Ausencia de pulso palpable",
+        "Apnea o respiración agónica",
+        "Cianosis y piel pálida",
+        "No se detecta actividad eléctrica en el monitor"
+      ],
+      "diagnostics": [
+        "ECG: fibrilación ventricular o taquicardia ventricular sin pulso",
+        "Capnografía: ETCO2 <10 mmHg indica mala perfusión",
+        "Ausencia de pulso arterial en arteria radial o carotídea",
+        "Después del ROSC: gases arteriales, electrolitos, glucosa"
+      ],
+      "treatment": [
+        "Reanimación cardiopulmonar (100‑120 compresiones/min, 5‑6 cm de profundidad)",
+        "Desfibrilación inmediata si se detecta FV/TV",
+        "Epinefrina 1 mg IV cada 3‑5 min según ACLS",
+        "Amiodarona o lidocaína según ritmo y respuesta",
+        "Manejo de la vía aérea y oxígeno ≥95 % SpO₂",
+        "Control hemodinámico post‑ROSC (presión arterial, MAP ≥65 mmHg)"
+      ],
+      "complications": [
+        "Daño cerebral anóxico",
+        "Lesión renal aguda por hipoperfusión",
+        "Disfunción miocárdica post‑arresto",
+        "Coagulopatía y sangrado",
+        "Muerte si no se restablece circulación"
+      ],
+      "nursing_care": [
+        "Evaluar rápidamente nivel de conciencia y pulso",
+        "Iniciar compresiones torácicas y asegurar profundidad y ritmo adecuados",
+        "Colocar desfibrilador y aplicar choque según algoritmo",
+        "Mantener vía aérea abierta; usar tubo endotraqueal si es necesario",
+        "Monitorear ECG, presión arterial, SpO₂ y ETCO2 continuamente",
+        "Documentar tiempo de inicio de RCP y cada intervención"
+      ],
+      "patient_teaching": [
+        "Importancia de reconocer signos de paro y llamar al 911 inmediatamente",
+        "Uso de desfibriladores externos automáticos (DEA) en lugares públicos",
+        "Control de factores de riesgo cardiovascular (hipertensión, colesterol, tabaquismo)",
+        "Adherencia a medicación antiarrítmica o betabloqueante prescrita",
+        "Seguimiento médico regular y pruebas de función cardíaca"
+      ]
+    },
+    "care_plans": [
+      {
+        "diagnosis": "Riesgo de perfusión tisular cerebral ineficaz",
+        "type": "risk",
+        "related_to": [
+          "hipotensión",
+          "arritmia ventricular",
+          "tiempo sin circulación >4 min"
+        ],
+        "evidenced_by": [],
+        "outcomes": [
+          "Perfusión cerebral: mantener nivel de conciencia alerta (Glasgow 15)",
+          "Oxigenación: SpO₂ ≥95 % con suplementación"
+        ],
+        "interventions": [
+          {
+            "action": "Monitorear nivel de conciencia y escala de Glasgow cada 5 min",
+            "rationale": "Detectar deterioro neurológico temprano"
+          },
+          {
+            "action": "Mantener saturación de oxígeno ≥95 % mediante oxígeno suplementario",
+            "rationale": "Previene hipoxia cerebral"
+          },
+          {
+            "action": "Controlar presión arterial y asegurar MAP ≥65 mmHg",
+            "rationale": "Garantiza perfusión cerebral adecuada"
+          },
+          {
+            "action": "Administrar epinefrina según protocolo ACLS",
+            "rationale": "Restablece circulación y presión arterial"
+          },
+          {
+            "action": "Posicionar al paciente en decúbito supino con cabeza neutra",
+            "rationale": "Facilita flujo sanguíneo cerebral"
+          }
+        ]
+      },
+      {
+        "diagnosis": "Disminución del gasto cardíaco",
+        "type": "actual",
+        "related_to": [
+          "paro cardíaco",
+          "fibrilación ventricular",
+          "hipotensión"
+        ],
+        "evidenced_by": [
+          "pulso débil o ausente",
+          "presión arterial <90/60 mmHg",
+          "escasa perfusión periférica",
+          "ausencia de pulsos centrales"
+        ],
+        "outcomes": [
+          "Gasto cardíaco: restaurar presión arterial sistólica ≥90 mmHg",
+          "Perfusión periférica: piel rosada y cálida, capilaridad normal"
+        ],
+        "interventions": [
+          {
+            "action": "Iniciar compresiones torácicas de 100‑120/min, profundidad 5‑6 cm",
+            "rationale": "Mantener flujo sanguíneo sistémico"
+          },
+          {
+            "action": "Aplicar desfibrilación inmediata si se detecta FV/TV",
+            "rationale": "Restablecer ritmo eléctrico viable"
+          },
+          {
+            "action": "Administrar epinefrina 1 mg IV cada 3‑5 min según ACLS",
+            "rationale": "Incrementa presión arterial y perfusión"
+          },
+          {
+            "action": "Monitorear ECG y ritmo cardíaco continuamente",
+            "rationale": "Detectar cambios y guiar terapia"
+          },
+          {
+            "action": "Establecer acceso venoso amplio y administrar fluidos isotónicos según necesidad",
+            "rationale": "Optimizar precarga y gasto cardíaco"
+          }
+        ]
+      }
+    ]
+  },
+  "en": {
+    "term": "Cardiac arrest (CA)",
+    "aliases": [
+      "cardiac arrest",
+      "sudden cardiac arrest",
+      "sca"
+    ],
+    "summary": "Sudden cessation of the heart's mechanical activity that prevents blood circulation to vital organs. Requires cardiopulmonary resuscitation and immediate defibrillation.",
+    "key_points": [
+      "Cardiac arrest = sudden cessation of cardiac pumping",
+      "Requires CPR and defibrillation within ≤4 min for survival",
+      "Most common cause is ventricular arrhythmia (VF/VT)",
+      "Risk factors: coronary artery disease, prior myocardial infarction, electrolyte imbalances",
+      "Diagnosis: absence of pulse and rhythm on monitor",
+      "High mortality without rapid intervention"
+    ],
+    "sections": {
+      "pathophysiology": [
+        "Failure of the cardiac electrical system generates chaotic ventricular arrhythmia",
+        "The arrhythmia prevents effective myocardial contraction",
+        "Cardiac output and systemic perfusion stop",
+        "Cerebral and organ hypoxia occurs within seconds"
+      ],
+      "risk_factors": [
+        "Coronary artery disease and atherosclerosis",
+        "Prior acute myocardial infarction",
+        "Potassium, magnesium, or calcium imbalances",
+        "Congenital long QT syndrome",
+        "Use of drugs that prolong QT (antiarrhythmics, antipsychotics)"
+      ],
+      "signs_symptoms": [
+        "Sudden loss of consciousness",
+        "No palpable pulse",
+        "Apnea or agonal breathing",
+        "Cyanosis and pale skin",
+        "No electrical activity detected on monitor"
+      ],
+      "diagnostics": [
+        "ECG: ventricular fibrillation or pulseless ventricular tachycardia",
+        "Capnography: ETCO₂ <10 mmHg indicates poor perfusion",
+        "No arterial pulse in radial or carotid artery",
+        "After ROSC: arterial blood gases, electrolytes, glucose"
+      ],
+      "treatment": [
+        "Cardiopulmonary resuscitation (100‑120 compressions/min, 5‑6 cm depth)",
+        "Immediate defibrillation if VF/VT detected",
+        "Epinephrine 1 mg IV every 3‑5 min per ACLS",
+        "Amiodarone or lidocaine per rhythm and response",
+        "Airway management and oxygen ≥95 % SpO₂",
+        "Post‑ROSC hemodynamic control (blood pressure, MAP ≥65 mmHg)"
+      ],
+      "complications": [
+        "Anoxic brain injury",
+        "Acute kidney injury from hypoperfusion",
+        "Post‑cardiac arrest myocardial dysfunction",
+        "Coagulopathy and bleeding",
+        "Death if circulation is not restored"
+      ],
+      "nursing_care": [
+        "Rapidly assess level of consciousness and pulse",
+        "Initiate chest compressions and ensure adequate depth and rate",
+        "Place defibrillator and deliver shock per algorithm",
+        "Maintain airway; intubate if necessary",
+        "Continuously monitor ECG, blood pressure, SpO₂, and ETCO₂",
+        "Document start time of CPR and each intervention"
+      ],
+      "patient_teaching": [
+        "Importance of recognizing arrest signs and calling 911 immediately",
+        "Use of automated external defibrillators (AED) in public places",
+        "Control cardiovascular risk factors (hypertension, cholesterol, smoking)",
+        "Adherence to prescribed antiarrhythmic or beta‑blocker medication",
+        "Regular medical follow‑up and cardiac function tests"
+      ]
+    },
+    "care_plans": [
+      {
+        "diagnosis": "Risk for ineffective cerebral tissue perfusion",
+        "type": "risk",
+        "related_to": [
+          "hypotension",
+          "ventricular arrhythmia",
+          "time without circulation >4 min"
+        ],
+        "evidenced_by": [],
+        "outcomes": [
+          "Cerebral perfusion: maintain alert level of consciousness (Glasgow 15)",
+          "Oxygenation: SpO₂ ≥95 % with supplementation"
+        ],
+        "interventions": [
+          {
+            "action": "Monitor level of consciousness and Glasgow scale every 5 min",
+            "rationale": "Detect early neurological deterioration"
+          },
+          {
+            "action": "Maintain oxygen saturation ≥95 % with supplemental oxygen",
+            "rationale": "Prevents cerebral hypoxia"
+          },
+          {
+            "action": "Control blood pressure and ensure MAP ≥65 mmHg",
+            "rationale": "Guarantees adequate cerebral perfusion"
+          },
+          {
+            "action": "Administer epinephrine per ACLS protocol",
+            "rationale": "Restores circulation and blood pressure"
+          },
+          {
+            "action": "Position patient supine with neutral head",
+            "rationale": "Facilitates cerebral blood flow"
+          }
+        ]
+      },
+      {
+        "diagnosis": "Decreased cardiac output",
+        "type": "actual",
+        "related_to": [
+          "cardiac arrest",
+          "ventricular fibrillation",
+          "hypotension"
+        ],
+        "evidenced_by": [
+          "weak or absent pulse",
+          "blood pressure <90/60 mmHg",
+          "poor peripheral perfusion",
+          "absence of central pulses"
+        ],
+        "outcomes": [
+          "Cardiac output: restore systolic blood pressure ≥90 mmHg",
+          "Peripheral perfusion: pink, warm skin, normal capillary refill"
+        ],
+        "interventions": [
+          {
+            "action": "Initiate chest compressions 100‑120/min, depth 5‑6 cm",
+            "rationale": "Maintain systemic blood flow"
+          },
+          {
+            "action": "Apply immediate defibrillation if VF/VT detected",
+            "rationale": "Restore viable electrical rhythm"
+          },
+          {
+            "action": "Administer epinephrine 1 mg IV every 3‑5 min per ACLS",
+            "rationale": "Increase blood pressure and perfusion"
+          },
+          {
+            "action": "Continuously monitor ECG and heart rate",
+            "rationale": "Detect changes and guide therapy"
+          },
+          {
+            "action": "Establish large‑vein access and administer isotonic fluids as needed",
+            "rationale": "Optimize preload and cardiac output"
+          }
+        ]
+      }
+    ]
+  },
+  "related": [
+    "ventricular-fibrillation",
+    "cardiopulmonary-resuscitation",
+    "defibrillation",
+    "electrolyte-imbalance",
+    "myocardial-infarction"
+  ],
+  "sources": [
+    {
+      "name": "MedlinePlus: Sudden Cardiac Arrest",
+      "publisher": "National Library of Medicine",
+      "url": "https://medlineplus.gov/suddencardiacarrest.html",
+      "lang": "en"
+    },
+    {
+      "name": "MedlinePlus en español: Paro cardíaco",
+      "publisher": "National Library of Medicine",
+      "url": "https://medlineplus.gov/spanish/suddencardiacarrest.html",
+      "lang": "es"
+    },
+    {
+      "name": "Pharmacology for Nurses: Cardiac Emergency Drugs",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/pharmacology/pages/22-2-cardiac-emergency-drugs",
+      "lang": "en",
+      "license": {
+        "name": "CC BY-NC-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+      }
+    },
+    {
+      "name": "Pharmacology for Nurses: Introduction to Cardiac Emergencies and Shock",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/pharmacology/pages/22-1-introduction-to-cardiac-emergencies-and-shock",
+      "lang": "en",
+      "license": {
+        "name": "CC BY-NC-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+      }
+    }
+  ],
+  "ai_drafted": true,
+  "verified": false,
+  "updated": "2026-12-26",
+  "factcheck": {
+    "checked": "2026-12-26",
+    "model": "qwen/qwen3.8-27b",
+    "counts": {
+      "supported": 12,
+      "not_found": 36,
+      "contradicted": 0,
+      "total": 48
+    },
+    "claims": {
+      "summary.0": {
+        "status": "supported",
+        "quote": "Sudden cardiac arrest (SCA) is a condition in which the heart suddenly stops beating. When that happens, blood stops flowing to the brain and other vital organs.",
+        "source": 0
+      },
+      "summary.1": {
+        "status": "supported",
+        "quote": "But quick treatment with cardiopulmonary resuscitation (CPR) and a defibrillator may be lifesaving.",
+        "source": 0
+      },
+      "key_points.0": {
+        "status": "supported",
+        "quote": "Sudden cardiac arrest (SCA) is a condition in which the heart suddenly stops beating.",
+        "source": 0
+      },
+      "key_points.1": {
+        "status": "not_found"
+      },
+      "key_points.2": {
+        "status": "not_found"
+      },
+      "key_points.3": {
+        "status": "not_found"
+      },
+      "key_points.4": {
+        "status": "not_found"
+      },
+      "key_points.5": {
+        "status": "not_found"
+      },
+      "sections.pathophysiology.0": {
+        "status": "not_found"
+      },
+      "sections.pathophysiology.1": {
+        "status": "not_found"
+      },
+      "sections.pathophysiology.2": {
+        "status": "not_found"
+      },
+      "sections.pathophysiology.3": {
+        "status": "not_found"
+      },
+      "sections.risk_factors.0": {
+        "status": "supported",
+        "quote": "The following videos provide helpful information on atherosclerosis, coronary artery disease, and the pathophysiology of AMI.",
+        "source": 3
+      },
+      "sections.risk_factors.1": {
+        "status": "supported",
+        "quote": "Four classifications of drugs may be used in emergency situations for AMI and unstable angina: aspirin, oxygen, nitroglycerin, and, occasionally, morphine.",
+        "source": 2
+      },
+      "sections.risk_factors.2": {
+        "status": "supported",
+        "quote": "Very low blood levels of potassium or magnesium.",
+        "source": 0
+      },
+      "sections.risk_factors.3": {
+        "status": "not_found"
+      },
+      "sections.risk_factors.4": {
+        "status": "supported",
+        "quote": "Drugs that prolong the QT interval (increased risk of torsade de pointes): Class I antiarrhythmics Class III antiarrhythmics Lithium Phenothiazines Tricyclic antidepressants Digoxin (increases effect) Warfarin (increases effect) HMG-CoA reductase inhibitors/statin drugs (increases ef",
+        "source": 2
+      },
+      "sections.signs_symptoms.0": {
+        "status": "supported",
+        "quote": "Usually, the first sign of SCA is loss of consciousness ( fainting ).",
+        "source": 0
+      },
+      "sections.signs_symptoms.1": {
+        "status": "not_found"
+      },
+      "sections.signs_symptoms.2": {
+        "status": "not_found"
+      },
+      "sections.signs_symptoms.3": {
+        "status": "not_found"
+      },
+      "sections.signs_symptoms.4": {
+        "status": "supported",
+        "quote": "Asystole : Complete cessation of electrical activity in the heart",
+        "source": 2
+      },
+      "sections.diagnostics.0": {
+        "status": "supported",
+        "quote": "Ventricular dysrhythmias include ventricular tachycardia, pulseless ventricular tachycardia, and ventricular fibrillation.",
+        "source": 2
+      },
+      "sections.diagnostics.1": {
+        "status": "not_found"
+      },
+      "sections.diagnostics.2": {
+        "status": "not_found"
+      },
+      "sections.diagnostics.3": {
+        "status": "not_found"
+      },
+      "sections.treatment.0": {
+        "status": "not_found"
+      },
+      "sections.treatment.1": {
+        "status": "not_found"
+      },
+      "sections.treatment.2": {
+        "status": "not_found"
+      },
+      "sections.treatment.3": {
+        "status": "not_found"
+      },
+      "sections.treatment.4": {
+        "status": "not_found"
+      },
+      "sections.treatment.5": {
+        "status": "not_found"
+      },
+      "sections.complications.0": {
+        "status": "not_found"
+      },
+      "sections.complications.1": {
+        "status": "not_found"
+      },
+      "sections.complications.2": {
+        "status": "not_found"
+      },
+      "sections.complications.3": {
+        "status": "not_found"
+      },
+      "sections.complications.4": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.0": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.1": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.2": {
+        "status": "supported",
+        "quote": "A person having SCA needs to be treated with a defibrillator right away.",
+        "source": 0
+      },
+      "sections.nursing_care.3": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.4": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.5": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.0": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.1": {
+        "status": "supported",
+        "quote": "Many public places such as schools, businesses, and airports have automated external defibrillators (AEDs).",
+        "source": 0
+      },
+      "sections.patient_teaching.2": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.3": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.4": {
+        "status": "not_found"
+      }
+    }
+  }
+}

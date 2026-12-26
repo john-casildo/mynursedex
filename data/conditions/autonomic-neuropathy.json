@@ -1,0 +1,506 @@
+{
+  "id": "autonomic-neuropathy",
+  "category": "conditions",
+  "areas": [],
+  "es": {
+    "term": "Neuropatía autonómica",
+    "aliases": [
+      "neuropatia autonoma",
+      "autonómica",
+      "neuropatía autonómica",
+      "autonoma neuropatia",
+      "neuropatia"
+    ],
+    "summary": "Daño de los nervios autónomos que regula funciones involuntarias como presión arterial, digestión y sudoración. Es una complicación frecuente de la diabetes.",
+    "key_points": [
+      "La diabetes es la causa más frecuente; >50 % de pacientes diabéticos pueden desarrollarla.",
+      "Manifiesta hipotensión ortostática, alteraciones gastrointestinales y sudoración anormal.",
+      "El diagnóstico se basa en pruebas de función autonómica y exclusión de otras causas.",
+      "El control glucémico estricto y el manejo sintomático son esenciales.",
+      "Complicaciones graves incluyen síncopes, caídas y gastroparesia."
+    ],
+    "sections": {
+      "pathophysiology": [
+        "Hiperglucemia crónica produce daño axonal y microvascular en nervios autónomos.",
+        "Se altera la transmisión de neurotransmisores que regulan vaso‑tono y motilidad gastrointestinal.",
+        "La pérdida de control simpático y parasimpático genera hipotensión ortostática y disfunción de órganos."
+      ],
+      "risk_factors": [
+        "Diabetes mellitus tipo 1 y 2 de larga duración.",
+        "Hiperglucemia mal controlada (HbA1c >7 %).",
+        "Hipertensión arterial y dislipidemia prolongadas.",
+        "Consumo crónico de alcohol y tabaquismo."
+      ],
+      "signs_symptoms": [
+        "Hipotensión ortostática con mareos al ponerse de pie.",
+        "Taquicardia o bradicardia inexplicables.",
+        "Alteraciones gastrointestinales: diarrea, estreñimiento, gastroparesia.",
+        "Sudoración anormal (hiper‑ o hipohidrosis).",
+        "Disfunción vesical y sexual."
+      ],
+      "diagnostics": [
+        "Pruebas de función autonómica: prueba de Valsalva, prueba de inclinación (tilt‑table).",
+        "Medición de presión arterial supina y de pie; caída >20 mmHg sugiere disautonomía.",
+        "Glucemia en ayunas y HbA1c para confirmar control diabético.",
+        "Electrolitos séricos (Na⁺, K⁺, Mg²⁺) para descartar desequilibrios.",
+        "Estudios de motilidad gástrica si se sospecha gastroparesia."
+      ],
+      "treatment": [
+        "Control estricto de glucemia (insulina, metformina, etc.).",
+        "Midodrina o fludrocortisona para hipotensión ortostática.",
+        "Anticolinérgicos (atropina) o loperamida para diarrea crónica.",
+        "Procinéticos (metoclopramida) en gastroparesia.",
+        "Educación sobre hidratación y aumento de sal dietética bajo supervisión."
+      ],
+      "complications": [
+        "Síncopes y caídas con riesgo de fracturas.",
+        "Infecciones urinarias por retención vesical.",
+        "Desnutrición por gastroparesia y mala absorción.",
+        "Disfunción eréctil y problemas reproductivos.",
+        "Desequilibrio electrolítico por sudoración excesiva o diarrea."
+      ],
+      "nursing_care": [
+        "Evaluar presión arterial supina y de pie cada 4 h; registrar caídas.",
+        "Monitorear glucemia capilar y HbA1c según orden médica.",
+        "Observar signos de deshidratación y cambios en sudoración.",
+        "Registrar ingesta y eliminación; vigilar retención urinaria.",
+        "Implementar medidas de seguridad: cama con barandilla, asistencia al levantarse."
+      ],
+      "patient_teaching": [
+        "Levantarse despacio; sentarse 1‑2 min antes de ponerse de pie.",
+        "Mantener hidratación adecuada y consumir alimentos con sal si lo indica el médico.",
+        "Controlar glucemia diariamente y seguir plan de alimentación diabética.",
+        "Evitar ropa ajustada que limite la circulación.",
+        "Reportar episodios de mareo, palpitaciones o cambios en la micción."
+      ]
+    },
+    "care_plans": [
+      {
+        "diagnosis": "Intolerancia a la actividad",
+        "type": "actual",
+        "related_to": [
+          "disfunción autonómica que produce hipotensión ortostática",
+          "fatiga crónica por hipoglucemia",
+          "disminución del gasto cardíaco secundario"
+        ],
+        "evidenced_by": [
+          "mareos al cambiar de posición",
+          "fatiga al realizar actividades de la vida diaria",
+          "taquicardia o bradicardia inadecuada durante el esfuerzo"
+        ],
+        "outcomes": [
+          "Nivel de tolerancia a la actividad: paciente completa actividades de la vida diaria sin fatiga excesiva en 2 semanas",
+          "Presión arterial y frecuencia cardíaca permanecen estables durante la actividad física"
+        ],
+        "interventions": [
+          {
+            "action": "Evaluar presión arterial supina y de pie antes y después de la actividad.",
+            "rationale": "Detectar caídas de presión que indiquen intolerancia al ejercicio."
+          },
+          {
+            "action": "Enseñar al paciente a realizar cambios posturales lentos y usar técnicas de compresión de piernas.",
+            "rationale": "Reducir la hipotensión ortostática y mejorar la perfusión cerebral."
+          },
+          {
+            "action": "Programar descansos frecuentes durante actividades prolongadas.",
+            "rationale": "Permite recuperación cardiovascular y evita agotamiento."
+          },
+          {
+            "action": "Monitorear glucemia antes y después de la actividad física.",
+            "rationale": "Prevenir hipoglucemia que agrava la intolerancia."
+          },
+          {
+            "action": "Colaborar con el médico para ajustar medicación que cause hipotensión (p. ej., antihipertensivos).",
+            "rationale": "Optimizar el control hemodinámico y reducir síntomas."
+          }
+        ]
+      },
+      {
+        "diagnosis": "Riesgo de desequilibrio electrolítico",
+        "type": "risk",
+        "related_to": [
+          "pérdida excesiva de sudoración",
+          "diarrea crónica por neuropatía autonómica",
+          "uso de diuréticos para hipotensión ortostática"
+        ],
+        "evidenced_by": [],
+        "outcomes": [
+          "Electrolitos séricos (Na⁺, K⁺, Mg²⁺) dentro de rangos normales en 48 h",
+          "No se presentan signos clínicos de desequilibrio electrolítico"
+        ],
+        "interventions": [
+          {
+            "action": "Obtener y registrar resultados de electrolitos séricos cada 24 h.",
+            "rationale": "Detectar alteraciones tempranas y guiar intervenciones."
+          },
+          {
+            "action": "Fomentar ingesta adecuada de líquidos y alimentos ricos en electrolitos según indicación médica.",
+            "rationale": "Mantener balance hídrico y electrolítico."
+          },
+          {
+            "action": "Evaluar frecuencia y consistencia de deposiciones; notificar diarrea persistente.",
+            "rationale": "La diarrea puede provocar pérdida de potasio y sodio."
+          },
+          {
+            "action": "Administrar suplementos de potasio o magnesio si el médico lo prescribe.",
+            "rationale": "Corregir deficiencias y prevenir arritmias."
+          },
+          {
+            "action": "Enseñar al paciente a reconocer síntomas de hiponatremia e hiperkalemia.",
+            "rationale": "Promueve la detección precoz y la búsqueda de atención."
+          }
+        ]
+      }
+    ]
+  },
+  "en": {
+    "term": "Autonomic neuropathy",
+    "aliases": [
+      "autonomic neuropathy"
+    ],
+    "summary": "Damage to the autonomic nerves that regulate involuntary functions such as blood pressure, digestion, and sweating. It is a common complication of diabetes.",
+    "key_points": [
+      "Diabetes is the most frequent cause; >50 % of diabetic patients may develop it.",
+      "It presents with orthostatic hypotension, gastrointestinal disturbances, and abnormal sweating.",
+      "Diagnosis is based on autonomic function tests and exclusion of other causes.",
+      "Strict glycemic control and symptomatic management are essential.",
+      "Severe complications include syncope, falls, and gastroparesis."
+    ],
+    "sections": {
+      "pathophysiology": [
+        "Chronic hyperglycemia causes axonal and microvascular damage in autonomic nerves.",
+        "Neurotransmitter transmission that regulates vascular tone and gastrointestinal motility is altered.",
+        "Loss of sympathetic and parasympathetic control leads to orthostatic hypotension and organ dysfunction."
+      ],
+      "risk_factors": [
+        "Long‑duration type 1 and type 2 diabetes mellitus.",
+        "Poorly controlled hyperglycemia (HbA1c >7 %).",
+        "Prolonged hypertension and dyslipidemia.",
+        "Chronic alcohol use and smoking."
+      ],
+      "signs_symptoms": [
+        "Orthostatic hypotension with dizziness upon standing.",
+        "Unexplained tachycardia or bradycardia.",
+        "Gastrointestinal disturbances: diarrhea, constipation, gastroparesis.",
+        "Abnormal sweating (hyper‑ or hypohidrosis).",
+        "Bladder and sexual dysfunction."
+      ],
+      "diagnostics": [
+        "Autonomic function tests: Valsalva maneuver, tilt‑table test.",
+        "Supine and standing blood pressure measurement; a drop >20 mmHg suggests dysautonomia.",
+        "Fasting glucose and HbA1c to confirm diabetic control.",
+        "Serum electrolytes (Na⁺, K⁺, Mg²⁺) to rule out imbalances.",
+        "Gastric motility studies if gastroparesis is suspected."
+      ],
+      "treatment": [
+        "Strict glycemic control (insulin, metformin, etc.).",
+        "Midodrine or fludrocortisone for orthostatic hypotension.",
+        "Anticholinergics (atropine) or loperamide for chronic diarrhea.",
+        "Prokinetics (metoclopramide) for gastroparesis.",
+        "Education on hydration and increased dietary salt under supervision."
+      ],
+      "complications": [
+        "Syncope and falls with fracture risk.",
+        "Urinary tract infections from urinary retention.",
+        "Malnutrition from gastroparesis and poor absorption.",
+        "Erectile dysfunction and reproductive problems.",
+        "Electrolyte imbalance from excessive sweating or diarrhea."
+      ],
+      "nursing_care": [
+        "Assess supine and standing blood pressure every 4 h; record drops.",
+        "Monitor capillary glucose and HbA1c as ordered.",
+        "Observe for dehydration signs and changes in sweating.",
+        "Record intake and output; monitor urinary retention.",
+        "Implement safety measures: bed with rail, assistance when standing."
+      ],
+      "patient_teaching": [
+        "Stand up slowly; sit 1‑2 min before standing.",
+        "Maintain adequate hydration and consume salty foods if advised by the physician.",
+        "Check glucose daily and follow a diabetic meal plan.",
+        "Avoid tight clothing that restricts circulation.",
+        "Report episodes of dizziness, palpitations, or changes in urination."
+      ]
+    },
+    "care_plans": [
+      {
+        "diagnosis": "Activity intolerance",
+        "type": "actual",
+        "related_to": [
+          "autonomic dysfunction causing orthostatic hypotension",
+          "chronic fatigue from hypoglycemia",
+          "secondary decreased cardiac output"
+        ],
+        "evidenced_by": [
+          "dizziness when changing position",
+          "fatigue during daily activities",
+          "inappropriate tachycardia or bradycardia during exertion"
+        ],
+        "outcomes": [
+          "Activity tolerance level: patient completes daily activities without excessive fatigue in 2 weeks",
+          "Blood pressure and heart rate remain stable during physical activity"
+        ],
+        "interventions": [
+          {
+            "action": "Assess supine and standing blood pressure before and after activity.",
+            "rationale": "Detect blood pressure drops indicating exercise intolerance."
+          },
+          {
+            "action": "Teach the patient slow postural changes and use of leg‑compression techniques.",
+            "rationale": "Reduce orthostatic hypotension and improve cerebral perfusion."
+          },
+          {
+            "action": "Schedule frequent breaks during prolonged activities.",
+            "rationale": "Allows cardiovascular recovery and prevents exhaustion."
+          },
+          {
+            "action": "Monitor glucose before and after physical activity.",
+            "rationale": "Prevent hypoglycemia that worsens intolerance."
+          },
+          {
+            "action": "Collaborate with the physician to adjust medications that cause hypotension (e.g., antihypertensives).",
+            "rationale": "Optimize hemodynamic control and reduce symptoms."
+          }
+        ]
+      },
+      {
+        "diagnosis": "Risk for electrolyte imbalance",
+        "type": "risk",
+        "related_to": [
+          "excessive sweat loss",
+          "chronic diarrhea from autonomic neuropathy",
+          "use of diuretics for orthostatic hypotension"
+        ],
+        "evidenced_by": [],
+        "outcomes": [
+          "Serum electrolytes (Na⁺, K⁺, Mg²⁺) within normal ranges in 48 h",
+          "No clinical signs of electrolyte imbalance"
+        ],
+        "interventions": [
+          {
+            "action": "Obtain and record serum electrolyte results every 24 h.",
+            "rationale": "Detect early changes and guide interventions."
+          },
+          {
+            "action": "Encourage adequate fluid and electrolyte‑rich food intake as directed by the physician.",
+            "rationale": "Maintain fluid and electrolyte balance."
+          },
+          {
+            "action": "Assess stool frequency and consistency; report persistent diarrhea.",
+            "rationale": "Diarrhea can cause potassium and sodium loss."
+          },
+          {
+            "action": "Administer potassium or magnesium supplements if prescribed by the physician.",
+            "rationale": "Correct deficiencies and prevent arrhythmias."
+          },
+          {
+            "action": "Teach the patient to recognize symptoms of hyponatremia and hyperkalemia.",
+            "rationale": "Promotes early detection and seeking care."
+          }
+        ]
+      }
+    ]
+  },
+  "related": [
+    "diabetic-neuropathy",
+    "orthostatic-hypotension",
+    "gastroparesis",
+    "autonomic-dysfunction"
+  ],
+  "sources": [
+    {
+      "name": "MedlinePlus: Peripheral Nerve Disorders",
+      "publisher": "National Library of Medicine",
+      "url": "https://medlineplus.gov/peripheralnervedisorders.html",
+      "lang": "en"
+    },
+    {
+      "name": "Medical-Surgical Nursing: Polyneuropathy",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/medical-surgical-nursing/pages/17-6-polyneuropathy",
+      "lang": "en",
+      "license": {
+        "name": "CC BY-NC-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+      }
+    },
+    {
+      "name": "Clinical Nursing Skills: Structure and Function",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/clinical-nursing-skills/pages/26-1-structure-and-function",
+      "lang": "en",
+      "license": {
+        "name": "CC BY-NC-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+      }
+    }
+  ],
+  "ai_drafted": true,
+  "verified": false,
+  "updated": "2026-12-26",
+  "factcheck": {
+    "checked": "2026-12-26",
+    "model": "qwen/qwen3.8-27b",
+    "counts": {
+      "supported": 11,
+      "not_found": 33,
+      "contradicted": 0,
+      "total": 44
+    },
+    "claims": {
+      "summary.0": {
+        "status": "supported",
+        "quote": "An autonomic nerve controls muscles and organs regulating bodily functions that patients cannot control consciously, such as the heart, lungs, and digestive system.",
+        "source": 1
+      },
+      "summary.1": {
+        "status": "supported",
+        "quote": "Diabetes is the most common cause of peripheral nerve disorders.",
+        "source": 0
+      },
+      "key_points.0": {
+        "status": "supported",
+        "quote": "Finally, the most common cause is diabetes, with more than 50 percent of people who have diabetes also developing a type of neuropathy, including polyneuropathy (Mayo Clinic, 2023g).",
+        "source": 1
+      },
+      "key_points.1": {
+        "status": "supported",
+        "quote": "Symptoms include heat intolerance, gastrointestinal issues, loss of bowel and/or bladder control, sweating excessively, lack of expansion and contraction in the small blood vessels, dizziness from drops in blood pressure, and breathing difficulties if the muscles that control the lungs are affected.",
+        "source": 1
+      },
+      "key_points.2": {
+        "status": "supported",
+        "quote": "Testing confirms the diagnosis and helps to identify the cause.",
+        "source": 1
+      },
+      "key_points.3": {
+        "status": "not_found"
+      },
+      "key_points.4": {
+        "status": "not_found"
+      },
+      "sections.pathophysiology.0": {
+        "status": "not_found"
+      },
+      "sections.pathophysiology.1": {
+        "status": "not_found"
+      },
+      "sections.pathophysiology.2": {
+        "status": "not_found"
+      },
+      "sections.risk_factors.0": {
+        "status": "not_found"
+      },
+      "sections.risk_factors.1": {
+        "status": "not_found"
+      },
+      "sections.risk_factors.2": {
+        "status": "not_found"
+      },
+      "sections.risk_factors.3": {
+        "status": "supported",
+        "quote": "Alcohol use disorder (AUD) and smoking .",
+        "source": 0
+      },
+      "sections.signs_symptoms.0": {
+        "status": "supported",
+        "quote": "Symptoms include heat intolerance, gastrointestinal issues, loss of bowel and/or bladder control, sweating excessively, lack of expansion and contraction in the small blood vessels, dizziness from drops in blood pressure, and breathing difficulties if the muscles that control the lung",
+        "source": 1
+      },
+      "sections.signs_symptoms.1": {
+        "status": "not_found"
+      },
+      "sections.signs_symptoms.2": {
+        "status": "supported",
+        "quote": "Vomiting , diarrhea , or constipation",
+        "source": 0
+      },
+      "sections.signs_symptoms.3": {
+        "status": "supported",
+        "quote": "Sweating too much or too little",
+        "source": 0
+      },
+      "sections.signs_symptoms.4": {
+        "status": "supported",
+        "quote": "Problems with urination or sexual function",
+        "source": 0
+      },
+      "sections.diagnostics.0": {
+        "status": "not_found"
+      },
+      "sections.diagnostics.1": {
+        "status": "not_found"
+      },
+      "sections.diagnostics.2": {
+        "status": "not_found"
+      },
+      "sections.diagnostics.3": {
+        "status": "not_found"
+      },
+      "sections.diagnostics.4": {
+        "status": "not_found"
+      },
+      "sections.treatment.0": {
+        "status": "not_found"
+      },
+      "sections.treatment.1": {
+        "status": "not_found"
+      },
+      "sections.treatment.2": {
+        "status": "not_found"
+      },
+      "sections.treatment.3": {
+        "status": "not_found"
+      },
+      "sections.treatment.4": {
+        "status": "not_found"
+      },
+      "sections.complications.0": {
+        "status": "not_found"
+      },
+      "sections.complications.1": {
+        "status": "not_found"
+      },
+      "sections.complications.2": {
+        "status": "not_found"
+      },
+      "sections.complications.3": {
+        "status": "not_found"
+      },
+      "sections.complications.4": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.0": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.1": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.2": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.3": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.4": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.0": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.1": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.2": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.3": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.4": {
+        "status": "supported",
+        "quote": "Symptoms include heat intolerance, gastrointestinal issues, loss of bowel and/or bladder control, sweating excessively, lack of expansion and contraction in the small blood vessels, dizziness from drops in blood pressure, and breathing difficulties if the muscles that control the lung",
+        "source": 1
+      }
+    }
+  }
+}
