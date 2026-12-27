@@ -1,0 +1,457 @@
+{
+  "id": "endocarditis",
+  "category": "conditions",
+  "areas": [],
+  "es": {
+    "term": "Endocarditis (EI)",
+    "aliases": [
+      "endocarditis",
+      "endocarditis infecciosa",
+      "inflamación del endocardio",
+      "valvulitis"
+    ],
+    "summary": "Inflamación infecciosa del endocardio y de las válvulas cardíacas, generalmente por bacterias que llegan al torrente sanguíneo.",
+    "key_points": [
+      "Mayor riesgo en pacientes con válvulas prostéticas o enfermedad valvular previa.",
+      "Los síntomas pueden ser inespecíficos: fiebre, sudoración nocturna y pérdida de peso.",
+      "Diagnóstico se basa en hemocultivos positivos y ecocardiografía que muestra vegetaciones.",
+      "El tratamiento requiere antibióticos intravenosos prolongados y, a veces, cirugía valvular."
+    ],
+    "sections": {
+      "pathophysiology": [
+        "Bacterias o hongos ingresan al torrente sanguíneo y se adhieren al endocardio dañado.",
+        "Formación de vegetaciones compuestas de microorganismos, fibrina y plaquetas.",
+        "Las vegetaciones pueden destruir tejido valvular y generar regurgitación.",
+        "Fragmentos pueden desprenderse y producir embolias sistémicas."
+      ],
+      "risk_factors": [
+        "Válvulas prostéticas o enfermedad valvular crónica.",
+        "Procedimientos dentales o quirúrgicos sin profilaxis antibiótica.",
+        "Uso prolongado de catéteres intravenosos.",
+        "Inmunosupresión (p. ej., VIH, quimioterapia)."
+      ],
+      "signs_symptoms": [
+        "Fiebre persistente >38 °C.",
+        "Soplo cardíaco nuevo o que empeora.",
+        "Sudoración nocturna, pérdida de peso y fatiga.",
+        "Manchas petequiales (petequias de Janeway) o lesiones de Osler."
+      ],
+      "diagnostics": [
+        "Hemocultivos: al menos 3 muestras positivas para el mismo germen.",
+        "Ecocardiograma transesofágico: vegetaciones, abscesos o regurgitación.",
+        "Leucocitosis, VSG y PCR elevadas.",
+        "Pruebas de función renal y hepática antes de iniciar antibióticos."
+      ],
+      "treatment": [
+        "Antibióticos intravenosos de amplio espectro (p. ej., penicilina + gentamicina, vancomicina).",
+        "Antifúngicos (anfotericina B o fluconazol) si se aísla hongo.",
+        "Cirugía de reemplazo valvular cuando hay insuficiencia grave o absceso.",
+        "Manejo de complicaciones: insuficiencia cardíaca, embolias."
+      ],
+      "complications": [
+        "Insuficiencia valvular y falla cardíaca congestiva.",
+        "Embolia séptica a cerebro, riñón o extremidades.",
+        "Absceso pericárdico o mielitis.",
+        "Bloqueo cardíaco por extensión del proceso inflamatorio."
+      ],
+      "nursing_care": [
+        "Monitorear temperatura cada 4 h y signos de sepsis.",
+        "Evaluar soplos y cambios hemodinámicos con cada visita.",
+        "Mantener técnica aséptica en la administración de antibióticos IV.",
+        "Observar sitio de catéter para enrojecimiento o exudado.",
+        "Registrar ingesta y salida de líquidos; vigilar función renal."
+      ],
+      "patient_teaching": [
+        "Completar el ciclo completo de antibióticos aunque mejore.",
+        "Higiene bucal rigurosa y profilaxis antibiótica antes de procedimientos dentales.",
+        "Reportar fiebre, escalofríos o nuevos soplos inmediatamente.",
+        "Evitar actividades que provoquen fatiga extrema hasta estabilizarse."
+      ]
+    },
+    "care_plans": [
+      {
+        "diagnosis": "Riesgo de infección",
+        "type": "risk",
+        "related_to": [
+          "procedimientos dentales",
+          "catéteres intravenosos",
+          "inmunosupresión",
+          "valvulopatía previa"
+        ],
+        "evidenced_by": [],
+        "outcomes": [
+          "Riesgo de infección disminuido: sin fiebre ni signos de infección en 48 h.",
+          "Mantenimiento de parámetros de laboratorio dentro de rangos normales durante la hospitalización."
+        ],
+        "interventions": [
+          {
+            "action": "Aplicar técnica aséptica al manipular catéteres y administrar antibióticos IV.",
+            "rationale": "Previene la introducción de nuevos microorganismos."
+          },
+          {
+            "action": "Monitorear temperatura corporal cada 4 h y registrar cambios.",
+            "rationale": "Detección temprana de fiebre indica posible infección."
+          },
+          {
+            "action": "Inspeccionar sitio de inserción de catéteres por enrojecimiento o exudado.",
+            "rationale": "Identifica signos locales de infección."
+          },
+          {
+            "action": "Educar al paciente sobre lavado de manos y cuidado de la piel.",
+            "rationale": "Reduce la transmisión de gérmenes."
+          },
+          {
+            "action": "Revisar resultados de hemocultivos y notificar al médico cualquier hallazgo.",
+            "rationale": "Permite ajustar la terapia antibiótica según el agente causal."
+          }
+        ]
+      },
+      {
+        "diagnosis": "Intolerancia a la actividad",
+        "type": "actual",
+        "related_to": [
+          "fatiga",
+          "disnea al esfuerzo",
+          "soplo cardíaco"
+        ],
+        "evidenced_by": [
+          "fatiga al realizar ADL",
+          "disnea al subir escaleras",
+          "dolor torácico con esfuerzo"
+        ],
+        "outcomes": [
+          "Nivel de actividad tolerado: paciente completa actividades de la vida diaria con descanso adecuado.",
+          "Disnea reducida a <2 minutos de caminata ligera en 5 días."
+        ],
+        "interventions": [
+          {
+            "action": "Planificar períodos de descanso entre actividades y priorizar tareas.",
+            "rationale": "Conserva energía y previene agotamiento."
+          },
+          {
+            "action": "Evaluar nivel de fatiga usando escala de 0‑10 cada turno.",
+            "rationale": "Permite ajustar el plan de cuidados según la respuesta del paciente."
+          },
+          {
+            "action": "Colocar al paciente en posición semisentada para facilitar la respiración.",
+            "rationale": "Mejora la oxigenación y reduce la disnea."
+          },
+          {
+            "action": "Administrar analgésicos según prescripción para aliviar dolor torácico.",
+            "rationale": "El dolor puede limitar la tolerancia a la actividad."
+          },
+          {
+            "action": "Enseñar técnicas de conservación de energía (ej. dividir tareas, usar apoyos).",
+            "rationale": "Facilita la realización de ADL sin sobrecargar al paciente."
+          }
+        ]
+      }
+    ]
+  },
+  "en": {
+    "term": "Endocarditis (EI)",
+    "aliases": [
+      "endocarditis",
+      "infectious endocarditis",
+      "endocardial inflammation",
+      "valvulitis"
+    ],
+    "summary": "Infectious inflammation of the endocardium and cardiac valves, usually caused by bacteria that enter the bloodstream.",
+    "key_points": [
+      "Higher risk in patients with prosthetic valves or prior valvular disease.",
+      "Symptoms may be nonspecific: fever, night sweats, and weight loss.",
+      "Diagnosis is based on positive blood cultures and echocardiography showing vegetations.",
+      "Treatment requires prolonged intravenous antibiotics and, sometimes, valve surgery."
+    ],
+    "sections": {
+      "pathophysiology": [
+        "Bacteria or fungi enter the bloodstream and adhere to damaged endocardium.",
+        "Formation of vegetations composed of microorganisms, fibrin, and platelets.",
+        "Vegetations can destroy valve tissue and cause regurgitation.",
+        "Fragments may detach and produce systemic emboli."
+      ],
+      "risk_factors": [
+        "Prosthetic valves or chronic valvular disease.",
+        "Dental or surgical procedures without antibiotic prophylaxis.",
+        "Prolonged use of intravenous catheters.",
+        "Immunosuppression (e.g., HIV, chemotherapy)."
+      ],
+      "signs_symptoms": [
+        "Persistent fever >38 °C.",
+        "New or worsening heart murmur.",
+        "Night sweats, weight loss, and fatigue.",
+        "Petechial spots (Janeway lesions) or Osler nodes."
+      ],
+      "diagnostics": [
+        "Blood cultures: at least 3 positive samples for the same organism.",
+        "Transesophageal echocardiogram: vegetations, abscesses, or regurgitation.",
+        "Leukocytosis, ESR, and CRP elevated.",
+        "Renal and hepatic function tests before starting antibiotics."
+      ],
+      "treatment": [
+        "Broad‑spectrum IV antibiotics (e.g., penicillin + gentamicin, vancomycin).",
+        "Antifungals (amphotericin B or fluconazole) if a fungus is isolated.",
+        "Valve replacement surgery when there is severe insufficiency or abscess.",
+        "Management of complications: heart failure, emboli."
+      ],
+      "complications": [
+        "Valvular insufficiency and congestive heart failure.",
+        "Septic emboli to brain, kidney, or extremities.",
+        "Pericardial abscess or meningitis.",
+        "Heart block from extension of the inflammatory process."
+      ],
+      "nursing_care": [
+        "Monitor temperature every 4 h and signs of sepsis.",
+        "Assess murmurs and hemodynamic changes with each visit.",
+        "Maintain aseptic technique when administering IV antibiotics.",
+        "Observe catheter site for redness or drainage.",
+        "Record intake and output; monitor renal function."
+      ],
+      "patient_teaching": [
+        "Complete the full antibiotic course even if symptoms improve.",
+        "Rigorous oral hygiene and antibiotic prophylaxis before dental procedures.",
+        "Report fever, chills, or new murmurs immediately.",
+        "Avoid activities that cause extreme fatigue until stabilized."
+      ]
+    },
+    "care_plans": [
+      {
+        "diagnosis": "Risk for infection",
+        "type": "risk",
+        "related_to": [
+          "dental procedures",
+          "intravenous catheters",
+          "immunosuppression",
+          "prior valvulopathy"
+        ],
+        "evidenced_by": [],
+        "outcomes": [
+          "Reduced risk of infection: no fever or signs of infection within 48 h.",
+          "Laboratory parameters maintained within normal ranges during hospitalization."
+        ],
+        "interventions": [
+          {
+            "action": "Apply aseptic technique when handling catheters and administering IV antibiotics.",
+            "rationale": "Prevents introduction of new microorganisms."
+          },
+          {
+            "action": "Monitor body temperature every 4 h and record changes.",
+            "rationale": "Early detection of fever indicates possible infection."
+          },
+          {
+            "action": "Inspect catheter insertion sites for redness or drainage.",
+            "rationale": "Identifies local signs of infection."
+          },
+          {
+            "action": "Educate the patient on handwashing and skin care.",
+            "rationale": "Reduces transmission of germs."
+          },
+          {
+            "action": "Review blood culture results and notify the physician of any findings.",
+            "rationale": "Allows adjustment of antibiotic therapy based on the causative agent."
+          }
+        ]
+      },
+      {
+        "diagnosis": "Activity intolerance",
+        "type": "actual",
+        "related_to": [
+          "fatigue",
+          "dyspnea with exertion",
+          "heart murmur"
+        ],
+        "evidenced_by": [
+          "fatigue during ADL",
+          "dyspnea when climbing stairs",
+          "chest pain with exertion"
+        ],
+        "outcomes": [
+          "Level of activity tolerated: patient completes activities of daily living with adequate rest.",
+          "Dyspnea reduced to <2 min of light walking within 5 days."
+        ],
+        "interventions": [
+          {
+            "action": "Plan rest periods between activities and prioritize tasks.",
+            "rationale": "Conserves energy and prevents exhaustion."
+          },
+          {
+            "action": "Assess fatigue level using a 0‑10 scale each shift.",
+            "rationale": "Allows adjustment of the care plan based on patient response."
+          },
+          {
+            "action": "Place the patient in a semi‑upright position to facilitate breathing.",
+            "rationale": "Improves oxygenation and reduces dyspnea."
+          },
+          {
+            "action": "Administer analgesics as prescribed to relieve chest pain.",
+            "rationale": "Pain can limit tolerance to activity."
+          },
+          {
+            "action": "Teach energy conservation techniques (e.g., divide tasks, use supports).",
+            "rationale": "Facilitates ADL without overloading the patient."
+          }
+        ]
+      }
+    ]
+  },
+  "related": [
+    "infective-endocarditis",
+    "valvular-heart-disease",
+    "septic-emboli",
+    "heart-failure",
+    "antibiotic-therapy"
+  ],
+  "sources": [
+    {
+      "name": "MedlinePlus: Endocarditis",
+      "publisher": "National Library of Medicine",
+      "url": "https://medlineplus.gov/endocarditis.html",
+      "lang": "en"
+    },
+    {
+      "name": "MedlinePlus en español: Endocarditis",
+      "publisher": "National Library of Medicine",
+      "url": "https://medlineplus.gov/spanish/endocarditis.html",
+      "lang": "es"
+    }
+  ],
+  "ai_drafted": true,
+  "verified": false,
+  "updated": "2026-12-27",
+  "factcheck": {
+    "checked": "2026-12-27",
+    "model": "qwen/qwen3.8-27b",
+    "counts": {
+      "supported": 5,
+      "not_found": 33,
+      "contradicted": 0,
+      "total": 38
+    },
+    "claims": {
+      "summary.0": {
+        "status": "supported",
+        "quote": "Endocarditis is usually caused by germs that get into your bloodstream and travel to your heart.",
+        "source": 0
+      },
+      "key_points.0": {
+        "status": "not_found"
+      },
+      "key_points.1": {
+        "status": "not_found"
+      },
+      "key_points.2": {
+        "status": "not_found"
+      },
+      "key_points.3": {
+        "status": "not_found"
+      },
+      "sections.pathophysiology.0": {
+        "status": "supported",
+        "quote": "Endocarditis is usually caused by germs that get into your bloodstream and travel to your heart.",
+        "source": 0
+      },
+      "sections.pathophysiology.1": {
+        "status": "not_found"
+      },
+      "sections.pathophysiology.2": {
+        "status": "not_found"
+      },
+      "sections.pathophysiology.3": {
+        "status": "not_found"
+      },
+      "sections.risk_factors.0": {
+        "status": "not_found"
+      },
+      "sections.risk_factors.1": {
+        "status": "not_found"
+      },
+      "sections.risk_factors.2": {
+        "status": "not_found"
+      },
+      "sections.risk_factors.3": {
+        "status": "supported",
+        "quote": "This includes people who have HIV .",
+        "source": 0
+      },
+      "sections.signs_symptoms.0": {
+        "status": "not_found"
+      },
+      "sections.signs_symptoms.1": {
+        "status": "supported",
+        "quote": "The possible symptoms of endocarditis include: Fever and chills New or worsening heart murmur (an unusual sound heard between heartbeats) Chest pain Cough Muscle, joint, and back pain Night sweats (heavy sweating during sleep) Shortness of breath (feeling like you can't get enough air) Skin changes, including: Broken blood vessels Painful red or purple bumps Painless flat red spots on the palms of your hands or soles of your feet What other probl",
+        "source": 0
+      },
+      "sections.signs_symptoms.2": {
+        "status": "not_found"
+      },
+      "sections.signs_symptoms.3": {
+        "status": "not_found"
+      },
+      "sections.diagnostics.0": {
+        "status": "not_found"
+      },
+      "sections.diagnostics.1": {
+        "status": "not_found"
+      },
+      "sections.diagnostics.2": {
+        "status": "not_found"
+      },
+      "sections.diagnostics.3": {
+        "status": "not_found"
+      },
+      "sections.treatment.0": {
+        "status": "not_found"
+      },
+      "sections.treatment.1": {
+        "status": "not_found"
+      },
+      "sections.treatment.2": {
+        "status": "not_found"
+      },
+      "sections.treatment.3": {
+        "status": "not_found"
+      },
+      "sections.complications.0": {
+        "status": "not_found"
+      },
+      "sections.complications.1": {
+        "status": "supported",
+        "quote": "They may block blood flow, spread infection, or damage your organs, including your brain, lungs, kidneys, and spleen.",
+        "source": 0
+      },
+      "sections.complications.2": {
+        "status": "not_found"
+      },
+      "sections.complications.3": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.0": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.1": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.2": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.3": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.4": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.0": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.1": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.2": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.3": {
+        "status": "not_found"
+      }
+    }
+  }
+}

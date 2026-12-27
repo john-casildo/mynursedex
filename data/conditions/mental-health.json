@@ -1,0 +1,512 @@
+{
+  "id": "mental-health",
+  "category": "conditions",
+  "areas": [],
+  "es": {
+    "term": "Depresión en adultos mayores",
+    "aliases": [
+      "depresion",
+      "adultos mayores",
+      "ansiedad",
+      "tristeza",
+      "envejecimiento"
+    ],
+    "summary": "Trastorno del estado de ánimo caracterizado por tristeza persistente, pérdida de interés y deterioro funcional en personas mayores.",
+    "key_points": [
+      "Puede confundirse con síntomas de enfermedades crónicas.",
+      "El aislamiento social y pérdidas significativas son desencadenantes frecuentes.",
+      "Aumenta el riesgo de caídas, deterioro cognitivo y comorbilidades.",
+      "El tratamiento combina terapia psicológica y farmacológica cuando es necesario."
+    ],
+    "sections": {
+      "pathophysiology": [
+        "Disminución de neurotransmisores (serotonina, norepinefrina) por envejecimiento cerebral.",
+        "Alteraciones en el eje HPA que incrementan cortisol crónicamente.",
+        "Inflamación sistémica de bajo grado asociada a comorbilidades.",
+        "Reducción de neuroplasticidad y neurogénesis en el hipocampo."
+      ],
+      "risk_factors": [
+        "Pérdida de cónyuge o amigos cercanos.",
+        "Retiro laboral o jubilación abrupta.",
+        "Enfermedades crónicas (diabetes, ECV, artritis).",
+        "Uso prolongado de fármacos sedantes o analgésicos opioides.",
+        "Aislamiento social y falta de apoyo familiar."
+      ],
+      "signs_symptoms": [
+        "Estado de ánimo triste, llanto frecuente, desesperanza.",
+        "Pérdida de apetito o aumento de peso, alteración del sueño.",
+        "Fatiga, disminución de energía y motivación.",
+        "Dificultad para concentrarse, pensamientos de inutilidad.",
+        "Ideas suicidas o autolesivas en casos graves."
+      ],
+      "diagnostics": [
+        "Entrevista clínica con escala GDS (Geriatric Depression Scale) >5 sugiere depresión.",
+        "Evaluación de antecedentes médicos y uso de fármacos.",
+        "Exámenes de laboratorio básicos para descartar causas orgánicas: TSH, glucosa, hemograma.",
+        "Valoración cognitiva (Mini-Mental State Examination) para diferenciar demencia."
+      ],
+      "treatment": [
+        "Terapia cognitivo-conductual adaptada a la edad.",
+        "Apoyo psicosocial: grupos de acompañamiento y actividades comunitarias.",
+        "Antidepresivos ISRS (fluoxetina, sertralina) cuando la gravedad lo requiere.",
+        "Revisión y ajuste de medicación que pueda empeorar el estado de ánimo."
+      ],
+      "complications": [
+        "Aumento del riesgo de caídas y fracturas.",
+        "Empeoramiento de enfermedades crónicas (HTA, ECV).",
+        "Deterioro cognitivo y posible progresión a demencia.",
+        "Suicidio o autolesiones."
+      ],
+      "nursing_care": [
+        "Valorar estado de ánimo, sueño, apetito y nivel de energía en cada turno.",
+        "Monitorear adherencia a la medicación y efectos adversos de ISRS.",
+        "Promover actividades físicas ligeras y participación en grupos sociales.",
+        "Mantener entorno seguro: eliminar obstáculos, usar calzado antideslizante.",
+        "Documentar cambios en el humor y comunicar al equipo interdisciplinario."
+      ],
+      "patient_teaching": [
+        "Explicar la naturaleza de la depresión y la importancia del tratamiento continuo.",
+        "Enseñar técnicas de relajación y respiración para reducir la ansiedad.",
+        "Fomentar una rutina de sueño regular y alimentación balanceada.",
+        "Instruir sobre la toma correcta de antidepresivos y la necesidad de reportar efectos secundarios.",
+        "Motivar la búsqueda de apoyo familiar y participación en actividades recreativas."
+      ]
+    },
+    "care_plans": [
+      {
+        "diagnosis": "Ansiedad",
+        "type": "actual",
+        "related_to": [],
+        "evidenced_by": [
+          "Inquietud motora",
+          "Preocupación constante",
+          "Tensión muscular",
+          "Dificultad para concentrarse"
+        ],
+        "outcomes": [
+          "Control de la ansiedad: nivel ≤3 en escala de 0-10 dentro de 48 h",
+          "Estado de ánimo: mejora a nivel 4-5 en escala de 0-10 en 5 días"
+        ],
+        "interventions": [
+          {
+            "action": "Evaluar nivel de ansiedad usando escala de Hamilton cada 8 h",
+            "rationale": "Permite cuantificar la respuesta al tratamiento y ajustar intervenciones."
+          },
+          {
+            "action": "Proveer ambiente tranquilo, luz tenue y reducir estímulos ruidosos",
+            "rationale": "Disminuye la estimulación que puede exacerbar la ansiedad."
+          },
+          {
+            "action": "Enseñar técnicas de respiración diafragmática y relajación muscular progresiva",
+            "rationale": "Facilita la autorregulación fisiológica del estrés."
+          },
+          {
+            "action": "Administrar ISRS según prescripción y observar efectos adversos",
+            "rationale": "Trata la causa neuroquímica de la ansiedad."
+          },
+          {
+            "action": "Fomentar expresión verbal de sentimientos mediante preguntas abiertas",
+            "rationale": "Ayuda al paciente a procesar emociones y reduce la tensión interna."
+          }
+        ]
+      },
+      {
+        "diagnosis": "Riesgo de caídas",
+        "type": "risk",
+        "related_to": [
+          "depresión",
+          "fatiga",
+          "debilidad muscular",
+          "uso de sedantes",
+          "entorno desordenado"
+        ],
+        "evidenced_by": [],
+        "outcomes": [
+          "Sin eventos de caída durante la hospitalización",
+          "Mantener movilidad segura: usar dispositivos de apoyo al caminar"
+        ],
+        "interventions": [
+          {
+            "action": "Realizar evaluación de riesgo de caídas al ingreso (Escala de Morse)",
+            "rationale": "Identifica factores específicos que requieren intervención."
+          },
+          {
+            "action": "Mantener el área del paciente libre de obstáculos y bien iluminada",
+            "rationale": "Reduce la probabilidad de tropiezos y caídas."
+          },
+          {
+            "action": "Colocar la cama en posición baja y con barandilla levantada",
+            "rationale": "Facilita el ingreso y salida segura del paciente."
+          },
+          {
+            "action": "Programar ejercicios de fortalecimiento y equilibrio bajo supervisión fisioterapéutica",
+            "rationale": "Mejora la fuerza muscular y la estabilidad postural."
+          },
+          {
+            "action": "Revisar y ajustar medicación que cause somnolencia o hipotensión ortostática",
+            "rationale": "Minimiza efectos secundarios que aumentan el riesgo de caída."
+          },
+          {
+            "action": "Educar al paciente y familia sobre uso correcto de bastón o andador",
+            "rationale": "Promueve la autonomía segura al movilizarse."
+          }
+        ]
+      }
+    ]
+  },
+  "en": {
+    "term": "Depression in older adults",
+    "aliases": [
+      "depression",
+      "older adults",
+      "anxiety",
+      "sadness",
+      "aging"
+    ],
+    "summary": "Mood disorder characterized by persistent sadness, loss of interest, and functional decline in older adults.",
+    "key_points": [
+      "Can be mistaken for symptoms of chronic illnesses.",
+      "Social isolation and significant losses are common triggers.",
+      "Increases risk of falls, cognitive decline, and comorbidities.",
+      "Treatment combines psychotherapy and pharmacotherapy when necessary."
+    ],
+    "sections": {
+      "pathophysiology": [
+        "Reduced neurotransmitters (serotonin, norepinephrine) due to brain aging.",
+        "Alterations in the HPA axis that chronically increase cortisol.",
+        "Low‑grade systemic inflammation associated with comorbidities.",
+        "Reduced neuroplasticity and neurogenesis in the hippocampus."
+      ],
+      "risk_factors": [
+        "Loss of spouse or close friends.",
+        "Abrupt retirement or job loss.",
+        "Chronic diseases (diabetes, CVD, arthritis).",
+        "Long‑term use of sedatives or opioid analgesics.",
+        "Social isolation and lack of family support."
+      ],
+      "signs_symptoms": [
+        "Sad mood, frequent crying, hopelessness.",
+        "Loss of appetite or weight gain, sleep disturbance.",
+        "Fatigue, decreased energy and motivation.",
+        "Difficulty concentrating, feelings of worthlessness.",
+        "Suicidal or self‑harm ideation in severe cases."
+      ],
+      "diagnostics": [
+        "Clinical interview with GDS (Geriatric Depression Scale) >5 suggests depression.",
+        "Medical history and medication review.",
+        "Basic labs to rule out organic causes: TSH, glucose, CBC.",
+        "Cognitive assessment (Mini‑Mental State Examination) to differentiate dementia."
+      ],
+      "treatment": [
+        "Age‑adapted cognitive behavioral therapy.",
+        "Psychosocial support: companionship groups and community activities.",
+        "SSRIs (fluoxetine, sertraline) when severity warrants.",
+        "Review and adjust medications that may worsen mood."
+      ],
+      "complications": [
+        "Increased risk of falls and fractures.",
+        "Worsening of chronic diseases (HTN, CVD).",
+        "Cognitive decline and possible progression to dementia.",
+        "Suicide or self‑harm."
+      ],
+      "nursing_care": [
+        "Assess mood, sleep, appetite, and energy level each shift.",
+        "Monitor medication adherence and SSRI adverse effects.",
+        "Encourage light physical activity and participation in social groups.",
+        "Maintain a safe environment: remove obstacles, use non‑slip footwear.",
+        "Document mood changes and communicate with the interdisciplinary team."
+      ],
+      "patient_teaching": [
+        "Explain the nature of depression and the importance of ongoing treatment.",
+        "Teach relaxation and breathing techniques to reduce anxiety.",
+        "Encourage a regular sleep routine and balanced diet.",
+        "Instruct on proper antidepressant use and the need to report side effects.",
+        "Motivate seeking family support and engaging in recreational activities."
+      ]
+    },
+    "care_plans": [
+      {
+        "diagnosis": "Anxiety",
+        "type": "actual",
+        "related_to": [],
+        "evidenced_by": [
+          "Motor restlessness",
+          "Constant worry",
+          "Muscle tension",
+          "Difficulty concentrating"
+        ],
+        "outcomes": [
+          "Anxiety control: level ≤3 on 0‑10 scale within 48 h",
+          "Mood: improvement to level 4‑5 on 0‑10 scale in 5 days"
+        ],
+        "interventions": [
+          {
+            "action": "Assess anxiety level using Hamilton scale every 8 h",
+            "rationale": "Allows quantification of treatment response and adjustment of interventions."
+          },
+          {
+            "action": "Provide a calm environment, dim lighting, and reduce noisy stimuli",
+            "rationale": "Reduces stimulation that may exacerbate anxiety."
+          },
+          {
+            "action": "Teach diaphragmatic breathing and progressive muscle relaxation",
+            "rationale": "Facilitates physiological self‑regulation of stress."
+          },
+          {
+            "action": "Administer SSRI per prescription and monitor for adverse effects",
+            "rationale": "Treats the neurochemical cause of anxiety."
+          },
+          {
+            "action": "Encourage verbal expression of feelings with open questions",
+            "rationale": "Helps the patient process emotions and reduces internal tension."
+          }
+        ]
+      },
+      {
+        "diagnosis": "Risk for falls",
+        "type": "risk",
+        "related_to": [
+          "depression",
+          "fatigue",
+          "muscle weakness",
+          "sedative use",
+          "disordered environment"
+        ],
+        "evidenced_by": [],
+        "outcomes": [
+          "No fall events during hospitalization",
+          "Maintain safe mobility: use walking aids"
+        ],
+        "interventions": [
+          {
+            "action": "Perform fall risk assessment on admission (Morse Scale)",
+            "rationale": "Identifies specific factors requiring intervention."
+          },
+          {
+            "action": "Keep patient area free of obstacles and well lit",
+            "rationale": "Reduces likelihood of tripping and falling."
+          },
+          {
+            "action": "Set bed to low position with raised rail",
+            "rationale": "Facilitates safe entry and exit."
+          },
+          {
+            "action": "Schedule strength and balance exercises under PT supervision",
+            "rationale": "Improves muscle strength and postural stability."
+          },
+          {
+            "action": "Review and adjust medications that cause drowsiness or orthostatic hypotension",
+            "rationale": "Minimizes side effects that increase fall risk."
+          },
+          {
+            "action": "Educate patient and family on proper use of cane or walker",
+            "rationale": "Promotes safe autonomy during mobility."
+          }
+        ]
+      }
+    ]
+  },
+  "related": [
+    "depression",
+    "anxiety",
+    "falls",
+    "elderly-care",
+    "psychopharmacology"
+  ],
+  "sources": [
+    {
+      "name": "MedlinePlus: Older Adult Mental Health",
+      "publisher": "National Library of Medicine",
+      "url": "https://medlineplus.gov/olderadultmentalhealth.html",
+      "lang": "en"
+    },
+    {
+      "name": "MedlinePlus en español: Cómo mejorar la salud mental",
+      "publisher": "National Library of Medicine",
+      "url": "https://medlineplus.gov/spanish/howtoimprovementalhealth.html",
+      "lang": "es"
+    },
+    {
+      "name": "Clinical Nursing Skills: Mental Health Assessment",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/clinical-nursing-skills/pages/20-1-mental-health-assessment",
+      "lang": "en",
+      "license": {
+        "name": "CC BY-NC-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+      }
+    },
+    {
+      "name": "Maternal-Newborn Nursing: Factors Influencing the Health of Persons Assigned Female at Birth",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/maternal-newborn-nursing/pages/3-1-factors-influencing-the-health-of-persons-assigned-female-at-birth",
+      "lang": "en",
+      "license": {
+        "name": "CC BY-NC-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+      }
+    }
+  ],
+  "ai_drafted": true,
+  "verified": false,
+  "updated": "2026-12-27",
+  "factcheck": {
+    "checked": "2026-12-27",
+    "model": "qwen/qwen3.8-27b",
+    "counts": {
+      "supported": 12,
+      "not_found": 29,
+      "contradicted": 0,
+      "total": 41
+    },
+    "claims": {
+      "summary.0": {
+        "status": "not_found"
+      },
+      "key_points.0": {
+        "status": "not_found"
+      },
+      "key_points.1": {
+        "status": "supported",
+        "quote": "In older persons, mental health concerns can occur as a result of chronic health conditions, loss of loved ones, social isolation, and changes in physical functioning.",
+        "source": 3
+      },
+      "key_points.2": {
+        "status": "not_found"
+      },
+      "key_points.3": {
+        "status": "not_found"
+      },
+      "sections.pathophysiology.0": {
+        "status": "not_found"
+      },
+      "sections.pathophysiology.1": {
+        "status": "not_found"
+      },
+      "sections.pathophysiology.2": {
+        "status": "not_found"
+      },
+      "sections.pathophysiology.3": {
+        "status": "not_found"
+      },
+      "sections.risk_factors.0": {
+        "status": "not_found"
+      },
+      "sections.risk_factors.1": {
+        "status": "not_found"
+      },
+      "sections.risk_factors.2": {
+        "status": "supported",
+        "quote": "Middle-aged and older persons face increased risk of developing chronic conditions such as diabetes , hypertension , arthritis , Alzheimer’s disease, osteoporosis, and genitourinary syndrome of menopause (Peacock & Ketvertis, 2022).",
+        "source": 3
+      },
+      "sections.risk_factors.3": {
+        "status": "not_found"
+      },
+      "sections.risk_factors.4": {
+        "status": "supported",
+        "quote": "Examples of risk factors that may make suicide more likely include mental health conditions, trauma, previous suicide attempts, lack of social support, social isolation, substance abuse, and access to the means to die by suicide (such as having weapons in the home).",
+        "source": 2
+      },
+      "sections.signs_symptoms.0": {
+        "status": "supported",
+        "quote": "Some of the warning signs of mental disorders in older adults include: Changes in mood or energy level A change in your eating or sleeping habits Withdrawing from the people and activities you enjoy Feeling unusually confused, forgetful, angry, upset, worried, or scared Feeling numb or like nothing matters Having unexplained aches and pains Feeling sadness or hopelessness Smoking, drinking, or using drugs more than usual Anger, irritability, or a",
+        "source": 0
+      },
+      "sections.signs_symptoms.1": {
+        "status": "not_found"
+      },
+      "sections.signs_symptoms.2": {
+        "status": "not_found"
+      },
+      "sections.signs_symptoms.3": {
+        "status": "not_found"
+      },
+      "sections.signs_symptoms.4": {
+        "status": "supported",
+        "quote": "Thoughts of Self-Harm While any patient may experience thoughts of self-harm or engage in self-harming behaviors, those who have mental illness such as severe depression or who are experiencing stress and trauma are at especially high risk.",
+        "source": 2
+      },
+      "sections.diagnostics.0": {
+        "status": "not_found"
+      },
+      "sections.diagnostics.1": {
+        "status": "supported",
+        "quote": "The nurse also reviews the patient’s medication list and screen for suicidal or homicidal ideation .",
+        "source": 2
+      },
+      "sections.diagnostics.2": {
+        "status": "not_found"
+      },
+      "sections.diagnostics.3": {
+        "status": "supported",
+        "quote": "Mini-Mental State Exam (MMSE) An easily performed test that is the precursor to more advanced testing and provides insight into the patient’s current mental status",
+        "source": 2
+      },
+      "sections.treatment.0": {
+        "status": "not_found"
+      },
+      "sections.treatment.1": {
+        "status": "supported",
+        "quote": "While coordinating care, the nurse may provide the patient with referrals to community support groups, advocate for dignified care with the interprofessional team, and communicate patient trends with the staff.",
+        "source": 2
+      },
+      "sections.treatment.2": {
+        "status": "not_found"
+      },
+      "sections.treatment.3": {
+        "status": "supported",
+        "quote": "In some cases, cognitive or mental health symptoms are medication side effects or the result of interactions between drugs.",
+        "source": 2
+      },
+      "sections.complications.0": {
+        "status": "supported",
+        "quote": "Adequate calcium and vitamin D intake and regular weight-bearing exercise can help reduce the risk of osteoporosis, and measures to prevent falls can reduce the risk for fractures.",
+        "source": 3
+      },
+      "sections.complications.1": {
+        "status": "not_found"
+      },
+      "sections.complications.2": {
+        "status": "not_found"
+      },
+      "sections.complications.3": {
+        "status": "supported",
+        "quote": "The nurse should carefully assess these patients for their current level of functioning, overall physical and mental well-being , and identification of any risk factors for self-harm or thoughts of harming others.",
+        "source": 2
+      },
+      "sections.nursing_care.0": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.1": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.2": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.3": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.4": {
+        "status": "supported",
+        "quote": "They will use the information gathered to develop a nursing diagnosis and present their findings to the patient’s interdisciplinary team to discuss treatment.",
+        "source": 2
+      },
+      "sections.patient_teaching.0": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.1": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.2": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.3": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.4": {
+        "status": "not_found"
+      }
+    }
+  }
+}

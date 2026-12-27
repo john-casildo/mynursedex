@@ -1,0 +1,437 @@
+{
+  "id": "autonomic-dysfunction",
+  "category": "conditions",
+  "areas": [],
+  "es": {
+    "term": "Disfunción autonómica",
+    "aliases": [
+      "disfuncion autonómica",
+      "trastorno autonómico",
+      "sistema nervioso autónomo",
+      "disautonomía"
+    ],
+    "summary": "Alteración del sistema nervioso autónomo que afecta la regulación involuntaria de la presión arterial, frecuencia cardíaca, respiración y funciones sexuales.",
+    "key_points": [
+      "Puede presentarse como hipotensión ortostática o hipertensión suprema.",
+      "Frecuente en diabetes, enfermedad de Parkinson y alcoholismo.",
+      "Los síntomas varían según la zona afectada (cardiovascular, respiratoria, gastrointestinal, sexual).",
+      "El diagnóstico se basa en pruebas de función autonómica y exclusión de causas estructurales."
+    ],
+    "sections": {
+      "pathophysiology": [
+        "Daño a los ganglios o fibras simpáticas/parasimpáticas reduce la transmisión de señales involuntarias.",
+        "Disminuye la respuesta barorreceptora, alterando la regulación de la presión arterial.",
+        "Afecta la liberación de neurotransmisores (noradrenalina, acetilcolina) que controlan la vasoconstricción y la frecuencia cardíaca."
+      ],
+      "risk_factors": [
+        "Diabetes mellitus de larga duración.",
+        "Enfermedad de Parkinson y otras neurodegenerativas.",
+        "Consumo crónico de alcohol.",
+        "Lesiones medulares altas."
+      ],
+      "signs_symptoms": [
+        "Hipotensión ortostática o hipertensión suprema.",
+        "Taquicardia o bradicardia inexplicables.",
+        "Disfunción eréctil en hombres y sequedad vaginal en mujeres.",
+        "Dificultad para tragar, sudoración anormal o ausencia de sudor."
+      ],
+      "diagnostics": [
+        "Prueba de mesa basculante: caída >20 mmHg en presión sistólica al ponerse de pie.",
+        "Test de Valsalva y respiración profunda para evaluar respuesta barorreceptora.",
+        "Estudios de función autonómica (HRV, pruebas de sudoración).",
+        "Laboratorio: glucosa >126 mg/dL, HbA1c >7% sugiere diabetes como causa."
+      ],
+      "treatment": [
+        "Control de la enfermedad subyacente (ej. insulina para diabetes).",
+        "Midodrina o fludrocortisona para hipotensión ortostática.",
+        "Compresión de piernas y aumento de ingesta de sal bajo supervisión.",
+        "Fisioterapia de reeducación ortostática."
+      ],
+      "complications": [
+        "Caídas y traumatismos por síncope.",
+        "Insuficiencia renal por perfusión inadecuada.",
+        "Disfunción sexual persistente.",
+        "Aumento del riesgo de eventos cardiovasculares."
+      ],
+      "nursing_care": [
+        "Monitorizar PA y FC cada 15‑30 min al cambiar de posición.",
+        "Evaluar signos de hipoperfusión (palidez, sudoración, confusión).",
+        "Mantener hidratación adecuada; registrar ingesta y salida de líquidos.",
+        "Colocar al paciente en posición semisentado al levantarse."
+      ],
+      "patient_teaching": [
+        "Levantarse despacio; sentarse 1‑2 min antes de ponerse de pie.",
+        "Incrementar consumo de agua y sal según indicación médica.",
+        "Usar medias de compresión y evitar ropa ajustada.",
+        "Reportar episodios de mareo, síncope o cambios en la función sexual."
+      ]
+    },
+    "care_plans": [
+      {
+        "diagnosis": "Riesgo de desequilibrio electrolítico",
+        "type": "risk",
+        "related_to": [
+          "hipotensión ortostática",
+          "uso de diuréticos",
+          "pérdida de sudoración",
+          "insuficiente ingesta de líquidos"
+        ],
+        "evidenced_by": [],
+        "outcomes": [
+          "NOC: Equilibrio electrolítico – Mantener Na+ 135‑145 mEq/L y K+ 3.5‑5.0 mEq/L",
+          "NOC: Estado de hidratación – Peso estable ±0.5 kg en 48 h"
+        ],
+        "interventions": [
+          {
+            "action": "Evaluar y registrar electrolitos séricos al ingreso y cada 24 h.",
+            "rationale": "Detectar alteraciones tempranas y guiar el manejo de fluidos."
+          },
+          {
+            "action": "Administrar solución salina isotónica según prescripción y registrar ingesta/salida.",
+            "rationale": "Mantener volumen intravascular y prevenir desequilibrios."
+          },
+          {
+            "action": "Enseñar al paciente a reconocer signos de hiponatremia o hiperkalemia.",
+            "rationale": "Facilita la detección precoz de complicaciones."
+          },
+          {
+            "action": "Colaborar con el médico para ajustar dosis de fármacos que alteren electrolitos (ej. diuréticos).",
+            "rationale": "Evita efectos adversos relacionados con la medicación."
+          }
+        ]
+      },
+      {
+        "diagnosis": "Riesgo de perfusión tisular cerebral ineficaz",
+        "type": "risk",
+        "related_to": [
+          "hipotensión ortostática",
+          "variabilidad de la presión arterial",
+          "enfermedad de Parkinson",
+          "edad avanzada"
+        ],
+        "evidenced_by": [],
+        "outcomes": [
+          "NOC: Perfusión cerebral – Mantener PA sistólica ≥100 mmHg al estar de pie",
+          "NOC: Conciencia – Paciente sin episodios de confusión o desorientación"
+        ],
+        "interventions": [
+          {
+            "action": "Monitorear PA y FC en posición supina y de pie cada 30 min durante cambios de posición.",
+            "rationale": "Identificar caídas de presión que comprometan la perfusión cerebral."
+          },
+          {
+            "action": "Implementar medidas de compresión de piernas y elevar la cabecera 30° al estar sentado.",
+            "rationale": "Facilitar retorno venoso y estabilizar la presión arterial."
+          },
+          {
+            "action": "Educar al paciente sobre técnicas de respiración profunda y evitar esfuerzos bruscos.",
+            "rationale": "Previene aumentos súbitos de la demanda metabólica cerebral."
+          },
+          {
+            "action": "Coordinar con fisioterapia para ejercicios de reeducación ortostática progresiva.",
+            "rationale": "Mejora la autorregulación vascular y reduce episodios de hipotensión."
+          }
+        ]
+      }
+    ]
+  },
+  "en": {
+    "term": "Autonomic dysfunction",
+    "aliases": [
+      "autonomic dysfunction",
+      "autonomic disorder",
+      "autonomic nervous system",
+      "autonomic failure"
+    ],
+    "summary": "Alteration of the autonomic nervous system that affects the involuntary regulation of blood pressure, heart rate, respiration, and sexual functions.",
+    "key_points": [
+      "May present as orthostatic hypotension or supine hypertension.",
+      "Common in diabetes, Parkinson’s disease, and alcoholism.",
+      "Symptoms vary according to the affected zone (cardiovascular, respiratory, gastrointestinal, sexual).",
+      "Diagnosis is based on autonomic function testing and exclusion of structural causes."
+    ],
+    "sections": {
+      "pathophysiology": [
+        "Damage to sympathetic/parasympathetic ganglia or fibers reduces transmission of involuntary signals.",
+        "Decreases baroreceptor response, altering blood pressure regulation.",
+        "Affects release of neurotransmitters (norepinephrine, acetylcholine) that control vasoconstriction and heart rate."
+      ],
+      "risk_factors": [
+        "Long‑duration diabetes mellitus.",
+        "Parkinson’s disease and other neurodegenerative disorders.",
+        "Chronic alcohol consumption.",
+        "High spinal cord injuries."
+      ],
+      "signs_symptoms": [
+        "Orthostatic hypotension or supine hypertension.",
+        "Unexplained tachycardia or bradycardia.",
+        "Erectile dysfunction in men and vaginal dryness in women.",
+        "Difficulty swallowing, abnormal or absent sweating."
+      ],
+      "diagnostics": [
+        "Head‑tilt test: drop >20 mmHg systolic pressure upon standing.",
+        "Valsalva and deep‑breathing tests to assess baroreceptor response.",
+        "Autonomic function studies (HRV, sweat tests).",
+        "Laboratory: glucose >126 mg/dL, HbA1c >7% suggests diabetes as a cause."
+      ],
+      "treatment": [
+        "Control of underlying disease (e.g., insulin for diabetes).",
+        "Midodrine or fludrocortisone for orthostatic hypotension.",
+        "Compression stockings and increased salt intake under supervision.",
+        "Orthostatic re‑education physiotherapy."
+      ],
+      "complications": [
+        "Falls and injuries from syncope.",
+        "Renal insufficiency from inadequate perfusion.",
+        "Persistent sexual dysfunction.",
+        "Increased risk of cardiovascular events."
+      ],
+      "nursing_care": [
+        "Monitor BP and HR every 15‑30 min when changing position.",
+        "Assess for signs of hypoperfusion (pallor, sweating, confusion).",
+        "Maintain adequate hydration; record fluid intake and output.",
+        "Place patient in semi‑recumbent position when standing."
+      ],
+      "patient_teaching": [
+        "Stand up slowly; sit 1‑2 min before standing.",
+        "Increase water and salt intake as directed by the physician.",
+        "Use compression stockings and avoid tight clothing.",
+        "Report episodes of dizziness, syncope, or changes in sexual function."
+      ]
+    },
+    "care_plans": [
+      {
+        "diagnosis": "Risk for electrolyte imbalance",
+        "type": "risk",
+        "related_to": [
+          "orthostatic hypotension",
+          "diuretic use",
+          "loss of sweating",
+          "insufficient fluid intake"
+        ],
+        "evidenced_by": [],
+        "outcomes": [
+          "NOC: Electrolyte balance – Maintain Na+ 135‑145 mEq/L and K+ 3.5‑5.0 mEq/L",
+          "NOC: Hydration status – Stable weight ±0.5 kg in 48 h"
+        ],
+        "interventions": [
+          {
+            "action": "Assess and record serum electrolytes upon admission and every 24 h.",
+            "rationale": "Detect early changes and guide fluid management."
+          },
+          {
+            "action": "Administer isotonic saline as prescribed and record intake/output.",
+            "rationale": "Maintain intravascular volume and prevent imbalances."
+          },
+          {
+            "action": "Teach the patient to recognize signs of hyponatremia or hyperkalemia.",
+            "rationale": "Facilitates early detection of complications."
+          },
+          {
+            "action": "Collaborate with the physician to adjust medication doses that alter electrolytes (e.g., diuretics).",
+            "rationale": "Avoid medication‑related adverse effects."
+          }
+        ]
+      },
+      {
+        "diagnosis": "Risk for ineffective cerebral tissue perfusion",
+        "type": "risk",
+        "related_to": [
+          "orthostatic hypotension",
+          "blood pressure variability",
+          "Parkinson’s disease",
+          "advanced age"
+        ],
+        "evidenced_by": [],
+        "outcomes": [
+          "NOC: Cerebral perfusion – Maintain systolic BP ≥100 mmHg when standing",
+          "NOC: Consciousness – Patient without episodes of confusion or disorientation"
+        ],
+        "interventions": [
+          {
+            "action": "Monitor BP and HR in supine and standing positions every 30 min during position changes.",
+            "rationale": "Identify pressure drops that compromise cerebral perfusion."
+          },
+          {
+            "action": "Implement leg‑compression measures and elevate the head of the bed 30° when seated.",
+            "rationale": "Facilitate venous return and stabilize blood pressure."
+          },
+          {
+            "action": "Educate the patient on deep‑breathing techniques and avoid sudden exertion.",
+            "rationale": "Prevents sudden increases in cerebral metabolic demand."
+          },
+          {
+            "action": "Coordinate with physiotherapy for progressive orthostatic re‑education exercises.",
+            "rationale": "Improves vascular autoregulation and reduces orthostatic episodes."
+          }
+        ]
+      }
+    ]
+  },
+  "related": [
+    "orthostatic-hypotension",
+    "neurogenic-bladder",
+    "parkinson-s-disease",
+    "diabetes-mellitus",
+    "syncope"
+  ],
+  "sources": [
+    {
+      "name": "MedlinePlus: Autonomic Nervous System Disorders",
+      "publisher": "National Library of Medicine",
+      "url": "https://medlineplus.gov/autonomicnervoussystemdisorders.html",
+      "lang": "en"
+    },
+    {
+      "name": "Fundamentals of Nursing: Factors Affecting Sexuality",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/fundamentals-nursing/pages/33-3-factors-affecting-sexuality",
+      "lang": "en",
+      "license": {
+        "name": "CC BY-NC-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+      }
+    },
+    {
+      "name": "Clinical Nursing Skills: Structure and Function",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/clinical-nursing-skills/pages/26-1-structure-and-function",
+      "lang": "en",
+      "license": {
+        "name": "CC BY-NC-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+      }
+    }
+  ],
+  "ai_drafted": true,
+  "verified": false,
+  "updated": "2026-12-27",
+  "factcheck": {
+    "checked": "2026-12-27",
+    "model": "qwen/qwen3.8-27b",
+    "counts": {
+      "supported": 4,
+      "not_found": 32,
+      "contradicted": 0,
+      "total": 36
+    },
+    "claims": {
+      "summary.0": {
+        "status": "supported",
+        "quote": "Your autonomic nervous system is the part of your nervous system that controls involuntary actions, such as the beating of you",
+        "source": 0
+      },
+      "key_points.0": {
+        "status": "not_found"
+      },
+      "key_points.1": {
+        "status": "supported",
+        "quote": "Autonomic nervous system disorders can occur alone or as the result of another disease, such as Parkinson's disease , alcoholism and diabetes.",
+        "source": 0
+      },
+      "key_points.2": {
+        "status": "not_found"
+      },
+      "key_points.3": {
+        "status": "not_found"
+      },
+      "sections.pathophysiology.0": {
+        "status": "not_found"
+      },
+      "sections.pathophysiology.1": {
+        "status": "not_found"
+      },
+      "sections.pathophysiology.2": {
+        "status": "not_found"
+      },
+      "sections.risk_factors.0": {
+        "status": "not_found"
+      },
+      "sections.risk_factors.1": {
+        "status": "supported",
+        "quote": "Autonomic nervous system disorders can occur alone or as the result of another disease, such as Parkinson's disease , alcoholism and diabetes.",
+        "source": 0
+      },
+      "sections.risk_factors.2": {
+        "status": "not_found"
+      },
+      "sections.risk_factors.3": {
+        "status": "not_found"
+      },
+      "sections.signs_symptoms.0": {
+        "status": "not_found"
+      },
+      "sections.signs_symptoms.1": {
+        "status": "not_found"
+      },
+      "sections.signs_symptoms.2": {
+        "status": "not_found"
+      },
+      "sections.signs_symptoms.3": {
+        "status": "not_found"
+      },
+      "sections.diagnostics.0": {
+        "status": "not_found"
+      },
+      "sections.diagnostics.1": {
+        "status": "not_found"
+      },
+      "sections.diagnostics.2": {
+        "status": "not_found"
+      },
+      "sections.diagnostics.3": {
+        "status": "not_found"
+      },
+      "sections.treatment.0": {
+        "status": "not_found"
+      },
+      "sections.treatment.1": {
+        "status": "not_found"
+      },
+      "sections.treatment.2": {
+        "status": "not_found"
+      },
+      "sections.treatment.3": {
+        "status": "not_found"
+      },
+      "sections.complications.0": {
+        "status": "not_found"
+      },
+      "sections.complications.1": {
+        "status": "not_found"
+      },
+      "sections.complications.2": {
+        "status": "supported",
+        "quote": "Persistent or recurrent pattern of ejaculation occurring either before or during partnered sexual activity within about one minute following vaginal penetration and before the individual wishes it.",
+        "source": 1
+      },
+      "sections.complications.3": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.0": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.1": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.2": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.3": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.0": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.1": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.2": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.3": {
+        "status": "not_found"
+      }
+    }
+  }
+}

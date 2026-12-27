@@ -1,0 +1,426 @@
+{
+  "id": "gastroparesis",
+  "category": "conditions",
+  "areas": [],
+  "es": {
+    "term": "Gastroparesia",
+    "aliases": [
+      "gastroparesia",
+      "retardo vaciamiento",
+      "estomago lento",
+      "vaciado gástrico retardado"
+    ],
+    "summary": "Trastorno de la motilidad gástrica que retrasa el vaciamiento del contenido del estómago sin obstrucción mecánica.",
+    "key_points": [
+      "Se asocia frecuentemente a diabetes mellitus y a cirugías que dañan el nervio vago.",
+      "Los síntomas principales son saciedad precoz, náuseas y vómitos de alimentos no digeridos.",
+      "El diagnóstico de referencia es la gammagrafía de vaciamiento gástrico.",
+      "El manejo incluye modificaciones dietéticas y fármacos procinéticos."
+    ],
+    "sections": {
+      "pathophysiology": [
+        "Daño autonómico (neuropatía diabética) reduce la actividad del nervio vago.",
+        "Disfunción del músculo liso gástrico disminuye las contracciones peristálticas.",
+        "Alteración de los intersticiales de Cajal afecta la coordinación del vaciamiento."
+      ],
+      "risk_factors": [
+        "Diabetes mellitus tipo 1 y 2 de larga duración.",
+        "Cirugía gástrica que compromete el nervio vago (vagotomía, gastrectomía).",
+        "Uso crónico de opioides, anticolinérgicos o bloqueadores de Ca2+.",
+        "Hipotiroidismo y trastornos del tejido conectivo."
+      ],
+      "signs_symptoms": [
+        "Saciedad precoz y sensación de plenitud.",
+        "Náuseas y vómitos de alimentos no digeridos, a menudo en ayunas.",
+        "Distensión abdominal y dolor epigástrico.",
+        "Pérdida de peso involuntaria y malnutrición."
+      ],
+      "diagnostics": [
+        "Gammagrafía de vaciamiento gástrico: >60% retención a 2 h o >10% a 4 h.",
+        "Endoscopia alta para descartar obstrucción mecánica.",
+        "Laboratorios: glucosa, hemograma, electrolitos, albumina.",
+        "Ecografía abdominal si se sospechan complicaciones como bezoares."
+      ],
+      "treatment": [
+        "Modificaciones dietéticas: comidas pequeñas, bajas en grasa y fibra, bien masticadas.",
+        "Procínéticos: metoclopramida, domperidona, eritromicina (dosis bajas).",
+        "Antieméticos: ondansetrón o granisetrón según necesidad.",
+        "Control glucémico estricto en pacientes diabéticos.",
+        "Opciones quirúrgicas: piloroplastía o estimulación eléctrica gástrica en casos refractarios."
+      ],
+      "complications": [
+        "Desnutrición y pérdida de peso significativa.",
+        "Desequilibrio electrolítico por vómitos repetidos.",
+        "Formación de bezoares gástricos.",
+        "Hipoglucemia o hiperglucemia inestable en diabéticos."
+      ],
+      "nursing_care": [
+        "Evaluar ingesta y salida, peso diario y signos de deshidratación.",
+        "Monitorear glucosa capilar y electrolitos séricos según orden.",
+        "Administrar procinéticos y antieméticos a tiempo y observar efectos adversos.",
+        "Mantener al paciente en posición semisentada 30‑45° después de comer.",
+        "Registrar volumen y contenido de los vómitos."
+      ],
+      "patient_teaching": [
+        "Comer 5‑6 pequeñas porciones al día, masticar bien y evitar alimentos grasos o fibrosos.",
+        "Tomar los medicamentos según prescripción, incluso si los síntomas mejoran.",
+        "Beber al menos 1500 mL de líquidos claros al día; usar sorbos frecuentes.",
+        "Controlar la glucosa y reportar hipoglucemias o hiperglucemias.",
+        "Informar al profesional de salud cualquier aumento en la frecuencia o volumen de vómitos."
+      ]
+    },
+    "care_plans": [
+      {
+        "diagnosis": "Riesgo de déficit de volumen de líquidos",
+        "type": "risk",
+        "related_to": [
+          "Vómitos frecuentes",
+          "Pérdida de apetito",
+          "Náuseas",
+          "Diabetes mal controlada"
+        ],
+        "evidenced_by": [],
+        "outcomes": [
+          "Balance hídrico: mantener ingesta ≥1500 mL/día durante la hospitalización.",
+          "Peso corporal: mantener variación <0,5 kg en 48 h."
+        ],
+        "interventions": [
+          {
+            "action": "Monitorear ingesta y salida cada 4 h y registrar en la hoja de observación.",
+            "rationale": "Detectar déficit temprano y guiar la reposición de líquidos."
+          },
+          {
+            "action": "Evaluar signos de deshidratación (turgor, mucosas secas, presión arterial).",
+            "rationale": "Identificar manifestaciones clínicas de pérdida de volumen."
+          },
+          {
+            "action": "Fomentar consumo de líquidos claros en pequeños sorbos cada 15 min.",
+            "rationale": "Facilitar la hidratación sin sobrecargar el estómago."
+          },
+          {
+            "action": "Administrar fluidos intravenosos según orden médica y monitorizar respuesta.",
+            "rationale": "Reponer volumen rápidamente cuando la ingesta oral es insuficiente."
+          },
+          {
+            "action": "Educar al paciente sobre la importancia de la hidratación y registrar consumo.",
+            "rationale": "Promover autocuidado y adherencia al plan de hidratación."
+          }
+        ]
+      },
+      {
+        "diagnosis": "Riesgo de desequilibrio electrolítico",
+        "type": "risk",
+        "related_to": [
+          "Vómitos persistentes",
+          "Uso de metoclopramida",
+          "Desnutrición",
+          "Hipoglucemia"
+        ],
+        "evidenced_by": [],
+        "outcomes": [
+          "Electrolitos séricos dentro de rango normal (Na 135‑145 mEq/L, K 3.5‑5.0 mEq/L).",
+          "Ausencia de síntomas neuromusculares de desequilibrio electrolítico."
+        ],
+        "interventions": [
+          {
+            "action": "Obtener y registrar niveles de Na+, K+, Cl‑ y bicarbonato cada 24 h.",
+            "rationale": "Detectar alteraciones tempranas y ajustar el plan de cuidados."
+          },
+          {
+            "action": "Evaluar estado neuromuscular (reflejos, fuerza, parestesias) cada turno.",
+            "rationale": "Identificar signos clínicos de hipocalemia o hipernatremia."
+          },
+          {
+            "action": "Administrar suplementos de potasio o sodio según indicación médica.",
+            "rationale": "Corregir desequilibrios y prevenir complicaciones cardíacas."
+          },
+          {
+            "action": "Instruir al paciente sobre alimentos ricos en potasio (plátano, papaya) y bajo en sodio.",
+            "rationale": "Apoyar la estabilización electrolítica mediante la dieta."
+          },
+          {
+            "action": "Documentar cualquier efecto adverso de los procinéticos (ej. temblor, somnolencia).",
+            "rationale": "Vigilar reacciones que puedan influir en el equilibrio electrolítico."
+          }
+        ]
+      }
+    ]
+  },
+  "en": {
+    "term": "Gastroparesia",
+    "aliases": [
+      "gastroparesia",
+      "retardo vaciamiento",
+      "estomago lento",
+      "vaciado gástrico retardado"
+    ],
+    "summary": "A disorder of gastric motility that delays the emptying of stomach contents without mechanical obstruction.",
+    "key_points": [
+      "It is frequently associated with diabetes mellitus and surgeries that damage the vagus nerve.",
+      "The main symptoms are early satiety, nausea, and vomiting of undigested food.",
+      "The reference diagnosis is gastric emptying scintigraphy.",
+      "Management includes dietary modifications and prokinetic medications."
+    ],
+    "sections": {
+      "pathophysiology": [
+        "Autonomic damage (diabetic neuropathy) reduces vagus nerve activity.",
+        "Gastric smooth muscle dysfunction decreases peristaltic contractions.",
+        "Alteration of the interstitial cells of Cajal disrupts coordination of emptying."
+      ],
+      "risk_factors": [
+        "Long‑standing type 1 and type 2 diabetes mellitus.",
+        "Gastric surgery that compromises the vagus nerve (vagotomy, gastrectomy).",
+        "Chronic use of opioids, anticholinergics, or Ca2+ channel blockers.",
+        "Hypothyroidism and connective tissue disorders."
+      ],
+      "signs_symptoms": [
+        "Early satiety and fullness sensation.",
+        "Nausea and vomiting of undigested food, often fasting.",
+        "Abdominal distension and epigastric pain.",
+        "Unintentional weight loss and malnutrition."
+      ],
+      "diagnostics": [
+        "Gastric emptying scintigraphy: >60% retention at 2 h or >10% at 4 h.",
+        "Upper endoscopy to rule out mechanical obstruction.",
+        "Laboratories: glucose, CBC, electrolytes, albumin.",
+        "Abdominal ultrasound if bezoars or other complications are suspected."
+      ],
+      "treatment": [
+        "Dietary modifications: small, low‑fat, low‑fiber meals, well chewed.",
+        "Prokinetics: metoclopramide, domperidone, erythromycin (low dose).",
+        "Antiemetics: ondansetron or granisetron as needed.",
+        "Strict glycemic control in diabetic patients.",
+        "Surgical options: pyloroplasty or gastric electrical stimulation for refractory cases."
+      ],
+      "complications": [
+        "Significant malnutrition and weight loss.",
+        "Electrolyte imbalance from repeated vomiting.",
+        "Formation of gastric bezoars.",
+        "Unstable hypoglycemia or hyperglycemia in diabetics."
+      ],
+      "nursing_care": [
+        "Assess intake and output, daily weight, and signs of dehydration.",
+        "Monitor capillary glucose and serum electrolytes as ordered.",
+        "Administer prokinetics and antiemetics on schedule and observe adverse effects.",
+        "Keep the patient in a semi‑upright 30‑45° position after meals.",
+        "Document volume and content of vomitus.]",
+        "patient_teaching",
+        ":"
+      ]
+    },
+    "care_plans": [
+      {
+        "diagnosis": "Risk for deficient fluid volume",
+        "type": "risk",
+        "related_to": [
+          "Frequent vomiting",
+          "Loss of appetite",
+          "Nausea",
+          "Poorly controlled diabetes"
+        ],
+        "evidenced_by": [],
+        "outcomes": [
+          "Fluid balance: maintain intake ≥1500 mL/day during hospitalization.",
+          "Body weight: maintain variation <0.5 kg in 48 h."
+        ],
+        "interventions": [
+          {
+            "action": "Monitor intake and output every 4 h and record on the observation sheet.",
+            "rationale": "Detect early deficit and guide fluid replacement."
+          },
+          {
+            "action": "Assess signs of dehydration (turgor, dry mucous membranes, blood pressure).",
+            "rationale": "Identify clinical manifestations of volume loss."
+          },
+          {
+            "action": "Encourage clear fluid consumption in small sips every 15 min.",
+            "rationale": "Facilitate hydration without overloading the stomach."
+          },
+          {
+            "action": "Administer intravenous fluids per physician order and monitor response.",
+            "rationale": "Rapidly replace volume when oral intake is insufficient."
+          },
+          {
+            "action": "Educate the patient on the importance of hydration and record consumption.",
+            "rationale": "Promote self‑care and adherence to the hydration plan."
+          }
+        ]
+      },
+      {
+        "diagnosis": "Risk for electrolyte imbalance",
+        "type": "risk",
+        "related_to": [
+          "Persistent vomiting",
+          "Use of metoclopramide",
+          "Malnutrition",
+          "Hypoglycemia"
+        ],
+        "evidenced_by": [],
+        "outcomes": [
+          "Serum electrolytes within normal range (Na 135‑145 mEq/L, K 3.5‑5.0 mEq/L).",
+          "Absence of neuromuscular symptoms of electrolyte imbalance."
+        ],
+        "interventions": [
+          {
+            "action": "Obtain and record Na+, K+, Cl‑, and bicarbonate levels every 24 h.",
+            "rationale": "Detect early changes and adjust the care plan."
+          },
+          {
+            "action": "Assess neuromuscular status (reflexes, strength, paresthesias) each shift.",
+            "rationale": "Identify signs of hypokalemia or hypernatremia."
+          },
+          {
+            "action": "Administer potassium or sodium supplements as ordered.",
+            "rationale": "Correct imbalances and prevent cardiac complications."
+          },
+          {
+            "action": "Instruct the patient on potassium‑rich foods (banana, papaya) and low‑sodium diet.",
+            "rationale": "Support electrolyte stabilization through diet."
+          },
+          {
+            "action": "Document any adverse effects of prokinetics (e.g., tremor, drowsiness).",
+            "rationale": "Monitor reactions that may influence electrolyte balance."
+          }
+        ]
+      }
+    ]
+  },
+  "related": [
+    "delayed-gastric-emptying",
+    "diabetic-neuropathy",
+    "nausea",
+    "vomiting",
+    "malnutrition"
+  ],
+  "sources": [
+    {
+      "name": "MedlinePlus: Stomach Disorders",
+      "publisher": "National Library of Medicine",
+      "url": "https://medlineplus.gov/stomachdisorders.html",
+      "lang": "en"
+    }
+  ],
+  "ai_drafted": true,
+  "verified": false,
+  "updated": "2026-12-27",
+  "factcheck": {
+    "checked": "2026-12-27",
+    "model": "qwen/qwen3.8-27b",
+    "counts": {
+      "supported": 0,
+      "not_found": 36,
+      "contradicted": 0,
+      "total": 36
+    },
+    "claims": {
+      "summary.0": {
+        "status": "not_found"
+      },
+      "key_points.0": {
+        "status": "not_found"
+      },
+      "key_points.1": {
+        "status": "not_found"
+      },
+      "key_points.2": {
+        "status": "not_found"
+      },
+      "key_points.3": {
+        "status": "not_found"
+      },
+      "sections.pathophysiology.0": {
+        "status": "not_found"
+      },
+      "sections.pathophysiology.1": {
+        "status": "not_found"
+      },
+      "sections.pathophysiology.2": {
+        "status": "not_found"
+      },
+      "sections.risk_factors.0": {
+        "status": "not_found"
+      },
+      "sections.risk_factors.1": {
+        "status": "not_found"
+      },
+      "sections.risk_factors.2": {
+        "status": "not_found"
+      },
+      "sections.risk_factors.3": {
+        "status": "not_found"
+      },
+      "sections.signs_symptoms.0": {
+        "status": "not_found"
+      },
+      "sections.signs_symptoms.1": {
+        "status": "not_found"
+      },
+      "sections.signs_symptoms.2": {
+        "status": "not_found"
+      },
+      "sections.signs_symptoms.3": {
+        "status": "not_found"
+      },
+      "sections.diagnostics.0": {
+        "status": "not_found"
+      },
+      "sections.diagnostics.1": {
+        "status": "not_found"
+      },
+      "sections.diagnostics.2": {
+        "status": "not_found"
+      },
+      "sections.diagnostics.3": {
+        "status": "not_found"
+      },
+      "sections.treatment.0": {
+        "status": "not_found"
+      },
+      "sections.treatment.1": {
+        "status": "not_found"
+      },
+      "sections.treatment.2": {
+        "status": "not_found"
+      },
+      "sections.treatment.3": {
+        "status": "not_found"
+      },
+      "sections.treatment.4": {
+        "status": "not_found"
+      },
+      "sections.complications.0": {
+        "status": "not_found"
+      },
+      "sections.complications.1": {
+        "status": "not_found"
+      },
+      "sections.complications.2": {
+        "status": "not_found"
+      },
+      "sections.complications.3": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.0": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.1": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.2": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.3": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.4": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.5": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.6": {
+        "status": "not_found"
+      }
+    }
+  }
+}

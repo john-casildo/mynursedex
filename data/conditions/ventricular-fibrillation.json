@@ -1,0 +1,481 @@
+{
+  "id": "ventricular-fibrillation",
+  "category": "conditions",
+  "areas": [],
+  "es": {
+    "term": "Fibrilación ventricular (FV)",
+    "aliases": [
+      "fibrilación ventricular",
+      "vf",
+      "arritmia ventricular",
+      "fibrilación",
+      "cardiaca"
+    ],
+    "summary": "La fibrilación ventricular es una arritmia caótica que impide la contracción eficaz del ventrículo, provocando colapso circulatorio.",
+    "key_points": [
+      "Es una emergencia que requiere desfibrilación inmediata.",
+      "Se presenta con pérdida súbita de pulso y conciencia.",
+      "El ECG muestra ondas caóticas sin complejos QRS discernibles.",
+      "El pronóstico depende del tiempo de respuesta y calidad de la RCP."
+    ],
+    "sections": {
+      "pathophysiology": [
+        "Descarga eléctrica desorganizada en los ventrículos impide la contracción sincronizada.",
+        "Se pierde la generación de ondas QRS, reduciéndose el gasto cardíaco a <10 mL/min.",
+        "La falta de perfusión produce hipoxia tisular y colapso hemodinámico."
+      ],
+      "risk_factors": [
+        "Infarto agudo de miocardio, especialmente en la arteria coronaria derecha.",
+        "Cardiomiopatía dilatada o hipertrófica.",
+        "Desequilibrios electrolíticos graves (hiperkalemia, hipocalemia).",
+        "Uso de drogas que prolongan el intervalo QT."
+      ],
+      "signs_symptoms": [
+        "Pérdida súbita de conciencia.",
+        "Ausencia de pulso palpable y presión arterial no detectable.",
+        "Respiración agónica o ausencia de respiración.",
+        "Sudoración profusa y cianosis."
+      ],
+      "diagnostics": [
+        "ECG: actividad eléctrica caótica, ondas de fibrilación sin complejos QRS.",
+        "Monitor de ritmo cardíaco: ausencia de pulso detectable.",
+        "Laboratorios: electrolitos (K⁺ >5.5 mEq/L o <3.5 mEq/L), troponina elevada si hay infarto.",
+        "Gasometría arterial: PaO₂ <60 mmHg en caso de hipoxia."
+      ],
+      "treatment": [
+        "Desfibrilación eléctrica inmediata (bipolar, 200 J).",
+        "RCP de alta calidad mientras se prepara el desfibrilador.",
+        "Epinefrina 1 mg IV/IO cada 3‑5 min durante la reanimación.",
+        "Amiodarona 150 mg IV bolus, luego infusión si la FV persiste.",
+        "Lidocaína 1‑1.5 mg/kg IV como alternativa o complemento."
+      ],
+      "complications": [
+        "Muerte súbita si no se restablece el ritmo.",
+        "Daño cerebral irreversible por hipoxia prolongada.",
+        "Insuficiencia cardíaca post‑resucitación.",
+        "Arritmias secundarias (taquicardia ventricular)."
+      ],
+      "nursing_care": [
+        "Evaluar nivel de conciencia y pulso cada 30 seg.",
+        "Mantener vía aérea abierta; iniciar ventilación con bolsa‑máscara si es necesario.",
+        "Preparar y verificar el desfibrilador antes de iniciar la RCP.",
+        "Establecer acceso IV/IO rápido para medicamentos vasoactivos.",
+        "Monitorear ECG, presión arterial invasiva y saturación de O₂ continuamente."
+      ],
+      "patient_teaching": [
+        "Importancia de la adherencia a medicación antiarrítmica y antihipertensiva.",
+        "Reconocer signos de alarma: palpitaciones, mareos, síncope.",
+        "Cambios en estilo de vida: dieta baja en sodio, evitar estimulantes y drogas que alteren el QT.",
+        "Programar controles cardiológicos y pruebas de función eléctrica (Holter)."
+      ]
+    },
+    "care_plans": [
+      {
+        "diagnosis": "Disminución del gasto cardíaco",
+        "type": "actual",
+        "related_to": [
+          "fibrilación ventricular",
+          "infarto agudo de miocardio",
+          "hipoxia"
+        ],
+        "evidenced_by": [
+          "presión arterial <90/60 mmHg",
+          "pulso débil o ausente",
+          "cansancio extremo"
+        ],
+        "outcomes": [
+          "Presión arterial ≥90/60 mmHg en 30 min",
+          "Nivel de conciencia alerta (Glasgow ≥15) en 15 min"
+        ],
+        "interventions": [
+          {
+            "action": "Iniciar RCP de alta calidad y desfibrilación según protocolo ACLS.",
+            "rationale": "Restablece la circulación y permite la reexpresión de un ritmo viable."
+          },
+          {
+            "action": "Administrar epinefrina 1 mg IV cada 3‑5 min.",
+            "rationale": "Incrementa la presión arterial y la perfusión coronaria."
+          },
+          {
+            "action": "Monitorear presión arterial invasiva y ritmo cardíaco continuamente.",
+            "rationale": "Detecta respuesta al tratamiento y evita hipotensión prolongada."
+          },
+          {
+            "action": "Mantener vía aérea abierta y oxigenación ≥94 % con máscara o intubación si es necesario.",
+            "rationale": "Previene hipoxia tisular que empeora la función cardíaca."
+          },
+          {
+            "action": "Registrar tiempo de inicio de la arritmia y de cada desfibrilación.",
+            "rationale": "Facilita la evaluación de la efectividad del manejo y la documentación legal."
+          }
+        ]
+      },
+      {
+        "diagnosis": "Riesgo de perfusión tisular cerebral ineficaz",
+        "type": "risk",
+        "related_to": [
+          "fibrilación ventricular",
+          "hipotensión",
+          "hipoxia"
+        ],
+        "evidenced_by": [],
+        "outcomes": [
+          "Glasgow ≥15 durante 24 h post‑resucitación",
+          "SpO₂ ≥94 % con FiO₂ ≤0.5 en 30 min"
+        ],
+        "interventions": [
+          {
+            "action": "Mantener presión arterial media ≥65 mmHg mediante vasopresores según necesidad.",
+            "rationale": "Garantiza perfusión cerebral adecuada."
+          },
+          {
+            "action": "Controlar temperatura corporal, mantener 36‑37 °C.",
+            "rationale": "Previene daño neuronal por hipertermia o hipotermia."
+          },
+          {
+            "action": "Realizar evaluación neurológica cada hora (pupilas, respuesta verbal y motora).",
+            "rationale": "Detecta deterioro temprano de la función cerebral."
+          },
+          {
+            "action": "Administrar oxígeno suplementario para mantener SpO₂ ≥94 %.",
+            "rationale": "Optimiza la oxigenación cerebral."
+          },
+          {
+            "action": "Educar al paciente y familia sobre la importancia del control de factores de riesgo cardiovascular.",
+            "rationale": "Reduce la probabilidad de recurrencia de arritmias y eventos cerebrovasculares."
+          }
+        ]
+      }
+    ]
+  },
+  "en": {
+    "term": "Ventricular fibrillation (VF)",
+    "aliases": [
+      "ventricular fibrillation",
+      "vf",
+      "ventricular arrhythmia",
+      "fibrillation",
+      "cardiac"
+    ],
+    "summary": "Ventricular fibrillation is a chaotic arrhythmia that prevents effective ventricular contraction, causing circulatory collapse.",
+    "key_points": [
+      "It is an emergency requiring immediate defibrillation.",
+      "It presents with sudden loss of pulse and consciousness.",
+      "The ECG shows chaotic waves without discernible QRS complexes.",
+      "Prognosis depends on response time and quality of CPR."
+    ],
+    "sections": {
+      "pathophysiology": [
+        "Disorganized electrical discharge in the ventricles prevents synchronized contraction.",
+        "Loss of QRS wave generation reduces cardiac output to <10 mL/min.",
+        "Lack of perfusion causes tissue hypoxia and hemodynamic collapse."
+      ],
+      "risk_factors": [
+        "Acute myocardial infarction, especially of the right coronary artery.",
+        "Dilated or hypertrophic cardiomyopathy.",
+        "Severe electrolyte imbalances (hyperkalemia, hypokalemia).",
+        "Use of drugs that prolong the QT interval."
+      ],
+      "signs_symptoms": [
+        "Sudden loss of consciousness.",
+        "Absent palpable pulse and undetectable blood pressure.",
+        "Agonal or absent breathing.",
+        "Profuse sweating and cyanosis."
+      ],
+      "diagnostics": [
+        "ECG: chaotic electrical activity, fibrillation waves without QRS complexes.",
+        "Heart rhythm monitor: absent detectable pulse.",
+        "Laboratories: electrolytes (K⁺ >5.5 mEq/L or <3.5 mEq/L), elevated troponin if infarction.",
+        "Arterial blood gas: PaO₂ <60 mmHg in case of hypoxia."
+      ],
+      "treatment": [
+        "Immediate electrical defibrillation (bipolar, 200 J).",
+        "High‑quality CPR while preparing the defibrillator.",
+        "Epinephrine 1 mg IV/IO every 3‑5 min during resuscitation.",
+        "Amiodarone 150 mg IV bolus, then infusion if VF persists.",
+        "Lidocaine 1‑1.5 mg/kg IV as an alternative or adjunct."
+      ],
+      "complications": [
+        "Sudden death if rhythm is not restored.",
+        "Irreversible brain damage from prolonged hypoxia.",
+        "Post‑resuscitation heart failure.",
+        "Secondary arrhythmias (ventricular tachycardia)."
+      ],
+      "nursing_care": [
+        "Assess level of consciousness and pulse every 30 seconds.",
+        "Maintain airway; initiate bag‑mask ventilation if needed.",
+        "Prepare and verify the defibrillator before starting CPR.",
+        "Establish rapid IV/IO access for vasoactive medications.",
+        "Continuously monitor ECG, invasive blood pressure, and O₂ saturation."
+      ],
+      "patient_teaching": [
+        "Importance of adherence to antiarrhythmic and antihypertensive medication.",
+        "Recognize warning signs: palpitations, dizziness, syncope.",
+        "Lifestyle changes: low‑sodium diet, avoid stimulants and QT‑altering drugs.",
+        "Schedule cardiac follow‑ups and electrical function tests (Holter)."
+      ]
+    },
+    "care_plans": [
+      {
+        "diagnosis": "Decreased cardiac output",
+        "type": "actual",
+        "related_to": [
+          "ventricular fibrillation",
+          "acute myocardial infarction",
+          "hypoxia"
+        ],
+        "evidenced_by": [
+          "blood pressure <90/60 mmHg",
+          "weak or absent pulse",
+          "extreme fatigue"
+        ],
+        "outcomes": [
+          "Blood pressure ≥90/60 mmHg within 30 min",
+          "Alert level of consciousness (Glasgow ≥15) within 15 min"
+        ],
+        "interventions": [
+          {
+            "action": "Initiate high‑quality CPR and defibrillation per ACLS protocol.",
+            "rationale": "Restores circulation and allows re‑expression of a viable rhythm."
+          },
+          {
+            "action": "Administer epinephrine 1 mg IV every 3‑5 min.",
+            "rationale": "Increases blood pressure and coronary perfusion."
+          },
+          {
+            "action": "Monitor invasive blood pressure and cardiac rhythm continuously.",
+            "rationale": "Detects response to treatment and prevents prolonged hypotension."
+          },
+          {
+            "action": "Maintain airway and oxygenation ≥94 % with mask or intubation if needed.",
+            "rationale": "Prevents tissue hypoxia that worsens cardiac function."
+          },
+          {
+            "action": "Record time of arrhythmia onset and each defibrillation.",
+            "rationale": "Facilitates evaluation of treatment effectiveness and legal documentation."
+          }
+        ]
+      },
+      {
+        "diagnosis": "Risk for ineffective cerebral tissue perfusion",
+        "type": "risk",
+        "related_to": [
+          "ventricular fibrillation",
+          "hypotension",
+          "hypoxia"
+        ],
+        "evidenced_by": [],
+        "outcomes": [
+          "Glasgow ≥15 during 24 h post‑resuscitation",
+          "SpO₂ ≥94 % with FiO₂ ≤0.5 in 30 min"
+        ],
+        "interventions": [
+          {
+            "action": "Maintain mean arterial pressure ≥65 mmHg with vasopressors as needed.",
+            "rationale": "Ensures adequate cerebral perfusion."
+          },
+          {
+            "action": "Control body temperature, maintain 36‑37 °C.",
+            "rationale": "Prevents neuronal damage from hyperthermia or hypothermia."
+          },
+          {
+            "action": "Perform neurological assessment hourly (pupils, verbal and motor response).",
+            "rationale": "Detects early deterioration of brain function."
+          },
+          {
+            "action": "Administer supplemental oxygen to maintain SpO₂ ≥94 %.",
+            "rationale": "Optimizes cerebral oxygenation."
+          },
+          {
+            "action": "Educate patient and family on the importance of controlling cardiovascular risk factors.",
+            "rationale": "Reduces the likelihood of arrhythmia recurrence and cerebrovascular events."
+          }
+        ]
+      }
+    ]
+  },
+  "related": [
+    "ventricular-tachycardia",
+    "cardiac-arrest",
+    "electrolyte-imbalance",
+    "myocardial-infarction",
+    "defibrillation"
+  ],
+  "sources": [
+    {
+      "name": "MedlinePlus: Arrhythmia",
+      "publisher": "National Library of Medicine",
+      "url": "https://medlineplus.gov/arrhythmia.html",
+      "lang": "en"
+    },
+    {
+      "name": "Pharmacology for Nurses: Cardiac Emergency Drugs",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/pharmacology/pages/22-2-cardiac-emergency-drugs",
+      "lang": "en",
+      "license": {
+        "name": "CC BY-NC-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+      }
+    },
+    {
+      "name": "Medical-Surgical Nursing: Dysrhythmia",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/medical-surgical-nursing/pages/12-2-dysrhythmia",
+      "lang": "en",
+      "license": {
+        "name": "CC BY-NC-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+      }
+    }
+  ],
+  "ai_drafted": true,
+  "verified": false,
+  "updated": "2026-12-27",
+  "factcheck": {
+    "checked": "2026-12-27",
+    "model": "qwen/qwen3.8-27b",
+    "counts": {
+      "supported": 9,
+      "not_found": 28,
+      "contradicted": 1,
+      "total": 38
+    },
+    "claims": {
+      "summary.0": {
+        "status": "not_found"
+      },
+      "key_points.0": {
+        "status": "supported",
+        "quote": "Restoration of perfusion is a team approach and requires health professionals to provide CPR, defibrillation, and oxygen, and to administer emergency medications (e.g., epinephrine, amiodarone, calcium gluconate).",
+        "source": 2
+      },
+      "key_points.1": {
+        "status": "not_found"
+      },
+      "key_points.2": {
+        "status": "supported",
+        "quote": "A classic finding in ventricular fibrillation is a chaotic baseline with no discernible QRS, PRs, or P waves.",
+        "source": 2
+      },
+      "key_points.3": {
+        "status": "supported",
+        "quote": "The nurse must act quickly when ventricular tachycardia or ventricular fibrillation is occurring and recruit assistance as outcomes of survival increase with prompt intervention.",
+        "source": 2
+      },
+      "sections.pathophysiology.0": {
+        "status": "not_found"
+      },
+      "sections.pathophysiology.1": {
+        "status": "not_found"
+      },
+      "sections.pathophysiology.2": {
+        "status": "not_found"
+      },
+      "sections.risk_factors.0": {
+        "status": "not_found"
+      },
+      "sections.risk_factors.1": {
+        "status": "not_found"
+      },
+      "sections.risk_factors.2": {
+        "status": "not_found"
+      },
+      "sections.risk_factors.3": {
+        "status": "supported",
+        "quote": "Drugs that prolong the QT interval (increased risk of torsade de pointes): Class I antiarrhythmics Class III antiarrhythmics Lithium Phenothiazines Tricyclic antidepressants Digoxin (increases effect) Warfarin (increases effect) HMG-CoA reductase inhibitors/statin drugs (increases ef",
+        "source": 1
+      },
+      "sections.signs_symptoms.0": {
+        "status": "not_found"
+      },
+      "sections.signs_symptoms.1": {
+        "status": "not_found"
+      },
+      "sections.signs_symptoms.2": {
+        "status": "not_found"
+      },
+      "sections.signs_symptoms.3": {
+        "status": "not_found"
+      },
+      "sections.diagnostics.0": {
+        "status": "supported",
+        "quote": "A classic finding in ventricular fibrillation is a chaotic baseline with no discernible QRS, PRs, or P waves.",
+        "source": 2
+      },
+      "sections.diagnostics.1": {
+        "status": "not_found"
+      },
+      "sections.diagnostics.2": {
+        "status": "not_found"
+      },
+      "sections.diagnostics.3": {
+        "status": "not_found"
+      },
+      "sections.treatment.0": {
+        "status": "not_found"
+      },
+      "sections.treatment.1": {
+        "status": "supported",
+        "quote": "Nursing actions include performing high-quality cardiopulmonary resuscitation ( CPR ) for pulseless ventricular tachycardia and pulseless ventricular fibrillation, utilizing an automated external defibrillator, and providing oxygen.",
+        "source": 2
+      },
+      "sections.treatment.2": {
+        "status": "contradicted",
+        "quote": "For ventricular fibrillation, pulseless ventricular tachycardia, asystole, and pulseless electrical activity: 0.1–1 mg IV bolus (using 0.1 mg/mL concentration) repeated every 5 m",
+        "source": 1
+      },
+      "sections.treatment.3": {
+        "status": "supported",
+        "quote": "For hemodynamically unstable ventricular tachycardia or ventricular fibrillation: 150 mg IV bolus given over 10 minutes, then 360 mg IV infused over the next 6 hours, then 540 mg IV infused over the next 18 hours; dosage should be titrated after 24 hours.",
+        "source": 1
+      },
+      "sections.treatment.4": {
+        "status": "not_found"
+      },
+      "sections.complications.0": {
+        "status": "not_found"
+      },
+      "sections.complications.1": {
+        "status": "not_found"
+      },
+      "sections.complications.2": {
+        "status": "not_found"
+      },
+      "sections.complications.3": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.0": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.1": {
+        "status": "supported",
+        "quote": "Nursing actions align with a team member’s roles in attempts to restore spontaneous circulation, performing high-quality CPR, administration of epinephrine, and airway protection with intubation or bag-mask ventilation.",
+        "source": 2
+      },
+      "sections.nursing_care.2": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.3": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.4": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.0": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.1": {
+        "status": "supported",
+        "quote": "Clinical manifestations include subjective complaints of dizziness, palpitations, fluttering in the chest, adjusting of heart rate, or chest pain.",
+        "source": 2
+      },
+      "sections.patient_teaching.2": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.3": {
+        "status": "not_found"
+      }
+    }
+  }
+}
