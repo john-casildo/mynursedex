@@ -1,0 +1,498 @@
+{
+  "id": "cerebral-hypoxia",
+  "category": "conditions",
+  "areas": [],
+  "es": {
+    "term": "Hipoxia cerebral",
+    "aliases": [
+      "hipoxia",
+      "cerebral",
+      "saturación baja",
+      "oxígeno bajo",
+      "insuficiencia oxígeno"
+    ],
+    "summary": "Disminución del suministro de oxígeno al tejido cerebral que compromete la función neuronal. Puede ser consecuencia de trauma, insuficiencia respiratoria o circulatoria.",
+    "key_points": [
+      "La hipoxia cerebral produce daño neuronal reversible o irreversible según duración y gravedad.",
+      "Los signos incluyen alteración del nivel de conciencia, pupilas anisocóricas y convulsiones.",
+      "El diagnóstico se basa en PaO2 < 60 mmHg, SaO2 < 90 % y hallazgos neurológicos.",
+      "El tratamiento prioritario es restaurar la oxigenación y la perfusión cerebral.",
+      "Complicaciones: edema cerebral, aumento de la presión intracraneal y muerte neuronal."
+    ],
+    "sections": {
+      "pathophysiology": [
+        "Disminución del PaO2 reduce la producción de ATP en neuronas.",
+        "Falla de la bomba de Na+/K+ provoca edema celular.",
+        "El edema aumenta la presión intracraneal y disminuye la perfusión cerebral.",
+        "La hipoxia prolongada lleva a necrosis neuronal irreversible."
+      ],
+      "risk_factors": [
+        "Traumatismo craneoencefálico grave.",
+        "Insuficiencia respiratoria (EPOC, asma severa).",
+        "Hipotensión arterial sostenida.",
+        "Obstrucción de vías aéreas o apnea prolongada."
+      ],
+      "signs_symptoms": [
+        "Alteración del nivel de conciencia (confusión, somnolencia, coma).",
+        "Pupilas dilatadas o reacción lenta a la luz.",
+        "Convulsiones o movimientos espasmódicos.",
+        "Cianosis periférica y disminución de SaO2."
+      ],
+      "diagnostics": [
+        "Gasometría arterial: PaO2 < 60 mmHg, PaCO2 35‑45 mmHg.",
+        "Saturación de pulso < 90 %.",
+        "Tomografía o RM: descarta hemorragia, muestra edema.",
+        "Escala de Glasgow: disminución progresiva."
+      ],
+      "treatment": [
+        "Oxígeno suplementario 100 % vía máscara facial o intubación.",
+        "Ventilación mecánica con control de PaCO2 (35‑45 mmHg).",
+        "Mantenimiento de MAP > 70 mmHg para asegurar perfusión cerebral.",
+        "Manejo de causa subyacente (desobstrucción de vías, control de hemorragia).",
+        "Diuréticos osmóticos (manitol) si hay edema cerebral significativo."
+      ],
+      "complications": [
+        "Edema cerebral con aumento de presión intracraneal.",
+        "Isquemia cerebral irreversible y necrosis neuronal.",
+        "Convulsiones secundarias.",
+        "Daño cognitivo permanente."
+      ],
+      "nursing_care": [
+        "Evaluar nivel de conciencia cada 15 min usando escala de Glasgow.",
+        "Monitorear SaO2, PaO2 y MAP continuamente.",
+        "Mantener cabeza elevada 30 ° para favorecer drenaje venoso.",
+        "Administrar oxígeno según prescripción y verificar fugas del circuito.",
+        "Registrar signos de aumento de ICP (pupilas, vómitos, hipertensión)."
+      ],
+      "patient_teaching": [
+        "Explicar la importancia de mantener vías respiratorias abiertas.",
+        "Enseñar a reconocer signos de deterioro neurológico.",
+        "Instruir sobre la adherencia a tratamientos de enfermedades respiratorias crónicas.",
+        "Promover evitar factores de riesgo (alcohol, drogas, caídas)."
+      ]
+    },
+    "care_plans": [
+      {
+        "diagnosis": "Deterioro del intercambio de gases",
+        "type": "actual",
+        "related_to": [],
+        "evidenced_by": [
+          "PaO2 < 60 mmHg",
+          "SaO2 < 90 %",
+          "Alteración de la conciencia",
+          "Cianosis"
+        ],
+        "outcomes": [
+          "Intercambio gaseoso: PaO2 ≥ 80 mmHg en 24 h",
+          "Estado neurológico: Glasgow ≥ 15 en 48 h"
+        ],
+        "interventions": [
+          {
+            "action": "Administrar oxígeno 100 % por máscara facial o ventilación mecánica según indicación.",
+            "rationale": "Aumenta la fracción inspirada de oxígeno y corrige la hipoxemia."
+          },
+          {
+            "action": "Monitorear gases arteriales cada 2 h hasta estabilización.",
+            "rationale": "Permite evaluar la respuesta al tratamiento y ajustar la terapia."
+          },
+          {
+            "action": "Mantener la presión arterial media > 70 mmHg con fluidos o vasopresores.",
+            "rationale": "Garantiza perfusión cerebral adecuada."
+          },
+          {
+            "action": "Elevar la cabecera de la cama a 30 ° y mantener posición neutra.",
+            "rationale": "Facilita el drenaje venoso cerebral y reduce la presión intracraneal."
+          },
+          {
+            "action": "Evaluar nivel de conciencia cada 15 min usando escala de Glasgow.",
+            "rationale": "Detecta cambios neurológicos tempranos."
+          }
+        ]
+      },
+      {
+        "diagnosis": "Riesgo de perfusión tisular cerebral ineficaz",
+        "type": "risk",
+        "related_to": [
+          "Hipoxia prolongada",
+          "Hipotensión arterial",
+          "Aumento de la presión intracraneal"
+        ],
+        "evidenced_by": [],
+        "outcomes": [
+          "Presión de perfusión cerebral (CPP) > 60 mmHg durante la hospitalización",
+          "No se presentan déficits neurológicos nuevos"
+        ],
+        "interventions": [
+          {
+            "action": "Monitorear presión arterial y MAP cada hora.",
+            "rationale": "Mantener MAP adecuada previene disminución de la perfusión cerebral."
+          },
+          {
+            "action": "Controlar la presión intracraneal si está indicada (ventriculostomía).",
+            "rationale": "Evita que el aumento de ICP reduzca la CPP."
+          },
+          {
+            "action": "Mantener PaCO2 entre 35‑45 mmHg mediante ventilación controlada.",
+            "rationale": "Previene vasoconstricción cerebral por hipercapnia."
+          },
+          {
+            "action": "Posicionar al paciente con cabeza elevada y cuello neutro.",
+            "rationale": "Optimiza el flujo venoso y arterial cerebral."
+          },
+          {
+            "action": "Administrar sedación ligera si es necesario para reducir el consumo de oxígeno cerebral.",
+            "rationale": "Disminuye la demanda metabólica cerebral."
+          }
+        ]
+      }
+    ]
+  },
+  "en": {
+    "term": "Cerebral hypoxia",
+    "aliases": [
+      "hypoxia",
+      "cerebral",
+      "low saturation",
+      "low oxygen",
+      "oxygen insufficiency"
+    ],
+    "summary": "Reduction in oxygen supply to cerebral tissue that compromises neuronal function. It can result from trauma, respiratory or circulatory failure.",
+    "key_points": [
+      "Cerebral hypoxia causes reversible or irreversible neuronal damage depending on duration and severity.",
+      "Signs include altered level of consciousness, anisocoric pupils and seizures.",
+      "Diagnosis is based on PaO2 < 60 mmHg, SaO2 < 90 % and neurological findings.",
+      "The priority treatment is to restore oxygenation and cerebral perfusion.",
+      "Complications: cerebral edema, increased intracranial pressure and neuronal death."
+    ],
+    "sections": {
+      "pathophysiology": [
+        "Reduced PaO2 decreases ATP production in neurons.",
+        "Na⁺/K⁺ pump failure causes cellular edema.",
+        "Edema increases intracranial pressure and decreases cerebral perfusion.",
+        "Prolonged hypoxia leads to irreversible neuronal necrosis."
+      ],
+      "risk_factors": [
+        "Severe traumatic brain injury.",
+        "Respiratory failure (COPD, severe asthma).",
+        "Sustained arterial hypotension.",
+        "Airway obstruction or prolonged apnea."
+      ],
+      "signs_symptoms": [
+        "Altered level of consciousness (confusion, drowsiness, coma).",
+        "Dilated pupils or sluggish light reaction.",
+        "Seizures or spasmogenic movements.",
+        "Peripheral cyanosis and decreased SaO2."
+      ],
+      "diagnostics": [
+        "Arterial blood gas: PaO2 < 60 mmHg, PaCO₂ 35‑45 mmHg.",
+        "Pulse oximetry < 90 %.",
+        "CT or MRI: rule out hemorrhage, show edema.",
+        "Glasgow scale: progressive decrease."
+      ],
+      "treatment": [
+        "Supplemental oxygen 100 % via face mask or intubation.",
+        "Mechanical ventilation with PaCO₂ control (35‑45 mmHg).",
+        "Maintain MAP > 70 mmHg to ensure cerebral perfusion.",
+        "Treat underlying cause (airway clearance, hemorrhage control).",
+        "Osmotic diuretics (mannitol) if significant cerebral edema."
+      ],
+      "complications": [
+        "Cerebral edema with increased intracranial pressure.",
+        "Irreversible cerebral ischemia and neuronal necrosis.",
+        "Secondary seizures.",
+        "Permanent cognitive damage."
+      ],
+      "nursing_care": [
+        "Assess level of consciousness every 15 min using Glasgow scale.",
+        "Monitor SaO₂, PaO₂ and MAP continuously.",
+        "Keep head elevated 30° to promote venous drainage.",
+        "Administer oxygen per prescription and check circuit leaks.",
+        "Document signs of increased ICP (pupils, vomiting, hypertension)."
+      ],
+      "patient_teaching": [
+        "Explain the importance of keeping airways open.",
+        "Teach recognition of neurological deterioration signs.",
+        "Instruct on adherence to chronic respiratory disease treatments.",
+        "Encourage avoidance of risk factors (alcohol, drugs, falls)."
+      ]
+    },
+    "care_plans": [
+      {
+        "diagnosis": "Impaired gas exchange",
+        "type": "actual",
+        "related_to": [],
+        "evidenced_by": [
+          "PaO₂ < 60 mmHg",
+          "SaO₂ < 90 %",
+          "Altered consciousness",
+          "Cyanosis"
+        ],
+        "outcomes": [
+          "Gas exchange: PaO₂ ≥ 80 mmHg in 24 h",
+          "Neurological status: Glasgow ≥ 15 in 48 h"
+        ],
+        "interventions": [
+          {
+            "action": "Administer 100 % oxygen via face mask or mechanical ventilation as indicated.",
+            "rationale": "Increases inspired oxygen fraction and corrects hypoxemia."
+          },
+          {
+            "action": "Monitor arterial gases every 2 h until stabilization.",
+            "rationale": "Allows assessment of treatment response and therapy adjustment."
+          },
+          {
+            "action": "Maintain MAP > 70 mmHg with fluids or vasopressors.",
+            "rationale": "Ensures adequate cerebral perfusion."
+          },
+          {
+            "action": "Elevate bed head to 30° and maintain neutral position.",
+            "rationale": "Facilitates cerebral venous drainage and reduces intracranial pressure."
+          },
+          {
+            "action": "Assess level of consciousness every 15 min using Glasgow scale.",
+            "rationale": "Detects early neurological changes."
+          }
+        ]
+      },
+      {
+        "diagnosis": "Risk for ineffective cerebral tissue perfusion",
+        "type": "risk",
+        "related_to": [
+          "Prolonged hypoxia",
+          "Arterial hypotension",
+          "Increased intracranial pressure"
+        ],
+        "evidenced_by": [],
+        "outcomes": [
+          "Cerebral perfusion pressure (CPP) > 60 mmHg during hospitalization",
+          "No new neurological deficits"
+        ],
+        "interventions": [
+          {
+            "action": "Monitor blood pressure and MAP hourly.",
+            "rationale": "Maintaining adequate MAP prevents cerebral perfusion decline."
+          },
+          {
+            "action": "Control intracranial pressure if indicated (ventriculostomy).",
+            "rationale": "Prevents ICP increase from reducing CPP."
+          },
+          {
+            "action": "Maintain PaCO₂ between 35‑45 mmHg via controlled ventilation.",
+            "rationale": "Prevents cerebral vasoconstriction from hypercapnia."
+          },
+          {
+            "action": "Position patient with head elevated and neck neutral.",
+            "rationale": "Optimizes cerebral arterial and venous flow."
+          },
+          {
+            "action": "Administer light sedation if needed to reduce cerebral oxygen consumption.",
+            "rationale": "Decreases metabolic demand."
+          }
+        ]
+      }
+    ]
+  },
+  "related": [
+    "hypoxia",
+    "cerebral-edema",
+    "intracranial-pressure",
+    "brain-injury",
+    "oxygen-therapy"
+  ],
+  "sources": [
+    {
+      "name": "MedlinePlus: Traumatic Brain Injury",
+      "publisher": "National Library of Medicine",
+      "url": "https://medlineplus.gov/traumaticbraininjury.html",
+      "lang": "en"
+    },
+    {
+      "name": "Medical-Surgical Nursing: The Cerebrovascular System and Cerebral Vascular Accidents",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/medical-surgical-nursing/pages/15-1-the-cerebrovascular-system-and-cerebral-vascular-accidents",
+      "lang": "en",
+      "license": {
+        "name": "CC BY-NC-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+      }
+    },
+    {
+      "name": "Medical-Surgical Nursing: Hemorrhagic Stroke",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/medical-surgical-nursing/pages/15-3-hemorrhagic-stroke",
+      "lang": "en",
+      "license": {
+        "name": "CC BY-NC-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+      }
+    }
+  ],
+  "ai_drafted": true,
+  "verified": false,
+  "updated": "2026-12-28",
+  "factcheck": {
+    "checked": "2026-12-28",
+    "model": "qwen/qwen3.8-27b",
+    "counts": {
+      "supported": 15,
+      "not_found": 26,
+      "contradicted": 0,
+      "total": 41
+    },
+    "claims": {
+      "summary.0": {
+        "status": "not_found"
+      },
+      "summary.1": {
+        "status": "not_found"
+      },
+      "key_points.0": {
+        "status": "supported",
+        "quote": "A disruption in the blood supply to the brain—that is, a stroke—can have catastrophic results; a lack of perfusion in an area of the brain can cause irreversible damage to the tissue in minutes.",
+        "source": 1
+      },
+      "key_points.1": {
+        "status": "not_found"
+      },
+      "key_points.2": {
+        "status": "not_found"
+      },
+      "key_points.3": {
+        "status": "supported",
+        "quote": "Time is of the essence in responding to such an insult to the brain’s tissues, as prompt treatments and procedures can restore perfusion and lessen the severity of or completely eliminate cellular damage.",
+        "source": 1
+      },
+      "key_points.4": {
+        "status": "supported",
+        "quote": "Bleeding in either location can take up room in the finite space of the skull, causing increased cerebral pressure and cerebral edema.",
+        "source": 2
+      },
+      "sections.pathophysiology.0": {
+        "status": "not_found"
+      },
+      "sections.pathophysiology.1": {
+        "status": "not_found"
+      },
+      "sections.pathophysiology.2": {
+        "status": "supported",
+        "quote": "This change in volume puts pressure on the brain and increases the intracranial pressure (ICP); increased pressure inside the cranium can result in neurological damage.",
+        "source": 2
+      },
+      "sections.pathophysiology.3": {
+        "status": "supported",
+        "quote": "A disruption in the blood supply to the brain—that is, a stroke—can have catastrophic results; a lack of perfusion in an area of the brain can cause irreversible damage to the tissue in minutes.",
+        "source": 1
+      },
+      "sections.risk_factors.0": {
+        "status": "supported",
+        "quote": "More severe TBI can lead to serious physical and psychological symptoms, coma , and even death.",
+        "source": 0
+      },
+      "sections.risk_factors.1": {
+        "status": "not_found"
+      },
+      "sections.risk_factors.2": {
+        "status": "not_found"
+      },
+      "sections.risk_factors.3": {
+        "status": "not_found"
+      },
+      "sections.signs_symptoms.0": {
+        "status": "supported",
+        "quote": "These include: decreased level of consciousness or coma thunderclap headache , a severe, sudden headache that peaks in intensity in seconds, lasts at least five minutes, and lingers and fades within a few hours vomiting seizure activity neck stiffness or pain",
+        "source": 2
+      },
+      "sections.signs_symptoms.1": {
+        "status": "not_found"
+      },
+      "sections.signs_symptoms.2": {
+        "status": "supported",
+        "quote": "You may also have other symptoms such as: A headache that gets worse or does not go away Repeated vomiting or nausea Convulsions or seizures Not being able to wake up from sleep Larger than normal pupil (dark center) of one or both eyes.",
+        "source": 0
+      },
+      "sections.signs_symptoms.3": {
+        "status": "not_found"
+      },
+      "sections.diagnostics.0": {
+        "status": "not_found"
+      },
+      "sections.diagnostics.1": {
+        "status": "not_found"
+      },
+      "sections.diagnostics.2": {
+        "status": "supported",
+        "quote": "An MRI can be useful in measuring the volume of the hematoma; differentiating between primary hemorrhage and hemorrhagic transformation of pre-existing ischemic stroke ; and identifying underlying causes of the bleed, such as AVMs, tumors, and vascular disease.",
+        "source": 2
+      },
+      "sections.diagnostics.3": {
+        "status": "supported",
+        "quote": "Decreases in level of consciousness associated with hemorrhagic stroke can be assessed using the Glasgow Coma Scale (GCS) ( Table 15.4 ), which rates impairment of consciousness by scoring in three areas: eye opening, verbal response, and motor response.",
+        "source": 2
+      },
+      "sections.treatment.0": {
+        "status": "not_found"
+      },
+      "sections.treatment.1": {
+        "status": "not_found"
+      },
+      "sections.treatment.2": {
+        "status": "not_found"
+      },
+      "sections.treatment.3": {
+        "status": "not_found"
+      },
+      "sections.treatment.4": {
+        "status": "supported",
+        "quote": "Finally, the nonsurgical interventions associated with treating increased ICP are raising the head of the bed and administering osmotic diuretic drugs like mannitol.",
+        "source": 2
+      },
+      "sections.complications.0": {
+        "status": "supported",
+        "quote": "Bleeding in either location can take up room in the finite space of the skull, causing increased cerebral pressure and cerebral edema.",
+        "source": 2
+      },
+      "sections.complications.1": {
+        "status": "not_found"
+      },
+      "sections.complications.2": {
+        "status": "not_found"
+      },
+      "sections.complications.3": {
+        "status": "supported",
+        "quote": "Stroke is the fifth-leading cause of death and the leading cause of disability in the United States (American Stroke Association, 2023); worldwide, it is the leading cause of acquired, permanent disability (Grefkes & Fink, 2020).",
+        "source": 1
+      },
+      "sections.nursing_care.0": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.1": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.2": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.3": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.4": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.0": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.1": {
+        "status": "supported",
+        "quote": "Neurological exams should be conducted regularly to monitor symptoms.",
+        "source": 2
+      },
+      "sections.patient_teaching.2": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.3": {
+        "status": "supported",
+        "quote": "Modifiable risk factors for hemorrhagic stroke are: hypertension smoking alcohol consumption antiplatelet or anticoagulant therapy sympathomimetic drug usage",
+        "source": 2
+      }
+    }
+  }
+}

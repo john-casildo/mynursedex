@@ -1,0 +1,319 @@
+{
+  "id": "syncope",
+  "category": "conditions",
+  "areas": [],
+  "es": {
+    "term": "Síncope",
+    "aliases": [
+      "síncope",
+      "desmayo",
+      "pérdida de conciencia",
+      "caída",
+      "hipotensión"
+    ],
+    "summary": "Pérdida transitoria de la conciencia por disminución súbita del flujo sanguíneo cerebral. Generalmente breve y seguida de recuperación espontánea.",
+    "key_points": [
+      "Se produce por caída brusca de la presión arterial sistémica.",
+      "Factores precipitantes: ortostática, deshidratación, hipoglucemia, fármacos, enfermedad cardíaca.",
+      "El paciente debe permanecer en decúbito supino 10‑15 min para restablecer perfusión.",
+      "Evaluar causa subyacente para evitar recurrencias y complicaciones."
+    ],
+    "sections": {
+      "pathophysiology": [
+        "Disminución súbita del retorno venoso → caída del gasto cardíaco.",
+        "Reducción del gasto cardíaco → caída de la presión arterial sistémica.",
+        "Hipoperfusión cerebral < 60 mmHg de presión de perfusión → pérdida de conciencia."
+      ],
+      "risk_factors": [
+        "Hipotensión ortostática (levantarse rápido).",
+        "Deshidratación o calor excesivo.",
+        "Hipoglucemia, ayuno prolongado.",
+        "Uso de antihipertensivos, diuréticos o vasodilatadores.",
+        "Enfermedades cardíacas (arritmias, insuficiencia)."
+      ],
+      "signs_symptoms": [
+        "Mareos, visión en túnel o “blanco”.",
+        "Palidez, piel fría y húmeda.",
+        "Náuseas, sudoración.",
+        "Pérdida breve de tono muscular y caída."
+      ],
+      "diagnostics": [
+        "Presión arterial y pulso en posición supina y de pie.",
+        "Glucosa capilar: < 70 mg/dL sugiere hipoglucemia.",
+        "ECG: descartar arritmias o bloqueos.",
+        "Prueba de mesa basculante o tilt‑test si se sospecha ortostática."
+      ],
+      "treatment": [
+        "Colocar al paciente en decúbito supino con piernas elevadas.",
+        "Oxígeno suplementario si hay hipoxia.",
+        "Reposición de líquidos por vía oral o IV (solución salina isotónica).",
+        "Corregir hipoglucemia con glucosa 50 % IV o gel de glucosa.",
+        "Medicamentos según causa: fludrocortisona o midodrina para hipotensión ortostática crónica."
+      ],
+      "complications": [
+        "Traumatismo por caída (fracturas, contusiones).",
+        "Arritmias cardíacas subyacentes no diagnosticadas.",
+        "Deshidratación prolongada o desequilibrio electrolítico."
+      ],
+      "nursing_care": [
+        "Evaluar nivel de conciencia y vía aérea inmediatamente.",
+        "Monitorizar presión arterial, frecuencia cardíaca y saturación O₂ cada 5‑15 min.",
+        "Mantener al paciente en posición supina con elevación de piernas.",
+        "Registrar factores precipitantes y duración del episodio.",
+        "Preparar equipo de reanimación si el síncope persiste > 2 min."
+      ],
+      "patient_teaching": [
+        "Levantarse despacio; sentarse 1‑2 min antes de ponerse de pie.",
+        "Beber al menos 2 L de agua al día y evitar ambientes calurosos.",
+        "Comer alimentos ricos en carbohidratos y hierro para prevenir hipoglucemia y anemia.",
+        "Tomar los medicamentos antihipertensivos según indicación y no suspender sin consultar.",
+        "Buscar atención médica si ocurre más de una vez o si hay dolor torácico, palpitaciones o pérdida prolongada de conciencia."
+      ]
+    },
+    "care_plans": [
+      {
+        "diagnosis": "Riesgo de perfusión tisular cerebral ineficaz",
+        "type": "risk",
+        "related_to": [
+          "hipotensión ortostática",
+          "deshidratación",
+          "hipoglucemia",
+          "medicamentos vasodilatadores"
+        ],
+        "evidenced_by": [],
+        "outcomes": [
+          "Perfusión cerebral: mantener presión arterial sistólica ≥ 100 mmHg en posición de pie",
+          "Conciencia: permanecer alerta y orientado durante 24 h"
+        ],
+        "interventions": [
+          {
+            "action": "Colocar al paciente en decúbito supino con piernas elevadas al iniciar el episodio.",
+            "rationale": "Facilita el retorno venoso y aumenta la presión arterial cerebral."
+          },
+          {
+            "action": "Monitorizar presión arterial y frecuencia cardíaca cada 5 min hasta estabilización.",
+            "rationale": "Detecta persistencia de hipotensión que compromete la perfusión cerebral."
+          },
+          {
+            "action": "Administrar líquidos por vía oral o IV según indicación.",
+            "rationale": "Corrige la hipovolemia y mejora el gasto cardíaco."
+          },
+          {
+            "action": "Evaluar glucosa capilar y tratar hipoglucemia si < 70 mg/dL.",
+            "rationale": "La glucosa es la principal fuente de energía cerebral."
+          },
+          {
+            "action": "Educar al paciente sobre cambios posturales lentos y hidratación adecuada.",
+            "rationale": "Previene futuros episodios de disminución de perfusión cerebral."
+          }
+        ]
+      },
+      {
+        "diagnosis": "Riesgo de lesión",
+        "type": "risk",
+        "related_to": [
+          "pérdida de conciencia",
+          "caídas al desmayarse",
+          "entorno sin protección"
+        ],
+        "evidenced_by": [],
+        "outcomes": [
+          "Seguridad: sin lesiones relacionadas a caídas durante la hospitalización",
+          "Integridad cutánea: piel intacta al alta"
+        ],
+        "interventions": [
+          {
+            "action": "Mantener al paciente en posición supina y asegurar zona libre de objetos peligrosos.",
+            "rationale": "Reduce el riesgo de traumatismo durante el episodio."
+          },
+          {
+            "action": "Colocar barandilla de cama y usar almohada de seguridad si el paciente está inconsciente.",
+            "rationale": "Previene caídas accidentales al despertar."
+          },
+          {
+            "action": "Evaluar y documentar cualquier lesión física después del síncope.",
+            "rationale": "Facilita el manejo y seguimiento de posibles traumatismos."
+          },
+          {
+            "action": "Instruir al paciente y familiares sobre la necesidad de asistencia al levantarse.",
+            "rationale": "Disminuye la probabilidad de caídas al evitar movimientos bruscos sin apoyo."
+          },
+          {
+            "action": "Revisar y ajustar medicamentos que puedan contribuir a hipotensión o mareos.",
+            "rationale": "Minimiza factores farmacológicos que aumentan el riesgo de caída."
+          }
+        ]
+      }
+    ]
+  },
+  "en": {
+    "term": "Syncope",
+    "aliases": [
+      "syncope",
+      "fainting",
+      "loss of consciousness",
+      "fall",
+      "orthostatic hypotension"
+    ],
+    "summary": "Transient loss of consciousness due to sudden decrease in cerebral blood flow. Usually brief and followed by spontaneous recovery.",
+    "key_points": [
+      "Occurs from abrupt drop in systolic arterial pressure.",
+      "Precipitating factors: orthostatic, dehydration, hypoglycemia, medications, cardiac disease.",
+      "Patient should remain supine 10‑15 min to restore perfusion.",
+      "Evaluate underlying cause to prevent recurrences and complications."
+    ],
+    "sections": {
+      "pathophysiology": [
+        "Sudden decrease in venous return → drop in cardiac output.",
+        "Reduced cardiac output → drop in systolic arterial pressure.",
+        "Cerebral hypoperfusion < 60 mmHg perfusion pressure → loss of consciousness."
+      ],
+      "risk_factors": [
+        "Orthostatic hypotension (standing up quickly).",
+        "Dehydration or excessive heat.",
+        "Hypoglycemia, prolonged fasting.",
+        "Use of antihypertensives, diuretics or vasodilators.",
+        "Cardiac diseases (arrhythmias, heart failure)."
+      ],
+      "signs_symptoms": [
+        "Dizziness, tunnel vision or “blank”.",
+        "Pallor, cold and moist skin.",
+        "Nausea, sweating.",
+        "Brief loss of muscle tone and fall."
+      ],
+      "diagnostics": [
+        "Blood pressure and pulse supine and standing.",
+        "Capillary glucose: < 70 mg/dL suggests hypoglycemia.",
+        "ECG: rule out arrhythmias or blocks.",
+        "Tilt‑test if orthostatic suspected."
+      ],
+      "treatment": [
+        "Place patient supine with legs elevated.",
+        "Supplemental oxygen if hypoxia.",
+        "Replace fluids orally or IV (normal saline).",
+        "Correct hypoglycemia with 50 % IV glucose or glucose gel.",
+        "Medications per cause: fludrocortisone or midodrine for chronic orthostatic hypotension."
+      ],
+      "complications": [
+        "Trauma from fall (fractures, contusions).",
+        "Undiagnosed underlying cardiac arrhythmias.",
+        "Prolonged dehydration or electrolyte imbalance."
+      ],
+      "nursing_care": [
+        "Assess level of consciousness and airway immediately.",
+        "Monitor blood pressure, heart rate, and O₂ saturation every 5‑15 min.",
+        "Keep patient supine with legs elevated.",
+        "Document precipitating factors and episode duration.",
+        "Prepare resuscitation equipment if syncope persists > 2 min."
+      ],
+      "patient_teaching": [
+        "Stand slowly; sit 1‑2 min before standing.",
+        "Drink at least 2 L water daily and avoid hot environments.",
+        "Eat carbohydrate‑rich and iron‑rich foods to prevent hypoglycemia and anemia.",
+        "Take antihypertensive medications as prescribed and do not discontinue without consulting.",
+        "Seek medical attention if it occurs more than once or if chest pain, palpitations, or prolonged loss of consciousness occurs."
+      ]
+    },
+    "care_plans": [
+      {
+        "diagnosis": "Risk for ineffective cerebral tissue perfusion",
+        "type": "risk",
+        "related_to": [
+          "orthostatic hypotension",
+          "dehydration",
+          "hypoglycemia",
+          "vasodilator medications"
+        ],
+        "evidenced_by": [],
+        "outcomes": [
+          "Cerebral perfusion: maintain systolic blood pressure ≥ 100 mmHg standing",
+          "Consciousness: remain alert and oriented for 24 h"
+        ],
+        "interventions": [
+          {
+            "action": "Place patient supine with legs elevated at episode onset.",
+            "rationale": "Facilitates venous return and increases cerebral arterial pressure."
+          },
+          {
+            "action": "Monitor blood pressure and heart rate every 5 min until stabilization.",
+            "rationale": "Detects persistent hypotension that compromises cerebral perfusion."
+          },
+          {
+            "action": "Administer fluids orally or IV as indicated.",
+            "rationale": "Corrects hypovolemia and improves cardiac output."
+          },
+          {
+            "action": "Check capillary glucose and treat hypoglycemia if < 70 mg/dL.",
+            "rationale": "Glucose is the primary energy source for the brain."
+          },
+          {
+            "action": "Educate patient on slow postural changes and adequate hydration.",
+            "rationale": "Prevents future episodes of decreased cerebral perfusion."
+          }
+        ]
+      },
+      {
+        "diagnosis": "Risk for injury",
+        "type": "risk",
+        "related_to": [
+          "loss of consciousness",
+          "falls during fainting",
+          "unprotected environment"
+        ],
+        "evidenced_by": [],
+        "outcomes": [
+          "Safety: no fall‑related injuries during hospitalization",
+          "Skin integrity: intact skin at discharge"
+        ],
+        "interventions": [
+          {
+            "action": "Keep patient supine and ensure area free of hazardous objects.",
+            "rationale": "Reduces risk of trauma during episode."
+          },
+          {
+            "action": "Place bed rail and use safety pillow if patient is unconscious.",
+            "rationale": "Prevents accidental falls upon awakening."
+          },
+          {
+            "action": "Assess and document any physical injury after syncope.",
+            "rationale": "Facilitates management and follow‑up of potential trauma."
+          },
+          {
+            "action": "Instruct patient and family on need for assistance when standing.",
+            "rationale": "Reduces likelihood of falls by avoiding abrupt movements without support."
+          },
+          {
+            "action": "Review and adjust medications that may contribute to hypotension or dizziness.",
+            "rationale": "Minimizes pharmacologic factors that increase fall risk."
+          }
+        ]
+      }
+    ]
+  },
+  "related": [
+    "orthostatic-hypotension",
+    "dehydration",
+    "cardiac-arrhythmia"
+  ],
+  "sources": [
+    {
+      "name": "MedlinePlus: Fainting",
+      "publisher": "National Library of Medicine",
+      "url": "https://medlineplus.gov/fainting.html",
+      "lang": "en"
+    },
+    {
+      "name": "Maternal-Newborn Nursing: Common Discomforts of Pregnancy",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/maternal-newborn-nursing/pages/10-3-common-discomforts-of-pregnancy",
+      "lang": "en",
+      "license": {
+        "name": "CC BY-NC-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+      }
+    }
+  ],
+  "ai_drafted": true,
+  "verified": false,
+  "updated": "2026-12-28"
+}

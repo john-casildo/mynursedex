@@ -1,0 +1,332 @@
+{
+  "id": "solvent-toxicity",
+  "category": "conditions",
+  "areas": [],
+  "es": {
+    "term": "Toxicidad por solventes",
+    "aliases": [
+      "toxicidad solvente",
+      "exposición solventes",
+      "intoxicación química",
+      "solventes industriales",
+      "exposición química"
+    ],
+    "summary": "Daño sistémico causado por la absorción de solventes orgánicos a través de inhalación, piel o ingestión. Afecta principalmente hígado, riñón y sistema nervioso.",
+    "key_points": [
+      "Los solventes atraviesan membranas celulares y pueden producir daño hepático y renal.",
+      "Los síntomas pueden ser agudos (cefalea, náuseas) o crónicos (nefropatía, hepatopatía).",
+      "El diagnóstico se basa en historia de exposición y pruebas de función hepática y renal.",
+      "El manejo incluye eliminación de la fuente, soporte vital y monitoreo de órganos afectados."
+    ],
+    "sections": {
+      "pathophysiology": [
+        "Los solventes lipofílicos se difunden rápidamente a través de membranas celulares.",
+        "Se metabolizan en el hígado mediante enzimas del citocromo P450, generando metabolitos reactivos.",
+        "Los metabolitos pueden causar peroxidación de lípidos y daño a proteínas, provocando necrosis hepática y tubular renal.",
+        "La exposición prolongada produce acumulación en tejido adiposo y daño neuronal."
+      ],
+      "risk_factors": [
+        "Trabajo en industrias químicas sin equipo de protección personal.",
+        "Ambientes mal ventilados o uso doméstico de disolventes (pintura, limpiadores).",
+        "Enfermedad hepática o renal preexistente que reduce la capacidad de metabolizar y excretar.",
+        "Edad avanzada con disminución de función hepática y renal."
+      ],
+      "signs_symptoms": [
+        "Cefalea, mareos, náuseas y vómitos.",
+        "Irritación ocular y cutánea, erupción o dermatitis de contacto.",
+        "Alteraciones neurológicas: temblores, confusión, ataxia.",
+        "Ictericia, dolor epigástrico (daño hepático).",
+        "Disminución de la diuresis, edema (nefrotoxicidad)."
+      ],
+      "diagnostics": [
+        "Hemograma completo: posible leucopenia por mielosupresión.",
+        "Pruebas de función hepática: ALT, AST, bilirrubina ↑.",
+        "Perfil renal: creatinina y BUN ↑, electrólitos alterados.",
+        "Análisis de orina: proteinuria, cilindros granulosos.",
+        "Estudios de imagen (ecografía hepática/renal) si se sospecha daño estructural."
+      ],
+      "treatment": [
+        "Retirar al paciente del ambiente contaminado y asegurar ventilación adecuada.",
+        "Administrar fluidos intravenosos isotónicos para mantener perfusión renal.",
+        "Monitorizar LFTs y creatinina; considerar N‑acetilcisteína si el solvente es acetona o similar.",
+        "Uso de diuréticos como furosemida para favorecer la eliminación renal cuando hay retención de líquidos.",
+        "Manejo sintomático: antieméticos, analgésicos, oxígeno si hay compromiso respiratorio."
+      ],
+      "complications": [
+        "Insuficiencia renal aguda o crónica.",
+        "Hepatitis tóxica y necrosis hepática.",
+        "Neurotoxicidad: neuropatía periférica, encefalopatía.",
+        "Dermatitis crónica o quemaduras químicas.",
+        "Alteraciones hematológicas: anemia aplásica o leucopenia."
+      ],
+      "nursing_care": [
+        "Evaluar historia de exposición, tiempo y tipo de solvente.",
+        "Monitorear signos vitales cada hora y observar cambios neurológicos.",
+        "Controlar salida de orina y registrar volumen y características.",
+        "Observar piel y mucosas en busca de irritación o lesiones.",
+        "Mantener vía aérea permeable; administrar oxígeno si hay dificultad respiratoria.",
+        "Registrar y reportar resultados de LFTs, creatinina y electrolitos."
+      ],
+      "patient_teaching": [
+        "Usar siempre equipo de protección personal (guantes, mascarilla, gafas).",
+        "Trabajar en áreas bien ventiladas; abrir ventanas o usar extractores.",
+        "No almacenar solventes cerca de alimentos o áreas de descanso.",
+        "Reportar inmediatamente síntomas como dolor de cabeza, náuseas o irritación cutánea.",
+        "Realizar chequeos médicos periódicos si la exposición es crónica."
+      ]
+    },
+    "care_plans": [
+      {
+        "diagnosis": "Riesgo de lesión",
+        "type": "risk",
+        "related_to": [
+          "exposición a solventes orgánicos",
+          "uso sin protección",
+          "ambiente mal ventilado"
+        ],
+        "evidenced_by": [],
+        "outcomes": [
+          "Seguridad del paciente: sin lesiones cutáneas o respiratorias relacionadas con exposición",
+          "Integridad cutánea: piel intacta durante la hospitalización"
+        ],
+        "interventions": [
+          {
+            "action": "Evaluar y documentar la fuente y duración de exposición al solvente.",
+            "rationale": "Identificar la causa permite intervenir rápidamente y prevenir mayor daño."
+          },
+          {
+            "action": "Asegurar ventilación adecuada del área y uso de equipo de protección personal.",
+            "rationale": "Reduce la inhalación continua del agente tóxico."
+          },
+          {
+            "action": "Monitorear signos vitales y estado neurológico cada hora.",
+            "rationale": "Detecta deterioro temprano que requiera intervención inmediata."
+          },
+          {
+            "action": "Inspeccionar piel y mucosas cada turno para detectar irritación o quemaduras.",
+            "rationale": "Permite tratamiento precoz y evita progresión de lesiones."
+          },
+          {
+            "action": "Educar al paciente y familia sobre medidas de prevención en el hogar y trabajo.",
+            "rationale": "Fomenta la autogestión y reduce futuras exposiciones."
+          }
+        ]
+      },
+      {
+        "diagnosis": "Riesgo de desequilibrio electrolítico",
+        "type": "risk",
+        "related_to": [
+          "nefrotoxicidad por solventes",
+          "pérdida renal",
+          "hipervolemia potencial"
+        ],
+        "evidenced_by": [],
+        "outcomes": [
+          "Equilibrio electrolítico: Na+ 135‑145 mEq/L y K+ 3.5‑5.0 mEq/L",
+          "Función renal: creatinina ≤ 1.2 mg/dL"
+        ],
+        "interventions": [
+          {
+            "action": "Obtener y registrar resultados de electrolitos y creatinina cada 12 horas.",
+            "rationale": "Permite detectar alteraciones tempranas y ajustar el plan de cuidados."
+          },
+          {
+            "action": "Administrar fluidos IV isotónicos según prescripción y monitorear balance hídrico.",
+            "rationale": "Mantiene perfusión renal y ayuda a corregir desequilibrios de volumen."
+          },
+          {
+            "action": "Evaluar ingesta y salida de líquidos, reportando cualquier oliguria.",
+            "rationale": "Identifica deterioro renal antes de que se produzcan complicaciones graves."
+          },
+          {
+            "action": "Colaborar con el médico para ajustar o suspender medicamentos nefrotóxicos.",
+            "rationale": "Reduce la carga renal y previene empeoramiento del desequilibrio."
+          },
+          {
+            "action": "Educar al paciente sobre la importancia de la hidratación adecuada y evitar automedicación.",
+            "rationale": "Promueve la prevención de alteraciones electrolíticas fuera del entorno hospitalario."
+          }
+        ]
+      }
+    ]
+  },
+  "en": {
+    "term": "Solvent toxicity",
+    "aliases": [
+      "solvent toxicity",
+      "chemical exposure",
+      "chemical intoxication",
+      "industrial solvents"
+    ],
+    "summary": "Systemic damage caused by absorption of organic solvents through inhalation, skin, or ingestion. Primarily affects the liver, kidney, and nervous system.",
+    "key_points": [
+      "Solvents cross cell membranes and can cause liver and kidney damage.",
+      "Symptoms may be acute (headache, nausea) or chronic (nephropathy, hepatopathy).",
+      "Diagnosis is based on exposure history and liver and kidney function tests.",
+      "Management includes source removal, supportive care, and monitoring of affected organs."
+    ],
+    "sections": {
+      "pathophysiology": [
+        "Lipophilic solvents rapidly diffuse across cell membranes.",
+        "They are metabolized in the liver by cytochrome P450 enzymes, producing reactive metabolites.",
+        "Metabolites can cause lipid peroxidation and protein damage, leading to hepatic necrosis and tubular renal injury.",
+        "Prolonged exposure results in accumulation in adipose tissue and neuronal damage."
+      ],
+      "risk_factors": [
+        "Work in chemical industries without personal protective equipment.",
+        "Poorly ventilated environments or domestic use of solvents (paint, cleaners).",
+        "Preexisting liver or kidney disease that reduces the ability to metabolize and excrete.",
+        "Advanced age with decreased hepatic and renal function."
+      ],
+      "signs_symptoms": [
+        "Headache, dizziness, nausea, and vomiting.",
+        "Eye and skin irritation, rash or contact dermatitis.",
+        "Neurologic changes: tremors, confusion, ataxia.",
+        "Jaundice, epigastric pain (liver injury).",
+        "Reduced urine output, edema (nephrotoxicity)."
+      ],
+      "diagnostics": [
+        "Complete blood count: possible leukopenia from myelosuppression.",
+        "Liver function tests: ALT, AST, bilirubin ↑.",
+        "Renal profile: creatinine and BUN ↑, altered electrolytes.",
+        "Urinalysis: proteinuria, granular casts.",
+        "Imaging studies (ultrasound of liver/kidney) if structural damage is suspected."
+      ],
+      "treatment": [
+        "Remove the patient from the contaminated environment and ensure adequate ventilation.",
+        "Administer isotonic intravenous fluids to maintain renal perfusion.",
+        "Monitor LFTs and creatinine; consider N‑acetylcysteine if the solvent is acetone or similar.",
+        "Use diuretics such as furosemide to promote renal elimination when fluid retention occurs.",
+        "Symptomatic management: antiemetics, analgesics, oxygen if respiratory compromise is present."
+      ],
+      "complications": [
+        "Acute or chronic renal failure.",
+        "Toxic hepatitis and hepatic necrosis.",
+        "Neurotoxicity: peripheral neuropathy, encephalopathy.",
+        "Chronic dermatitis or chemical burns.",
+        "Hematologic changes: aplastic anemia or leukopenia."
+      ],
+      "nursing_care": [
+        "Assess exposure history, duration, and type of solvent.",
+        "Monitor vital signs hourly and observe for neurological changes.",
+        "Track urine output and record volume and characteristics.",
+        "Inspect skin and mucous membranes for irritation or lesions.",
+        "Maintain airway patency; administer oxygen if respiratory difficulty occurs.",
+        "Document and report LFTs, creatinine, and electrolyte results."
+      ],
+      "patient_teaching": [
+        "Always use personal protective equipment (gloves, mask, goggles).",
+        "Work in well-ventilated areas; open windows or use exhaust fans.",
+        "Do not store solvents near food or rest areas.",
+        "Report symptoms immediately such as headache, nausea, or skin irritation.",
+        "Undergo periodic medical check-ups if exposure is chronic."
+      ]
+    },
+    "care_plans": [
+      {
+        "diagnosis": "Risk for injury",
+        "type": "risk",
+        "related_to": [
+          "exposure to organic solvents",
+          "unprotected use",
+          "poorly ventilated environment"
+        ],
+        "evidenced_by": [],
+        "outcomes": [
+          "Patient safety: no skin or respiratory injuries related to exposure",
+          "Skin integrity: intact skin during hospitalization"
+        ],
+        "interventions": [
+          {
+            "action": "Assess and document the source and duration of solvent exposure.",
+            "rationale": "Identifying the cause allows rapid intervention and prevention of further damage."
+          },
+          {
+            "action": "Ensure adequate ventilation of the area and use of personal protective equipment.",
+            "rationale": "Reduces continuous inhalation of the toxic agent."
+          },
+          {
+            "action": "Monitor vital signs and neurological status hourly.",
+            "rationale": "Detects early deterioration requiring immediate intervention."
+          },
+          {
+            "action": "Inspect skin and mucous membranes each shift for irritation or burns.",
+            "rationale": "Allows early treatment and prevents progression of lesions."
+          },
+          {
+            "action": "Educate the patient and family about prevention measures at home and work.",
+            "rationale": "Promotes self-management and reduces future exposures."
+          }
+        ]
+      },
+      {
+        "diagnosis": "Risk for electrolyte imbalance",
+        "type": "risk",
+        "related_to": [
+          "solvent-induced nephrotoxicity",
+          "renal loss",
+          "potential hypervolemia"
+        ],
+        "evidenced_by": [],
+        "outcomes": [
+          "Electrolyte balance: Na+ 135‑145 mEq/L and K+ 3.5‑5.0 mEq/L",
+          "Renal function: creatinine ≤ 1.2 mg/dL"
+        ],
+        "interventions": [
+          {
+            "action": "Obtain and record electrolyte and creatinine results every 12 hours.",
+            "rationale": "Allows early detection of changes and adjustment of the care plan."
+          },
+          {
+            "action": "Administer isotonic IV fluids per prescription and monitor fluid balance.",
+            "rationale": "Maintains renal perfusion and helps correct volume imbalances."
+          },
+          {
+            "action": "Assess fluid intake and output, reporting any oliguria.",
+            "rationale": "Identifies renal deterioration before serious complications occur."
+          },
+          {
+            "action": "Collaborate with the physician to adjust or discontinue nephrotoxic medications.",
+            "rationale": "Reduces renal load and prevents worsening of the imbalance."
+          },
+          {
+            "action": "Educate the patient on the importance of adequate hydration and avoiding self-medication.",
+            "rationale": "Promotes prevention of electrolyte disturbances outside the hospital setting."
+          }
+        ]
+      }
+    ]
+  },
+  "related": [
+    "nephrotoxicity",
+    "hepatotoxicity",
+    "neurotoxicity",
+    "occupational-exposure",
+    "chemical-poisoning"
+  ],
+  "sources": [
+    {
+      "name": "Pharmacology for Nurses: Chemotherapeutic Drugs",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/pharmacology/pages/8-2-chemotherapeutic-drugs",
+      "lang": "en",
+      "license": {
+        "name": "CC BY-NC-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+      }
+    },
+    {
+      "name": "Pharmacology for Nurses: Pharmacokinetics and Pharmacodynamics",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/pharmacology/pages/2-2-pharmacokinetics-and-pharmacodynamics",
+      "lang": "en",
+      "license": {
+        "name": "CC BY-NC-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+      }
+    }
+  ],
+  "ai_drafted": true,
+  "verified": false,
+  "updated": "2026-12-28"
+}

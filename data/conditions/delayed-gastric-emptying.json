@@ -1,0 +1,447 @@
+{
+  "id": "delayed-gastric-emptying",
+  "category": "conditions",
+  "areas": [],
+  "es": {
+    "term": "Retraso del vaciado gástrico (gastroparesia)",
+    "aliases": [
+      "gastroparesia",
+      "vaciamiento gástrico lento",
+      "retraso vaciado estomago",
+      "emptying retardado"
+    ],
+    "summary": "Disminución de la motilidad del estómago que retrasa el paso del contenido al intestino delgado.",
+    "key_points": [
+      "Causa síntomas de náuseas, vómitos y saciedad precoz.",
+      "Diagnóstico se confirma con prueba de vaciamiento gástrico o ecografía.",
+      "Tratamiento incluye modificiaciones dietéticas y fármacos procinéticos.",
+      "Complicaciones principales: malnutrición y riesgo de aspiración."
+    ],
+    "sections": {
+      "pathophysiology": [
+        "Daño o disfunción de las células intersticiales de Cajal reduce la contracción gástrica.",
+        "Disminuye la actividad del nervio vago y la liberación de acetilcolina.",
+        "El contenido gástrico permanece más tiempo, favoreciendo la fermentación y la irritación."
+      ],
+      "risk_factors": [
+        "Diabetes mellitus de larga duración.",
+        "Cirugías vagales o gástricas.",
+        "Uso crónico de opiáceos o anticolinérgicos.",
+        "Trastornos neurológicos (Parkinson, esclerosis múltiple)."
+      ],
+      "signs_symptoms": [
+        "Náuseas y vómitos de alimentos ingeridos.",
+        "Sensación de plenitud precoz y saciedad después de pocos gramos.",
+        "Distensión abdominal y eructos frecuentes.",
+        "Pérdida de peso >5% en 3‑6 meses."
+      ],
+      "diagnostics": [
+        "Prueba de vaciamiento gástrico con radionúclidos: tiempo > 120 min indica retraso.",
+        "Ecografía abdominal: contenido gástrico persistente después de 2‑3 h.",
+        "Laboratorio: glucosa en ayunas, albúmina y electrolitos (Na+, K+ en mEq/L)."
+      ],
+      "treatment": [
+        "Fármacos procinéticos: metoclopramida, domperidona, eritromicina (dosis subantimicrobiana).",
+        "Antieméticos: ondansetrón si hay vómitos persistentes.",
+        "Modificaciones dietéticas: comidas pequeñas cada 2‑3 h, bajo contenido de grasa y fibra.",
+        "Control de glucosa en diabéticos para mejorar la motilidad."
+      ],
+      "complications": [
+        "Malnutrición e insuficiencia de vitaminas.",
+        "Desequilibrio electrolítico (hipopotasemia por vómitos).",
+        "Riesgo de aspiración pulmonar y neumonía.",
+        "Hipoglucemia por ingesta calórica insuficiente."
+      ],
+      "nursing_care": [
+        "Evaluar peso, ingesta calórica (kcal/día) y signos de deshidratación.",
+        "Monitorear glucosa (mg/dL) y electrolitos (mEq/L) cada 24‑48 h.",
+        "Registrar volumen de vómitos y salida urinaria; mantener I/O balanceado.",
+        "Posicionar al paciente en semi-Fowler (30‑45°) durante y después de las comidas.",
+        "Administrar procinéticos según prescripción y observar efectos adversos."
+      ],
+      "patient_teaching": [
+        "Consumir comidas pequeñas, bajas en grasa y fibra; masticar bien.",
+        "Evitar acostarse durante al menos 30 min después de comer.",
+        "Reportar vómitos persistentes o pérdida de peso rápida.",
+        "Seguir la pauta de medicamentos y acudir a controles de laboratorio."
+      ]
+    },
+    "care_plans": [
+      {
+        "diagnosis": "Riesgo de aspiración",
+        "type": "risk",
+        "related_to": [
+          "reflujo gastroesofágico",
+          "vómitos crónicos",
+          "disminución de la motilidad gástrica"
+        ],
+        "evidenced_by": [],
+        "outcomes": [
+          "NOC: Evitar aspiración: No se observará evidencia de tos durante la alimentación.",
+          "NOC: Integridad de vías respiratorias: Ausencia de infiltrados en radiografía de tórax."
+        ],
+        "interventions": [
+          {
+            "action": "Colocar al paciente en posición semi-Fowler antes, durante y después de la alimentación.",
+            "rationale": "Reduce el riesgo de reflujo y aspiración de contenido gástrico."
+          },
+          {
+            "action": "Verificar la tolerancia a la alimentación antes de iniciar cada comida.",
+            "rationale": "Permite detectar signos tempranos de aspiración o intolerancia."
+          },
+          {
+            "action": "Administrar medicamentos procinéticos según orden médica.",
+            "rationale": "Mejora el vaciamiento y disminuye la cantidad de contenido gástrico disponible para aspirar."
+          },
+          {
+            "action": "Enseñar al paciente y familia técnicas de alimentación segura (pequeñas porciones, masticar bien).",
+            "rationale": "Facilita el paso del alimento y reduce el riesgo de regurgitación."
+          }
+        ]
+      },
+      {
+        "diagnosis": "Desequilibrio nutricional: inferior a las necesidades corporales",
+        "type": "actual",
+        "related_to": [
+          "pérdida de apetito",
+          "náuseas y vómitos frecuentes",
+          "ingesta calórica <1500 kcal/día"
+        ],
+        "evidenced_by": [
+          "peso corporal <5% de su peso habitual",
+          "albúmina sérica <3.5 g/dL",
+          "déficit de energía reportado"
+        ],
+        "outcomes": [
+          "NOC: Estado nutricional: Ganancia de al menos 0.5 kg en 2 semanas.",
+          "NOC: Ingesta calórica: Alcanzar ≥1500 kcal/día en 5 días."
+        ],
+        "interventions": [
+          {
+            "action": "Planificar dietas de alta densidad calórica y baja en fibra.",
+            "rationale": "Proporciona energía suficiente sin empeorar la distensión."
+          },
+          {
+            "action": "Monitorear peso y registro de ingesta cada 24 h.",
+            "rationale": "Detecta tendencias de pérdida o ganancia de peso rápidamente."
+          },
+          {
+            "action": "Evaluar y registrar niveles de albúmina y electrolitos cada 48 h.",
+            "rationale": "Identifica déficit nutricional y desequilibrios asociados."
+          },
+          {
+            "action": "Coordinar con nutricionista para suplementos orales o enterales si es necesario.",
+            "rationale": "Asegura aporte adecuado de macro y micronutrientes."
+          },
+          {
+            "action": "Educar al paciente sobre la importancia de cumplir con el plan de comidas y tomar suplementos.",
+            "rationale": "Promueve la adherencia y mejora el estado nutricional."
+          }
+        ]
+      }
+    ]
+  },
+  "en": {
+    "term": "Delayed gastric emptying (gastroparesia)",
+    "aliases": [
+      "gastroparesia",
+      "slow gastric emptying",
+      "delayed stomach emptying",
+      "emptying retardado"
+    ],
+    "summary": "Reduced stomach motility that delays the passage of contents into the small intestine.",
+    "key_points": [
+      "Causes symptoms of nausea, vomiting, and early satiety.",
+      "Diagnosis is confirmed with gastric emptying study or ultrasound.",
+      "Treatment includes dietary modifications and prokinetic medications.",
+      "Major complications: malnutrition and aspiration risk."
+    ],
+    "sections": {
+      "pathophysiology": [
+        "Damage or dysfunction of interstitial cells of Cajal reduces gastric contraction.",
+        "Decreases vagal nerve activity and acetylcholine release.",
+        "Gastric contents remain longer, favoring fermentation and irritation."
+      ],
+      "risk_factors": [
+        "Long‑duration diabetes mellitus.",
+        "Vagal or gastric surgeries.",
+        "Chronic use of opioids or anticholinergics.",
+        "Neurologic disorders (Parkinson's, multiple sclerosis)."
+      ],
+      "signs_symptoms": [
+        "Nausea and vomiting of ingested foods.",
+        "Early fullness and satiety after few grams.",
+        "Abdominal distension and frequent belching.",
+        "Weight loss >5% in 3‑6 months."
+      ],
+      "diagnostics": [
+        "Gastric emptying study with radionuclides: time >120 min indicates delay.",
+        "Abdominal ultrasound: persistent gastric content after 2‑3 h.",
+        "Laboratory: fasting glucose, albumin, and electrolytes (Na+, K+ in mEq/L)."
+      ],
+      "treatment": [
+        "Prokinetic drugs: metoclopramide, domperidone, sub‑antimicrobial dose erythromycin.",
+        "Antiemetics: ondansetron if persistent vomiting.",
+        "Dietary modifications: small meals every 2‑3 h, low fat and fiber.",
+        "Control glucose in diabetics to improve motility."
+      ],
+      "complications": [
+        "Malnutrition and vitamin deficiency.",
+        "Electrolyte imbalance (hypokalemia from vomiting).",
+        "Risk of pulmonary aspiration and pneumonia.",
+        "Hypoglycemia from insufficient caloric intake."
+      ],
+      "nursing_care": [
+        "Assess weight, caloric intake (kcal/day), and signs of dehydration.",
+        "Monitor glucose (mg/dL) and electrolytes (mEq/L) every 24‑48 h.",
+        "Record volume of vomiting and urine output; maintain balanced I/O.",
+        "Position patient in semi‑Fowler (30‑45°) during and after meals.",
+        "Administer prokinetics per order and monitor for adverse effects."
+      ],
+      "patient_teaching": [
+        "Consume small, low‑fat, low‑fiber meals; chew well.",
+        "Avoid lying down for at least 30 min after eating.",
+        "Report persistent vomiting or rapid weight loss.",
+        "Follow medication schedule and attend lab follow‑ups."
+      ]
+    },
+    "care_plans": [
+      {
+        "diagnosis": "Risk for aspiration",
+        "type": "risk",
+        "related_to": [
+          "gastroesophageal reflux",
+          "chronic vomiting",
+          "decreased gastric motility"
+        ],
+        "evidenced_by": [],
+        "outcomes": [
+          "NOC: Avoid aspiration: No evidence of coughing during feeding.",
+          "NOC: Airway integrity: No infiltrates on chest X‑ray."
+        ],
+        "interventions": [
+          {
+            "action": "Place patient in semi‑Fowler position before, during, and after feeding.",
+            "rationale": "Reduces risk of reflux and gastric content aspiration."
+          },
+          {
+            "action": "Verify tolerance to feeding before each meal.",
+            "rationale": "Allows early detection of aspiration or intolerance signs."
+          },
+          {
+            "action": "Administer prokinetic medications as ordered.",
+            "rationale": "Improves emptying and reduces gastric content available for aspiration."
+          },
+          {
+            "action": "Teach patient and family safe feeding techniques (small portions, thorough chewing).",
+            "rationale": "Facilitates food passage and reduces regurgitation risk."
+          }
+        ]
+      },
+      {
+        "diagnosis": "Imbalanced nutrition: less than body requirements",
+        "type": "actual",
+        "related_to": [
+          "loss of appetite",
+          "frequent nausea and vomiting",
+          "caloric intake <1500 kcal/day"
+        ],
+        "evidenced_by": [
+          "body weight <5% of usual weight",
+          "serum albumin <3.5 g/dL",
+          "reported energy deficit"
+        ],
+        "outcomes": [
+          "NOC: Nutritional status: Gain at least 0.5 kg in 2 weeks.",
+          "NOC: Caloric intake: Reach ≥1500 kcal/day in 5 days."
+        ],
+        "interventions": [
+          {
+            "action": "Plan high‑calorie, low‑fiber diets.",
+            "rationale": "Provides sufficient energy without worsening distension."
+          },
+          {
+            "action": "Monitor weight and intake record every 24 h.",
+            "rationale": "Detects rapid weight loss or gain trends."
+          },
+          {
+            "action": "Assess and record albumin and electrolytes every 48 h.",
+            "rationale": "Identifies nutritional deficits and associated imbalances."
+          },
+          {
+            "action": "Coordinate with dietitian for oral or enteral supplements if needed.",
+            "rationale": "Ensures adequate macro and micronutrient intake."
+          },
+          {
+            "action": "Educate patient on importance of adhering to meal plan and taking supplements.",
+            "rationale": "Promotes compliance and improves nutritional status."
+          }
+        ]
+      }
+    ]
+  },
+  "related": [
+    "gastroparesis",
+    "diabetes-mellitus",
+    "aspiration-pneumonia",
+    "nutritional-deficiency",
+    "prokinetic-agents"
+  ],
+  "sources": [
+    {
+      "name": "MedlinePlus: Stomach Disorders",
+      "publisher": "National Library of Medicine",
+      "url": "https://medlineplus.gov/stomachdisorders.html",
+      "lang": "en"
+    },
+    {
+      "name": "Pharmacology for Nurses: Histamine Blockers and Proton-Pump Inhibitors",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/pharmacology/pages/31-2-histamine-blockers-and-proton-pump-inhibitors",
+      "lang": "en",
+      "license": {
+        "name": "CC BY-NC-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+      }
+    },
+    {
+      "name": "Pharmacology for Nurses: Pepsin Inhibitors and Prostaglandin Analogues",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/pharmacology/pages/31-3-pepsin-inhibitors-and-prostaglandin-analogues",
+      "lang": "en",
+      "license": {
+        "name": "CC BY-NC-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+      }
+    }
+  ],
+  "ai_drafted": true,
+  "verified": false,
+  "updated": "2026-12-28",
+  "factcheck": {
+    "checked": "2026-12-28",
+    "model": "qwen/qwen3.8-27b",
+    "counts": {
+      "supported": 3,
+      "not_found": 33,
+      "contradicted": 0,
+      "total": 36
+    },
+    "claims": {
+      "summary.0": {
+        "status": "not_found"
+      },
+      "key_points.0": {
+        "status": "not_found"
+      },
+      "key_points.1": {
+        "status": "not_found"
+      },
+      "key_points.2": {
+        "status": "not_found"
+      },
+      "key_points.3": {
+        "status": "not_found"
+      },
+      "sections.pathophysiology.0": {
+        "status": "not_found"
+      },
+      "sections.pathophysiology.1": {
+        "status": "not_found"
+      },
+      "sections.pathophysiology.2": {
+        "status": "not_found"
+      },
+      "sections.risk_factors.0": {
+        "status": "not_found"
+      },
+      "sections.risk_factors.1": {
+        "status": "not_found"
+      },
+      "sections.risk_factors.2": {
+        "status": "not_found"
+      },
+      "sections.risk_factors.3": {
+        "status": "not_found"
+      },
+      "sections.signs_symptoms.0": {
+        "status": "supported",
+        "quote": "Adverse Effects Diarrhea Abdominal pain Headache Nausea/vomiting Cough Back pain Dizziness Contra",
+        "source": 1
+      },
+      "sections.signs_symptoms.1": {
+        "status": "not_found"
+      },
+      "sections.signs_symptoms.2": {
+        "status": "not_found"
+      },
+      "sections.signs_symptoms.3": {
+        "status": "not_found"
+      },
+      "sections.diagnostics.0": {
+        "status": "not_found"
+      },
+      "sections.diagnostics.1": {
+        "status": "not_found"
+      },
+      "sections.diagnostics.2": {
+        "status": "not_found"
+      },
+      "sections.treatment.0": {
+        "status": "not_found"
+      },
+      "sections.treatment.1": {
+        "status": "not_found"
+      },
+      "sections.treatment.2": {
+        "status": "not_found"
+      },
+      "sections.treatment.3": {
+        "status": "not_found"
+      },
+      "sections.complications.0": {
+        "status": "not_found"
+      },
+      "sections.complications.1": {
+        "status": "not_found"
+      },
+      "sections.complications.2": {
+        "status": "supported",
+        "quote": "Famotidine is an effective prophylactic drug for stress ulcers and perioperative aspiration pneumonia.",
+        "source": 1
+      },
+      "sections.complications.3": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.0": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.1": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.2": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.3": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.4": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.0": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.1": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.2": {
+        "status": "supported",
+        "quote": "You should see a doctor if you have any of the following: Blood when you have a bowel movement Severe abdominal pain Heartburn not relieved by antacids Unintended weight loss Ongoing vomiting or diarrhea",
+        "source": 0
+      },
+      "sections.patient_teaching.3": {
+        "status": "not_found"
+      }
+    }
+  }
+}
