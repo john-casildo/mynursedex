@@ -1,0 +1,512 @@
+{
+  "id": "group-b-streptococcus",
+  "category": "conditions",
+  "areas": [
+    "obstetrics"
+  ],
+  "es": {
+    "term": "Streptococo del grupo B (GBS)",
+    "aliases": [
+      "streptococo b",
+      "gb s",
+      "grupo b",
+      "streptococo del grupo b",
+      "infección neonatal"
+    ],
+    "summary": "El Streptococo del grupo B es una bacteria que coloniza el tracto gastrointestinal y genital de la mujer embarazada y puede transmitirse al recién nacido durante el parto, provocando sepsis, neumonía o meningitis.",
+    "key_points": [
+      "1 de cada 4 embarazadas está colonizada por GBS.",
+      "La profilaxis intraparto con penicilina reduce la transmisión neonatal en >80 %.",
+      "El diagnóstico se confirma con cultivo vaginal/rectal entre las 35‑37 semanas.",
+      "Los recién nacidos pueden presentar fiebre, letargo o dificultad respiratoria en las primeras 24‑48 h.",
+      "El manejo incluye antibiótico de amplio espectro y soporte hemodinámico si hay sepsis."
+    ],
+    "sections": {
+      "pathophysiology": [
+        "GBS coloniza la vagina y el recto sin síntomas en la madre.",
+        "Durante el trabajo de parto, el bebé entra en contacto con la flora materna.",
+        "La bacteria atraviesa las membranas mucosas neonatales e invade sangre y líquidos corporales.",
+        "La respuesta inflamatoria neonatal produce fiebre, hipotensión y daño multiorgánico."
+      ],
+      "risk_factors": [
+        "Colonización materna por GBS.",
+        "Ruptura prematura de membranas >18 h.",
+        "Trabajo de parto prolongado o parto vaginal.",
+        "Fiebre materna intraparto.",
+        "Uso de antibióticos intraparto inadecuados."
+      ],
+      "signs_symptoms": [
+        "Fiebre >38 °C en el recién nacido.",
+        "Letargo, irritabilidad o apnea.",
+        "Taquipnea (>60 rpm) o dificultad respiratoria.",
+        "Piel pálida o cianótica.",
+        "Hipotensión y mala perfusión periférica."
+      ],
+      "diagnostics": [
+        "Cultivo vaginal/rectal de la madre (CFU ≥ 10³ UFC/mL).",
+        "Hemocultivo y cultivo de líquido cefalorraquídeo en el neonato.",
+        "Leucocitosis o leucopenia en sangre del recién nacido.",
+        "PCR para GBS en muestra de fluido amniótico (opcional)."
+      ],
+      "treatment": [
+        "Penicilina G intravenosa o ampicilina para la madre durante el trabajo de parto.",
+        "Ampicilina o penicilina para el neonato con sospecha de sepsis.",
+        "Soporte respiratorio con CPAP o ventilación mecánica si hay insuficiencia respiratoria.",
+        "Fluidos intravenosos isotónicos para mantener perfusión.",
+        "Monitoreo de glucosa y electrolitos (Na⁺, K⁺ en mEq/L)."
+      ],
+      "complications": [
+        "Sepsis neonatal temprana.",
+        "Meningitis bacteriana.",
+        "Neumonía bacteriana.",
+        "Daño neurológico permanente por meningitis.",
+        "Muerte neonatal si no se trata a tiempo."
+      ],
+      "nursing_care": [
+        "Observar signos vitales cada 1‑2 h en el neonato (temp, frecuencia cardíaca, respiratoria).",
+        "Monitorear ingreso y egreso de líquidos; registrar I/O cada 4 h.",
+        "Mantener termorregulación con incubadora o mantas térmicas.",
+        "Administrar antibiótico según prescripción y observar reacciones alérgicas.",
+        "Realizar asepsia estricta al manipular catéteres y vías de acceso."
+      ],
+      "patient_teaching": [
+        "Explicar la importancia de la prueba de detección de GBS entre 35‑37 semanas.",
+        "Informar que la profilaxis con penicilina es segura y protege al bebé.",
+        "Enseñar signos de infección neonatal (fiebre, letargo, dificultad para alimentarse).",
+        "Recomendar acudir al control postparto para revisión de resultados de cultivo.",
+        "Aconsejar evitar automedicación y reportar cualquier fiebre materna intraparto."
+      ]
+    },
+    "care_plans": [
+      {
+        "diagnosis": "Riesgo de infección",
+        "type": "risk",
+        "related_to": [
+          "colonización vaginal por GBS",
+          "ruptura prolongada de membranas",
+          "parto vaginal"
+        ],
+        "evidenced_by": [],
+        "outcomes": [
+          "Sin signos de infección neonatal al alta hospitalaria",
+          "Temperatura del neonato estable entre 36.5‑37.5 °C durante 48 h"
+        ],
+        "interventions": [
+          {
+            "action": "Obtener cultivo vaginal/rectal de la madre entre 35‑37 semanas.",
+            "rationale": "Identifica la colonización y permite planificar profilaxis intraparto."
+          },
+          {
+            "action": "Administrar penicilina G intravenosa a la madre al inicio del trabajo de parto.",
+            "rationale": "Reduce la transmisión vertical del GBS al neonato."
+          },
+          {
+            "action": "Monitorear temperatura y signos de infección en el recién nacido cada hora.",
+            "rationale": "Detecta tempranamente sepsis neonatal para iniciar tratamiento rápido."
+          },
+          {
+            "action": "Iniciar antibiótico empírico en el neonato si presenta factores de riesgo o signos de infección.",
+            "rationale": "Previene progresión a sepsis grave y meningitis."
+          },
+          {
+            "action": "Mantener asepsia estricta al manipular líneas intravenosas y equipos de soporte.",
+            "rationale": "Disminuye la carga bacteriana y riesgo de infección nosocomial."
+          }
+        ]
+      },
+      {
+        "diagnosis": "Riesgo de déficit de volumen de líquidos",
+        "type": "risk",
+        "related_to": [
+          "sepsis neonatal",
+          "fiebre",
+          "pérdida de líquidos por respiración acelerada"
+        ],
+        "evidenced_by": [],
+        "outcomes": [
+          "Balance hídrico neto ≥ 0 mL/24 h",
+          "Peso del neonato estable (variación < 5 % del peso inicial)"
+        ],
+        "interventions": [
+          {
+            "action": "Registrar ingreso y egreso de líquidos cada 4 h.",
+            "rationale": "Permite detectar déficit de volumen temprano."
+          },
+          {
+            "action": "Administrar solución salina isotónica IV según prescripción.",
+            "rationale": "Mantiene la perfusión tisular y evita hipovolemia."
+          },
+          {
+            "action": "Evaluar mucosas y turgencia de la piel del neonato cada turno.",
+            "rationale": "Indicadores clínicos de hidratación adecuada."
+          },
+          {
+            "action": "Controlar glucosa capilar cada 6 h en neonatos con sepsis.",
+            "rationale": "La hipoglucemia puede acompañar al déficit de líquidos."
+          },
+          {
+            "action": "Educar a la madre sobre la importancia de la lactancia frecuente.",
+            "rationale": "La alimentación regular ayuda a mantener el balance hídrico."
+          }
+        ]
+      }
+    ]
+  },
+  "en": {
+    "term": "Group B Streptococcus (GBS)",
+    "aliases": [
+      "group b streptococcus",
+      "gb s",
+      "group b",
+      "neonatal infection"
+    ],
+    "summary": "Group B Streptococcus is a bacterium that colonizes the gastrointestinal and genital tract of pregnant women and can be transmitted to the newborn during delivery, causing sepsis, pneumonia, or meningitis.",
+    "key_points": [
+      "1 in 4 pregnant women is colonized by GBS.",
+      "Intrapartum prophylaxis with penicillin reduces neonatal transmission by >80%.",
+      "Diagnosis is confirmed with vaginal/rectal culture between 35‑37 weeks.",
+      "Newborns may present fever, lethargy, or respiratory distress in the first 24‑48 h.",
+      "Management includes broad‑spectrum antibiotic and hemodynamic support if sepsis is present."
+    ],
+    "sections": {
+      "pathophysiology": [
+        "GBS colonizes the vagina and rectum without symptoms in the mother.",
+        "During labor, the baby comes into contact with maternal flora.",
+        "The bacteria cross neonatal mucosal membranes and invade blood and body fluids.",
+        "The neonatal inflammatory response produces fever, hypotension, and multi‑organ damage."
+      ],
+      "risk_factors": [
+        "Maternal GBS colonization.",
+        "Premature rupture of membranes >18 h.",
+        "Prolonged labor or vaginal delivery.",
+        "Maternal intrapartum fever.",
+        "Inadequate intrapartum antibiotic use."
+      ],
+      "signs_symptoms": [
+        "Fever >38 °C in the newborn.",
+        "Lethargy, irritability, or apnea.",
+        "Tachypnea (>60 rpm) or respiratory distress.",
+        "Pale or cyanotic skin.",
+        "Hypotension and poor peripheral perfusion."
+      ],
+      "diagnostics": [
+        "Vaginal/rectal culture of the mother (CFU ≥ 10³ CFU/mL).",
+        "Blood culture and cerebrospinal fluid culture in the neonate.",
+        "Leukocytosis or leukopenia in neonatal blood.",
+        "PCR for GBS in amniotic fluid (optional)."
+      ],
+      "treatment": [
+        "IV penicillin G or ampicillin for the mother during labor.",
+        "Ampicillin or penicillin for the neonate with suspected sepsis.",
+        "Respiratory support with CPAP or mechanical ventilation if respiratory failure occurs.",
+        "Isotonic IV fluids to maintain perfusion.",
+        "Glucose and electrolyte monitoring (Na⁺, K⁺ in mEq/L)."
+      ],
+      "complications": [
+        "Early neonatal sepsis.",
+        "Bacterial meningitis.",
+        "Bacterial pneumonia.",
+        "Permanent neurological damage from meningitis.",
+        "Neonatal death if not treated promptly."
+      ],
+      "nursing_care": [
+        "Observe vital signs every 1‑2 h in the neonate (temperature, heart rate, respiratory rate).",
+        "Monitor fluid intake and output; record I/O every 4 h.",
+        "Maintain thermoregulation with incubator or thermal blankets.",
+        "Administer antibiotics per prescription and monitor for allergic reactions.",
+        "Practice strict asepsis when handling catheters and access lines."
+      ],
+      "patient_teaching": [
+        "Explain the importance of GBS screening between 35‑37 weeks.",
+        "Inform that penicillin prophylaxis is safe and protects the baby.",
+        "Teach signs of neonatal infection (fever, lethargy, poor feeding).",
+        "Recommend postpartum follow‑up to review culture results.",
+        "Advise against self‑medication and to report any intrapartum maternal fever."
+      ]
+    },
+    "care_plans": [
+      {
+        "diagnosis": "Risk for infection",
+        "type": "risk",
+        "related_to": [
+          "vaginal colonization by GBS",
+          "prolonged rupture of membranes",
+          "vaginal delivery"
+        ],
+        "evidenced_by": [],
+        "outcomes": [
+          "No signs of neonatal infection at hospital discharge",
+          "Neonate temperature stable between 36.5‑37.5 °C for 48 h"
+        ],
+        "interventions": [
+          {
+            "action": "Obtain maternal vaginal/rectal culture between 35‑37 weeks.",
+            "rationale": "Identifies colonization and allows planning of intrapartum prophylaxis."
+          },
+          {
+            "action": "Administer IV penicillin G to the mother at the start of labor.",
+            "rationale": "Reduces vertical transmission of GBS to the neonate."
+          },
+          {
+            "action": "Monitor temperature and infection signs in the newborn hourly.",
+            "rationale": "Detects early neonatal sepsis to initiate prompt treatment."
+          },
+          {
+            "action": "Start empirical antibiotic in the neonate if risk factors or infection signs are present.",
+            "rationale": "Prevents progression to severe sepsis and meningitis."
+          },
+          {
+            "action": "Maintain strict asepsis when handling IV lines and support equipment.",
+            "rationale": "Reduces bacterial load and risk of nosocomial infection."
+          }
+        ]
+      },
+      {
+        "diagnosis": "Risk for deficient fluid volume",
+        "type": "risk",
+        "related_to": [
+          "neonatal sepsis",
+          "fever",
+          "fluid loss from rapid breathing"
+        ],
+        "evidenced_by": [],
+        "outcomes": [
+          "Net fluid balance ≥ 0 mL/24 h",
+          "Neonate weight stable (variation < 5 % of initial weight)"
+        ],
+        "interventions": [
+          {
+            "action": "Record fluid intake and output every 4 h.",
+            "rationale": "Allows early detection of volume deficit."
+          },
+          {
+            "action": "Administer isotonic saline IV per prescription.",
+            "rationale": "Maintains tissue perfusion and prevents hypovolemia."
+          },
+          {
+            "action": "Assess mucous membranes and skin turgor of the neonate each shift.",
+            "rationale": "Clinical indicators of adequate hydration."
+          },
+          {
+            "action": "Check capillary glucose every 6 h in septic neonates.",
+            "rationale": "Hypoglycemia may accompany fluid deficit."
+          },
+          {
+            "action": "Educate the mother on the importance of frequent breastfeeding.",
+            "rationale": "Regular feeding helps maintain fluid balance."
+          }
+        ]
+      }
+    ]
+  },
+  "related": [
+    "neonatal-sepsis",
+    "maternal-colonization",
+    "antibiotic-prophylaxis",
+    "intrapartum-fever",
+    "premature-rupture-of-membranes"
+  ],
+  "sources": [
+    {
+      "name": "MedlinePlus: Streptococcal Infections",
+      "publisher": "National Library of Medicine",
+      "url": "https://medlineplus.gov/streptococcalinfections.html",
+      "lang": "en"
+    },
+    {
+      "name": "Fundamentals of Nursing: Health Risks for Each Stage",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/fundamentals-nursing/pages/39-3-health-risks-for-each-stage",
+      "lang": "en",
+      "license": {
+        "name": "CC BY-NC-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+      }
+    },
+    {
+      "name": "Maternal-Newborn Nursing: Vaginal Infections and Other Conditions",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/maternal-newborn-nursing/pages/7-2-vaginal-infections-and-other-conditions",
+      "lang": "en",
+      "license": {
+        "name": "CC BY-NC-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+      }
+    }
+  ],
+  "ai_drafted": true,
+  "verified": false,
+  "updated": "2026-12-29",
+  "factcheck": {
+    "checked": "2026-12-29",
+    "model": "qwen/qwen3.8-27b",
+    "counts": {
+      "supported": 13,
+      "not_found": 30,
+      "contradicted": 1,
+      "total": 44
+    },
+    "claims": {
+      "summary.0": {
+        "status": "supported",
+        "quote": "Group B strep may cause: Blood infections, pneumonia and meningitis in newborns",
+        "source": 0
+      },
+      "key_points.0": {
+        "status": "supported",
+        "quote": "About 1 in 4 pregnant persons have GBS in their body (CDC, 2022a).",
+        "source": 2
+      },
+      "key_points.1": {
+        "status": "not_found"
+      },
+      "key_points.2": {
+        "status": "contradicted",
+        "quote": "All pregnant persons should have a lower vaginal and rectal swab to test for GBS at 36 to 37 weeks’ gestation.",
+        "source": 2
+      },
+      "key_points.3": {
+        "status": "not_found"
+      },
+      "key_points.4": {
+        "status": "not_found"
+      },
+      "sections.pathophysiology.0": {
+        "status": "not_found"
+      },
+      "sections.pathophysiology.1": {
+        "status": "not_found"
+      },
+      "sections.pathophysiology.2": {
+        "status": "not_found"
+      },
+      "sections.pathophysiology.3": {
+        "status": "not_found"
+      },
+      "sections.risk_factors.0": {
+        "status": "supported",
+        "quote": "About 1 in 4 pregnant persons have GBS in their body (CDC, 2022a).",
+        "source": 2
+      },
+      "sections.risk_factors.1": {
+        "status": "supported",
+        "quote": "Pregnant persons who have an unknown culture status (culture not performed or result not available) should receive antibiotics if they have intrapartum fever (≥100.4° F [≥38° C]) or preterm labor (<37+0 weeks of gestation) or preterm prelabor rupture of membranes or prolonged rupture of membranes (≥18 hours) or intrapartum nucleic acid amplification test (NAAT) positive for GBS.",
+        "source": 2
+      },
+      "sections.risk_factors.2": {
+        "status": "not_found"
+      },
+      "sections.risk_factors.3": {
+        "status": "supported",
+        "quote": "Pregnant persons who have an unknown culture status (culture not performed or result not available) should receive antibiotics if they have intrapartum fever (≥100.4° F [≥38° C]) or preterm labor (<37+0 weeks of gestation) or preterm prelabor rupture of membranes or prolonged rupture of membranes (≥18 hours) or intrapartum nucleic acid amplification test (NAAT) positive for GBS.",
+        "source": 2
+      },
+      "sections.risk_factors.4": {
+        "status": "not_found"
+      },
+      "sections.signs_symptoms.0": {
+        "status": "not_found"
+      },
+      "sections.signs_symptoms.1": {
+        "status": "supported",
+        "quote": "Common symptoms of neonatal sepsis include irritability, poor feeding, lethargy, and temperature instability, either hypothermia or hyperthermia (Singh et al., 2022).",
+        "source": 1
+      },
+      "sections.signs_symptoms.2": {
+        "status": "not_found"
+      },
+      "sections.signs_symptoms.3": {
+        "status": "not_found"
+      },
+      "sections.signs_symptoms.4": {
+        "status": "not_found"
+      },
+      "sections.diagnostics.0": {
+        "status": "not_found"
+      },
+      "sections.diagnostics.1": {
+        "status": "supported",
+        "quote": "Neonates who are ill-appearing need a full septic workup, including blood, urine, and cerebral spinal fluid cultures.",
+        "source": 1
+      },
+      "sections.diagnostics.2": {
+        "status": "not_found"
+      },
+      "sections.diagnostics.3": {
+        "status": "not_found"
+      },
+      "sections.treatment.0": {
+        "status": "supported",
+        "quote": "Ampicillin 2 g IV initial dose, followed by 1 g every 4 hours until delivery, can also be used.",
+        "source": 2
+      },
+      "sections.treatment.1": {
+        "status": "not_found"
+      },
+      "sections.treatment.2": {
+        "status": "not_found"
+      },
+      "sections.treatment.3": {
+        "status": "not_found"
+      },
+      "sections.treatment.4": {
+        "status": "not_found"
+      },
+      "sections.complications.0": {
+        "status": "supported",
+        "quote": "Neonatal sepsis refers to an infection in the bloodstream of an infant younger than 28 days old.",
+        "source": 1
+      },
+      "sections.complications.1": {
+        "status": "supported",
+        "quote": "Group B strep may cause: Blood infections, pneumonia and meningitis in newborns Urinary tract infections , blood infections, skin infections, and pneumonia in adults How are streptococcal infections diagnosed?",
+        "source": 0
+      },
+      "sections.complications.2": {
+        "status": "supported",
+        "quote": "Group B strep may cause: Blood infections, pneumonia and meningitis in newborns Urinary tract infections , blood infections, skin infections, and pneumonia in adults How are streptococcal infections diagnosed?",
+        "source": 0
+      },
+      "sections.complications.3": {
+        "status": "not_found"
+      },
+      "sections.complications.4": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.0": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.1": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.2": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.3": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.4": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.0": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.1": {
+        "status": "supported",
+        "quote": "If you test positive, antibiotics given during labor can protect your baby.",
+        "source": 0
+      },
+      "sections.patient_teaching.2": {
+        "status": "supported",
+        "quote": "Common symptoms of neonatal sepsis include irritability, poor feeding, lethargy, and temperature instability, either hypothermia or hyperthermia (Singh et al., 2022).",
+        "source": 1
+      },
+      "sections.patient_teaching.3": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.4": {
+        "status": "not_found"
+      }
+    }
+  }
+}
