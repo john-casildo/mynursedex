@@ -1,0 +1,508 @@
+{
+  "id": "cellulitis",
+  "category": "conditions",
+  "areas": [],
+  "es": {
+    "term": "Celulitis",
+    "aliases": [
+      "celulitis",
+      "infeccion cutanea",
+      "inflamacion piel",
+      "bacteriana",
+      "grupo a",
+      "erupcion roja"
+    ],
+    "summary": "Infección bacteriana aguda de la dermis y tejido subcutáneo, generalmente causada por estreptococo del grupo A, que produce inflamación, dolor y calor local.",
+    "key_points": [
+      "Causa más frecuente: estreptococo del grupo A.",
+      "Se inicia tras una ruptura cutánea (corte, quemadura, úlcera).",
+      "Presenta eritema, edema, calor y dolor; puede acompañarse de fiebre.",
+      "El diagnóstico es clínico; se confirma con cultivo si hay sospecha de patógenos resistentes.",
+      "Tratamiento antibiótico oral para casos leves, IV para casos graves.",
+      "Complicaciones: absceso, fascitis necrotizante, sepsis."
+    ],
+    "sections": {
+      "pathophysiology": [
+        "Bacteria ingresan por lesión cutánea y se multiplican en la dermis.",
+        "Liberan toxinas que provocan respuesta inflamatoria local.",
+        "Se produce vasodilatación, aumento de permeabilidad capilar y edema.",
+        "Los linfáticos transportan bacterias, generando linfangitis y posible diseminación sistémica."
+      ],
+      "risk_factors": [
+        "Lesiones cutáneas: cortes, quemaduras, úlceras por presión.",
+        "Edema crónico o insuficiencia venosa.",
+        "Diabetes mellitus y control glucémico deficiente.",
+        "Inmunosupresión por VIH, quimioterapia o corticoides."
+      ],
+      "signs_symptoms": [
+        "Eritema rojo brillante que se expande rápidamente.",
+        "Calor, dolor y sensibilidad al tacto en la zona afectada.",
+        "Edema y posible formación de vesículas o costras.",
+        "Fiebre, escalofríos y linfadenopatía regional."
+      ],
+      "diagnostics": [
+        "Evaluación clínica del aspecto de la piel y signos sistémicos.",
+        "Hemograma: leucocitosis con neutrofilia.",
+        "Cultivo de exudado o hemocultivo si se sospecha bacteriemia.",
+        "Ecografía o TC si se sospecha absceso profundo o fascitis necrotizante."
+      ],
+      "treatment": [
+        "Antibiótico de primera línea oral: penicilina V o amoxicilina.",
+        "IV cefalosporina de tercera generación o clindamicina para casos graves o alergia a penicilina.",
+        "Elevación del miembro afectado para reducir edema.",
+        "Analgesia con paracetamol o AINE según tolerancia.",
+        "Cuidado de la herida: limpieza suave y apósitos estériles."
+      ],
+      "complications": [
+        "Formación de absceso subcutáneo.",
+        "Fascitis necrotizante (emergencia quirúrgica).",
+        "Sepsis y shock séptico.",
+        "Linfangitis y propagación a ganglios linfáticos."
+      ],
+      "nursing_care": [
+        "Evaluar signos vitales cada 4 h y observar fiebre.",
+        "Inspeccionar y medir el área de eritema y edema.",
+        "Administrar antibióticos según prescripción y monitorear reacciones.",
+        "Mantener el miembro elevado y reposicionar cada 2 h.",
+        "Controlar dolor con escala de valoración y registrar respuesta."
+      ],
+      "patient_teaching": [
+        "Completar el ciclo completo de antibióticos aunque mejore la lesión.",
+        "Mantener la zona limpia y seca; cambiar apósitos según indicaciones.",
+        "Elevar el miembro afectado y evitar presión prolongada.",
+        "Reconocer signos de empeoramiento: aumento del dolor, fiebre >38 °C, expansión del enrojecimiento.",
+        "Buscar atención médica inmediata si aparecen estos signos."
+      ]
+    },
+    "care_plans": [
+      {
+        "diagnosis": "Riesgo de infección",
+        "type": "risk",
+        "related_to": [
+          "ruptura cutánea",
+          "edema",
+          "diabetes",
+          "inmunosupresión"
+        ],
+        "evidenced_by": [],
+        "outcomes": [
+          "Sin signos de infección local (eritema, calor, dolor) en 48 h",
+          "Temperatura corporal ≤ 37.5 °C durante la hospitalización"
+        ],
+        "interventions": [
+          {
+            "action": "Inspeccionar la zona afectada cada 4 h para detectar cambios en color, calor o exudado.",
+            "rationale": "La detección temprana permite iniciar tratamiento antes de que la infección se propague."
+          },
+          {
+            "action": "Mantener la herida limpia con solución salina estéril y aplicar apósitos estériles.",
+            "rationale": "Reduce la carga bacteriana y favorece la cicatrización."
+          },
+          {
+            "action": "Administrar antibióticos según orden médica y observar reacciones adversas.",
+            "rationale": "El tratamiento antibiótico erradica el patógeno y previene complicaciones."
+          },
+          {
+            "action": "Educar al paciente sobre la importancia de completar el ciclo de antibióticos.",
+            "rationale": "Previene recaídas y resistencia bacteriana."
+          },
+          {
+            "action": "Promover la elevación del miembro afectado y evitar presión prolongada.",
+            "rationale": "Disminuye el edema y mejora la perfusión local."
+          }
+        ]
+      },
+      {
+        "diagnosis": "Dolor agudo",
+        "type": "actual",
+        "related_to": [
+          "inflamación tisular"
+        ],
+        "evidenced_by": [
+          "dolor localizado",
+          "sensibilidad al tacto",
+          "expresión verbal de dolor"
+        ],
+        "outcomes": [
+          "Escala de dolor ≤ 3/10 en 24 h",
+          "Paciente reporta alivio del dolor y mejora de la movilidad"
+        ],
+        "interventions": [
+          {
+            "action": "Evaluar el dolor con escala numérica cada 2 h y registrar la intensidad.",
+            "rationale": "Permite ajustar la analgesia según la respuesta del paciente."
+          },
+          {
+            "action": "Administrar analgésico (paracetamol o AINE) según prescripción y evaluar efectividad.",
+            "rationale": "Controla la inflamación y reduce la percepción del dolor."
+          },
+          {
+            "action": "Aplicar compresas tibias o frías según tolerancia del paciente.",
+            "rationale": "Modula la respuesta inflamatoria y alivia el dolor."
+          },
+          {
+            "action": "Enseñar técnicas de relajación y respiración profunda para distracción del dolor.",
+            "rationale": "Facilita el manejo del dolor sin aumentar medicación."
+          },
+          {
+            "action": "Mantener el miembro elevado y reposicionar suavemente cada 2 h.",
+            "rationale": "Reduce la presión y el edema, disminuyendo la irritación de los nervios."
+          }
+        ]
+      }
+    ]
+  },
+  "en": {
+    "term": "Cellulitis",
+    "aliases": [
+      "cellulitis",
+      "skin infection",
+      "skin inflammation",
+      "bacterial",
+      "group a",
+      "red rash"
+    ],
+    "summary": "Acute bacterial infection of the dermis and subcutaneous tissue, usually caused by group A streptococcus, producing inflammation, pain, and local heat.",
+    "key_points": [
+      "Most common cause: group A streptococcus.",
+      "Starts after a skin break (cut, burn, ulcer).",
+      "Shows erythema, edema, heat, and pain; may be accompanied by fever.",
+      "Diagnosis is clinical; confirmed with culture if resistant pathogens are suspected.",
+      "Oral antibiotics for mild cases, IV for severe cases.",
+      "Complications: abscess, necrotizing fasciitis, sepsis."
+    ],
+    "sections": {
+      "pathophysiology": [
+        "Bacteria enter through skin injury and multiply in the dermis.",
+        "They release toxins that trigger local inflammatory response.",
+        "Vasodilation, increased capillary permeability, and edema occur.",
+        "Lymphatics transport bacteria, causing lymphangitis and possible systemic spread."
+      ],
+      "risk_factors": [
+        "Skin injuries: cuts, burns, pressure ulcers.",
+        "Chronic edema or venous insufficiency.",
+        "Diabetes mellitus with poor glycemic control.",
+        "Immunosuppression from HIV, chemotherapy, or steroids."
+      ],
+      "signs_symptoms": [
+        "Bright red erythema that expands rapidly.",
+        "Heat, pain, and tenderness in the affected area.",
+        "Edema and possible vesicle or crust formation.",
+        "Fever, chills, and regional lymphadenopathy."
+      ],
+      "diagnostics": [
+        "Clinical assessment of skin appearance and systemic signs.",
+        "CBC: leukocytosis with neutrophilia.",
+        "Culture of exudate or blood culture if bacteremia suspected.",
+        "Ultrasound or CT if deep abscess or necrotizing fasciitis suspected."
+      ],
+      "treatment": [
+        "First‑line oral antibiotic: penicillin V or amoxicillin.",
+        "IV third‑generation cephalosporin or clindamycin for severe cases or penicillin allergy.",
+        "Elevate affected limb to reduce edema.",
+        "Analgesia with acetaminophen or NSAID as tolerated.",
+        "Wound care: gentle cleaning and sterile dressings."
+      ],
+      "complications": [
+        "Subcutaneous abscess formation.",
+        "Necrotizing fasciitis (surgical emergency).",
+        "Sepsis and septic shock.",
+        "Lymphangitis and spread to lymph nodes."
+      ],
+      "nursing_care": [
+        "Check vital signs every 4 h and monitor for fever.",
+        "Inspect and measure erythema and edema area.",
+        "Administer antibiotics per order and monitor for reactions.",
+        "Keep limb elevated and reposition every 2 h.",
+        "Assess pain with pain scale and record response."
+      ],
+      "patient_teaching": [
+        "Complete the full antibiotic course even if the lesion improves.",
+        "Keep the area clean and dry; change dressings as directed.",
+        "Elevate the affected limb and avoid prolonged pressure.",
+        "Recognize worsening signs: increased pain, fever >38 °C, expanding redness.",
+        "Seek medical attention immediately if these signs appear."
+      ]
+    },
+    "care_plans": [
+      {
+        "diagnosis": "Risk for infection",
+        "type": "risk",
+        "related_to": [
+          "skin break",
+          "edema",
+          "diabetes",
+          "immunosuppression"
+        ],
+        "evidenced_by": [],
+        "outcomes": [
+          "No signs of local infection (erythema, heat, pain) within 48 h",
+          "Body temperature ≤ 37.5 °C during hospitalization"
+        ],
+        "interventions": [
+          {
+            "action": "Inspect the affected area every 4 h to detect changes in color, heat, or exudate.",
+            "rationale": "Early detection allows treatment before infection spreads."
+          },
+          {
+            "action": "Keep the wound clean with sterile saline solution and apply sterile dressings.",
+            "rationale": "Reduces bacterial load and promotes healing."
+          },
+          {
+            "action": "Administer antibiotics as ordered and monitor for adverse reactions.",
+            "rationale": "Antibiotic therapy eradicates the pathogen and prevents complications."
+          },
+          {
+            "action": "Educate the patient on the importance of completing the antibiotic course.",
+            "rationale": "Prevents relapse and bacterial resistance."
+          },
+          {
+            "action": "Promote elevation of the affected limb and avoid prolonged pressure.",
+            "rationale": "Reduces edema and improves local perfusion."
+          }
+        ]
+      },
+      {
+        "diagnosis": "Acute pain",
+        "type": "actual",
+        "related_to": [
+          "tissue inflammation"
+        ],
+        "evidenced_by": [
+          "localized pain",
+          "tenderness to touch",
+          "verbal expression of pain"
+        ],
+        "outcomes": [
+          "Pain scale ≤ 3/10 within 24 h",
+          "Patient reports pain relief and improved mobility"
+        ],
+        "interventions": [
+          {
+            "action": "Assess pain with numeric scale every 2 h and record intensity.",
+            "rationale": "Allows analgesia adjustment based on patient response."
+          },
+          {
+            "action": "Administer analgesic (acetaminophen or NSAID) per prescription and evaluate effectiveness.",
+            "rationale": "Controls inflammation and reduces pain perception."
+          },
+          {
+            "action": "Apply warm or cold compresses as tolerated by the patient.",
+            "rationale": "Modulates inflammatory response and alleviates pain."
+          },
+          {
+            "action": "Teach relaxation and deep breathing techniques for pain distraction.",
+            "rationale": "Facilitates pain management without increasing medication."
+          },
+          {
+            "action": "Keep the limb elevated and reposition gently every 2 h.",
+            "rationale": "Reduces pressure and edema, decreasing nerve irritation."
+          }
+        ]
+      }
+    ]
+  },
+  "related": [
+    "abscess",
+    "streptococcal-infection",
+    "lymphangitis",
+    "sepsis"
+  ],
+  "sources": [
+    {
+      "name": "MedlinePlus: Cellulitis",
+      "publisher": "National Library of Medicine",
+      "url": "https://medlineplus.gov/cellulitis.html",
+      "lang": "en"
+    },
+    {
+      "name": "MedlinePlus en español: Celulitis",
+      "publisher": "National Library of Medicine",
+      "url": "https://medlineplus.gov/spanish/cellulitis.html",
+      "lang": "es"
+    },
+    {
+      "name": "Clinical Nursing Skills: Factors Affecting Skin Integrity",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/clinical-nursing-skills/pages/21-2-factors-affecting-skin-integrity",
+      "lang": "en",
+      "license": {
+        "name": "CC BY-NC-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+      }
+    },
+    {
+      "name": "Fundamentals of Nursing: Skin Integrity",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/fundamentals-nursing/pages/24-2-skin-integrity",
+      "lang": "en",
+      "license": {
+        "name": "CC BY-NC-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+      }
+    }
+  ],
+  "ai_drafted": true,
+  "verified": false,
+  "updated": "2026-12-30",
+  "factcheck": {
+    "checked": "2026-12-30",
+    "model": "qwen/qwen3.8-27b",
+    "counts": {
+      "supported": 11,
+      "not_found": 31,
+      "contradicted": 0,
+      "total": 42
+    },
+    "claims": {
+      "summary.0": {
+        "status": "not_found"
+      },
+      "key_points.0": {
+        "status": "supported",
+        "quote": "Group A strep ( streptococcal ) bacteria are the most common cause.",
+        "source": 0
+      },
+      "key_points.1": {
+        "status": "supported",
+        "quote": "The bacteria enter your body when you get an injury such as a bruise, burn, surgical cut, or wound.",
+        "source": 0
+      },
+      "key_points.2": {
+        "status": "not_found"
+      },
+      "key_points.3": {
+        "status": "not_found"
+      },
+      "key_points.4": {
+        "status": "supported",
+        "quote": "They may be oral in mild cases, or intravenous (by IV) for more severe cases.",
+        "source": 0
+      },
+      "key_points.5": {
+        "status": "not_found"
+      },
+      "sections.pathophysiology.0": {
+        "status": "supported",
+        "quote": "An infection can occur, however, when the skin is not intact, allowing bacteria to enter through hair follicles or breaks in the skin (e.g., scrapes, surgical incisions, bites).",
+        "source": 2
+      },
+      "sections.pathophysiology.1": {
+        "status": "not_found"
+      },
+      "sections.pathophysiology.2": {
+        "status": "supported",
+        "quote": "This reaction is characterized by wheals (or hives) and erythema present after vasodilation and increased vascular permeability.",
+        "source": 2
+      },
+      "sections.pathophysiology.3": {
+        "status": "not_found"
+      },
+      "sections.risk_factors.0": {
+        "status": "not_found"
+      },
+      "sections.risk_factors.1": {
+        "status": "not_found"
+      },
+      "sections.risk_factors.2": {
+        "status": "not_found"
+      },
+      "sections.risk_factors.3": {
+        "status": "not_found"
+      },
+      "sections.signs_symptoms.0": {
+        "status": "not_found"
+      },
+      "sections.signs_symptoms.1": {
+        "status": "supported",
+        "quote": "The infection generally presents with redness, tenderness, and pain.",
+        "source": 2
+      },
+      "sections.signs_symptoms.2": {
+        "status": "not_found"
+      },
+      "sections.signs_symptoms.3": {
+        "status": "supported",
+        "quote": "Symptoms include: Fever and chills Swollen glands or lymph nodes A rash with painful, red, tender skin.",
+        "source": 0
+      },
+      "sections.diagnostics.0": {
+        "status": "not_found"
+      },
+      "sections.diagnostics.1": {
+        "status": "not_found"
+      },
+      "sections.diagnostics.2": {
+        "status": "supported",
+        "quote": "Your health care provider may take a sample or culture from your skin or do a blood test to identify the bacteria causing infection.",
+        "source": 0
+      },
+      "sections.diagnostics.3": {
+        "status": "not_found"
+      },
+      "sections.treatment.0": {
+        "status": "not_found"
+      },
+      "sections.treatment.1": {
+        "status": "not_found"
+      },
+      "sections.treatment.2": {
+        "status": "not_found"
+      },
+      "sections.treatment.3": {
+        "status": "supported",
+        "quote": "Other treatment options include minimizing triggers, topical anesthetics, topical ointments, or over-the-counter pain medications like acetaminophen (Tylenol) or ibuprofen (Motrin).",
+        "source": 2
+      },
+      "sections.treatment.4": {
+        "status": "not_found"
+      },
+      "sections.complications.0": {
+        "status": "supported",
+        "quote": "A carbuncle is a skin abscess that connects with other carbuncles below the surface of the skin to form clusters, often forming when one or more hair follicles become infected.",
+        "source": 2
+      },
+      "sections.complications.1": {
+        "status": "not_found"
+      },
+      "sections.complications.2": {
+        "status": "not_found"
+      },
+      "sections.complications.3": {
+        "status": "supported",
+        "quote": "Bacteria can spread from the abscess and infect surrounding tissues and lymph nodes.",
+        "source": 2
+      },
+      "sections.nursing_care.0": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.1": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.2": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.3": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.4": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.0": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.1": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.2": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.3": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.4": {
+        "status": "not_found"
+      }
+    }
+  }
+}

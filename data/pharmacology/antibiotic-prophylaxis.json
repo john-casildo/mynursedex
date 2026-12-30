@@ -1,0 +1,334 @@
+{
+  "id": "antibiotic-prophylaxis",
+  "category": "pharmacology",
+  "areas": [
+    "obstetrics"
+  ],
+  "es": {
+    "term": "Cefazolina (profilaxis antibiótica obstétrica)",
+    "aliases": [
+      "cefazolina",
+      "profilaxis",
+      "c-section",
+      "antibiotico",
+      "obstetricia"
+    ],
+    "summary": "Antibiótico de primera generación usado antes de la cesárea para prevenir infección del sitio quirúrgico.",
+    "key_points": [
+      "Se administra 30‑60 min antes de la incisión quirúrgica.",
+      "Reduce significativamente la tasa de infección puerperal y endometritis.",
+      "Contraindicado en pacientes con alergia a penicilinas o cefalosporinas.",
+      "Monitorear reacciones alérgicas y diarrea asociada a C. difficile."
+    ],
+    "sections": {
+      "mechanism": [
+        "Inhibe la síntesis de la pared celular bacteriana al unirse a las proteínas de unión (PBP).",
+        "Actúa principalmente contra cocos gram‑positivos y algunos gram‑negativos.",
+        "Es bactericida: provoca lisis celular al impedir la formación de peptidoglicano."
+      ],
+      "indications": [
+        "Profilaxis antibiótica en cesárea bajo anestesia regional.",
+        "Profilaxis en parto instrumental con riesgo de ruptura prolongada de membranas.",
+        "Profilaxis en procedimientos obstétricos invasivos (e.g., curetaje uterino)."
+      ],
+      "contraindications": [
+        "Hipersensibilidad conocida a cefalosporinas de primera generación o penicilinas.",
+        "Historia de reacciones anafilácticas a antibióticos beta‑lactámicos.",
+        "Precaución en insuficiencia renal grave; ajustar dosis."
+      ],
+      "adverse_effects": [
+        "Erupción cutánea, prurito (común).",
+        "Diarrea, náuseas, vómitos (común).",
+        "Colitis pseudomembranosa por C. difficile (grave).",
+        "Reacción anafiláctica: dificultad respiratoria, hipotensión (grave)."
+      ],
+      "interactions": [
+        "Aumenta riesgo de nefrotoxicidad con aminoglucósidos.",
+        "Puede reducir la eficacia de anticonceptivos orales (uso concomitante).",
+        "Potencia efectos de anticoagulantes al alterar flora intestinal."
+      ],
+      "nursing_care": [
+        "Verificar alergias a penicilinas/cefalosporinas antes de administrar.",
+        "Confirmar que la dosis se administre 30‑60 min antes de la incisión.",
+        "Monitorear signos vitales y cualquier reacción cutánea durante y después de la infusión.",
+        "Retener la dosis y notificar al médico si aparecen urticaria, sibilancias o hipotensión.",
+        "Registrar hora de administración y tipo de solución diluida."
+      ],
+      "patient_teaching": [
+        "Informar que el antibiótico se da una sola vez antes de la cirugía; no se debe interrumpir.",
+        "Explicar signos de reacción alérgica que deben reportarse inmediatamente.",
+        "Mencionar diarrea persistente o sangre en heces como posible colitis por C. difficile.",
+        "Reforzar la importancia de informar a futuros proveedores sobre esta alergia."
+      ]
+    },
+    "care_plans": [
+      {
+        "diagnosis": "Riesgo de infección",
+        "type": "risk",
+        "related_to": [
+          "cirugía cesárea",
+          "ruptura prolongada de membranas",
+          "colonización vaginal",
+          "procedimientos invasivos uterinos"
+        ],
+        "evidenced_by": [],
+        "outcomes": [
+          "NOC: Reducción de la incidencia de infección del sitio quirúrgico a <5% en 48 h.",
+          "NOC: Mantener temperatura corporal ≤ 37.5°C durante el postparto inmediato."
+        ],
+        "interventions": [
+          {
+            "action": "Administrar cefazolina IV dentro de los 60 min previos a la incisión.",
+            "rationale": "La profilaxis oportuna maximiza la concentración tisular y previene la colonización bacteriana."
+          },
+          {
+            "action": "Evaluar alergias y antecedentes de reacciones a antibióticos antes de la administración.",
+            "rationale": "Previene reacciones adversas graves y permite seleccionar alternativa segura."
+          },
+          {
+            "action": "Monitorear temperatura, frecuencia cardíaca y signos de infección cada 4 h postoperatorio.",
+            "rationale": "Detección temprana de infección permite intervención rápida."
+          },
+          {
+            "action": "Observar y registrar cualquier reacción cutánea o sistémica durante la infusión.",
+            "rationale": "Facilita la identificación de reacciones alérgicas y la toma de decisiones clínicas."
+          },
+          {
+            "action": "Educar a la madre sobre signos de infección y cuándo buscar atención médica.",
+            "rationale": "Empodera al paciente para buscar ayuda temprana y reducir complicaciones."
+          }
+        ]
+      }
+    ]
+  },
+  "en": {
+    "term": "Cefazolin (obstetric antibiotic prophylaxis)",
+    "aliases": [
+      "cefazolin",
+      "prophylaxis",
+      "c-section",
+      "antibiotic",
+      "obstetrics"
+    ],
+    "summary": "First‑generation antibiotic used before cesarean section to prevent surgical site infection.",
+    "key_points": [
+      "Administered 30‑60 minutes before surgical incision.",
+      "Significantly reduces postpartum infection and endometritis rates.",
+      "Contraindicated in patients with penicillin or cephalosporin allergy.",
+      "Monitor for allergic reactions and C. difficile‑associated diarrhea."
+    ],
+    "sections": {
+      "mechanism": [
+        "Inhibits bacterial cell wall synthesis by binding penicillin‑binding proteins (PBPs).",
+        "Primarily active against gram‑positive cocci and some gram‑negative organisms.",
+        "Bactericidal: causes cell lysis by preventing peptidoglycan formation."
+      ],
+      "indications": [
+        "Antibiotic prophylaxis for cesarean section under regional anesthesia.",
+        "Prophylaxis for instrumental delivery with prolonged membrane rupture risk.",
+        "Prophylaxis for invasive obstetric procedures (e.g., uterine curettage)."
+      ],
+      "contraindications": [
+        "Known hypersensitivity to first‑generation cephalosporins or penicillins.",
+        "History of anaphylactic reactions to beta‑lactam antibiotics.",
+        "Use with caution in severe renal insufficiency; dose adjustment required."
+      ],
+      "adverse_effects": [
+        "Skin rash, pruritus (common).",
+        "Diarrhea, nausea, vomiting (common).",
+        "Pseudomembranous colitis due to C. difficile (severe).",
+        "Anaphylactic reaction: respiratory distress, hypotension (severe)."
+      ],
+      "interactions": [
+        "Increases risk of nephrotoxicity with aminoglycosides.",
+        "May reduce efficacy of oral contraceptives (concomitant use).",
+        "Potentiates anticoagulant effects by altering gut flora."
+      ],
+      "nursing_care": [
+        "Verify penicillin/cephalosporin allergies before administration.",
+        "Confirm dose is given 30‑60 minutes prior to incision.",
+        "Monitor vital signs and any skin reaction during and after infusion.",
+        "Withhold dose and notify physician if hives, wheezing, or hypotension occur.",
+        "Document time of administration and type of diluent used."
+      ],
+      "patient_teaching": [
+        "Explain that the antibiotic is given once before surgery; do not discontinue it.",
+        "Describe signs of allergic reaction that should be reported immediately.",
+        "Mention persistent diarrhea or bloody stools as possible C. difficile colitis.",
+        "Emphasize importance of informing future providers about this allergy."
+      ]
+    },
+    "care_plans": [
+      {
+        "diagnosis": "Risk for infection",
+        "type": "risk",
+        "related_to": [
+          "cesarean surgery",
+          "prolonged membrane rupture",
+          "vaginal colonization",
+          "invasive uterine procedures"
+        ],
+        "evidenced_by": [],
+        "outcomes": [
+          "NOC: Reduce surgical site infection incidence to <5% within 48 hours.",
+          "NOC: Maintain core temperature ≤ 37.5°C during immediate postpartum period."
+        ],
+        "interventions": [
+          {
+            "action": "Administer cefazolin IV within 60 minutes prior to incision.",
+            "rationale": "Timely prophylaxis maximizes tissue concentration and prevents bacterial colonization."
+          },
+          {
+            "action": "Assess allergies and antibiotic reaction history before administration.",
+            "rationale": "Prevents serious adverse reactions and allows selection of a safe alternative."
+          },
+          {
+            "action": "Monitor temperature, heart rate, and infection signs every 4 hours postoperatively.",
+            "rationale": "Early detection of infection enables prompt intervention."
+          },
+          {
+            "action": "Observe and record any cutaneous or systemic reaction during infusion.",
+            "rationale": "Facilitates identification of allergic reactions and clinical decision‑making."
+          },
+          {
+            "action": "Educate the mother on infection signs and when to seek medical care.",
+            "rationale": "Empowers the patient to seek early help and reduce complications."
+          }
+        ]
+      }
+    ]
+  },
+  "related": [
+    "surgical-site-infection",
+    "antibiotic-resistance",
+    "cesarean-delivery",
+    "c-difficile-colitis"
+  ],
+  "sources": [
+    {
+      "name": "Medical-Surgical Nursing: Antibiotic Resistance",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/medical-surgical-nursing/pages/22-3-antibiotic-resistance",
+      "lang": "en",
+      "license": {
+        "name": "CC BY-NC-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+      }
+    },
+    {
+      "name": "Pharmacology for Nurses: Antibiotic, Antiviral/Anti–COVID-19, and Antifungal Drugs",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/pharmacology/pages/7-2-antibiotic-antiviral-anti-covid-19-and-antifungal-drugs",
+      "lang": "en",
+      "license": {
+        "name": "CC BY-NC-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+      }
+    }
+  ],
+  "ai_drafted": true,
+  "verified": false,
+  "updated": "2026-12-30",
+  "factcheck": {
+    "checked": "2026-12-30",
+    "model": "qwen/qwen3.8-27b",
+    "counts": {
+      "supported": 0,
+      "not_found": 30,
+      "contradicted": 0,
+      "total": 30
+    },
+    "claims": {
+      "summary.0": {
+        "status": "not_found"
+      },
+      "key_points.0": {
+        "status": "not_found"
+      },
+      "key_points.1": {
+        "status": "not_found"
+      },
+      "key_points.2": {
+        "status": "not_found"
+      },
+      "key_points.3": {
+        "status": "not_found"
+      },
+      "sections.mechanism.0": {
+        "status": "not_found"
+      },
+      "sections.mechanism.1": {
+        "status": "not_found"
+      },
+      "sections.mechanism.2": {
+        "status": "not_found"
+      },
+      "sections.indications.0": {
+        "status": "not_found"
+      },
+      "sections.indications.1": {
+        "status": "not_found"
+      },
+      "sections.indications.2": {
+        "status": "not_found"
+      },
+      "sections.contraindications.0": {
+        "status": "not_found"
+      },
+      "sections.contraindications.1": {
+        "status": "not_found"
+      },
+      "sections.contraindications.2": {
+        "status": "not_found"
+      },
+      "sections.adverse_effects.0": {
+        "status": "not_found"
+      },
+      "sections.adverse_effects.1": {
+        "status": "not_found"
+      },
+      "sections.adverse_effects.2": {
+        "status": "not_found"
+      },
+      "sections.adverse_effects.3": {
+        "status": "not_found"
+      },
+      "sections.interactions.0": {
+        "status": "not_found"
+      },
+      "sections.interactions.1": {
+        "status": "not_found"
+      },
+      "sections.interactions.2": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.0": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.1": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.2": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.3": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.4": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.0": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.1": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.2": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.3": {
+        "status": "not_found"
+      }
+    }
+  }
+}

@@ -1,0 +1,449 @@
+{
+  "id": "intrapartum-fever",
+  "category": "conditions",
+  "areas": [
+    "obstetrics"
+  ],
+  "es": {
+    "term": "Fiebre intraparto",
+    "aliases": [
+      "fiebre intraparto",
+      "fiebre durante el trabajo de parto",
+      "fiebre materna",
+      "hipertermia intraparto",
+      "temperatura elevada en labor"
+    ],
+    "summary": "Elevación de la temperatura materna ≥38 °C durante el trabajo de parto, frecuentemente asociada a infección intrauterina.",
+    "key_points": [
+      "Temperatura ≥38 °C en trabajo de parto indica fiebre intraparto.",
+      "Causas más comunes: corioamnionitis, ruptura prolongada de membranas, infección del tracto urinario.",
+      "Puede desencadenar taquicardia fetal, sufrimiento fetal y aumento del riesgo de sepsis neonatal.",
+      "El manejo incluye antitérmicos, hidratación y antibióticos de amplio espectro."
+    ],
+    "sections": {
+      "pathophysiology": [
+        "Patógenos liberan pirógenos que actúan sobre el hipotálamo.",
+        "El hipotálamo eleva el punto de ajuste térmico, aumentando la producción de calor.",
+        "Incremento del metabolismo basal en 10‑12 % por cada 1 °C de aumento."
+      ],
+      "risk_factors": [
+        "Ruptura de membranas >18 h.",
+        "Procedimientos invasivos (amniocentesis, catéter intrauterino).",
+        "Infección del tracto urinario o genital previa.",
+        "Trabajo de parto prolongado o uso de analgesia epidural."
+      ],
+      "signs_symptoms": [
+        "Temperatura axilar ≥38 °C o rectal ≥38.5 °C.",
+        "Taquicardia materna (>100 lpm).",
+        "Escalofríos, sudoración, piel caliente y enrojecida.",
+        "Taquicardia fetal y posible desaceleración variable."
+      ],
+      "diagnostics": [
+        "Temperatura materna medida cada 30‑60 min.",
+        "Hemocultivo, urocultivo y cultivo de líquido amniótico.",
+        "Leucocitosis >12 000 mm³ y PCR elevada.",
+        "Monitor fetal continuo para detectar taquicardia o desaceleraciones."
+      ],
+      "treatment": [
+        "Antipiréticos: acetaminofén 1 g IV/IM.",
+        "Hidratación IV con solución cristaloide (ej. NaCl 0.9 %).",
+        "Antibióticos de amplio espectro (ej. ampicilina + gentamicina) según protocolo institucional.",
+        "Oxígeno suplementario si saturación <94 %."
+      ],
+      "complications": [
+        "Sufrimiento fetal y acidosis.",
+        "Sepsis neonatal y muerte intraparto.",
+        "Trabajo de parto prolongado y aumento de intervenciones obstétricas."
+      ],
+      "nursing_care": [
+        "Monitorear temperatura cada 30 min y registrar.",
+        "Evaluar signos de infección y registrar resultados de cultivos.",
+        "Mantener vía IV patentes y registrar ingesta y pérdida de líquidos.",
+        "Observar patrón de frecuencia cardíaca fetal y notificar cambios.",
+        "Aplicar medidas de enfriamiento (paños fríos, ventilador) según indicación."
+      ],
+      "patient_teaching": [
+        "Explicar la causa de la fiebre y la importancia del tratamiento inmediato.",
+        "Instruir sobre la necesidad de hidratación oral y reposo después del parto.",
+        "Informar signos de alarma: fiebre persistente, dolor abdominal, sangrado vaginal.",
+        "Reforzar la adherencia al esquema antibiótico si se prescribe."
+      ]
+    },
+    "care_plans": [
+      {
+        "diagnosis": "Riesgo de desequilibrio de la temperatura corporal",
+        "type": "risk",
+        "related_to": [
+          "ruptura prolongada de membranas",
+          "infección intrauterina",
+          "analgesia epidural",
+          "trabajo de parto prolongado"
+        ],
+        "evidenced_by": [],
+        "outcomes": [
+          "Temperatura corporal mantenida entre 36.5‑37.5 °C durante el trabajo de parto",
+          "Sin evidencia de hipermetabolismo (taquicardia <100 lpm) al alta"
+        ],
+        "interventions": [
+          {
+            "action": "Medir y registrar temperatura materna cada 30 min.",
+            "rationale": "Detección temprana permite intervención oportuna para prevenir complicaciones."
+          },
+          {
+            "action": "Administrar acetaminofén IV según orden médica.",
+            "rationale": "Reduce el punto de ajuste térmico y alivia la fiebre."
+          },
+          {
+            "action": "Aplicar medidas físicas de enfriamiento (paños fríos en frente, ventilador).",
+            "rationale": "Facilita la pérdida de calor sin interferir con la circulación uterina."
+          },
+          {
+            "action": "Mantener hidratación IV adecuada (≥80 mL/kg/día).",
+            "rationale": "Previene deshidratación y ayuda a disipar el calor corporal."
+          },
+          {
+            "action": "Educar a la madre sobre signos de fiebre y cuándo solicitar ayuda.",
+            "rationale": "Promueve la participación activa y la detección precoz."
+          }
+        ]
+      },
+      {
+        "diagnosis": "Riesgo de infección",
+        "type": "risk",
+        "related_to": [
+          "ruptura de membranas prolongada",
+          "procedimientos invasivos",
+          "colonización bacteriana"
+        ],
+        "evidenced_by": [],
+        "outcomes": [
+          "Sin evidencia de infección materna (leucocitosis <12 000 mm³, PCR normal) al alta",
+          "Neonato sin signos de sepsis al 48 h de vida"
+        ],
+        "interventions": [
+          {
+            "action": "Obtener cultivos (sangre, orina, líquido amniótico) antes de iniciar antibióticos.",
+            "rationale": "Identifica el agente causal y guía la terapia antibiótica."
+          },
+          {
+            "action": "Iniciar antibiótico de amplio espectro según protocolo institucional.",
+            "rationale": "Previene la progresión de la infección y protege al feto."
+          },
+          {
+            "action": "Monitorear signos vitales maternos cada hora (temp, FC, PA).",
+            "rationale": "Detecta deterioro clínico temprano."
+          },
+          {
+            "action": "Mantener técnica aséptica en todas las intervenciones (catéteres, monitoreo fetal).",
+            "rationale": "Reduce la introducción de nuevos patógenos."
+          },
+          {
+            "action": "Educar a la madre sobre higiene perineal y signos de infección postparto.",
+            "rationale": "Facilita la prevención y detección precoz después del alta."
+          }
+        ]
+      }
+    ]
+  },
+  "en": {
+    "term": "Intrapartum fever",
+    "aliases": [
+      "intrapartum fever",
+      "fever during labor",
+      "maternal fever",
+      "intrapartum hyperthermia",
+      "elevated temperature in labor"
+    ],
+    "summary": "Maternal temperature ≥38 °C during labor, often associated with intrauterine infection.",
+    "key_points": [
+      "Temperature ≥38 °C during labor indicates intrapartum fever.",
+      "Most common causes: chorioamnionitis, prolonged rupture of membranes, urinary tract infection.",
+      "Can trigger fetal tachycardia, fetal distress, and increased risk of neonatal sepsis.",
+      "Management includes antipyretics, hydration, and broad‑spectrum antibiotics."
+    ],
+    "sections": {
+      "pathophysiology": [
+        "Pathogens release pyrogens that act on the hypothalamus.",
+        "The hypothalamus raises the thermal set point, increasing heat production.",
+        "Basal metabolic rate increases 10‑12 % for each 1 °C rise."
+      ],
+      "risk_factors": [
+        "Membrane rupture >18 h.",
+        "Invasive procedures (amniocentesis, intrauterine catheter).",
+        "Prior urinary or genital infection.",
+        "Prolonged labor or epidural analgesia."
+      ],
+      "signs_symptoms": [
+        "Axillary temperature ≥38 °C or rectal ≥38.5 °C.",
+        "Maternal tachycardia (>100 bpm).",
+        "Chills, sweating, warm and reddened skin.",
+        "Fetal tachycardia and possible variable decelerations."
+      ],
+      "diagnostics": [
+        "Maternal temperature measured every 30‑60 min.",
+        "Blood culture, urine culture, amniotic fluid culture.",
+        "Leukocytosis >12 000 mm³ and elevated CRP.",
+        "Continuous fetal monitoring to detect tachycardia or decelerations."
+      ],
+      "treatment": [
+        "Antipyretics: acetaminophen 1 g IV/IM.",
+        "IV hydration with crystalloid solution (e.g., 0.9 % NaCl).",
+        "Broad‑spectrum antibiotics (e.g., ampicillin + gentamicin) per institutional protocol.",
+        "Supplemental oxygen if saturation <94 %."
+      ],
+      "complications": [
+        "Fetal distress and acidosis.",
+        "Neonatal sepsis and intrapartum death.",
+        "Prolonged labor and increased obstetric interventions."
+      ],
+      "nursing_care": [
+        "Monitor temperature every 30 min and record.",
+        "Assess signs of infection and record culture results.",
+        "Maintain patent IV line and record fluid intake and output.",
+        "Observe fetal heart rate pattern and notify changes.",
+        "Apply cooling measures (cool towels, fan) as indicated."
+      ],
+      "patient_teaching": [
+        "Explain the cause of fever and the importance of immediate treatment.",
+        "Instruct on the need for oral hydration and rest after delivery.",
+        "Inform alarm signs: persistent fever, abdominal pain, vaginal bleeding.",
+        "Reinforce adherence to the antibiotic regimen if prescribed."
+      ]
+    },
+    "care_plans": [
+      {
+        "diagnosis": "Risk for imbalanced body temperature",
+        "type": "risk",
+        "related_to": [
+          "prolonged membrane rupture",
+          "intrauterine infection",
+          "epidural analgesia",
+          "prolonged labor"
+        ],
+        "evidenced_by": [],
+        "outcomes": [
+          "Body temperature maintained between 36.5‑37.5 °C during labor",
+          "No evidence of hypermetabolism (tachycardia <100 bpm) at discharge"
+        ],
+        "interventions": [
+          {
+            "action": "Measure and record maternal temperature every 30 min.",
+            "rationale": "Early detection allows timely intervention to prevent complications."
+          },
+          {
+            "action": "Administer acetaminophen IV as ordered.",
+            "rationale": "Reduces the thermal set point and alleviates fever."
+          },
+          {
+            "action": "Apply physical cooling measures (cool towels on forehead, fan).",
+            "rationale": "Facilitates heat loss without interfering with uterine circulation."
+          },
+          {
+            "action": "Maintain adequate IV hydration (≥80 mL/kg/day).",
+            "rationale": "Prevents dehydration and aids in dissipating body heat."
+          },
+          {
+            "action": "Educate the mother about fever signs and when to seek help.",
+            "rationale": "Promotes active participation and early detection."
+          }
+        ]
+      },
+      {
+        "diagnosis": "Risk for infection",
+        "type": "risk",
+        "related_to": [
+          "prolonged membrane rupture",
+          "invasive procedures",
+          "bacterial colonization"
+        ],
+        "evidenced_by": [],
+        "outcomes": [
+          "No evidence of maternal infection (leukocytosis <12 000 mm³, normal CRP) at discharge",
+          "Neonate without signs of sepsis at 48 h of life"
+        ],
+        "interventions": [
+          {
+            "action": "Obtain cultures (blood, urine, amniotic fluid) before starting antibiotics.",
+            "rationale": "Identifies the causative agent and guides antibiotic therapy."
+          },
+          {
+            "action": "Initiate broad‑spectrum antibiotic per institutional protocol.",
+            "rationale": "Prevents infection progression and protects the fetus."
+          },
+          {
+            "action": "Monitor maternal vital signs hourly (temperature, HR, BP).",
+            "rationale": "Detects early clinical deterioration."
+          },
+          {
+            "action": "Maintain aseptic technique in all interventions (catheters, fetal monitoring).",
+            "rationale": "Reduces introduction of new pathogens."
+          },
+          {
+            "action": "Educate the mother on perineal hygiene and postpartum infection signs.",
+            "rationale": "Facilitates prevention and early detection after discharge."
+          }
+        ]
+      }
+    ]
+  },
+  "related": [
+    "chorioamnionitis",
+    "maternal-sepsis",
+    "fetal-distress"
+  ],
+  "sources": [
+    {
+      "name": "Maternal-Newborn Nursing: Intrapartum Fetal Death",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/maternal-newborn-nursing/pages/26-2-intrapartum-fetal-death",
+      "lang": "en",
+      "license": {
+        "name": "CC BY-NC-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+      }
+    },
+    {
+      "name": "Clinical Nursing Skills: Temperature",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/clinical-nursing-skills/pages/15-4-temperature",
+      "lang": "en",
+      "license": {
+        "name": "CC BY-NC-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+      }
+    }
+  ],
+  "ai_drafted": true,
+  "verified": false,
+  "updated": "2026-12-30",
+  "factcheck": {
+    "checked": "2026-12-30",
+    "model": "qwen/qwen3.8-27b",
+    "counts": {
+      "supported": 5,
+      "not_found": 31,
+      "contradicted": 0,
+      "total": 36
+    },
+    "claims": {
+      "summary.0": {
+        "status": "not_found"
+      },
+      "key_points.0": {
+        "status": "not_found"
+      },
+      "key_points.1": {
+        "status": "not_found"
+      },
+      "key_points.2": {
+        "status": "not_found"
+      },
+      "key_points.3": {
+        "status": "not_found"
+      },
+      "sections.pathophysiology.0": {
+        "status": "supported",
+        "quote": "Once a pyrogen is detected, the hypothalamus triggers a fever to defend the body.",
+        "source": 1
+      },
+      "sections.pathophysiology.1": {
+        "status": "not_found"
+      },
+      "sections.pathophysiology.2": {
+        "status": "supported",
+        "quote": "With an increase of just 33.8°F (1°C), the body increases the metabolic rate by 10 to 12 percent.",
+        "source": 1
+      },
+      "sections.risk_factors.0": {
+        "status": "not_found"
+      },
+      "sections.risk_factors.1": {
+        "status": "not_found"
+      },
+      "sections.risk_factors.2": {
+        "status": "not_found"
+      },
+      "sections.risk_factors.3": {
+        "status": "not_found"
+      },
+      "sections.signs_symptoms.0": {
+        "status": "not_found"
+      },
+      "sections.signs_symptoms.1": {
+        "status": "not_found"
+      },
+      "sections.signs_symptoms.2": {
+        "status": "supported",
+        "quote": "Although fevers increase the survival rate from infections, they are quite uncomfortable due to the body aches, chills, and diaphoresis (sweating) that they cause.",
+        "source": 1
+      },
+      "sections.signs_symptoms.3": {
+        "status": "not_found"
+      },
+      "sections.diagnostics.0": {
+        "status": "not_found"
+      },
+      "sections.diagnostics.1": {
+        "status": "not_found"
+      },
+      "sections.diagnostics.2": {
+        "status": "not_found"
+      },
+      "sections.diagnostics.3": {
+        "status": "supported",
+        "quote": "Intermittent auscultation (IA) during labor is appropriate for low-risk pregnant persons; however, continuous electronic fetal monitoring (CEFM) is required for high-risk pregnant patients and can reduce the incidence of IPFD.",
+        "source": 0
+      },
+      "sections.treatment.0": {
+        "status": "not_found"
+      },
+      "sections.treatment.1": {
+        "status": "not_found"
+      },
+      "sections.treatment.2": {
+        "status": "not_found"
+      },
+      "sections.treatment.3": {
+        "status": "not_found"
+      },
+      "sections.complications.0": {
+        "status": "not_found"
+      },
+      "sections.complications.1": {
+        "status": "not_found"
+      },
+      "sections.complications.2": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.0": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.1": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.2": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.3": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.4": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.0": {
+        "status": "supported",
+        "quote": "Infection, inflammation, malignancy, and autoimmune conditions cause fever through a pyrogen , or fever-inducing substance.",
+        "source": 1
+      },
+      "sections.patient_teaching.1": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.2": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.3": {
+        "status": "not_found"
+      }
+    }
+  }
+}
