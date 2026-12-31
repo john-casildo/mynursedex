@@ -1,0 +1,486 @@
+{
+  "id": "c-difficile-colitis",
+  "category": "conditions",
+  "areas": [
+    "obstetrics"
+  ],
+  "es": {
+    "term": "Colitis por Clostridioides difficile (CD)",
+    "aliases": [
+      "c diff",
+      "colitis",
+      "clostridioides",
+      "c.difficile",
+      "diarrea",
+      "infección intestinal"
+    ],
+    "summary": "Infección intestinal causada por la bacteria Clostridioides difficile que produce diarrea acuosa y colitis, frecuentemente después de uso prolongado de antibióticos.",
+    "key_points": [
+      "Antibióticos alteran la flora intestinal y permiten la proliferación de C. difficile.",
+      "En embarazadas, la deshidratación y el desequilibrio electrolítico pueden afectar al feto.",
+      "Se requiere aislamiento de contacto y estricta higiene de manos con solución de cloro.",
+      "El tratamiento de primera línea es vancomicina oral; metronidazol es alternativa.",
+      "Complicaciones graves incluyen megacolon tóxico y sepsis."
+    ],
+    "sections": {
+      "pathophysiology": [
+        "Los antibióticos destruyen la microbiota protectora del colon.",
+        "C. difficile forma esporas resistentes que germinan y liberan toxinas A y B.",
+        "Las toxinas dañan la mucosa colónica provocando inflamación y diarrea."
+      ],
+      "risk_factors": [
+        "Uso de antibióticos de amplio espectro > 7 días.",
+        "Hospitalización o estancia en unidad de cuidados intensivos.",
+        "Embarazo, especialmente en el tercer trimestre, por cambios inmunológicos.",
+        "Uso de corticoides o inmunosupresores."
+      ],
+      "signs_symptoms": [
+        "Diarrea acuosa ≥ 3 deposiciones al día.",
+        "Dolor abdominal y distensión.",
+        "Fiebre < 38.5 °C en la mayoría de los casos.",
+        "En embarazadas, posible contracciones uterinas por deshidratación."
+      ],
+      "diagnostics": [
+        "Examen de heces: detección de toxina A/B o PCR de C. difficile.",
+        "Cultivo de heces para confirmar cepas productoras de toxina.",
+        "Hemograma: leucocitosis posible.",
+        "Electrolitos séricos: hiponatremia, hipopotasemia por diarrea."
+      ],
+      "treatment": [
+        "Vancomicina oral 125 mg cada 6 h por 10 días (primer línea).",
+        "Metronidazol oral 500 mg cada 8 h por 10‑14 días (alternativa).",
+        "Reposición de líquidos y electrolitos por vía oral o IV según necesidad.",
+        "Probiotics pueden considerarse después del tratamiento antibiótico."
+      ],
+      "complications": [
+        "Megacolon tóxico.",
+        "Perforación intestinal.",
+        "Sepsis y shock.",
+        "Deshidratación grave y desequilibrio electrolítico."
+      ],
+      "nursing_care": [
+        "Evaluar frecuencia, volumen y características de las deposiciones.",
+        "Monitorear signos vitales, especialmente temperatura y presión arterial.",
+        "Control de balance hídrico y reemplazo de electrolitos.",
+        "Aplicar aislamiento de contacto: guantes y bata, higiene de manos con cloro.",
+        "En gestantes, monitorizar frecuencia cardíaca fetal y contracciones uterinas."
+      ],
+      "patient_teaching": [
+        "Importancia de la higiene de manos con solución de cloro al entrar y salir del baño.",
+        "Completar el ciclo completo de antibióticos prescritos.",
+        "Reconocer signos de empeoramiento: fiebre alta, sangre en heces, dolor abdominal intenso.",
+        "Mantener hidratación adecuada y dieta baja en fibra durante la diarrea.",
+        "Informar al obstetra si aparecen contracciones o cambios en el movimiento fetal."
+      ]
+    },
+    "care_plans": [
+      {
+        "diagnosis": "Riesgo de infección",
+        "type": "risk",
+        "related_to": [
+          "uso prolongado de antibióticos",
+          "hospitalización",
+          "embarazo",
+          "inmunosupresión"
+        ],
+        "evidenced_by": [],
+        "outcomes": [
+          "Control de la infección: sin aparición de nuevos casos de diarrea en 48 h",
+          "Cumplimiento de aislamiento: 100 % de adherencia a precauciones de contacto"
+        ],
+        "interventions": [
+          {
+            "action": "Colocar al paciente en habitación individual con señal de aislamiento de contacto.",
+            "rationale": "Reduce la transmisión de esporas a otros pacientes."
+          },
+          {
+            "action": "Enseñar y supervisar la higiene de manos con solución de cloro antes y después del contacto con el paciente.",
+            "rationale": "El cloro destruye las esporas de C. difficile."
+          },
+          {
+            "action": "Desinfectar superficies y equipos con lejía al 1 % después de cada uso.",
+            "rationale": "Previene la contaminación ambiental."
+          },
+          {
+            "action": "Limitar el uso de antibióticos a indicaciones claras y revisar la terapia con el médico.",
+            "rationale": "Disminuye la alteración de la flora intestinal."
+          },
+          {
+            "action": "Registrar y reportar cualquier signo de diarrea nueva o fiebre al equipo de salud.",
+            "rationale": "Permite intervención temprana y control de brotes."
+          }
+        ]
+      },
+      {
+        "diagnosis": "Riesgo de desequilibrio de volumen de líquidos",
+        "type": "risk",
+        "related_to": [
+          "diarrea profusa",
+          "embarazo",
+          "pérdida de electrolitos",
+          "fiebre"
+        ],
+        "evidenced_by": [],
+        "outcomes": [
+          "Balance hídrico: ingesta y salida de líquidos equilibradas en 24 h",
+          "Electrolitos séricos: Na⁺ y K⁺ dentro de rangos normales en 48 h"
+        ],
+        "interventions": [
+          {
+            "action": "Monitorear peso diario, ingesta y salida de líquidos, y signos de deshidratación.",
+            "rationale": "Detecta rápidamente déficit de volumen."
+          },
+          {
+            "action": "Administrar soluciones intravenosas isotónicas según prescripción y evaluar respuesta.",
+            "rationale": "Reemplaza pérdidas de agua y electrolitos."
+          },
+          {
+            "action": "Ofrecer líquidos claros en pequeñas cantidades frecuentes, según tolerancia.",
+            "rationale": "Facilita la rehidratación oral y reduce la irritación gástrica."
+          },
+          {
+            "action": "Controlar niveles de sodio y potasio en sangre cada 24 h.",
+            "rationale": "Identifica desequilibrios electrolíticos tempranos."
+          },
+          {
+            "action": "En gestantes, monitorizar la frecuencia cardíaca fetal y la actividad uterina.",
+            "rationale": "Asegura que la deshidratación no comprometa al feto."
+          }
+        ]
+      }
+    ]
+  },
+  "en": {
+    "term": "Clostridioides difficile colitis (CD)",
+    "aliases": [
+      "c diff",
+      "colitis",
+      "clostridioides",
+      "c.difficile",
+      "diarrhea",
+      "intestinal infection"
+    ],
+    "summary": "Intestinal infection caused by the bacterium Clostridioides difficile that produces watery diarrhea and colitis, often after prolonged antibiotic use.",
+    "key_points": [
+      "Antibiotics alter intestinal flora and allow C. difficile proliferation.",
+      "In pregnant patients, dehydration and electrolyte imbalance can affect the fetus.",
+      "Contact isolation and strict hand hygiene with chlorhexidine solution are required.",
+      "First‑line treatment is oral vancomycin; metronidazole is an alternative.",
+      "Severe complications include toxic megacolon and sepsis."
+    ],
+    "sections": {
+      "pathophysiology": [
+        "Antibiotics destroy the protective colonic microbiota.",
+        "C. difficile forms resistant spores that germinate and release toxins A and B.",
+        "The toxins damage colonic mucosa, causing inflammation and diarrhea."
+      ],
+      "risk_factors": [
+        "Use of broad‑spectrum antibiotics >7 days.",
+        "Hospitalization or ICU stay.",
+        "Pregnancy, especially in the third trimester, due to immunologic changes.",
+        "Use of corticosteroids or immunosuppressants."
+      ],
+      "signs_symptoms": [
+        "Watery diarrhea ≥3 stools per day.",
+        "Abdominal pain and distension.",
+        "Fever <38.5 °C in most cases.",
+        "In pregnant patients, possible uterine contractions due to dehydration."
+      ],
+      "diagnostics": [
+        "Stool test: detection of toxin A/B or C. difficile PCR.",
+        "Stool culture to confirm toxin‑producing strains.",
+        "CBC: leukocytosis possible.",
+        "Serum electrolytes: hyponatremia, hypokalemia from diarrhea."
+      ],
+      "treatment": [
+        "Oral vancomycin 125 mg every 6 h for 10 days (first line).",
+        "Oral metronidazole 500 mg every 8 h for 10‑14 days (alternative).",
+        "Rehydration and electrolyte replacement orally or IV as needed.",
+        "Probiotics may be considered after antibiotic therapy."
+      ],
+      "complications": [
+        "Toxic megacolon.",
+        "Intestinal perforation.",
+        "Sepsis and shock.",
+        "Severe dehydration and electrolyte imbalance."
+      ],
+      "nursing_care": [
+        "Assess frequency, volume, and characteristics of stools.",
+        "Monitor vital signs, especially temperature and blood pressure.",
+        "Control fluid balance and replace electrolytes.",
+        "Apply contact isolation: gloves and gown, hand hygiene with chlorhexidine.",
+        "In pregnant patients, monitor fetal heart rate and uterine contractions."
+      ],
+      "patient_teaching": [
+        "Importance of hand hygiene with chlorhexidine when entering and exiting the bathroom.",
+        "Complete the full course of prescribed antibiotics.",
+        "Recognize signs of worsening: high fever, blood in stool, severe abdominal pain.",
+        "Maintain adequate hydration and a low‑fiber diet during diarrhea.",
+        "Notify the obstetrician if contractions or fetal movement changes occur."
+      ]
+    },
+    "care_plans": [
+      {
+        "diagnosis": "Risk for infection",
+        "type": "risk",
+        "related_to": [
+          "prolonged antibiotic use",
+          "hospitalization",
+          "pregnancy",
+          "immunosuppression"
+        ],
+        "evidenced_by": [],
+        "outcomes": [
+          "Control of infection: no new diarrhea cases within 48 h",
+          "Compliance with isolation: 100 % adherence to contact precautions"
+        ],
+        "interventions": [
+          {
+            "action": "Place the patient in an individual room with a contact isolation sign.",
+            "rationale": "Reduces transmission of spores to other patients."
+          },
+          {
+            "action": "Teach and supervise hand hygiene with chlorhexidine before and after patient contact.",
+            "rationale": "Chlorine destroys C. difficile spores."
+          },
+          {
+            "action": "Disinfect surfaces and equipment with 1 % bleach after each use.",
+            "rationale": "Prevents environmental contamination."
+          },
+          {
+            "action": "Limit antibiotic use to clear indications and review therapy with the physician.",
+            "rationale": "Reduces alteration of intestinal flora."
+          },
+          {
+            "action": "Record and report any new diarrhea or fever to the health team.",
+            "rationale": "Allows early intervention and outbreak control."
+          }
+        ]
+      },
+      {
+        "diagnosis": "Risk for imbalanced fluid volume",
+        "type": "risk",
+        "related_to": [
+          "profuse diarrhea",
+          "pregnancy",
+          "electrolyte loss",
+          "fever"
+        ],
+        "evidenced_by": [],
+        "outcomes": [
+          "Fluid balance: intake and output balanced within 24 h",
+          "Serum electrolytes: Na⁺ and K⁺ within normal ranges within 48 h"
+        ],
+        "interventions": [
+          {
+            "action": "Monitor daily weight, intake and output, and signs of dehydration.",
+            "rationale": "Rapidly detects volume deficit."
+          },
+          {
+            "action": "Administer isotonic IV solutions per prescription and assess response.",
+            "rationale": "Replaces water and electrolyte losses."
+          },
+          {
+            "action": "Offer clear fluids in small frequent amounts, as tolerated.",
+            "rationale": "Facilitates oral rehydration and reduces gastric irritation."
+          },
+          {
+            "action": "Check serum sodium and potassium levels every 24 h.",
+            "rationale": "Identifies early electrolyte imbalances."
+          },
+          {
+            "action": "In pregnant patients, monitor fetal heart rate and uterine activity.",
+            "rationale": "Ensures dehydration does not compromise the fetus."
+          }
+        ]
+      }
+    ]
+  },
+  "related": [
+    "antibiotic-associated-diarrhea",
+    "toxic-megacolon",
+    "dehydration",
+    "electrolyte-imbalance",
+    "infection-control"
+  ],
+  "sources": [
+    {
+      "name": "MedlinePlus: C. diff Infections",
+      "publisher": "National Library of Medicine",
+      "url": "https://medlineplus.gov/cdiffinfections.html",
+      "lang": "en"
+    },
+    {
+      "name": "MedlinePlus en español: Infecciones por Clostridium difficile",
+      "publisher": "National Library of Medicine",
+      "url": "https://medlineplus.gov/spanish/cdiffinfections.html",
+      "lang": "es"
+    },
+    {
+      "name": "Medical-Surgical Nursing: Preventing Secondary Infections",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/medical-surgical-nursing/pages/22-4-preventing-secondary-infections",
+      "lang": "en",
+      "license": {
+        "name": "CC BY-NC-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+      }
+    },
+    {
+      "name": "Pharmacology for Nurses: Antibiotic, Antiviral/Anti–COVID-19, and Antifungal Drugs",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/pharmacology/pages/7-2-antibiotic-antiviral-anti-covid-19-and-antifungal-drugs",
+      "lang": "en",
+      "license": {
+        "name": "CC BY-NC-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+      }
+    }
+  ],
+  "ai_drafted": true,
+  "verified": false,
+  "updated": "2026-12-31",
+  "factcheck": {
+    "checked": "2026-12-31",
+    "model": "qwen/qwen3.8-27b",
+    "counts": {
+      "supported": 4,
+      "not_found": 32,
+      "contradicted": 3,
+      "total": 39
+    },
+    "claims": {
+      "summary.0": {
+        "status": "not_found"
+      },
+      "key_points.0": {
+        "status": "not_found"
+      },
+      "key_points.1": {
+        "status": "not_found"
+      },
+      "key_points.2": {
+        "status": "contradicted",
+        "quote": "Ensure strict soap-and-water hand-hygiene regimens, not alcohol-based foams or gels, because the latter are ineffective at killing the organism.",
+        "source": 2
+      },
+      "key_points.3": {
+        "status": "not_found"
+      },
+      "key_points.4": {
+        "status": "not_found"
+      },
+      "sections.pathophysiology.0": {
+        "status": "not_found"
+      },
+      "sections.pathophysiology.1": {
+        "status": "not_found"
+      },
+      "sections.pathophysiology.2": {
+        "status": "not_found"
+      },
+      "sections.risk_factors.0": {
+        "status": "not_found"
+      },
+      "sections.risk_factors.1": {
+        "status": "supported",
+        "quote": "You are at more likely to get a C. diff infection if you: Are taking antibiotics Are 65 or older Recently stayed in a hospital or nursing home Have a weakened immune system Have had a previous infection with C.",
+        "source": 0
+      },
+      "sections.risk_factors.2": {
+        "status": "not_found"
+      },
+      "sections.risk_factors.3": {
+        "status": "not_found"
+      },
+      "sections.signs_symptoms.0": {
+        "status": "not_found"
+      },
+      "sections.signs_symptoms.1": {
+        "status": "not_found"
+      },
+      "sections.signs_symptoms.2": {
+        "status": "not_found"
+      },
+      "sections.signs_symptoms.3": {
+        "status": "not_found"
+      },
+      "sections.diagnostics.0": {
+        "status": "not_found"
+      },
+      "sections.diagnostics.1": {
+        "status": "not_found"
+      },
+      "sections.diagnostics.2": {
+        "status": "not_found"
+      },
+      "sections.diagnostics.3": {
+        "status": "not_found"
+      },
+      "sections.treatment.0": {
+        "status": "not_found"
+      },
+      "sections.treatment.1": {
+        "status": "not_found"
+      },
+      "sections.treatment.2": {
+        "status": "supported",
+        "quote": "The nurse should encourage oral fluids if tolerated and monitor the patient closely for signs that would indicate electrolyte imbalance.",
+        "source": 2
+      },
+      "sections.treatment.3": {
+        "status": "not_found"
+      },
+      "sections.complications.0": {
+        "status": "not_found"
+      },
+      "sections.complications.1": {
+        "status": "not_found"
+      },
+      "sections.complications.2": {
+        "status": "not_found"
+      },
+      "sections.complications.3": {
+        "status": "supported",
+        "quote": "Hydration and electrolyte management: Because patients with C. diff have a large amount of diarrhea, they are at increased risk of dehydration and electrolyte imbalances.",
+        "source": 2
+      },
+      "sections.nursing_care.0": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.1": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.2": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.3": {
+        "status": "contradicted",
+        "quote": "Ensure strict soap-and-water hand-hygiene regimens, not alcohol-based foams or gels, because the latter are ineffective at killing the organism.",
+        "source": 2
+      },
+      "sections.nursing_care.4": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.0": {
+        "status": "contradicted",
+        "quote": "Ensure strict soap-and-water hand-hygiene regimens, not alcohol-based foams or gels, because the latter are ineffective at killing the organism.",
+        "source": 2
+      },
+      "sections.patient_teaching.1": {
+        "status": "supported",
+        "quote": "If the patient is prescribed antibiotics for C. diff , the nurse should educate the patient about the importance of finishing the course of medication to prevent antibiotic resistance.",
+        "source": 2
+      },
+      "sections.patient_teaching.2": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.3": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.4": {
+        "status": "not_found"
+      }
+    }
+  }
+}

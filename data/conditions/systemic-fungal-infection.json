@@ -1,0 +1,501 @@
+{
+  "id": "systemic-fungal-infection",
+  "category": "conditions",
+  "areas": [],
+  "es": {
+    "term": "Infección fúngica sistémica",
+    "aliases": [
+      "infección fúngica",
+      "fungemia",
+      "candidiasis invasiva",
+      "aspergilosis sistémica",
+      "micosis profunda"
+    ],
+    "summary": "Infección que afecta a sangre y órganos profundos, causada por hongos como Candida spp. o Aspergillus spp.",
+    "key_points": [
+      "Mayor riesgo en pacientes inmunocomprometidos o con catéteres venosos.",
+      "Presenta fiebre persistente sin foco bacteriano claro.",
+      "Diagnóstico se basa en hemocultivos y pruebas de antígeno (galactomanano, β‑D‑glucano).",
+      "El tratamiento de primera línea incluye anfotericina B o azoles según el hongo.",
+      "Complicaciones graves incluyen sepsis, shock y daño multiorgánico."
+    ],
+    "sections": {
+      "pathophysiology": [
+        "Los hongos ingresan al torrente sanguíneo y se diseminan a órganos profundos.",
+        "Se adhieren a superficies biomateriales (catéteres) formando biopelículas.",
+        "La respuesta inmune debilitada permite proliferación y daño tisular.",
+        "Liberación de toxinas fúngicas desencadena inflamación sistémica."
+      ],
+      "risk_factors": [
+        "Inmunosupresión (quimioterapia, trasplante, VIH).",
+        "Uso prolongado de antibióticos de amplio espectro.",
+        "Catéteres venosos centrales o dispositivos invasivos.",
+        "Neutropenia prolongada (<500 neutrófilos/µL).",
+        "Diabetes mal controlada y terapia con glucocorticoides."
+      ],
+      "signs_symptoms": [
+        "Fiebre >38 °C sin foco bacteriano aparente.",
+        "Escalofríos, sudoración nocturna.",
+        "Hipotensión o taquicardia (signos de sepsis).",
+        "Dolor abdominal, hepatoesplenomegalia según órgano afectado.",
+        "Alteración del estado mental en casos graves."
+      ],
+      "diagnostics": [
+        "Hemocultivo: crecimiento de hongo (positividad 48‑72 h).",
+        "Antígeno galactomanano (Aspergillus) y β‑D‑glucano (candidemia).",
+        "Imágenes (TC, RM) para localizar lesiones orgánicas.",
+        "Panel de laboratorio: leucocitosis o leucopenia, PCR elevada.",
+        "Función renal y hepática antes de iniciar anfotericina B."
+      ],
+      "treatment": [
+        "Anfotericina B (de amplio espectro) para infecciones graves.",
+        "Azoles (fluconazol, voriconazol) según sensibilidad del hongo.",
+        "Remoción de catéteres o dispositivos contaminados.",
+        "Control estricto de glucosa en diabéticos.",
+        "Terapia de soporte: fluidos IV, vasopresores si hay shock."
+      ],
+      "complications": [
+        "Sepsis fúngica y shock séptico.",
+        "Daño renal por nefrotoxicidad de anfotericina B.",
+        "Insuficiencia hepática por toxicidad de azoles.",
+        "Metástasis de lesiones fúngicas a corazón, cerebro o ojos.",
+        "Muerte si no se trata oportunamente."
+      ],
+      "nursing_care": [
+        "Monitorear temperatura cada 2 h y signos de sepsis.",
+        "Controlar balance hídrico, diuresis y función renal (creatinina, BUN).",
+        "Observar reacciones adversas a antifúngicos (nefrotoxicidad, hepatotoxicidad).",
+        "Mantener vía venosa segura; cambiar catéteres según protocolo.",
+        "Registrar resultados de cultivos y pruebas de antígeno."
+      ],
+      "patient_teaching": [
+        "Importancia de completar el curso completo de antifúngicos.",
+        "Higiene de manos y cuidado de catéteres para prevenir reinfección.",
+        "Reconocer signos de fiebre, escalofríos o cambios en el estado mental y reportarlos.",
+        "Evitar exposición a ambientes con alto contenido de moho (construcción, compost).",
+        "Mantener control glucémico y asistir a controles médicos regulares."
+      ]
+    },
+    "care_plans": [
+      {
+        "diagnosis": "Riesgo de infección",
+        "type": "risk",
+        "related_to": [
+          "inmunosupresión",
+          "catéter venoso central",
+          "uso prolongado de antibióticos",
+          "neutropenia"
+        ],
+        "evidenced_by": [],
+        "outcomes": [
+          "NOC: Reducción del riesgo de infección: paciente sin signos de infección en 48 h.",
+          "NOC: Cumplimiento de medidas de prevención: 100 % de adherencia a higiene de manos."
+        ],
+        "interventions": [
+          {
+            "action": "Reforzar técnica aséptica al manipular catéteres y al administrar medicamentos.",
+            "rationale": "Previene la introducción de microorganismos al torrente sanguíneo."
+          },
+          {
+            "action": "Educación al paciente y familia sobre higiene de manos y cuidados del sitio de inserción.",
+            "rationale": "Reduce la colonización externa y la transmisión de hongos."
+          },
+          {
+            "action": "Monitorear temperatura y signos vitales cada 2 h.",
+            "rationale": "Detección temprana de fiebre o sepsis permite intervención rápida."
+          },
+          {
+            "action": "Revisar necesidad del catéter y retirarlo tan pronto como sea posible.",
+            "rationale": "Disminuye la fuente potencial de infección fúngica."
+          }
+        ]
+      },
+      {
+        "diagnosis": "Intolerancia a la actividad",
+        "type": "actual",
+        "related_to": [
+          "fiebre persistente",
+          "hipotensión",
+          "fatiga por sepsis"
+        ],
+        "evidenced_by": [
+          "fatiga al realizar actividades de la vida diaria",
+          "disminución de la tolerancia al ejercicio"
+        ],
+        "outcomes": [
+          "NOC: Tolerancia a la actividad: paciente podrá caminar 50 m sin presentar disnea en 72 h.",
+          "NOC: Nivel de energía: paciente reportará aumento de energía a 7/10 en escala de 0‑10 en 5 días."
+        ],
+        "interventions": [
+          {
+            "action": "Planificar períodos de descanso cada 30 min durante actividades leves.",
+            "rationale": "Previene el agotamiento y permite recuperación gradual."
+          },
+          {
+            "action": "Evaluar nivel de energía y tolerancia antes y después de cada actividad.",
+            "rationale": "Facilita ajuste de plan de cuidados según respuesta del paciente."
+          },
+          {
+            "action": "Fomentar ingesta adecuada de calorías y proteínas.",
+            "rationale": "Apoya la reparación tisular y mejora la energía disponible."
+          },
+          {
+            "action": "Administrar analgesia según indicación para controlar dolor que limite la actividad.",
+            "rationale": "Aliviar el dolor mejora la capacidad de movilización."
+          },
+          {
+            "action": "Colaborar con fisioterapia para iniciar ejercicios de rango de movimiento pasivo.",
+            "rationale": "Mantiene la movilidad articular y previene la debilidad muscular."
+          }
+        ]
+      }
+    ]
+  },
+  "en": {
+    "term": "Systemic fungal infection (SFI)",
+    "aliases": [
+      "fungal infection",
+      "fungemia",
+      "invasive candidiasis",
+      "systemic aspergillosis",
+      "deep mycosis"
+    ],
+    "summary": "Infection affecting blood and deep organs, caused by fungi such as Candida spp. or Aspergillus spp.",
+    "key_points": [
+      "Higher risk in immunocompromised patients or with venous catheters.",
+      "Presents with persistent fever without clear bacterial focus.",
+      "Diagnosis is based on blood cultures and antigen tests (galactomannan, β‑D‑glucan).",
+      "First‑line treatment includes Amphotericin B or azoles depending on the fungus.",
+      "Severe complications include sepsis, shock, and multi‑organ damage."
+    ],
+    "sections": {
+      "pathophysiology": [
+        "Fungi enter the bloodstream and disseminate to deep organs.",
+        "They adhere to biomaterial surfaces (catheters) forming biofilms.",
+        "A weakened immune response allows proliferation and tissue damage.",
+        "Release of fungal toxins triggers systemic inflammation."
+      ],
+      "risk_factors": [
+        "Immunosuppression (chemotherapy, transplant, HIV).",
+        "Prolonged use of broad‑spectrum antibiotics.",
+        "Central venous catheters or invasive devices.",
+        "Prolonged neutropenia (<500 neutrophils/µL).",
+        "Poorly controlled diabetes and glucocorticoid therapy."
+      ],
+      "signs_symptoms": [
+        "Fever >38 °C without apparent bacterial focus.",
+        "Chills, night sweats.",
+        "Hypotension or tachycardia (sepsis signs).",
+        "Abdominal pain, hepatosplenomegaly depending on affected organ.",
+        "Altered mental status in severe cases."
+      ],
+      "diagnostics": [
+        "Blood culture: fungal growth (positive 48‑72 h).",
+        "Galactomannan antigen (Aspergillus) and β‑D‑glucan (candidemia).",
+        "Imaging (CT, MRI) to locate organ lesions.",
+        "Laboratory panel: leukocytosis or leukopenia, elevated CRP.",
+        "Renal and hepatic function before starting Amphotericin B."
+      ],
+      "treatment": [
+        "Amphotericin B (broad‑spectrum) for severe infections.",
+        "Azoles (Fluconazole, Voriconazole) based on fungal sensitivity.",
+        "Removal of contaminated catheters or devices.",
+        "Strict glucose control in diabetics.",
+        "Supportive therapy: IV fluids, vasopressors if shock."
+      ],
+      "complications": [
+        "Fungal sepsis and septic shock.",
+        "Renal damage from Amphotericin B nephrotoxicity.",
+        "Hepatic failure from azole toxicity.",
+        "Metastasis of fungal lesions to heart, brain, or eyes.",
+        "Death if not treated promptly."
+      ],
+      "nursing_care": [
+        "Monitor temperature every 2 h and sepsis signs.",
+        "Track fluid balance, urine output, and renal function (creatinine, BUN).",
+        "Observe adverse reactions to antifungals (nephrotoxicity, hepatotoxicity).",
+        "Maintain secure venous access; change catheters per protocol.",
+        "Record culture and antigen test results."
+      ],
+      "patient_teaching": [
+        "Importance of completing the full course of antifungals.",
+        "Hand hygiene and catheter care to prevent reinfection.",
+        "Recognize fever, chills, or changes in mental status and report them.",
+        "Avoid exposure to high‑mold environments (construction, compost).",
+        "Maintain glucose control and attend regular medical follow‑ups."
+      ]
+    },
+    "care_plans": [
+      {
+        "diagnosis": "Risk for infection",
+        "type": "risk",
+        "related_to": [
+          "immunosuppression",
+          "central venous catheter",
+          "prolonged antibiotic use",
+          "neutropenia"
+        ],
+        "evidenced_by": [],
+        "outcomes": [
+          "NOC: Reduction of infection risk: patient without signs of infection in 48 h.",
+          "NOC: Compliance with prevention measures: 100 % adherence to hand hygiene."
+        ],
+        "interventions": [
+          {
+            "action": "Reinforce aseptic technique when handling catheters and administering medications.",
+            "rationale": "Prevents introduction of microorganisms into the bloodstream."
+          },
+          {
+            "action": "Educate patient and family on hand hygiene and insertion site care.",
+            "rationale": "Reduces external colonization and fungal transmission."
+          },
+          {
+            "action": "Monitor temperature and vital signs every 2 h.",
+            "rationale": "Early detection of fever or sepsis allows rapid intervention."
+          },
+          {
+            "action": "Review catheter necessity and remove as soon as possible.",
+            "rationale": "Reduces potential source of fungal infection."
+          }
+        ]
+      },
+      {
+        "diagnosis": "Activity intolerance",
+        "type": "actual",
+        "related_to": [
+          "persistent fever",
+          "hypotension",
+          "sepsis fatigue"
+        ],
+        "evidenced_by": [
+          "fatigue during activities of daily living",
+          "reduced exercise tolerance"
+        ],
+        "outcomes": [
+          "NOC: Activity tolerance: patient will walk 50 m without dyspnea in 72 h.",
+          "NOC: Energy level: patient will report increased energy to 7/10 on a 0‑10 scale in 5 days."
+        ],
+        "interventions": [
+          {
+            "action": "Plan rest periods every 30 min during light activities.",
+            "rationale": "Prevents exhaustion and allows gradual recovery."
+          },
+          {
+            "action": "Assess energy level and tolerance before and after each activity.",
+            "rationale": "Facilitates adjustment of care plan based on patient response."
+          },
+          {
+            "action": "Encourage adequate caloric and protein intake.",
+            "rationale": "Supports tissue repair and improves available energy."
+          },
+          {
+            "action": "Administer analgesia as needed to control pain limiting activity.",
+            "rationale": "Alleviating pain improves mobilization capacity."
+          },
+          {
+            "action": "Collaborate with physical therapy to initiate passive range‑of‑motion exercises.",
+            "rationale": "Maintains joint mobility and prevents muscle weakness."
+          }
+        ]
+      }
+    ]
+  },
+  "related": [
+    "sepsis",
+    "immunosuppression",
+    "antifungal-therapy",
+    "catheter-associated-infection",
+    "neutropenia"
+  ],
+  "sources": [
+    {
+      "name": "MedlinePlus: Eosinophilic Disorders",
+      "publisher": "National Library of Medicine",
+      "url": "https://medlineplus.gov/eosinophilicdisorders.html",
+      "lang": "en"
+    },
+    {
+      "name": "Medical-Surgical Nursing: Viral and Fungal Infections",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/medical-surgical-nursing/pages/22-2-viral-and-fungal-infections",
+      "lang": "en",
+      "license": {
+        "name": "CC BY-NC-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+      }
+    },
+    {
+      "name": "Clinical Nursing Skills: Infection Cycle",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/clinical-nursing-skills/pages/6-1-infection-cycle",
+      "lang": "en",
+      "license": {
+        "name": "CC BY-NC-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+      }
+    }
+  ],
+  "ai_drafted": true,
+  "verified": false,
+  "updated": "2026-12-31",
+  "factcheck": {
+    "checked": "2026-12-31",
+    "model": "qwen/qwen3.8-27b",
+    "counts": {
+      "supported": 4,
+      "not_found": 41,
+      "contradicted": 1,
+      "total": 46
+    },
+    "claims": {
+      "summary.0": {
+        "status": "not_found"
+      },
+      "summary.1": {
+        "status": "not_found"
+      },
+      "key_points.0": {
+        "status": "not_found"
+      },
+      "key_points.1": {
+        "status": "not_found"
+      },
+      "key_points.2": {
+        "status": "not_found"
+      },
+      "key_points.3": {
+        "status": "contradicted",
+        "quote": "The first-line therapy for mild, uncomplicated cases of oral thrush is topical antifungal medications such as nystatin, clotrimazole, or ketoconazol",
+        "source": 1
+      },
+      "key_points.4": {
+        "status": "supported",
+        "quote": "The body’s extreme response to widespread infection, called sepsis , is the outcome of an inappropriate immune response to an infection that results in function failure in multiple organ systems within the body.",
+        "source": 2
+      },
+      "sections.pathophysiology.0": {
+        "status": "not_found"
+      },
+      "sections.pathophysiology.1": {
+        "status": "not_found"
+      },
+      "sections.pathophysiology.2": {
+        "status": "not_found"
+      },
+      "sections.pathophysiology.3": {
+        "status": "not_found"
+      },
+      "sections.risk_factors.0": {
+        "status": "not_found"
+      },
+      "sections.risk_factors.1": {
+        "status": "not_found"
+      },
+      "sections.risk_factors.2": {
+        "status": "supported",
+        "quote": "In healthcare settings, wounds, surgical sites, intravenous access sites, and indwelling catheters can all provide a portal of entry for pathogens.",
+        "source": 2
+      },
+      "sections.risk_factors.3": {
+        "status": "not_found"
+      },
+      "sections.risk_factors.4": {
+        "status": "not_found"
+      },
+      "sections.signs_symptoms.0": {
+        "status": "not_found"
+      },
+      "sections.signs_symptoms.1": {
+        "status": "supported",
+        "quote": "The symptoms of AIDS include: diarrhea fever night sweats rashes severe weight loss (typically >10% of total body weight) swollen lymph nodes",
+        "source": 1
+      },
+      "sections.signs_symptoms.2": {
+        "status": "not_found"
+      },
+      "sections.signs_symptoms.3": {
+        "status": "not_found"
+      },
+      "sections.signs_symptoms.4": {
+        "status": "not_found"
+      },
+      "sections.diagnostics.0": {
+        "status": "not_found"
+      },
+      "sections.diagnostics.1": {
+        "status": "not_found"
+      },
+      "sections.diagnostics.2": {
+        "status": "not_found"
+      },
+      "sections.diagnostics.3": {
+        "status": "not_found"
+      },
+      "sections.diagnostics.4": {
+        "status": "not_found"
+      },
+      "sections.treatment.0": {
+        "status": "not_found"
+      },
+      "sections.treatment.1": {
+        "status": "not_found"
+      },
+      "sections.treatment.2": {
+        "status": "not_found"
+      },
+      "sections.treatment.3": {
+        "status": "not_found"
+      },
+      "sections.treatment.4": {
+        "status": "not_found"
+      },
+      "sections.complications.0": {
+        "status": "not_found"
+      },
+      "sections.complications.1": {
+        "status": "not_found"
+      },
+      "sections.complications.2": {
+        "status": "not_found"
+      },
+      "sections.complications.3": {
+        "status": "not_found"
+      },
+      "sections.complications.4": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.0": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.1": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.2": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.3": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.4": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.0": {
+        "status": "supported",
+        "quote": "educate patient about importance of finishing antifungal medications as prescribed",
+        "source": 1
+      },
+      "sections.patient_teaching.1": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.2": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.3": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.4": {
+        "status": "not_found"
+      }
+    }
+  }
+}

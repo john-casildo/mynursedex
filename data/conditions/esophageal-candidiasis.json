@@ -1,0 +1,504 @@
+{
+  "id": "esophageal-candidiasis",
+  "category": "conditions",
+  "areas": [],
+  "es": {
+    "term": "Candidiasis esofágica (CE)",
+    "aliases": [
+      "candidiasis",
+      "esofágica",
+      "candidiasis esofágica",
+      "esofago",
+      "candidiasis oral"
+    ],
+    "summary": "Infección fúngica del esófago causada principalmente por Candida albicans, frecuente en pacientes inmunocomprometidos.",
+    "key_points": [
+      "Se presenta con disfonía, odinofagia y dolor retroesternal.",
+      "Diagnóstico de confirmación mediante endoscopia con biopsia y cultivo.",
+      "Fluconazol oral es el tratamiento de primera línea; IV en casos graves.",
+      "Riesgo de aspiración y desnutrición por dolor al tragar.",
+      "Complicaciones incluyen perforación esofágica y diseminación sistémica."
+    ],
+    "sections": {
+      "pathophysiology": [
+        "Crecimiento excesivo de Candida en la mucosa esofágica por inmunosupresión.",
+        "Adherencia a la epitelia mediante proteínas de adhesión y formación de biopelícula.",
+        "Invasión del epitelio y producción de enzimas que dañan la mucosa.",
+        "Inflamación local genera úlceras y dolor."
+      ],
+      "risk_factors": [
+        "VIH/SIDA con CD4 <200 células/µL.",
+        "Uso prolongado de antibióticos de amplio espectro.",
+        "Corticosteroides sistémicos o inhalados.",
+        "Diabetes mellitus descontrolada.",
+        "Quimioterapia o trasplante de médula ósea."
+      ],
+      "signs_symptoms": [
+        "Disfagia y odinofagia progresiva.",
+        "Dolor retroesternal que empeora al tragar.",
+        "Pérdida de peso y anorexia.",
+        "Fiebre ocasional.",
+        "Aparición de placas blanquecinas en la mucosa oral (candidiasis oral)."
+      ],
+      "diagnostics": [
+        "Endoscopia alta: lesiones blancas adherentes o ulceradas.",
+        "Biopsia con tinción de PAS para identificar levaduras.",
+        "Cultivo de esputo o aspirado para confirmar especie.",
+        "Pruebas de CD4 y carga viral en pacientes VIH.",
+        "Hemograma: leucocitosis o neutropenia según estado inmunológico."
+      ],
+      "treatment": [
+        "Fluconazol 200 mg VO día 1, luego 100 mg/día 14 días (primer línea).",
+        "Fluconazol 100 mg IV/día 14 días en casos graves o intolerancia oral.",
+        "Nistatina suspensión 400,000‑600,000 UI, 4 veces al día 7‑14 días (candidiasis oral asociada).",
+        "Considerar anfotericina B IV si hay resistencia al azol.",
+        "Mantener hidratación y nutrición por vía enteral si es necesario."
+      ],
+      "complications": [
+        "Perforación esofágica con riesgo de mediastinitis.",
+        "Estenosis esofágica crónica.",
+        "Diseminación sistémica (candidemia).",
+        "Desnutrición y pérdida de masa muscular.",
+        "Superinfección bacteriana."
+      ],
+      "nursing_care": [
+        "Evaluar dolor y dificultad al tragar antes y después de la medicación.",
+        "Monitorear signos vitales, especialmente temperatura y saturación O₂.",
+        "Mantener hidratación oral o vía enteral según tolerancia.",
+        "Administrar antifúngicos según prescripción y observar reacciones adversas.",
+        "Realizar cuidados de higiene bucal para prevenir recaídas.",
+        "Posicionar al paciente semi‑sentado (30‑45°) durante y después de la alimentación."
+      ],
+      "patient_teaching": [
+        "Tomar el antifúngico exactamente como se indica, sin interrumpir el tratamiento.",
+        "Mantener buena higiene bucal: cepillado y enjuague con solución antifúngica.",
+        "Informar cualquier empeoramiento del dolor al tragar o fiebre.",
+        "Evitar alimentos muy calientes, picantes o ácidos que irriten el esófago.",
+        "Seguir dieta blanda y fraccionada para facilitar la ingesta.",
+        "Acudir a controles endoscópicos si se indica."
+      ]
+    },
+    "care_plans": [
+      {
+        "diagnosis": "Riesgo de aspiración",
+        "type": "risk",
+        "related_to": [
+          "disfagia",
+          "dolor al tragar",
+          "esofagitis",
+          "inmunosupresión"
+        ],
+        "evidenced_by": [],
+        "outcomes": [
+          "Seguridad de la vía aérea: sin episodios de aspiración durante la hospitalización.",
+          "Estado nutricional: mantener ingesta calórica ≥ 25 kcal/kg/día."
+        ],
+        "interventions": [
+          {
+            "action": "Evaluar la capacidad de deglución antes de cada alimentación.",
+            "rationale": "Detectar signos de aspiración precoz y ajustar la consistencia de la dieta."
+          },
+          {
+            "action": "Colocar al paciente en posición semi‑sentada (30‑45°) durante la ingesta.",
+            "rationale": "Facilita el paso del bolo y reduce el riesgo de ingreso a las vías respiratorias."
+          },
+          {
+            "action": "Administrar medicamentos antifúngicos según prescripción y observar reacciones.",
+            "rationale": "Controlar la infección disminuye inflamación y mejora la deglución."
+          },
+          {
+            "action": "Realizar higiene bucal antes y después de la medicación.",
+            "rationale": "Reduce la carga fúngica y previene colonización de la vía aérea."
+          },
+          {
+            "action": "Monitorear saturación de O₂ y auscultación pulmonar cada 4 h.",
+            "rationale": "Detectar precozmente signos de aspiración pulmonar."
+          }
+        ]
+      },
+      {
+        "diagnosis": "Riesgo de infección",
+        "type": "risk",
+        "related_to": [
+          "inmunosupresión",
+          "uso prolongado de antibióticos",
+          "diabetes",
+          "VIH"
+        ],
+        "evidenced_by": [],
+        "outcomes": [
+          "Integridad de la mucosa esofágica: sin signos de infección activa.",
+          "Temperatura corporal: < 37.5 °C durante todo el episodio."
+        ],
+        "interventions": [
+          {
+            "action": "Verificar la correcta administración del antifúngico y registrar la hora.",
+            "rationale": "Asegura la eficacia del tratamiento y previene resistencia."
+          },
+          {
+            "action": "Mantener registro de temperatura cada 8 h y reportar fiebre > 38 °C.",
+            "rationale": "Permite detección temprana de infección sistémica."
+          },
+          {
+            "action": "Promover una dieta equilibrada y suplementar si hay pérdida de peso.",
+            "rationale": "Mejora la respuesta inmunológica y la curación de la mucosa."
+          },
+          {
+            "action": "Educar al paciente sobre la importancia de evitar el uso indiscriminado de antibióticos.",
+            "rationale": "Reduce la alteración de la flora y el riesgo de sobrecrecimiento fúngico."
+          },
+          {
+            "action": "Realizar cuidados de la piel y mucosas, observando enrojecimiento o ulceración.",
+            "rationale": "Previene fuentes secundarias de infección."
+          }
+        ]
+      }
+    ]
+  },
+  "en": {
+    "term": "Esophageal candidiasis (EC)",
+    "aliases": [
+      "candidiasis",
+      "esophageal",
+      "esophageal candidiasis",
+      "esophagus",
+      "oral candidiasis"
+    ],
+    "summary": "Fungal infection of the esophagus primarily caused by Candida albicans, common in immunocompromised patients.",
+    "key_points": [
+      "Presents with dysphonia, odynophagia, and retrosternal pain.",
+      "Confirmation diagnosis via endoscopy with biopsy and culture.",
+      "Oral fluconazole is first‑line therapy; IV in severe cases.",
+      "Risk of aspiration and malnutrition due to swallowing pain.",
+      "Complications include esophageal perforation and systemic dissemination."
+    ],
+    "sections": {
+      "pathophysiology": [
+        "Excessive growth of Candida on esophageal mucosa due to immunosuppression.",
+        "Adherence to epithelium via adhesion proteins and biofilm formation.",
+        "Invasion of epithelium and production of enzymes that damage mucosa.",
+        "Local inflammation produces ulcers and pain."
+      ],
+      "risk_factors": [
+        "HIV/AIDS with CD4 <200 cells/µL.",
+        "Prolonged use of broad‑spectrum antibiotics.",
+        "Systemic or inhaled corticosteroids.",
+        "Uncontrolled diabetes mellitus.",
+        "Chemotherapy or bone marrow transplant."
+      ],
+      "signs_symptoms": [
+        "Progressive dysphagia and odynophagia.",
+        "Retrosternal pain worsened by swallowing.",
+        "Weight loss and anorexia.",
+        "Occasional fever.",
+        "Appearance of white plaques in oral mucosa (oral candidiasis)."
+      ],
+      "diagnostics": [
+        "Upper endoscopy: adherent or ulcerated white lesions.",
+        "Biopsy with PAS staining to identify yeast.",
+        "Sputum or aspirate culture to confirm species.",
+        "CD4 count and viral load in HIV patients.",
+        "CBC: leukocytosis or neutropenia depending on immune status."
+      ],
+      "treatment": [
+        "Fluconazole 200 mg PO day 1, then 100 mg/day for 14 days (first line).",
+        "Fluconazole 100 mg IV/day for 14 days in severe cases or oral intolerance.",
+        "Nystatin suspension 400,000–600,000 IU, 4×/day for 7–14 days (associated oral candidiasis).",
+        "Consider IV amphotericin B if azole resistance.",
+        "Maintain hydration and nutrition enterally if needed."
+      ],
+      "complications": [
+        "Esophageal perforation with risk of mediastinitis.",
+        "Chronic esophageal stenosis.",
+        "Systemic dissemination (candidemia).",
+        "Malnutrition and muscle mass loss.",
+        "Secondary bacterial infection."
+      ],
+      "nursing_care": [
+        "Assess pain and swallowing difficulty before and after medication.",
+        "Monitor vital signs, especially temperature and O₂ saturation.",
+        "Maintain oral or enteral hydration as tolerated.",
+        "Administer antifungals per prescription and observe for adverse reactions.",
+        "Perform oral hygiene care to prevent recurrences.",
+        "Position patient semi‑upright (30–45°) during and after meals."
+      ],
+      "patient_teaching": [
+        "Take antifungal exactly as prescribed, do not discontinue early.",
+        "Maintain good oral hygiene: brushing and antifungal rinse.",
+        "Report any worsening swallowing pain or fever.",
+        "Avoid very hot, spicy, or acidic foods that irritate esophagus.",
+        "Follow a soft, divided diet to ease intake.",
+        "Attend scheduled endoscopic follow‑ups if indicated."
+      ]
+    },
+    "care_plans": [
+      {
+        "diagnosis": "Risk for aspiration",
+        "type": "risk",
+        "related_to": [
+          "dysphagia",
+          "pain swallowing",
+          "esophagitis",
+          "immunosuppression"
+        ],
+        "evidenced_by": [],
+        "outcomes": [
+          "Airway safety: no aspiration episodes during hospitalization.",
+          "Nutritional status: maintain caloric intake ≥ 25 kcal/kg/day."
+        ],
+        "interventions": [
+          {
+            "action": "Assess swallowing ability before each meal.",
+            "rationale": "Detect early aspiration signs and adjust diet consistency."
+          },
+          {
+            "action": "Position patient semi‑upright (30–45°) during intake.",
+            "rationale": "Facilitates bolus passage and reduces airway entry risk."
+          },
+          {
+            "action": "Administer antifungal medication per prescription and monitor reactions.",
+            "rationale": "Control infection, reduce inflammation, improve swallowing."
+          },
+          {
+            "action": "Perform oral hygiene before and after medication.",
+            "rationale": "Reduce fungal load and prevent airway colonization."
+          },
+          {
+            "action": "Monitor O₂ saturation and lung auscultation every 4 h.",
+            "rationale": "Early detection of pulmonary aspiration signs."
+          }
+        ]
+      },
+      {
+        "diagnosis": "Risk for infection",
+        "type": "risk",
+        "related_to": [
+          "immunosuppression",
+          "prolonged antibiotic use",
+          "diabetes",
+          "HIV"
+        ],
+        "evidenced_by": [],
+        "outcomes": [
+          "Esophageal mucosal integrity: no active infection signs.",
+          "Body temperature: < 37.5 °C throughout episode."
+        ],
+        "interventions": [
+          {
+            "action": "Verify correct antifungal administration and record time.",
+            "rationale": "Ensure treatment efficacy and prevent resistance."
+          },
+          {
+            "action": "Record temperature every 8 h and report fever > 38 °C.",
+            "rationale": "Early detection of systemic infection."
+          },
+          {
+            "action": "Promote balanced diet and supplement if weight loss occurs.",
+            "rationale": "Improve immune response and mucosal healing."
+          },
+          {
+            "action": "Educate patient on avoiding indiscriminate antibiotic use.",
+            "rationale": "Reduce flora disruption and fungal overgrowth risk."
+          },
+          {
+            "action": "Perform skin and mucous membrane care, noting redness or ulceration.",
+            "rationale": "Prevent secondary infection sources."
+          }
+        ]
+      }
+    ]
+  },
+  "related": [
+    "esophageal-ulcer",
+    "immunosuppression",
+    "hiv-infection",
+    "antifungal-therapy",
+    "oral-candidiasis"
+  ],
+  "sources": [
+    {
+      "name": "Pharmacology for Nurses: Antibiotic, Antiviral/Anti–COVID-19, and Antifungal Drugs",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/pharmacology/pages/7-2-antibiotic-antiviral-anti-covid-19-and-antifungal-drugs",
+      "lang": "en",
+      "license": {
+        "name": "CC BY-NC-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+      }
+    },
+    {
+      "name": "Pharmacology for Nurses: Introduction to the Esophagus and Stomach",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/pharmacology/pages/29-2-introduction-to-the-esophagus-and-stomach",
+      "lang": "en",
+      "license": {
+        "name": "CC BY-NC-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+      }
+    }
+  ],
+  "ai_drafted": true,
+  "verified": false,
+  "updated": "2026-12-31",
+  "factcheck": {
+    "checked": "2026-12-31",
+    "model": "qwen/qwen3.8-27b",
+    "counts": {
+      "supported": 3,
+      "not_found": 43,
+      "contradicted": 1,
+      "total": 47
+    },
+    "claims": {
+      "summary.0": {
+        "status": "not_found"
+      },
+      "key_points.0": {
+        "status": "not_found"
+      },
+      "key_points.1": {
+        "status": "not_found"
+      },
+      "key_points.2": {
+        "status": "not_found"
+      },
+      "key_points.3": {
+        "status": "not_found"
+      },
+      "key_points.4": {
+        "status": "not_found"
+      },
+      "sections.pathophysiology.0": {
+        "status": "not_found"
+      },
+      "sections.pathophysiology.1": {
+        "status": "not_found"
+      },
+      "sections.pathophysiology.2": {
+        "status": "not_found"
+      },
+      "sections.pathophysiology.3": {
+        "status": "not_found"
+      },
+      "sections.risk_factors.0": {
+        "status": "not_found"
+      },
+      "sections.risk_factors.1": {
+        "status": "not_found"
+      },
+      "sections.risk_factors.2": {
+        "status": "not_found"
+      },
+      "sections.risk_factors.3": {
+        "status": "not_found"
+      },
+      "sections.risk_factors.4": {
+        "status": "not_found"
+      },
+      "sections.signs_symptoms.0": {
+        "status": "not_found"
+      },
+      "sections.signs_symptoms.1": {
+        "status": "not_found"
+      },
+      "sections.signs_symptoms.2": {
+        "status": "not_found"
+      },
+      "sections.signs_symptoms.3": {
+        "status": "not_found"
+      },
+      "sections.signs_symptoms.4": {
+        "status": "not_found"
+      },
+      "sections.diagnostics.0": {
+        "status": "not_found"
+      },
+      "sections.diagnostics.1": {
+        "status": "not_found"
+      },
+      "sections.diagnostics.2": {
+        "status": "not_found"
+      },
+      "sections.diagnostics.3": {
+        "status": "not_found"
+      },
+      "sections.diagnostics.4": {
+        "status": "not_found"
+      },
+      "sections.treatment.0": {
+        "status": "not_found"
+      },
+      "sections.treatment.1": {
+        "status": "contradicted",
+        "quote": "Esophageal candidiasis: Adults: 100 mg IV loading dose on day 1, followed by a 50 mg IV once daily maintenance dose for 14 days.",
+        "source": 0
+      },
+      "sections.treatment.2": {
+        "status": "supported",
+        "quote": "Nystatin ( Nystat ) Oropharyngeal candidiasis: Adults and children: Swish and swallow 400,000–600,000 units 4 times daily for 7–14 days.",
+        "source": 0
+      },
+      "sections.treatment.3": {
+        "status": "not_found"
+      },
+      "sections.treatment.4": {
+        "status": "not_found"
+      },
+      "sections.complications.0": {
+        "status": "not_found"
+      },
+      "sections.complications.1": {
+        "status": "not_found"
+      },
+      "sections.complications.2": {
+        "status": "not_found"
+      },
+      "sections.complications.3": {
+        "status": "not_found"
+      },
+      "sections.complications.4": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.0": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.1": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.2": {
+        "status": "supported",
+        "quote": "Instruct the client to maintain adequate hydration; monitor kidney function for renally eliminated medications, such as penicillins, most cephalosporins, vancomycin, aminoglycosides, and particularly fluoroquinolones.",
+        "source": 0
+      },
+      "sections.nursing_care.3": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.4": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.5": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.0": {
+        "status": "supported",
+        "quote": "Advise the client to take the entire prescribed course of the medication to ensure adequate treatment and to reduce the development of antibiotic drug resistance.",
+        "source": 0
+      },
+      "sections.patient_teaching.1": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.2": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.3": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.4": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.5": {
+        "status": "not_found"
+      }
+    }
+  }
+}
