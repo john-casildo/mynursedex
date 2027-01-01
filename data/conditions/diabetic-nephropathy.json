@@ -1,0 +1,489 @@
+{
+  "id": "diabetic-nephropathy",
+  "category": "conditions",
+  "areas": [],
+  "es": {
+    "term": "Nefropatía diabética (ND)",
+    "aliases": [
+      "nefropatia diabetica",
+      "enfermedad renal diabetica",
+      "diabetic nephropathy",
+      "diabetes riñon",
+      "nefropatia",
+      "diabetes renal"
+    ],
+    "summary": "Daño progresivo de los glomérulos y túbulos renales causado por hiperglucemia crónica y presión arterial alta, que lleva a proteinuria y disminución de la filtración glomerular.",
+    "key_points": [
+      "Hiperglucemia y HTA son los principales impulsores del daño renal",
+      "Proteinuria persistente (>300 mg/día) indica nefropatía diabética",
+      "Control estricto de glucemia y presión arterial retrasa la progresión",
+      "ACE‑I o ARB son de primera línea para reducir proteinuria",
+      "eGFR <60 mL/min/1.73 m² indica enfermedad renal crónica"
+    ],
+    "sections": {
+      "pathophysiology": [
+        "Hiperglucemia provoca glicación de proteínas y aumento de la presión oncótica glomerular",
+        "Daño endotelial y engrosamiento de la membrana basal glomerular",
+        "Hipertensión aumenta la presión intraglomerular y acelera la esclerosis",
+        "Pérdida de podocitos reduce la barrera de filtración y genera proteinuria"
+      ],
+      "risk_factors": [
+        "Diabetes tipo 1 o tipo 2 de larga duración",
+        "Hipertensión arterial no controlada",
+        "Tabaquismo y dislipidemia",
+        "Historia familiar de enfermedad renal",
+        "Mala adherencia al tratamiento antidiabético"
+      ],
+      "signs_symptoms": [
+        "Proteinuria micro o macro (≥30 mg/dL en orina aleatoria)",
+        "Edema periférico, especialmente en tobillos",
+        "Hipertensión persistente",
+        "Fatiga y disminución del apetito",
+        "Disminución del eGFR con tiempo"
+      ],
+      "diagnostics": [
+        "Creatinina sérica ↑, eGFR <60 mL/min/1.73 m²",
+        "Proteinuria en muestra de orina de 24 h >300 mg o relación proteína/creatinina >0.3",
+        "Ecografía renal: riñones de tamaño reducido o ecogenicidad aumentada",
+        "HbA1c ≥7 % indica control glucémico insuficiente",
+        "Perfil lipídico y electrolitos para manejo integral"
+      ],
+      "treatment": [
+        "Control estricto de glucemia (metformina, insulina, DPP‑4, SGLT2)",
+        "Control de presión arterial con ACE‑I (enalapril) o ARB (losartán)",
+        "Restricción de sodio <2 g/día y proteína 0.8 g/kg/día",
+        "Diuréticos de asa (furosemida) si hay edema significativo",
+        "Educación nutricional y ejercicio regular"
+      ],
+      "complications": [
+        "Enfermedad renal terminal (diálisis o trasplante)",
+        "Enfermedad cardiovascular (infarto, accidente cerebrovascular)",
+        "Anemia por deficiencia de eritropoyetina",
+        "Enfermedad ósea‑mineral (hiperfosfatemia, hipocalcemia)",
+        "Hiperkalemia por inhibidores del sistema renina‑angiotensia"
+      ],
+      "nursing_care": [
+        "Monitorear presión arterial cada 4 h y registrar valores",
+        "Evaluar volumen de líquidos: ingesta, salida y edema",
+        "Controlar glucemia capilar antes de comidas y al acostarse",
+        "Observar cambios en la orina: color, presencia de espuma",
+        "Administrar ACE‑I/ARB según prescripción y vigilar potasio"
+      ],
+      "patient_teaching": [
+        "Mantener HbA1c <7 % mediante dieta, ejercicio y medicación",
+        "Limitar consumo de sal a <2 g/día y evitar alimentos procesados",
+        "Beber al menos 1.5 L de agua al día, salvo indicación contraria",
+        "Reportar aumento súbito de edema o dificultad respiratoria",
+        "Acudir a controles de laboratorio cada 3‑6 meses (creatinina, proteinuria, lípidos)"
+      ]
+    },
+    "care_plans": [
+      {
+        "diagnosis": "Riesgo de perfusión renal ineficaz",
+        "type": "risk",
+        "related_to": [
+          "Hiperglucemia crónica",
+          "Hipertensión no controlada",
+          "Uso de nefrotoxinas (NSAIDs)",
+          "Deshidratación"
+        ],
+        "evidenced_by": [],
+        "outcomes": [
+          "Perfusión renal mantenida: eGFR estable o ↑ en 3 meses",
+          "Ausencia de aumento de proteinuria en 3 meses"
+        ],
+        "interventions": [
+          {
+            "action": "Monitorear presión arterial y registrar valores cada 4 h",
+            "rationale": "Mantener la presión arterial dentro de rango objetivo protege la filtración glomerular"
+          },
+          {
+            "action": "Evaluar ingesta y salida de líquidos, reportar cambios de edema",
+            "rationale": "Detectar desequilibrios de volumen que puedan comprometer la perfusión renal"
+          },
+          {
+            "action": "Administrar ACE‑I o ARB según orden médica y vigilar potasio",
+            "rationale": "Reduce la presión intraglomerular y ralentiza la progresión del daño renal"
+          },
+          {
+            "action": "Educar al paciente sobre la importancia de la hidratación adecuada y evitar NSAIDs",
+            "rationale": "Previene factores que disminuyen la perfusión renal"
+          }
+        ]
+      },
+      {
+        "diagnosis": "Riesgo de desequilibrio electrolítico",
+        "type": "risk",
+        "related_to": [
+          "Uso de diuréticos de asa",
+          "Inhibidores del sistema renina‑angiotensia",
+          "Insuficiencia renal progresiva"
+        ],
+        "evidenced_by": [],
+        "outcomes": [
+          "Niveles de potasio y sodio dentro de rangos normales en 2 semanas",
+          "Sin síntomas de hiperkalemia o hiponatremia durante la hospitalización"
+        ],
+        "interventions": [
+          {
+            "action": "Controlar electrolitos (K⁺, Na⁺, Ca²⁺) cada 48 h",
+            "rationale": "Detectar alteraciones tempranas y ajustar tratamiento"
+          },
+          {
+            "action": "Registrar y reportar signos de hiper‑ o hipokalemia (palpitaciones, debilidad)",
+            "rationale": "Permite intervención oportuna para prevenir arritmias"
+          },
+          {
+            "action": "Ajustar dosis de diuréticos según balance hídrico y resultados de laboratorio",
+            "rationale": "Evita pérdidas excesivas de electrolitos"
+          },
+          {
+            "action": "Enseñar al paciente a reconocer síntomas de desequilibrio electrolítico y cuándo buscar ayuda",
+            "rationale": "Promueve autocuidado y detección precoz"
+          }
+        ]
+      }
+    ]
+  },
+  "en": {
+    "term": "Diabetic nephropathy (ND)",
+    "aliases": [
+      "diabetic nephropathy",
+      "diabetes kidney",
+      "diabetic renal",
+      "diabetes renal disease",
+      "diabetic kidney disease"
+    ],
+    "summary": "Progressive damage to glomeruli and renal tubules caused by chronic hyperglycemia and hypertension, leading to proteinuria and decreased glomerular filtration.",
+    "key_points": [
+      "Hyperglycemia and hypertension are the main drivers of renal damage",
+      "Persistent proteinuria (>300 mg/day) indicates diabetic nephropathy",
+      "Strict control of glucose and blood pressure delays progression",
+      "ACE‑I or ARB are first‑line for reducing proteinuria",
+      "eGFR <60 mL/min/1.73 m² indicates chronic kidney disease"
+    ],
+    "sections": {
+      "pathophysiology": [
+        "Hyperglycemia causes protein glycation and increased glomerular oncotic pressure",
+        "Endothelial damage and thickening of the glomerular basement membrane",
+        "Hypertension increases intraglomerular pressure and accelerates sclerosis",
+        "Loss of podocytes reduces the filtration barrier and causes proteinuria"
+      ],
+      "risk_factors": [
+        "Long‑duration type 1 or type 2 diabetes",
+        "Uncontrolled arterial hypertension",
+        "Smoking and dyslipidemia",
+        "Family history of kidney disease",
+        "Poor adherence to antidiabetic therapy"
+      ],
+      "signs_symptoms": [
+        "Micro or macro proteinuria (≥30 mg/dL in random urine)",
+        "Peripheral edema, especially in ankles",
+        "Persistent hypertension",
+        "Fatigue and decreased appetite",
+        "Gradual decline in eGFR over time"
+      ],
+      "diagnostics": [
+        "Elevated serum creatinine, eGFR <60 mL/min/1.73 m²",
+        "24‑hour urine protein >300 mg or urine protein/creatinine ratio >0.3",
+        "Renal ultrasound: small kidneys or increased echogenicity",
+        "HbA1c ≥7 % indicates inadequate glycemic control",
+        "Lipid profile and electrolytes for comprehensive management"
+      ],
+      "treatment": [
+        "Strict glycemic control (metformin, insulin, DPP‑4, SGLT2 inhibitors)",
+        "Blood pressure control with ACE‑I (enalapril) or ARB (losartan)",
+        "Sodium restriction <2 g/day and protein 0.8 g/kg/day",
+        "Loop diuretics (furosemide) if significant edema",
+        "Nutritional education and regular exercise"
+      ],
+      "complications": [
+        "End‑stage renal disease (dialysis or transplant)",
+        "Cardiovascular disease (myocardial infarction, stroke)",
+        "Anemia due to erythropoietin deficiency",
+        "Bone‑mineral disease (hyperphosphatemia, hypocalcemia)",
+        "Hyperkalemia from renin‑angiotensin system inhibitors"
+      ],
+      "nursing_care": [
+        "Monitor blood pressure every 4 h and record values",
+        "Assess fluid volume: intake, output, and edema",
+        "Check capillary glucose before meals and at bedtime",
+        "Observe urine changes: color, presence of foam",
+        "Administer ACE‑I/ARB as prescribed and monitor potassium"
+      ],
+      "patient_teaching": [
+        "Maintain HbA1c <7 % through diet, exercise, and medication",
+        "Limit salt intake to <2 g/day and avoid processed foods",
+        "Drink at least 1.5 L of water daily unless contraindicated",
+        "Report sudden increase in edema or shortness of breath",
+        "Attend laboratory checks every 3‑6 months (creatinine, proteinuria, lipids)"
+      ]
+    },
+    "care_plans": [
+      {
+        "diagnosis": "Risk for ineffective renal perfusion",
+        "type": "risk",
+        "related_to": [
+          "Chronic hyperglycemia",
+          "Uncontrolled hypertension",
+          "Use of nephrotoxins (NSAIDs)",
+          "Dehydration"
+        ],
+        "evidenced_by": [],
+        "outcomes": [
+          "Renal perfusion maintained: eGFR stable or ↑ in 3 months",
+          "No increase in proteinuria in 3 months"
+        ],
+        "interventions": [
+          {
+            "action": "Monitor blood pressure and record values every 4 h",
+            "rationale": "Keeping blood pressure within target range protects glomerular filtration"
+          },
+          {
+            "action": "Assess fluid intake and output, report edema changes",
+            "rationale": "Detect volume imbalances that may compromise renal perfusion"
+          },
+          {
+            "action": "Administer ACE‑I or ARB as ordered and monitor potassium",
+            "rationale": "Reduce intraglomerular pressure and slow renal damage progression"
+          },
+          {
+            "action": "Educate the patient on the importance of adequate hydration and avoiding NSAIDs",
+            "rationale": "Prevents factors that decrease renal perfusion"
+          }
+        ]
+      },
+      {
+        "diagnosis": "Risk for electrolyte imbalance",
+        "type": "risk",
+        "related_to": [
+          "Use of loop diuretics",
+          "Renin‑angiotensin system inhibitors",
+          "Progressive renal insufficiency"
+        ],
+        "evidenced_by": [],
+        "outcomes": [
+          "Potassium and sodium levels within normal ranges in 2 weeks",
+          "No symptoms of hyper‑ or hyponatremia during hospitalization"
+        ],
+        "interventions": [
+          {
+            "action": "Check electrolytes (K⁺, Na⁺, Ca²⁺) every 48 h",
+            "rationale": "Detect early changes and adjust treatment"
+          },
+          {
+            "action": "Record and report signs of hyper‑ or hypokalemia (palpitations, weakness)",
+            "rationale": "Allows timely intervention to prevent arrhythmias"
+          },
+          {
+            "action": "Adjust diuretic doses based on fluid balance and lab results",
+            "rationale": "Avoids excessive electrolyte losses"
+          },
+          {
+            "action": "Teach the patient to recognize symptoms of electrolyte imbalance and when to seek help",
+            "rationale": "Promotes self‑care and early detection"
+          }
+        ]
+      }
+    ]
+  },
+  "related": [
+    "chronic-kidney-disease",
+    "diabetic-retinopathy",
+    "cardiovascular-disease"
+  ],
+  "sources": [
+    {
+      "name": "MedlinePlus: Diabetes and Kidney Disease",
+      "publisher": "National Library of Medicine",
+      "url": "https://medlineplus.gov/diabetesandkidneydisease.html",
+      "lang": "en"
+    },
+    {
+      "name": "Pharmacology for Nurses: Oral Antidiabetic Drugs",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/pharmacology/pages/28-3-oral-antidiabetic-drugs",
+      "lang": "en",
+      "license": {
+        "name": "CC BY-NC-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+      }
+    },
+    {
+      "name": "Medical-Surgical Nursing: Diabetes Mellitus",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/medical-surgical-nursing/pages/21-2-diabetes-mellitus",
+      "lang": "en",
+      "license": {
+        "name": "CC BY-NC-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+      }
+    }
+  ],
+  "ai_drafted": true,
+  "verified": false,
+  "updated": "2027-01-01",
+  "factcheck": {
+    "checked": "2027-01-01",
+    "model": "qwen/qwen3.8-27b",
+    "counts": {
+      "supported": 6,
+      "not_found": 37,
+      "contradicted": 2,
+      "total": 45
+    },
+    "claims": {
+      "summary.0": {
+        "status": "not_found"
+      },
+      "key_points.0": {
+        "status": "not_found"
+      },
+      "key_points.1": {
+        "status": "not_found"
+      },
+      "key_points.2": {
+        "status": "not_found"
+      },
+      "key_points.3": {
+        "status": "not_found"
+      },
+      "key_points.4": {
+        "status": "not_found"
+      },
+      "sections.pathophysiology.0": {
+        "status": "not_found"
+      },
+      "sections.pathophysiology.1": {
+        "status": "not_found"
+      },
+      "sections.pathophysiology.2": {
+        "status": "not_found"
+      },
+      "sections.pathophysiology.3": {
+        "status": "not_found"
+      },
+      "sections.risk_factors.0": {
+        "status": "not_found"
+      },
+      "sections.risk_factors.1": {
+        "status": "not_found"
+      },
+      "sections.risk_factors.2": {
+        "status": "not_found"
+      },
+      "sections.risk_factors.3": {
+        "status": "supported",
+        "quote": "Have a family history of kidney failure",
+        "source": 0
+      },
+      "sections.risk_factors.4": {
+        "status": "not_found"
+      },
+      "sections.signs_symptoms.0": {
+        "status": "not_found"
+      },
+      "sections.signs_symptoms.1": {
+        "status": "not_found"
+      },
+      "sections.signs_symptoms.2": {
+        "status": "supported",
+        "quote": "Possible physical findings may include decreased touch and temperature sensation, blurred vision, hypertension, Kussmaul respirations (rapid, deep breathing at a consistent pace), loss of deep tendon reflexes in ankles, weak dorsalis pedis and posterior tibialis pulses, dry skin, muscle atrophy",
+        "source": 2
+      },
+      "sections.signs_symptoms.3": {
+        "status": "not_found"
+      },
+      "sections.signs_symptoms.4": {
+        "status": "not_found"
+      },
+      "sections.diagnostics.0": {
+        "status": "not_found"
+      },
+      "sections.diagnostics.1": {
+        "status": "not_found"
+      },
+      "sections.diagnostics.2": {
+        "status": "not_found"
+      },
+      "sections.diagnostics.3": {
+        "status": "not_found"
+      },
+      "sections.diagnostics.4": {
+        "status": "not_found"
+      },
+      "sections.treatment.0": {
+        "status": "not_found"
+      },
+      "sections.treatment.1": {
+        "status": "not_found"
+      },
+      "sections.treatment.2": {
+        "status": "not_found"
+      },
+      "sections.treatment.3": {
+        "status": "not_found"
+      },
+      "sections.treatment.4": {
+        "status": "supported",
+        "quote": "Your treatment plan may include: Taking diabetes medicines as prescribed Following an eating plan recommended by your provider Keeping your blood glucose and blood pressure within your target ranges Quitting smoking (if you smoke) Getting regular exercise Maintaining a healthy weight Regular testing can find kidney disease early, when treatment may help slow it down.",
+        "source": 0
+      },
+      "sections.complications.0": {
+        "status": "supported",
+        "quote": "People with kidney failure need dialysis or a kidney transplant to survive.",
+        "source": 0
+      },
+      "sections.complications.1": {
+        "status": "not_found"
+      },
+      "sections.complications.2": {
+        "status": "not_found"
+      },
+      "sections.complications.3": {
+        "status": "not_found"
+      },
+      "sections.complications.4": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.0": {
+        "status": "contradicted",
+        "quote": "Blood pressure should be monitored at each visit, with treatment adjustments made as needed to maintain control.",
+        "source": 2
+      },
+      "sections.nursing_care.1": {
+        "status": "supported",
+        "quote": "Did the patient’s fluid volume status normalize to target ranges?",
+        "source": 2
+      },
+      "sections.nursing_care.2": {
+        "status": "supported",
+        "quote": "It is crucial to reinforce to the patient the importance of keeping a detailed log of blood glucose results and to consistently check levels before meals and at bedtime.",
+        "source": 2
+      },
+      "sections.nursing_care.3": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.4": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.0": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.1": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.2": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.3": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.4": {
+        "status": "contradicted",
+        "quote": "You should get these tests every year if you have type 2 diabetes or have had type 1 diabetes for 5 years or longer.",
+        "source": 0
+      }
+    }
+  }
+}

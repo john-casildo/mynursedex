@@ -1,0 +1,509 @@
+{
+  "id": "catheter-associated-infection",
+  "category": "conditions",
+  "areas": [],
+  "es": {
+    "term": "Infección asociada a catéter (IAC)",
+    "aliases": [
+      "infección catéter",
+      "itu catéter",
+      "cistitis catéter",
+      "infección urinaria catéter",
+      "infección asociada a catéter"
+    ],
+    "summary": "Infección del tracto urinario que se produce cuando un catéter urinario está colonizado por microorganismos, favoreciendo su ascenso a la vejiga y los riñones.",
+    "key_points": [
+      "Mayor riesgo con catéteres permanentes >7 días.",
+      "Los microorganismos forman biofilm en la superficie del catéter.",
+      "Síntomas pueden ser sutiles; a veces solo fiebre.",
+      "Diagnóstico se confirma con cultivo de orina y/o punta del catéter.",
+      "El manejo incluye retirar el catéter y antibióticos adecuados."
+    ],
+    "sections": {
+      "pathophysiology": [
+        "Colonización bacteriana de la superficie interna del catéter.",
+        "Formación de biofilm que protege a los microorganismos.",
+        "Ascenso ascendente de bacterias desde el catéter a la vejiga.",
+        "Respuesta inflamatoria del epitelio urinario.",
+        "Posible diseminación hematógena si no se controla."
+      ],
+      "risk_factors": [
+        "Catéter urinario permanente >7 días.",
+        "Diabetes mellitus o inmunosupresión.",
+        "Mujeres (cortadura uretral más corta).",
+        "Técnica de inserción no estéril.",
+        "Higiene de manos deficiente del personal."
+      ],
+      "signs_symptoms": [
+        "Disuria o sensación de ardor al orinar.",
+        "Orina turbia, con olor fétido o color rojizo.",
+        "Fiebre ≥38 °C, escalofríos o temblores.",
+        "Dolor suprapúbico o dolor lumbar unilateral.",
+        "Aumento de la frecuencia urinaria o urgencia."
+      ],
+      "diagnostics": [
+        "Análisis de orina: leucocitos, nitritos positivos.",
+        "Urocultivo: ≥10⁵ UFC/mL de un solo organismo.",
+        "Cultivo de la punta del catéter si se retira.",
+        "Hemograma: leucocitosis con desviación izquierda.",
+        "Evaluación de función renal: creatinina y BUN."
+      ],
+      "treatment": [
+        "Retirar o cambiar el catéter si es posible.",
+        "Antibiótico empírico (p. ej., nitrofurantoína, ciprofloxacino) ajustado al cultivo.",
+        "Hidratación adecuada para favorecer el flujo urinario.",
+        "Mantener sistema cerrado y sin obstrucciones.",
+        "Educación al personal sobre técnica aséptica."
+      ],
+      "complications": [
+        "Pielonefritis aguda.",
+        "Sepsis y bacteriemia.",
+        "Daño renal crónico por infecciones recurrentes.",
+        "Resistencia bacteriana a antibióticos.",
+        "Formación de cálculos urinarios por bacterias productoras de ureasa."
+      ],
+      "nursing_care": [
+        "Evaluar signos vitales cada 4 h; registrar temperatura.",
+        "Monitorear salida de orina y aspecto del drenaje.",
+        "Realizar asepsia al manipular el catéter (lavado de manos, guantes estériles).",
+        "Mantener el sistema de drenaje cerrado y por debajo del nivel de la vejiga.",
+        "Documentar cualquier cambio en color, olor o cantidad de la orina."
+      ],
+      "patient_teaching": [
+        "Importancia del lavado de manos antes y después de tocar el catéter.",
+        "Reconocer signos de infección y reportarlos inmediatamente.",
+        "Mantener el tubo sin tirones y evitar la obstrucción.",
+        "Beber al menos 2 L de agua al día, salvo contraindicación.",
+        "No manipular el catéter sin autorización del personal de salud."
+      ]
+    },
+    "care_plans": [
+      {
+        "diagnosis": "Riesgo de infección",
+        "type": "risk",
+        "related_to": [
+          "catéter urinario permanente",
+          "diabetes mellitus",
+          "técnica de inserción no estéril",
+          "higiene de manos deficiente"
+        ],
+        "evidenced_by": [],
+        "outcomes": [
+          "Mantener temperatura <37.5 °C en 48 h",
+          "No presentar signos de infección urinaria durante la estancia hospitalaria"
+        ],
+        "interventions": [
+          {
+            "action": "Aplicar técnica aséptica al manipular el catéter",
+            "rationale": "Previene la introducción de microorganismos al tracto urinario"
+          },
+          {
+            "action": "Realizar lavado de manos antes y después de cada contacto",
+            "rationale": "Reduce la transmisión de patógenos"
+          },
+          {
+            "action": "Inspeccionar el sitio de inserción y el drenaje cada 8 h",
+            "rationale": "Detecta precozmente signos de infección"
+          },
+          {
+            "action": "Educar al paciente sobre signos de infección y cuándo reportarlos",
+            "rationale": "Facilita la detección temprana y el tratamiento oportuno"
+          },
+          {
+            "action": "Mantener el sistema de drenaje cerrado y por debajo del nivel de la vejiga",
+            "rationale": "Evita el reflujo y la contaminación ascendente"
+          }
+        ]
+      },
+      {
+        "diagnosis": "Riesgo de desequilibrio electrolítico",
+        "type": "risk",
+        "related_to": [
+          "infección urinaria",
+          "fiebre",
+          "vomitos",
+          "uso de diuréticos",
+          "pérdida de líquidos por fiebre"
+        ],
+        "evidenced_by": [],
+        "outcomes": [
+          "Mantener Na⁺ 135‑145 mEq/L y K⁺ 3.5‑5.0 mEq/L",
+          "Mantener hidratación adecuada (diuresis 30‑40 mL/kg/día)"
+        ],
+        "interventions": [
+          {
+            "action": "Monitorear signos vitales y nivel de hidratación cada 4 h",
+            "rationale": "Detecta temprano deshidratación o sobrecarga"
+          },
+          {
+            "action": "Obtener panel metabólico básico al iniciar el tratamiento",
+            "rationale": "Establece valores de referencia de electrolitos"
+          },
+          {
+            "action": "Administrar fluidos intravenosos según prescripción y balance de líquidos",
+            "rationale": "Corrige déficit de volumen y previene alteraciones electrolíticas"
+          },
+          {
+            "action": "Evaluar ingesta y salida de líquidos cada turno",
+            "rationale": "Permite ajustar la terapia de fluidos"
+          },
+          {
+            "action": "Educar al paciente sobre la importancia de la hidratación oral adecuada",
+            "rationale": "Apoya la reposición de líquidos y electrolitos"
+          }
+        ]
+      }
+    ]
+  },
+  "en": {
+    "term": "Catheter-associated infection (CAI)",
+    "aliases": [
+      "catheter infection",
+      "cai catheter",
+      "catheter cystitis",
+      "catheter urinary infection",
+      "catheter-associated infection"
+    ],
+    "summary": "Urinary tract infection that occurs when a urinary catheter is colonized by microorganisms, facilitating their ascent to the bladder and kidneys.",
+    "key_points": [
+      "Higher risk with permanent catheters >7 days.",
+      "Microorganisms form biofilm on the catheter surface.",
+      "Symptoms may be subtle; sometimes only fever.",
+      "Diagnosis is confirmed with urine culture and/or catheter tip culture.",
+      "Management includes catheter removal and appropriate antibiotics."
+    ],
+    "sections": {
+      "pathophysiology": [
+        "Bacterial colonization of the inner catheter surface.",
+        "Biofilm formation that protects microorganisms.",
+        "Ascending migration of bacteria from the catheter to the bladder.",
+        "Inflammatory response of the urinary epithelium.",
+        "Possible hematogenous dissemination if uncontrolled."
+      ],
+      "risk_factors": [
+        "Permanent urinary catheter >7 days.",
+        "Diabetes mellitus or immunosuppression.",
+        "Women (shorter urethral length).",
+        "Non-sterile insertion technique.",
+        "Poor hand hygiene by staff."
+      ],
+      "signs_symptoms": [
+        "Dysuria or burning sensation during urination.",
+        "Cloudy urine, foul odor, or reddish color.",
+        "Fever ≥38 °C, chills or tremors.",
+        "Suprapubic pain or unilateral flank pain.",
+        "Increased urinary frequency or urgency."
+      ],
+      "diagnostics": [
+        "Urinalysis: leukocytes, positive nitrites.",
+        "Urine culture: ≥10⁵ CFU/mL of a single organism.",
+        "Catheter tip culture if removed.",
+        "CBC: leukocytosis with left shift.",
+        "Renal function assessment: creatinine and BUN."
+      ],
+      "treatment": [
+        "Remove or change the catheter if possible.",
+        "Empiric antibiotic (e.g., nitrofurantoin, ciprofloxacin) tailored to culture.",
+        "Adequate hydration to promote urinary flow.",
+        "Maintain a closed, unobstructed system.",
+        "Educate staff on aseptic technique."
+      ],
+      "complications": [
+        "Acute pyelonephritis.",
+        "Sepsis and bacteremia.",
+        "Chronic renal damage from recurrent infections.",
+        "Antibiotic resistance.",
+        "Urinary calculi from urease-producing bacteria."
+      ],
+      "nursing_care": [
+        "Assess vital signs every 4 h; record temperature.",
+        "Monitor urine output and drainage appearance.",
+        "Perform asepsis when handling the catheter (handwashing, sterile gloves).",
+        "Keep the drainage system closed and below bladder level.",
+        "Document any changes in color, odor, or quantity of urine."
+      ],
+      "patient_teaching": [
+        "Importance of handwashing before and after touching the catheter.",
+        "Recognize infection signs and report them immediately.",
+        "Keep the tube free of pulls and avoid obstruction.",
+        "Drink at least 2 L of water daily, unless contraindicated.",
+        "Do not manipulate the catheter without health staff authorization."
+      ]
+    },
+    "care_plans": [
+      {
+        "diagnosis": "Risk for infection",
+        "type": "risk",
+        "related_to": [
+          "permanent urinary catheter",
+          "diabetes mellitus",
+          "non-sterile insertion technique",
+          "poor hand hygiene"
+        ],
+        "evidenced_by": [],
+        "outcomes": [
+          "Maintain temperature <37.5 °C within 48 h",
+          "No signs of urinary infection during hospital stay"
+        ],
+        "interventions": [
+          {
+            "action": "Apply aseptic technique when handling the catheter",
+            "rationale": "Prevents introduction of microorganisms into the urinary tract"
+          },
+          {
+            "action": "Wash hands before and after each contact",
+            "rationale": "Reduces transmission of pathogens"
+          },
+          {
+            "action": "Inspect insertion site and drainage every 8 h",
+            "rationale": "Detects early signs of infection"
+          },
+          {
+            "action": "Educate patient on infection signs and when to report them",
+            "rationale": "Facilitates early detection and timely treatment"
+          },
+          {
+            "action": "Keep drainage system closed and below bladder level",
+            "rationale": "Prevents reflux and ascending contamination"
+          }
+        ]
+      },
+      {
+        "diagnosis": "Risk for electrolyte imbalance",
+        "type": "risk",
+        "related_to": [
+          "urinary infection",
+          "fever",
+          "vomiting",
+          "diuretic use",
+          "fluid loss from fever"
+        ],
+        "evidenced_by": [],
+        "outcomes": [
+          "Maintain Na⁺ 135‑145 mEq/L and K⁺ 3.5‑5.0 mEq/L",
+          "Maintain adequate hydration (diuresis 30‑40 mL/kg/day)"
+        ],
+        "interventions": [
+          {
+            "action": "Monitor vital signs and hydration status every 4 h",
+            "rationale": "Detects early dehydration or overload"
+          },
+          {
+            "action": "Obtain basic metabolic panel at treatment initiation",
+            "rationale": "Establishes baseline electrolyte values"
+          },
+          {
+            "action": "Administer IV fluids per prescription and fluid balance",
+            "rationale": "Corrects volume deficit and prevents electrolyte disturbances"
+          },
+          {
+            "action": "Assess fluid intake and output each shift",
+            "rationale": "Allows adjustment of fluid therapy"
+          },
+          {
+            "action": "Educate patient on importance of adequate oral hydration",
+            "rationale": "Supports fluid and electrolyte replenishment"
+          }
+        ]
+      }
+    ]
+  },
+  "related": [
+    "catheter-associated-urinary-tract-infection",
+    "biofilm",
+    "antibiotic-resistance",
+    "sepsis",
+    "urinary-catheter-care"
+  ],
+  "sources": [
+    {
+      "name": "MedlinePlus: Urinary Tract Infections",
+      "publisher": "National Library of Medicine",
+      "url": "https://medlineplus.gov/urinarytractinfections.html",
+      "lang": "en"
+    },
+    {
+      "name": "Clinical Nursing Skills: Infection Cycle",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/clinical-nursing-skills/pages/6-1-infection-cycle",
+      "lang": "en",
+      "license": {
+        "name": "CC BY-NC-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+      }
+    },
+    {
+      "name": "Fundamentals of Nursing: Infection Cycle",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/fundamentals-nursing/pages/10-1-infection-cycle",
+      "lang": "en",
+      "license": {
+        "name": "CC BY-NC-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+      }
+    }
+  ],
+  "ai_drafted": true,
+  "verified": false,
+  "updated": "2027-01-01",
+  "factcheck": {
+    "checked": "2027-01-01",
+    "model": "qwen/qwen3.8-27b",
+    "counts": {
+      "supported": 5,
+      "not_found": 41,
+      "contradicted": 0,
+      "total": 46
+    },
+    "claims": {
+      "summary.0": {
+        "status": "not_found"
+      },
+      "key_points.0": {
+        "status": "not_found"
+      },
+      "key_points.1": {
+        "status": "not_found"
+      },
+      "key_points.2": {
+        "status": "not_found"
+      },
+      "key_points.3": {
+        "status": "not_found"
+      },
+      "key_points.4": {
+        "status": "not_found"
+      },
+      "sections.pathophysiology.0": {
+        "status": "not_found"
+      },
+      "sections.pathophysiology.1": {
+        "status": "not_found"
+      },
+      "sections.pathophysiology.2": {
+        "status": "not_found"
+      },
+      "sections.pathophysiology.3": {
+        "status": "not_found"
+      },
+      "sections.pathophysiology.4": {
+        "status": "not_found"
+      },
+      "sections.risk_factors.0": {
+        "status": "not_found"
+      },
+      "sections.risk_factors.1": {
+        "status": "supported",
+        "quote": "You're also at higher risk if you have diabetes, need a tube to drain your bladder, or have a spinal cord injury.",
+        "source": 0
+      },
+      "sections.risk_factors.2": {
+        "status": "not_found"
+      },
+      "sections.risk_factors.3": {
+        "status": "not_found"
+      },
+      "sections.risk_factors.4": {
+        "status": "supported",
+        "quote": "Indirect transmission can occur in a hospital from, for example, ineffective hand hygiene, improper cleaning of medical equipment, and failure to change gloves between patients.",
+        "source": 1
+      },
+      "sections.signs_symptoms.0": {
+        "status": "supported",
+        "quote": "You may have a UTI if you notice: Pain or burning when you urinate Fever, tiredness, or shakiness An urge to urinate often Pressure in your lower belly Urine that smells bad or looks cloudy or reddish Pain in your back or side below the ribs People of any age or sex can get UTIs.",
+        "source": 0
+      },
+      "sections.signs_symptoms.1": {
+        "status": "supported",
+        "quote": "You may have a UTI if you notice: Pain or burning when you urinate Fever, tiredness, or shakiness An urge to urinate often Pressure in your lower belly Urine that smells bad or looks cloudy or reddish Pain in your back or side below the ribs People of any age or sex can get UTIs.",
+        "source": 0
+      },
+      "sections.signs_symptoms.2": {
+        "status": "not_found"
+      },
+      "sections.signs_symptoms.3": {
+        "status": "not_found"
+      },
+      "sections.signs_symptoms.4": {
+        "status": "not_found"
+      },
+      "sections.diagnostics.0": {
+        "status": "not_found"
+      },
+      "sections.diagnostics.1": {
+        "status": "not_found"
+      },
+      "sections.diagnostics.2": {
+        "status": "not_found"
+      },
+      "sections.diagnostics.3": {
+        "status": "not_found"
+      },
+      "sections.diagnostics.4": {
+        "status": "not_found"
+      },
+      "sections.treatment.0": {
+        "status": "not_found"
+      },
+      "sections.treatment.1": {
+        "status": "not_found"
+      },
+      "sections.treatment.2": {
+        "status": "not_found"
+      },
+      "sections.treatment.3": {
+        "status": "not_found"
+      },
+      "sections.treatment.4": {
+        "status": "not_found"
+      },
+      "sections.complications.0": {
+        "status": "supported",
+        "quote": "Kidney Infection (Pyelonephritis) (National Institute of Diabetes and Digestive and Kidney Diseases)",
+        "source": 0
+      },
+      "sections.complications.1": {
+        "status": "not_found"
+      },
+      "sections.complications.2": {
+        "status": "not_found"
+      },
+      "sections.complications.3": {
+        "status": "not_found"
+      },
+      "sections.complications.4": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.0": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.1": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.2": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.3": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.4": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.0": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.1": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.2": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.3": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.4": {
+        "status": "not_found"
+      }
+    }
+  }
+}

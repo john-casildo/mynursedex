@@ -1,0 +1,476 @@
+{
+  "id": "maternal-mortality",
+  "category": "conditions",
+  "areas": [
+    "obstetrics"
+  ],
+  "es": {
+    "term": "Mortalidad materna",
+    "aliases": [
+      "mortalidad materna",
+      "muertes maternas",
+      "riesgo materno",
+      "muerte embarazo",
+      "maternal mortality"
+    ],
+    "summary": "Mortalidad materna se refiere al fallecimiento de la mujer durante el embarazo, parto o puerperio por causas directas o indirectas. Es un indicador clave de la calidad del sistema de salud.",
+    "key_points": [
+      "Principal causa: hemorragia posparto y sepsis.",
+      "Factores de riesgo: edad extrema, comorbilidades, falta de acceso a atención prenatal.",
+      "Prevención: detección temprana, manejo de emergencias obstétricas y educación prenatal.",
+      "Indicadores: razón materna de mortalidad (‰ nacidos vivos) y causas evitables."
+    ],
+    "sections": {
+      "pathophysiology": [
+        "Complicaciones obstétricas provocan pérdida masiva de sangre o choque séptico.",
+        "Disminución del gasto cardíaco reduce perfusión cerebral y de órganos vitales.",
+        "Coagulopatía y anemia agravan la hipoxia tisular.",
+        "Respuesta inflamatoria descontrolada lleva a falla multiorgánica."
+      ],
+      "risk_factors": [
+        "Edad <15 o >35 años.",
+        "Hipertensión crónica, diabetes, enfermedades cardíacas.",
+        "Pobreza, bajo nivel educativo y acceso limitado a servicios de salud.",
+        "Embarazo múltiple, parto prematuro y antecedentes de hemorragia."
+      ],
+      "signs_symptoms": [
+        "Sangrado vaginal abundante o coágulos.",
+        "Hipotensión, taquicardia y palidez.",
+        "Fiebre >38 °C, escalofríos y dolor abdominal.",
+        "Alteración del nivel de conciencia o convulsiones."
+      ],
+      "diagnostics": [
+        "Hemoglobina y hematocrito: <11 g/dL indica anemia aguda.",
+        "Coagulograma: tiempo de protrombina prolongado sugiere coagulopatía.",
+        "Lactato sérico >2 mmol/L indica hipoperfusión.",
+        "Ecografía obstétrica para localizar fuente de sangrado."
+      ],
+      "treatment": [
+        "Reposición rápida de volumen con cristaloides y sangre total.",
+        "Uterotonicos (oxitocina, misoprostol) para controlar hemorragia uterina.",
+        "Antibióticos de amplio espectro ante sospecha de sepsis.",
+        "Transfusión de plaquetas y factores de coagulación según necesidad."
+      ],
+      "complications": [
+        "Shock hipovolémico y falla multiorgánica.",
+        "Coagulopatía consumptiva (DIC).",
+        "Insuficiencia renal aguda.",
+        "Muerte fetal secundaria a hipoxia materna."
+      ],
+      "nursing_care": [
+        "Evaluar signos vitales cada 5 min en emergencias obstétricas.",
+        "Monitorear pérdida sanguínea y registrar volumen de drenaje.",
+        "Mantener vía aérea permeable y oxigenoterapia ≥94 % saturación.",
+        "Preparar y administrar sangre y medicamentos bajo prescripción.",
+        "Comunicar cambios críticos al equipo de obstetricia inmediatamente."
+      ],
+      "patient_teaching": [
+        "Importancia de consultas prenatales regulares y control de comorbilidades.",
+        "Señales de alarma: sangrado intenso, dolor abdominal, fiebre, visión borrosa.",
+        "Plan de parto con equipo capacitado y disponibilidad de sangre.",
+        "Nutrición adecuada y suplementación de hierro durante el embarazo."
+      ]
+    },
+    "care_plans": [
+      {
+        "diagnosis": "Riesgo de sangrado",
+        "type": "risk",
+        "related_to": [
+          "hemorragia posparto",
+          "preeclampsia",
+          "coagulopatía",
+          "parto múltiple",
+          "antecedentes de sangrado"
+        ],
+        "evidenced_by": [],
+        "outcomes": [
+          "Control del sangrado: ausencia de sangrado activo en 24 h",
+          "Hemoglobina estable ≥11 g/dL en 48 h"
+        ],
+        "interventions": [
+          {
+            "action": "Evaluar volumen de sangrado y registrar pérdida cada 15 min",
+            "rationale": "Permite detectar hemorragia temprana y activar protocolos."
+          },
+          {
+            "action": "Mantener acceso venoso amplio y administrar cristaloides según protocolo",
+            "rationale": "Restablece la volemia y previene shock hipovolémico."
+          },
+          {
+            "action": "Administrar uterotónicos según indicación médica",
+            "rationale": "Facilita la contracción uterina y reduce el sangrado."
+          },
+          {
+            "action": "Preparar sangre total y componentes sanguíneos para transfusión",
+            "rationale": "Garantiza disponibilidad rápida en caso de necesidad."
+          },
+          {
+            "action": "Monitorear signos vitales y nivel de conciencia cada 5 min",
+            "rationale": "Detecta deterioro hemodinámico precozmente."
+          }
+        ]
+      },
+      {
+        "diagnosis": "Riesgo de perfusión tisular cerebral ineficaz",
+        "type": "risk",
+        "related_to": [
+          "hipotensión",
+          "hemorragia masiva",
+          "shock",
+          "anemia severa",
+          "sepsis"
+        ],
+        "evidenced_by": [],
+        "outcomes": [
+          "Presión arterial sistólica ≥100 mmHg en 2 h",
+          "Nivel de conciencia alerta y orientado en 4 h"
+        ],
+        "interventions": [
+          {
+            "action": "Posicionar a la paciente en decúbito supino con elevación de piernas 15 cm",
+            "rationale": "Mejora retorno venoso y perfusión cerebral."
+          },
+          {
+            "action": "Administrar fluidos y sangre según órdenes para mantener MAP ≥65 mmHg",
+            "rationale": "Mantiene perfusión adecuada de órganos vitales."
+          },
+          {
+            "action": "Controlar glucosa capilar y mantener 70‑110 mg/dL",
+            "rationale": "Evita hipoglucemia que puede empeorar la función cerebral."
+          },
+          {
+            "action": "Evaluar nivel de conciencia usando escala de Glasgow cada 15 min",
+            "rationale": "Detecta deterioro neurológico temprano."
+          },
+          {
+            "action": "Aplicar oxígeno suplementario para mantener SaO₂ ≥94 %",
+            "rationale": "Optimiza la oxigenación cerebral."
+          }
+        ]
+      }
+    ]
+  },
+  "en": {
+    "term": "Maternal mortality",
+    "aliases": [
+      "maternal mortality",
+      "maternal deaths",
+      "maternal risk",
+      "death during pregnancy"
+    ],
+    "summary": "Maternal mortality refers to the death of a woman during pregnancy, childbirth or the postpartum period due to direct or indirect causes. It is a key indicator of the quality of the health system.",
+    "key_points": [
+      "Main cause: postpartum hemorrhage and sepsis.",
+      "Risk factors: extreme age, comorbidities, lack of access to prenatal care.",
+      "Prevention: early detection, management of obstetric emergencies and prenatal education.",
+      "Indicators: maternal mortality ratio (‰ live births) and avoidable causes."
+    ],
+    "sections": {
+      "pathophysiology": [
+        "Obstetric complications cause massive blood loss or septic shock.",
+        "Reduced cardiac output decreases cerebral and vital organ perfusion.",
+        "Coagulopathy and anemia worsen tissue hypoxia.",
+        "Uncontrolled inflammatory response leads to multi‑organ failure."
+      ],
+      "risk_factors": [
+        "Age <15 or >35 years.",
+        "Chronic hypertension, diabetes, heart disease.",
+        "Poverty, low education level and limited access to health services.",
+        "Multiple pregnancy, preterm birth and history of hemorrhage."
+      ],
+      "signs_symptoms": [
+        "Heavy vaginal bleeding or clots.",
+        "Hypotension, tachycardia and pallor.",
+        "Fever >38 °C, chills and abdominal pain.",
+        "Altered level of consciousness or seizures."
+      ],
+      "diagnostics": [
+        "Hemoglobin and hematocrit: <11 g/dL indicates acute anemia.",
+        "Coagulation profile: prolonged prothrombin time suggests coagulopathy.",
+        "Serum lactate >2 mmol/L indicates hypoperfusion.",
+        "Obstetric ultrasound to locate source of bleeding."
+      ],
+      "treatment": [
+        "Rapid volume replacement with crystalloids and whole blood.",
+        "Uterotonics (oxytocin, misoprostol) to control uterine bleeding.",
+        "Broad‑spectrum antibiotics if sepsis is suspected.",
+        "Platelet and coagulation factor transfusion as needed."
+      ],
+      "complications": [
+        "Hypovolemic shock and multi‑organ failure.",
+        "Consumptive coagulopathy (DIC).",
+        "Acute renal failure.",
+        "Fetal death secondary to maternal hypoxia."
+      ],
+      "nursing_care": [
+        "Assess vital signs every 5 min in obstetric emergencies.",
+        "Monitor blood loss and record drainage volume.",
+        "Maintain airway patency and provide oxygen therapy ≥94 % saturation.",
+        "Prepare and administer blood and medications under prescription.",
+        "Communicate critical changes to the obstetric team immediately."
+      ],
+      "patient_teaching": [
+        "Importance of regular prenatal visits and management of comorbidities.",
+        "Warning signs: heavy bleeding, abdominal pain, fever, blurred vision.",
+        "Birth plan with trained team and blood availability.",
+        "Adequate nutrition and iron supplementation during pregnancy."
+      ]
+    },
+    "care_plans": [
+      {
+        "diagnosis": "Risk for bleeding",
+        "type": "risk",
+        "related_to": [
+          "postpartum hemorrhage",
+          "preeclampsia",
+          "coagulopathy",
+          "multiple birth",
+          "history of bleeding"
+        ],
+        "evidenced_by": [],
+        "outcomes": [
+          "Control of bleeding: no active bleeding within 24 h",
+          "Hemoglobin stable ≥11 g/dL within 48 h"
+        ],
+        "interventions": [
+          {
+            "action": "Assess volume of bleeding and record loss every 15 min",
+            "rationale": "Allows early detection of hemorrhage and activation of protocols."
+          },
+          {
+            "action": "Maintain wide venous access and administer crystalloids per protocol",
+            "rationale": "Restores volemia and prevents hypovolemic shock."
+          },
+          {
+            "action": "Administer uterotonics as ordered by physician",
+            "rationale": "Facilitates uterine contraction and reduces bleeding."
+          },
+          {
+            "action": "Prepare whole blood and blood components for transfusion",
+            "rationale": "Ensures rapid availability if needed."
+          },
+          {
+            "action": "Monitor vital signs and level of consciousness every 5 min",
+            "rationale": "Detects early hemodynamic deterioration."
+          }
+        ]
+      },
+      {
+        "diagnosis": "Risk for ineffective cerebral tissue perfusion",
+        "type": "risk",
+        "related_to": [
+          "hypotension",
+          "massive hemorrhage",
+          "shock",
+          "severe anemia",
+          "sepsis"
+        ],
+        "evidenced_by": [],
+        "outcomes": [
+          "Systolic blood pressure ≥100 mmHg within 2 h",
+          "Alert and oriented level of consciousness within 4 h"
+        ],
+        "interventions": [
+          {
+            "action": "Position patient supine with legs elevated 15 cm",
+            "rationale": "Improves venous return and cerebral perfusion."
+          },
+          {
+            "action": "Administer fluids and blood per orders to maintain MAP ≥65 mmHg",
+            "rationale": "Maintains adequate perfusion of vital organs."
+          },
+          {
+            "action": "Monitor capillary glucose and maintain 70‑110 mg/dL",
+            "rationale": "Prevents hypoglycemia that can worsen cerebral function."
+          },
+          {
+            "action": "Assess level of consciousness using Glasgow scale every 15 min",
+            "rationale": "Detects early neurological decline."
+          },
+          {
+            "action": "Apply supplemental oxygen to maintain SaO₂ ≥94 %",
+            "rationale": "Optimizes cerebral oxygenation."
+          }
+        ]
+      }
+    ]
+  },
+  "related": [
+    "postpartum-hemorrhage",
+    "eclampsia",
+    "sepsis",
+    "obstetric-emergency"
+  ],
+  "sources": [
+    {
+      "name": "MedlinePlus: Health Statistics",
+      "publisher": "National Library of Medicine",
+      "url": "https://medlineplus.gov/healthstatistics.html",
+      "lang": "en"
+    },
+    {
+      "name": "Maternal-Newborn Nursing: Preconception Conditions Affecting Pregnancy",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/maternal-newborn-nursing/pages/12-1-preconception-conditions-affecting-pregnancy",
+      "lang": "en",
+      "license": {
+        "name": "CC BY-NC-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+      }
+    },
+    {
+      "name": "Maternal-Newborn Nursing: Current Trends in Women’s Health Care",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/maternal-newborn-nursing/pages/1-1-current-trends-in-womens-health-care",
+      "lang": "en",
+      "license": {
+        "name": "CC BY-NC-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+      }
+    }
+  ],
+  "ai_drafted": true,
+  "verified": false,
+  "updated": "2027-01-01",
+  "factcheck": {
+    "checked": "2027-01-01",
+    "model": "qwen/qwen3.8-27b",
+    "counts": {
+      "supported": 5,
+      "not_found": 33,
+      "contradicted": 1,
+      "total": 39
+    },
+    "claims": {
+      "summary.0": {
+        "status": "not_found"
+      },
+      "summary.1": {
+        "status": "not_found"
+      },
+      "key_points.0": {
+        "status": "not_found"
+      },
+      "key_points.1": {
+        "status": "supported",
+        "quote": "Socioeconomic status (poverty) Limited prenatal care Preeclampsia Gestational diabetes Malnutrition Increased maternal health problems Limited social support Preterm birth Miscarriage Decreased newborn care",
+        "source": 1
+      },
+      "key_points.2": {
+        "status": "not_found"
+      },
+      "key_points.3": {
+        "status": "not_found"
+      },
+      "sections.pathophysiology.0": {
+        "status": "not_found"
+      },
+      "sections.pathophysiology.1": {
+        "status": "not_found"
+      },
+      "sections.pathophysiology.2": {
+        "status": "not_found"
+      },
+      "sections.pathophysiology.3": {
+        "status": "not_found"
+      },
+      "sections.risk_factors.0": {
+        "status": "contradicted",
+        "quote": "Age extremes at conception have been linked with increased risk factors during pregnancy, specifically pregnancies that occur in persons less than 20 years of age or in persons 35 years of age and older.",
+        "source": 1
+      },
+      "sections.risk_factors.1": {
+        "status": "supported",
+        "quote": "Hypertension that is present prior to pregnancy or before 20 weeks’ gestation or that persists 20 weeks following delivery is called chronic hypertension .",
+        "source": 1
+      },
+      "sections.risk_factors.2": {
+        "status": "supported",
+        "quote": "Socioeconomic status (poverty) Limited prenatal care Preeclampsia Gestational diabetes Malnutrition Increased maternal health problems Limited social support Preterm birth Miscarriage Decreased newborn care Migrant farm work Limited prenatal care Exposure to occupational hazards Poor living conditions Malnutrition Infection Limited education of prenatal care Preterm birth Low birth we",
+        "source": 1
+      },
+      "sections.risk_factors.3": {
+        "status": "not_found"
+      },
+      "sections.signs_symptoms.0": {
+        "status": "not_found"
+      },
+      "sections.signs_symptoms.1": {
+        "status": "not_found"
+      },
+      "sections.signs_symptoms.2": {
+        "status": "not_found"
+      },
+      "sections.signs_symptoms.3": {
+        "status": "not_found"
+      },
+      "sections.diagnostics.0": {
+        "status": "not_found"
+      },
+      "sections.diagnostics.1": {
+        "status": "not_found"
+      },
+      "sections.diagnostics.2": {
+        "status": "not_found"
+      },
+      "sections.diagnostics.3": {
+        "status": "not_found"
+      },
+      "sections.treatment.0": {
+        "status": "not_found"
+      },
+      "sections.treatment.1": {
+        "status": "not_found"
+      },
+      "sections.treatment.2": {
+        "status": "not_found"
+      },
+      "sections.treatment.3": {
+        "status": "not_found"
+      },
+      "sections.complications.0": {
+        "status": "not_found"
+      },
+      "sections.complications.1": {
+        "status": "not_found"
+      },
+      "sections.complications.2": {
+        "status": "not_found"
+      },
+      "sections.complications.3": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.0": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.1": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.2": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.3": {
+        "status": "not_found"
+      },
+      "sections.nursing_care.4": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.0": {
+        "status": "supported",
+        "quote": "Patients with SCD who may become pregnant should be counseled on the risks of pregnancy and the importance of prenatal care.",
+        "source": 1
+      },
+      "sections.patient_teaching.1": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.2": {
+        "status": "not_found"
+      },
+      "sections.patient_teaching.3": {
+        "status": "supported",
+        "quote": "Ensuring access to diverse food options promotes a well-balanced diet and adequate intake of protein, vitamin C, vitamin A, and iron to minimize anemia during pregnancy (Nana & Zema, 2018).",
+        "source": 1
+      }
+    }
+  }
+}
